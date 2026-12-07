@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-07 14:45",
+ "actualizado": "2026-12-07 15:06",
  "hipodromos": {
   "San Isidro": null,
   "Palermo": {
@@ -18,44 +18,26 @@
       {
        "puesto": 1,
        "mandil": "4",
-       "caballo": "Bohemian",
-       "jockey": "Enrique Brian Rodrigo"
+       "caballo": "BOHEMIAN",
+       "jockey": "ENRIQUE BRIAN R"
       },
       {
        "puesto": 2,
        "mandil": "2",
-       "caballo": "The Guantecito",
-       "jockey": "Barrueco Ramiro Rodolfo"
+       "caballo": "THE GUANTECITO",
+       "jockey": "BARRUECO RAMIRO R"
       },
       {
        "puesto": 3,
        "mandil": "1",
-       "caballo": "Money Money Black",
-       "jockey": "Paoloni Juan Pablo"
+       "caballo": "MONEY MONEY BLACK",
+       "jockey": "PAOLONI JUAN P"
       },
       {
        "puesto": 4,
        "mandil": "7",
-       "caballo": "Coro De Rojas",
-       "jockey": "Pereyra William"
-      },
-      {
-       "puesto": 5,
-       "mandil": "3",
-       "caballo": "Fernetcito",
-       "jockey": "Valle Martín Javier"
-      },
-      {
-       "puesto": 6,
-       "mandil": "5",
-       "caballo": "Runaway Russian",
-       "jockey": "González Lucas Francisco"
-      },
-      {
-       "puesto": 7,
-       "mandil": "6",
-       "caballo": "Cortocircuito",
-       "jockey": "Velázquez Cristian Ernesto"
+       "caballo": "CORO DE ROJAS",
+       "jockey": "PEREYRA WILLIAM"
       }
      ],
      "dividendos": [
@@ -116,8 +98,7 @@
        "combinacion": "04-02-01",
        "dividendo": "$ 530.150,00"
       }
-     ],
-     "fuente": "turfpremium"
+     ]
     },
     {
      "nro": 2,
