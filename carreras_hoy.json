@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-07 18:27",
+ "actualizado": "2026-12-07 18:46",
  "hipodromos": {
   "San Isidro": null,
   "Palermo": {
@@ -1089,11 +1089,180 @@
      "nro": 9,
      "hora": "18:30",
      "premio": "HANDICAP ORPEN",
-     "estado": "PROGRAMADA",
+     "estado": "RESULTADO_OFICIAL",
      "distancia": 1200,
-     "llegada": [],
-     "dividendos": [],
-     "extracto": []
+     "llegada": [
+      {
+       "puesto": 1,
+       "mandil": "8",
+       "caballo": "Santita Candy",
+       "jockey": "Balmaceda Lautaro Emanuel"
+      },
+      {
+       "puesto": 2,
+       "mandil": "7",
+       "caballo": "Eneta",
+       "jockey": "Fernandes Goncalves Francisco"
+      },
+      {
+       "puesto": 3,
+       "mandil": "9",
+       "caballo": "Distinta Rim",
+       "jockey": "Monasterolo Iván Eduardo"
+      },
+      {
+       "puesto": 4,
+       "mandil": "2",
+       "caballo": "Todo Toda",
+       "jockey": "Peralta Jorge Luis"
+      },
+      {
+       "puesto": 5,
+       "mandil": "11",
+       "caballo": "Braji",
+       "jockey": "Montoya Martín"
+      },
+      {
+       "puesto": 6,
+       "mandil": "10",
+       "caballo": "Rumba Feroz",
+       "jockey": "Ortíz Rodrigo Alejandro"
+      },
+      {
+       "puesto": 7,
+       "mandil": "3",
+       "caballo": "Moon Scenery",
+       "jockey": "Banegas Kevin"
+      },
+      {
+       "puesto": 8,
+       "mandil": "4",
+       "caballo": "Emma Linda",
+       "jockey": "Enrique Brian Rodrigo"
+      },
+      {
+       "puesto": 9,
+       "mandil": "6",
+       "caballo": "High Rimout",
+       "jockey": "Gómez Dario Ramón"
+      },
+      {
+       "puesto": 10,
+       "mandil": "1",
+       "caballo": "Placida Campiona",
+       "jockey": "Valle Martín Javier"
+      },
+      {
+       "puesto": 12,
+       "mandil": "5",
+       "caballo": "Poli Chiara",
+       "jockey": "Barrueco Ramiro Rodolfo"
+      }
+     ],
+     "dividendos": [
+      {
+       "apuesta": "Ganador",
+       "mandil": "8",
+       "dividendo": "3.35"
+      },
+      {
+       "apuesta": "Segundo",
+       "mandil": "8",
+       "dividendo": "2.30"
+      },
+      {
+       "apuesta": "Segundo",
+       "mandil": "7",
+       "dividendo": "2.40"
+      },
+      {
+       "apuesta": "Tercero",
+       "mandil": "8",
+       "dividendo": "1.60"
+      },
+      {
+       "apuesta": "Tercero",
+       "mandil": "7",
+       "dividendo": "1.40"
+      },
+      {
+       "apuesta": "Tercero",
+       "mandil": "9",
+       "dividendo": "2.85"
+      },
+      {
+       "apuesta": "Imperfecta",
+       "mandil": "7/8",
+       "dividendo": "8800.00"
+      },
+      {
+       "apuesta": "Cuatrifecta",
+       "mandil": "8/7/9/2",
+       "dividendo": "416450.00"
+      },
+      {
+       "apuesta": "Doble",
+       "mandil": "7/8",
+       "dividendo": "18350.00"
+      }
+     ],
+     "extracto": [
+      {
+       "apu": "GAN",
+       "hit": "01",
+       "combinacion": "08",
+       "dividendo": "$ 3,35"
+      },
+      {
+       "apu": "SEG",
+       "hit": "01",
+       "combinacion": "08",
+       "dividendo": "$ 2,30"
+      },
+      {
+       "apu": "",
+       "hit": "01",
+       "combinacion": "07",
+       "dividendo": "$ 2,40"
+      },
+      {
+       "apu": "TER",
+       "hit": "01",
+       "combinacion": "08",
+       "dividendo": "$ 1,60"
+      },
+      {
+       "apu": "",
+       "hit": "01",
+       "combinacion": "07",
+       "dividendo": "$ 1,40"
+      },
+      {
+       "apu": "",
+       "hit": "01",
+       "combinacion": "09",
+       "dividendo": "$ 2,85"
+      },
+      {
+       "apu": "IMP",
+       "hit": "02",
+       "combinacion": "07-08",
+       "dividendo": "$ 8.800,00"
+      },
+      {
+       "apu": "CTF",
+       "hit": "04",
+       "combinacion": "08-07-09-02",
+       "dividendo": "$ 416.450,00"
+      },
+      {
+       "apu": "DOB",
+       "hit": "02",
+       "combinacion": "07-08",
+       "dividendo": "$ 18.350,00"
+      }
+     ],
+     "fuente": "turfpremium"
     },
     {
      "nro": 10,
