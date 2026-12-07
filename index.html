@@ -4597,6 +4597,10 @@ setTimeout(chk,1500);setInterval(chk,60000);document.addEventListener("visibilit
 .x-live__btns button.sel{background:#ffcd28;color:#191410;border-color:#fff}
 .x-live__yt{display:inline-block;margin-top:8px;font-size:.85rem;opacity:.8;color:inherit}
 .callout.x-live-on .callout__head{display:none}
+.x-live-tg{display:flex;width:100%;align-items:center;justify-content:center;gap:8px;margin:0 0 12px;padding:11px 14px;border-radius:999px;border:1.5px solid rgba(230,190,130,.8);background:rgba(220,30,40,.18);color:inherit;font-weight:800;font-size:1rem;cursor:pointer}
+.x-live-tg .dot{width:10px;height:10px;border-radius:50%;background:#bbb}
+.x-live-tg.live .dot{background:#ff3b3b;animation:xlp 1.2s infinite}
+.x-live-tg .car{transition:transform .2s}.x-live-tg[aria-expanded="true"] .car{transform:rotate(180deg)}
 </style>
 <script>/* envivo: transmisión de sorteos dentro de la tarjeta "Sin hacer fila", solo en horario */
 (function(){
@@ -4612,13 +4616,18 @@ var sel=0;try{sel=+(sessionStorage.getItem("xlive_ch")||0)||0;}catch(e){}
 box.innerHTML='<div class="x-live__top"><span class="x-live__pill"><i></i>EN VIVO</span><span class="x-live__t"></span></div><div class="x-live__vid"></div><p class="x-live__lbl">Elegí la transmisión:</p><div class="x-live__btns"></div><a class="x-live__yt" target="_blank" rel="noopener">¿No se ve? Abrir en YouTube</a>';
 var bt=box.querySelector(".x-live__btns");
 CH.forEach(function(c,i){var b=document.createElement("button");b.type="button";b.textContent=c[0];b.onclick=function(){sel=i;try{sessionStorage.setItem("xlive_ch",i);}catch(e){}load();};bt.appendChild(b);});
-(head?head.parentNode.insertBefore(box,head.nextSibling):co.insertBefore(box,co.firstChild));
+var tg=document.createElement("button");tg.type="button";tg.className="x-live-tg";tg.setAttribute("aria-expanded","false");tg.innerHTML='<span class="dot"></span><span class="lb">Sorteos en vivo</span><span class="car">▾</span>';
+(head?head.parentNode.insertBefore(tg,head.nextSibling):co.insertBefore(tg,co.firstChild));tg.parentNode.insertBefore(box,tg.nextSibling);
+var open_=false,closedFor=null;try{closedFor=sessionStorage.getItem("xlive_closed");}catch(e){}
+function setOpen(o){open_=o;tg.setAttribute("aria-expanded",o?"true":"false");window.__envivoOn=o;if(o){box.classList.add("on");co.classList.add("x-live-on");load();}else{box.classList.remove("on");co.classList.remove("x-live-on");box.querySelector(".x-live__vid").innerHTML="";}}
+tg.onclick=function(){setOpen(!open_);if(!open_){closedFor=shown||"x";try{sessionStorage.setItem("xlive_closed",closedFor);}catch(e){}}};
 var shown=null;
 function load(){var c=CH[sel];box.querySelector(".x-live__vid").innerHTML='<iframe src="https://www.youtube.com/embed/live_stream?channel='+c[1]+'&autoplay=1&mute=1&playsinline=1" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen title="Sorteo en vivo '+c[0]+'"></iframe>';box.querySelector(".x-live__yt").href="https://www.youtube.com/channel/"+c[1]+"/live";[].forEach.call(bt.children,function(b,i){b.classList.toggle("sel",i===sel);});}
-function uy(w){var ub=bt.children[6];var ok=w&&(w[0]==="Matutina"||w[0]==="Nocturna");ub.style.display=ok?"":"none";if(!ok&&sel===6)sel=0;}
-function tick(){var w=cur();uy(w);var k=w?w[0]:null;if(k===shown)return;shown=k;window.__envivoOn=!!w;
-if(w){box.querySelector(".x-live__t").textContent="Sorteo "+w[0];box.classList.add("on");co.classList.add("x-live-on");load();}
-else{box.classList.remove("on");co.classList.remove("x-live-on");box.querySelector(".x-live__vid").innerHTML="";}}
+function tick(){var w=cur();var k=w?w[0]:null;if(k===shown)return;shown=k;
+tg.classList.toggle("live",!!w);tg.querySelector(".lb").textContent=w?"Sorteos en vivo · "+w[0]:"Sorteos en vivo";
+box.querySelector(".x-live__t").textContent=w?"Sorteo "+w[0]:"Transmisiones oficiales";
+box.querySelector(".x-live__pill").style.display=w?"":"none";
+if(w&&!open_&&closedFor!==k)setOpen(true);}
 tick();setInterval(tick,30000);
 })();
 </script>
