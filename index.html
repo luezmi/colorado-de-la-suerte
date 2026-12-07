@@ -4615,7 +4615,8 @@ CH.forEach(function(c,i){var b=document.createElement("button");b.type="button";
 (head?head.parentNode.insertBefore(box,head.nextSibling):co.insertBefore(box,co.firstChild));
 var shown=null;
 function load(){var c=CH[sel];box.querySelector(".x-live__vid").innerHTML='<iframe src="https://www.youtube.com/embed/live_stream?channel='+c[1]+'&autoplay=1&mute=1&playsinline=1" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen title="Sorteo en vivo '+c[0]+'"></iframe>';box.querySelector(".x-live__yt").href="https://www.youtube.com/channel/"+c[1]+"/live";[].forEach.call(bt.children,function(b,i){b.classList.toggle("sel",i===sel);});}
-function tick(){var w=cur();var k=w?w[0]:null;if(k===shown)return;shown=k;window.__envivoOn=!!w;
+function uy(w){var ub=bt.children[6];var ok=w&&(w[0]==="Matutina"||w[0]==="Nocturna");ub.style.display=ok?"":"none";if(!ok&&sel===6)sel=0;}
+function tick(){var w=cur();uy(w);var k=w?w[0]:null;if(k===shown)return;shown=k;window.__envivoOn=!!w;
 if(w){box.querySelector(".x-live__t").textContent="Sorteo "+w[0];box.classList.add("on");co.classList.add("x-live-on");load();}
 else{box.classList.remove("on");co.classList.remove("x-live-on");box.querySelector(".x-live__vid").innerHTML="";}}
 tick();setInterval(tick,30000);
