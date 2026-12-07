@@ -4505,7 +4505,7 @@
       (function () {
         var HIPOS = {
           "San Isidro": { ch: "UC3M7efaO9uxT0LTl3BSKvGg" },
-          "Palermo": { ch: "UCBQnpH3GKOKRGg4O8PpqQSw" },
+          "Palermo": { ch: "UCsPzTlRn9qGmD35YgSi87ng" },
           "La Plata": { ch: "UCTcg_c_MwfrsKlZREklF2_w" }
         };
         var btns = Array.prototype.slice.call(document.querySelectorAll("#turfito [data-hipo]"));
@@ -4565,7 +4565,7 @@
   f.title="En vivo"; f.style.cssText="position:absolute;inset:0;width:100%;height:100%;border:0;border-radius:inherit";
   var wrap=a.parentNode; if(getComputedStyle(wrap).position==="static") wrap.style.position="relative";
   var NOEMB={};
-  function upd(){var c=id(a.href); if(!c) return; if(NOEMB[c]){f.style.display="none"; f.removeAttribute("src"); a.style.visibility="visible"; return;} f.style.display=""; a.style.visibility="hidden"; var u="https://www.youtube.com/embed/live_stream?channel="+c+"&autoplay=0"; if(f.src!==u) f.src=u;}
+  function upd(){var c=id(a.href); if(!c) return; if(NOEMB[c]){f.style.display="none"; f.removeAttribute("src"); a.style.visibility="visible"; return;} f.style.display=""; a.style.visibility="hidden"; var VID={"UCsPzTlRn9qGmD35YgSi87ng":"qZZmRfLxU6c"}; var u=VID[c]?"https://www.youtube.com/embed/"+VID[c]+"?autoplay=0":"https://www.youtube.com/embed/live_stream?channel="+c+"&autoplay=0"; if(f.src!==u) f.src=u;}
   wrap.appendChild(f); upd();
   new MutationObserver(upd).observe(a,{attributes:true,attributeFilter:["href"]});
 })();
