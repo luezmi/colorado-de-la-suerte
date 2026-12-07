@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-07 18:22",
+ "actualizado": "2026-12-07 18:27",
  "hipodromos": {
   "San Isidro": null,
   "Palermo": {
@@ -925,19 +925,19 @@
        "puesto": 1,
        "mandil": "7",
        "caballo": "CHARLA A FRANK",
-       "jockey": "ORTÍZ JORGE MARCELINO"
+       "jockey": "ORTIZ JORGE M"
       },
       {
        "puesto": 2,
        "mandil": "8",
        "caballo": "LA ZAMBA",
-       "jockey": "CARRIZO PABLO DAMIÁN"
+       "jockey": "CARRIZO PABLO D"
       },
       {
        "puesto": 3,
        "mandil": "3",
        "caballo": "DULCE CANDY",
-       "jockey": "VILLARUEL MAURICIO EMANUEL"
+       "jockey": "VILLARUEL MAURICIO E"
       },
       {
        "puesto": 4,
@@ -950,7 +950,7 @@
       {
        "apuesta": "Ganador",
        "mandil": "7",
-       "dividendo": "4.45"
+       "dividendo": "4.40"
       },
       {
        "apuesta": "Segundo",
@@ -958,14 +958,14 @@
        "dividendo": "1.90"
       },
       {
-       "apuesta": "Segundo",
-       "mandil": "8",
-       "dividendo": "5.90"
-      },
-      {
        "apuesta": "Tercero",
        "mandil": "7",
        "dividendo": "1.70"
+      },
+      {
+       "apuesta": "Segundo",
+       "mandil": "8",
+       "dividendo": "5.90"
       },
       {
        "apuesta": "Tercero",
@@ -980,7 +980,13 @@
       {
        "apuesta": "Imperfecta",
        "mandil": "7/8",
-       "dividendo": "3700.00"
+       "dividendo": "37000.00"
+      },
+      {
+       "apuesta": "Cuaterna",
+       "mandil": "5/7/2/7",
+       "aciertos": "4 DE 4",
+       "dividendo": "56000000.00"
       },
       {
        "apuesta": "Cuatrifecta",
@@ -988,27 +994,28 @@
        "dividendo": "1016425.00"
       },
       {
-       "apuesta": "Doble",
-       "mandil": "2/7",
-       "dividendo": "54800.00"
-      },
-      {
        "apuesta": "Triplo",
        "mandil": "7/2/7",
        "dividendo": "1142850.00"
       },
       {
-       "apuesta": "Cuaterna",
-       "mandil": "5/7/2/7",
-       "dividendo": "56000000.00"
+       "apuesta": "Doble",
+       "mandil": "2/7",
+       "dividendo": "14500.00"
+      },
+      {
+       "apuesta": "Doble",
+       "mandil": "2/8",
+       "dividendo": "54800.00"
       }
      ],
+     "fuente": "https://old.palermo.com.ar/es/turf/ver-carrera/219629",
      "extracto": [
       {
        "apu": "GAN",
        "hit": "01",
        "combinacion": "07",
-       "dividendo": "$ 4,45"
+       "dividendo": "$ 4,40"
       },
       {
        "apu": "SEG",
@@ -1044,7 +1051,7 @@
        "apu": "IMP",
        "hit": "02",
        "combinacion": "07-08",
-       "dividendo": "$ 3.700,00"
+       "dividendo": "$ 37.000,00"
       },
       {
        "apu": "CTF",
@@ -1056,6 +1063,12 @@
        "apu": "DOB",
        "hit": "02",
        "combinacion": "02-07",
+       "dividendo": "$ 14.500,00"
+      },
+      {
+       "apu": "",
+       "hit": "02",
+       "combinacion": "02-08",
        "dividendo": "$ 54.800,00"
       },
       {
@@ -1070,8 +1083,7 @@
        "combinacion": "05-07-02-07",
        "dividendo": "$ 56.000.000,00"
       }
-     ],
-     "fuente": "turfpremium"
+     ]
     },
     {
      "nro": 9,
