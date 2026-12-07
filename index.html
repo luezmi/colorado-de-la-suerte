@@ -4605,6 +4605,8 @@ setTimeout(chk,1500);setInterval(chk,60000);document.addEventListener("visibilit
 .x-live-tg.live{background:#1e9e4a;border-color:#a5f0bf}
 .x-live-tg.live .dot{background:#fff;opacity:1;animation:xlp 1.2s infinite}
 .x-live-tg .car{transition:transform .2s}.x-live-tg[aria-expanded="true"] .car{transform:rotate(180deg)}
+.x-live__nt{display:none;align-items:center;gap:9px;margin-top:12px;font-size:.92rem;font-weight:700;cursor:pointer}
+.x-live__nt input{width:20px;height:20px;accent-color:#ffcd28;flex:none}
 </style>
 <script>/* envivo: transmisión de sorteos dentro de la tarjeta "Sin hacer fila", solo en horario */
 (function(){
@@ -4620,8 +4622,9 @@ function cur(){if(/[?&]envivo=1/.test(location.search))return W[1];var n=now();i
 var co=document.querySelector(".callout");if(!co)return;var head=co.querySelector(".callout__head");
 var box=document.createElement("div");box.className="x-live";
 var sel=0;try{sel=+(sessionStorage.getItem("xlive_ch")||0)||0;}catch(e){}
-box.innerHTML='<div class="x-live__top"><span class="x-live__pill"><i></i>EN VIVO</span><span class="x-live__t"></span></div><div class="x-live__vid"></div><p class="x-live__lbl">Elegí la transmisión:</p><div class="x-live__btns"></div><a class="x-live__yt" target="_blank" rel="noopener">¿No se ve? Abrir en YouTube</a>';
+box.innerHTML='<div class="x-live__top"><span class="x-live__pill"><i></i>EN VIVO</span><span class="x-live__t"></span></div><div class="x-live__vid"></div><p class="x-live__lbl">Elegí la transmisión:</p><div class="x-live__btns"></div><a class="x-live__yt" target="_blank" rel="noopener">¿No se ve? Abrir en YouTube</a><label class="x-live__nt"><input type="checkbox"> Recibir notificación en el horario del sorteo</label>';
 var bt=box.querySelector(".x-live__btns");
+if(window.ElegiApp){var nt=box.querySelector(".x-live__nt"),nc=nt.querySelector("input");nt.style.display="flex";try{nc.checked=!!ElegiApp.isNotifOn();}catch(e){}nc.onchange=function(){try{ElegiApp.setNotif(nc.checked);}catch(e){}};window.__elegiNotif=function(v){nc.checked=!!v;};}
 CH.forEach(function(c,i){var b=document.createElement("button");b.type="button";b.innerHTML='<span class="ld"></span>'+c[0];b.onclick=function(){sel=i;try{sessionStorage.setItem("xlive_ch",i);}catch(e){}load();};bt.appendChild(b);});
 var tg=document.createElement("button");tg.type="button";tg.className="x-live-tg";tg.setAttribute("aria-expanded","false");tg.innerHTML='<span class="dot"></span><span class="lb">Sorteos en vivo</span><span class="car">▾</span>';
 (head?head.parentNode.insertBefore(tg,head.nextSibling):co.insertBefore(tg,co.firstChild));tg.parentNode.insertBefore(box,tg.nextSibling);
