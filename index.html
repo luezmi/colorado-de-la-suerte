@@ -4575,7 +4575,7 @@ function act(s){var m=s.match(/Actualizado:?\s*([^\n<]{6,40})/);return m?m[1].tr
 function h(s){var x=0;for(var i=0;i<s.length;i++){x=(x*31+s.charCodeAt(i))|0;}return x;}
 var base=act(document.body.innerText),first=null,busy=false;
 function go(){try{sessionStorage.setItem("fr_y",String(scrollY));}catch(e){}location.replace(location.pathname+"?t="+Date.now()+location.hash);}
-function chk(){if(busy||document.hidden)return;busy=true;
+function chk(){if(busy||document.hidden||window.__envivoOn)return;busy=true;
 fetch(location.pathname+"?fresh="+Date.now(),{cache:"no-store"}).then(function(r){return r.text();}).then(function(t){busy=false;
 var d=document.createElement("div");d.innerHTML=t.replace(/<script[\s\S]*?<\/script>/gi,"");var nv=act(d.textContent||"");
 if(nv&&base&&nv!==base)return go();var k=h(t);if(first===null)first=k;else if(k!==first)go();}).catch(function(){busy=false;});}
