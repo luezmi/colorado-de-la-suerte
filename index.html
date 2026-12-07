@@ -4716,9 +4716,15 @@ tick();dots();setInterval(function(){tick();dots();},30000);
 (function(){
   try { sessionStorage.removeItem("updHide"); localStorage.removeItem("updHide"); } catch(e) {}
   var LATEST = 8;
-  if (!/; wv\)/.test(navigator.userAgent)) return;
+  var wv = /; wv\)/.test(navigator.userAgent);
+  if (!wv) {
+    try {
+      if (/^android-app:\/\//.test(document.referrer)) localStorage.setItem("appVieja","1");
+      if (localStorage.getItem("appVieja") != "1") return;
+    } catch(e) { return; }
+  }
   var v = 0;
-  try { if (window.ElegiApp) v = ElegiApp.getVersion ? ElegiApp.getVersion() : 7; } catch(e) { v = 7; }
+  if (wv) try { if (window.ElegiApp) v = ElegiApp.getVersion ? ElegiApp.getVersion() : 7; } catch(e) { v = 7; }
   if (v >= LATEST) return;
   function show(){
     var d = document.createElement("div");
