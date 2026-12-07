@@ -4714,12 +4714,12 @@ tick();dots();setInterval(function(){tick();dots();},30000);
 <!-- aviso-actualizar-app -->
 <script>
 (function(){
+  try { sessionStorage.removeItem("updHide"); localStorage.removeItem("updHide"); } catch(e) {}
   var LATEST = 8;
   if (!/; wv\)/.test(navigator.userAgent)) return;
   var v = 0;
   try { if (window.ElegiApp) v = ElegiApp.getVersion ? ElegiApp.getVersion() : 7; } catch(e) { v = 7; }
   if (v >= LATEST) return;
-  try { if (sessionStorage.getItem("updHide") == String(LATEST)) return; } catch(e) {}
   function show(){
     var d = document.createElement("div");
     d.id = "aviso-actualizar";
@@ -4727,7 +4727,7 @@ tick();dots();setInterval(function(){tick();dots();},30000);
     d.innerHTML = '<div style="flex:1"><b>Hay una versión nueva de la app</b><br><span style="font-size:13px">Guarda los GIF e imágenes directo en el teléfono y avisa en el horario de cada sorteo.</span></div>'
       + '<a href="https://luezmi.github.io/elegi-tu-agencia/elegi-tu-agencia.apk" style="background:#1a1a1a;color:#fff;text-decoration:none;font-weight:700;padding:9px 14px;border-radius:999px;white-space:nowrap">Actualizar</a>'
       + '<button aria-label="Cerrar" style="background:none;border:0;font-size:20px;line-height:1;padding:2px 4px;color:#1a1a1a">×</button>';
-    d.querySelector("button").onclick = function(){ d.remove(); try{ sessionStorage.setItem("updHide", String(LATEST)); }catch(e){} };
+    d.querySelector("button").onclick = function(){ d.remove(); };
     document.body.appendChild(d);
   }
   if (document.body) show(); else document.addEventListener("DOMContentLoaded", show);
