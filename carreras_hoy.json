@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-07 19:38",
+ "actualizado": "2026-12-07 19:46",
  "hipodromos": {
   "San Isidro": null,
   "Palermo": {
@@ -1381,11 +1381,50 @@
      "nro": 11,
      "hora": "19:30",
      "premio": "CONTA UN CUENTO",
-     "estado": "PROGRAMADA",
+     "estado": "RESULTADO_OFICIAL",
      "distancia": 1200,
-     "llegada": [],
-     "dividendos": [],
-     "extracto": []
+     "llegada": [
+      {
+       "puesto": 1,
+       "mandil": "6",
+       "caballo": "Bruja Bandida",
+       "jockey": "Fernandes Goncalves Francisco"
+      },
+      {
+       "puesto": 2,
+       "mandil": "5",
+       "caballo": "Queen Ride",
+       "jockey": "Córdoba Luis"
+      },
+      {
+       "puesto": 3,
+       "mandil": "1",
+       "caballo": "Happy Romana",
+       "jockey": "Villaruel Mauricio Emanuel"
+      },
+      {
+       "puesto": 4,
+       "mandil": "2",
+       "caballo": "Wan Conversada",
+       "jockey": "Alegre Hugo Horacio"
+      }
+     ],
+     "dividendos": [
+      {
+       "apuesta": "Ganador",
+       "mandil": "6",
+       "dividendo": "3.40"
+      }
+     ],
+     "extracto": [
+      {
+       "apu": "GAN",
+       "hit": "01",
+       "combinacion": "06",
+       "dividendo": "$ 3,40"
+      }
+     ],
+     "fuente": "turfpremium"
     },
     {
      "nro": 12,
