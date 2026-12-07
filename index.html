@@ -4640,11 +4640,12 @@ var base=act(document.body.innerText),first=null,busy=false,tvOn=false;
 addEventListener("blur",function(){setTimeout(function(){var e=document.activeElement;if(e&&e.tagName==="IFRAME"&&e.closest&&e.closest(".x-turftv,#turf-tv,#turfito,.turfito"))tvOn=true;},0);});
 function soft(t){/* viendo el vivo del hipódromo: actualizar solo los resultados de carreras, sin recargar */var m=t.match(/id="x-carreras-data"[^>]*>([\s\S]*?)<\/script>/);var el=document.getElementById("x-carreras-data");if(!m||!el||!window.__turfRefresh)return false;el.textContent=m[1].replace(/<\\\//g,"</");window.__turfRefresh();return true;}
 function go(){try{sessionStorage.setItem("fr_y",String(scrollY));}catch(e){}location.replace(location.pathname+"?t="+Date.now()+location.hash);}
-function chk(){if(busy||document.hidden||window.__envivoOn)return;busy=true;
+var pend=false;function ban(){if(document.getElementById("xNuevo"))return;var b=document.createElement("button");b.id="xNuevo";b.type="button";b.textContent="🔄 Hay resultados nuevos · tocá para ver";b.style.cssText="position:fixed;left:50%;top:10px;transform:translateX(-50%);z-index:99999;background:#e8262b;color:#fff;font:800 15px system-ui,sans-serif;border:0;border-radius:22px;padding:11px 18px;box-shadow:0 4px 14px rgba(0,0,0,.35)";b.onclick=go;document.body.appendChild(b);}
+function chk(){if(pend){if(!window.__envivoOn)go();return;}if(busy||document.hidden)return;busy=true;
 fetch(location.pathname+"?fresh="+Date.now(),{cache:"no-store"}).then(function(r){return r.text();}).then(function(t){busy=false;
 var d=document.createElement("div");d.innerHTML=t.replace(/<script[\s\S]*?<\/script>/gi,"");var nv=act(d.textContent||"");
-var k=h(t);var ch=(nv&&base&&nv!==base)||(first!==null&&k!==first);if(first===null)first=k;if(!ch)return;if(tvOn&&soft(t)){base=nv||base;first=k;return;}go();}).catch(function(){busy=false;});}
-setTimeout(chk,1500);setInterval(chk,60000);document.addEventListener("visibilitychange",function(){if(!document.hidden)chk();});})();
+var k=h(t);var ch=(nv&&base&&nv!==base)||(first!==null&&k!==first);if(first===null)first=k;if(!ch)return;if(tvOn&&soft(t)){base=nv||base;first=k;return;}if(window.__envivoOn){pend=true;ban();return;}go();}).catch(function(){busy=false;});}
+setTimeout(chk,1500);setInterval(chk,20000);document.addEventListener("visibilitychange",function(){if(!document.hidden)chk();});})();
 </script>
 <style>
 .x-live{display:none;margin:0 0 14px}
