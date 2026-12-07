@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-07 16:37",
+ "actualizado": "2026-12-07 16:50",
  "hipodromos": {
   "San Isidro": null,
   "Palermo": {
@@ -524,11 +524,105 @@
      "nro": 5,
      "hora": "16:30",
      "premio": "LINGOTE DE ORO (2DO.TURNO)",
-     "estado": "PROGRAMADA",
+     "estado": "RESULTADO_OFICIAL",
      "distancia": 1400,
-     "llegada": [],
-     "dividendos": [],
-     "extracto": []
+     "llegada": [
+      {
+       "puesto": 1,
+       "mandil": "5",
+       "caballo": "Ikaris",
+       "jockey": "Borda Gonzalo Damián"
+      },
+      {
+       "puesto": 2,
+       "mandil": "7",
+       "caballo": "Daniel Lode",
+       "jockey": "Pereyra William"
+      },
+      {
+       "puesto": 3,
+       "mandil": "8",
+       "caballo": "No Me Retes",
+       "jockey": "Monasterolo Iván Eduardo"
+      },
+      {
+       "puesto": 4,
+       "mandil": "3",
+       "caballo": "Glorioso Gem",
+       "jockey": "Banegas Kevin"
+      }
+     ],
+     "dividendos": [
+      {
+       "apuesta": "Ganador",
+       "mandil": "5",
+       "dividendo": "8.35"
+      },
+      {
+       "apuesta": "Segundo",
+       "mandil": "5",
+       "dividendo": "2.25"
+      },
+      {
+       "apuesta": "Segundo",
+       "mandil": "7",
+       "dividendo": "1.10"
+      },
+      {
+       "apuesta": "Exacta",
+       "mandil": "5/7",
+       "dividendo": "74250.00"
+      },
+      {
+       "apuesta": "Trifecta",
+       "mandil": "5/7/8",
+       "dividendo": "191750.00"
+      },
+      {
+       "apuesta": "Doble",
+       "mandil": "4/5",
+       "dividendo": "36150.00"
+      }
+     ],
+     "extracto": [
+      {
+       "apu": "GAN",
+       "hit": "01",
+       "combinacion": "05",
+       "dividendo": "$ 8,35"
+      },
+      {
+       "apu": "SEG",
+       "hit": "01",
+       "combinacion": "05",
+       "dividendo": "$ 2,25"
+      },
+      {
+       "apu": "",
+       "hit": "01",
+       "combinacion": "07",
+       "dividendo": "$ 1,10"
+      },
+      {
+       "apu": "EXA",
+       "hit": "02",
+       "combinacion": "05-07",
+       "dividendo": "$ 74.250,00"
+      },
+      {
+       "apu": "TRI",
+       "hit": "03",
+       "combinacion": "05-07-08",
+       "dividendo": "$ 191.750,00"
+      },
+      {
+       "apu": "DOB",
+       "hit": "02",
+       "combinacion": "04-05",
+       "dividendo": "$ 36.150,00"
+      }
+     ],
+     "fuente": "turfpremium"
     },
     {
      "nro": 6,
