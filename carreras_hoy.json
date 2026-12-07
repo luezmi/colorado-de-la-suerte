@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-07 17:37",
+ "actualizado": "2026-12-07 17:47",
  "hipodromos": {
   "San Isidro": null,
   "Palermo": {
@@ -803,11 +803,105 @@
      "nro": 7,
      "hora": "17:30",
      "premio": "CAMUFLAJE (ALT) (OPCIONAL)",
-     "estado": "PROGRAMADA",
+     "estado": "RESULTADO_OFICIAL",
      "distancia": 1200,
-     "llegada": [],
-     "dividendos": [],
-     "extracto": []
+     "llegada": [
+      {
+       "puesto": 1,
+       "mandil": "2",
+       "caballo": "WINNER ZENSATIONAL",
+       "jockey": "BANEGAS KEVIN"
+      },
+      {
+       "puesto": 2,
+       "mandil": "7",
+       "caballo": "CATCHER MAN",
+       "jockey": "PEREYRA WILLIAM"
+      },
+      {
+       "puesto": 3,
+       "mandil": "6",
+       "caballo": "DANCING IN THE LIGHT",
+       "jockey": "VILLAGRA JUAN CRUZ"
+      },
+      {
+       "puesto": 4,
+       "mandil": "1",
+       "caballo": "HOY COMO AYER",
+       "jockey": "CARRIZO PABLO DAMIÁN"
+      }
+     ],
+     "dividendos": [
+      {
+       "apuesta": "Ganador",
+       "mandil": "2",
+       "dividendo": "3.30"
+      },
+      {
+       "apuesta": "Segundo",
+       "mandil": "2",
+       "dividendo": "2.30"
+      },
+      {
+       "apuesta": "Segundo",
+       "mandil": "7",
+       "dividendo": "2.90"
+      },
+      {
+       "apuesta": "Exacta",
+       "mandil": "2/7",
+       "dividendo": "20650.00"
+      },
+      {
+       "apuesta": "Trifecta",
+       "mandil": "2/7/6",
+       "dividendo": "9885.00"
+      },
+      {
+       "apuesta": "Doble",
+       "mandil": "7/2",
+       "dividendo": "142950.00"
+      }
+     ],
+     "fuente": "turfpremium",
+     "extracto": [
+      {
+       "apu": "GAN",
+       "hit": "01",
+       "combinacion": "02",
+       "dividendo": "$ 3,30"
+      },
+      {
+       "apu": "SEG",
+       "hit": "01",
+       "combinacion": "02",
+       "dividendo": "$ 2,30"
+      },
+      {
+       "apu": "",
+       "hit": "01",
+       "combinacion": "07",
+       "dividendo": "$ 2,90"
+      },
+      {
+       "apu": "EXA",
+       "hit": "02",
+       "combinacion": "02-07",
+       "dividendo": "$ 20.650,00"
+      },
+      {
+       "apu": "TRI",
+       "hit": "03",
+       "combinacion": "02-07-06",
+       "dividendo": "$ 9.885,00"
+      },
+      {
+       "apu": "DOB",
+       "hit": "02",
+       "combinacion": "07-02",
+       "dividendo": "$ 142.950,00"
+      }
+     ]
     },
     {
      "nro": 8,
