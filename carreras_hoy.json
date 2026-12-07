@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-07 20:27",
+ "actualizado": "2026-12-07 20:47",
  "hipodromos": {
   "San Isidro": null,
   "Palermo": {
@@ -1688,11 +1688,50 @@
      "nro": 13,
      "hora": "20:30",
      "premio": "EMOTION ORPEN",
-     "estado": "PROGRAMADA",
+     "estado": "RESULTADO_OFICIAL",
      "distancia": 1800,
-     "llegada": [],
-     "dividendos": [],
-     "extracto": []
+     "llegada": [
+      {
+       "puesto": 1,
+       "mandil": "12",
+       "caballo": "Dorindo Time",
+       "jockey": "Peralta Jorge Luis"
+      },
+      {
+       "puesto": 2,
+       "mandil": "5",
+       "caballo": "Shaka Zulu",
+       "jockey": "Siniani Emiliano Fabrizio"
+      },
+      {
+       "puesto": 3,
+       "mandil": "14",
+       "caballo": "Todo Alegre",
+       "jockey": "Enrique Brian Rodrigo"
+      },
+      {
+       "puesto": 4,
+       "mandil": "6",
+       "caballo": "Marc Chic",
+       "jockey": "Cuellar César Leonor"
+      }
+     ],
+     "dividendos": [
+      {
+       "apuesta": "Ganador",
+       "mandil": "12",
+       "dividendo": "13.75"
+      }
+     ],
+     "extracto": [
+      {
+       "apu": "GAN",
+       "hit": "01",
+       "combinacion": "12",
+       "dividendo": "$ 13,75"
+      }
+     ],
+     "fuente": "turfpremium"
     }
    ]
   },
