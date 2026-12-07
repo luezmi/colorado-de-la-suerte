@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0" stop-color="#8FDAF9"/>
+      <stop offset="0.45" stop-color="#7FD3F7"/>
+      <stop offset="1" stop-color="#1E9BD7"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.12" r="0.6">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.55"/>
+      <stop offset="0.45" stop-color="#FFFFFF" stop-opacity="0.15"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="rayfade" cx="0.5" cy="0" r="0.95">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="1"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+    <mask id="raymask">
+      <rect width="1600" height="900" fill="url(#rayfade)"/>
+    </mask>
+    <linearGradient id="sheen" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.28"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="floor" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0.22"/>
+    </linearGradient>
+    <filter id="soft" x="-10%" y="-10%" width="120%" height="120%">
+      <feGaussianBlur stdDeviation="14"/>
+    </filter>
+  </defs>
+  <rect width="1600" height="900" fill="url(#sky)"/>
+  <g mask="url(#raymask)" filter="url(#soft)" fill="#FFFFFF" opacity="0.22">
+    <polygon points="800,40 -200,520 -200,900 60,900"/>
+    <polygon points="800,40 260,900 520,900"/>
+    <polygon points="800,40 700,900 900,900"/>
+    <polygon points="800,40 1080,900 1340,900"/>
+    <polygon points="800,40 1540,900 1800,900 1800,520"/>
+    <polygon points="800,40 -200,40 -200,230"/>
+    <polygon points="800,40 1800,40 1800,230"/>
+  </g>
+  <rect width="1600" height="900" fill="url(#glow)"/>
+  <ellipse cx="800" cy="-60" rx="1100" ry="330" fill="url(#sheen)"/>
+  <rect y="560" width="1600" height="340" fill="url(#floor)"/>
+</svg>
