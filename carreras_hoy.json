@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-07 15:46",
+ "actualizado": "2026-12-07 15:57",
  "hipodromos": {
   "San Isidro": null,
   "Palermo": {
@@ -257,50 +257,26 @@
       {
        "puesto": 1,
        "mandil": "7",
-       "caballo": "Aeropostal",
-       "jockey": "Damelia Adan"
+       "caballo": "AEROPOSTAL",
+       "jockey": "DAMELIA ADAN"
       },
       {
        "puesto": 2,
        "mandil": "6",
-       "caballo": "Asturiador",
-       "jockey": "Borda Gonzalo Damián"
+       "caballo": "ASTURIADOR",
+       "jockey": "BORDA GONZALO D"
       },
       {
        "puesto": 3,
        "mandil": "5",
-       "caballo": "Diamond Thief",
-       "jockey": "Schneider María Eugenia"
+       "caballo": "DIAMOND THIEF",
+       "jockey": "SCHNEIDER MARIA E"
       },
       {
        "puesto": 4,
        "mandil": "8",
-       "caballo": "Full Torque",
-       "jockey": "Ortíz Jorge Marcelino"
-      },
-      {
-       "puesto": 5,
-       "mandil": "1",
-       "caballo": "Carpe Diem",
-       "jockey": "Enrique Brian Rodrigo"
-      },
-      {
-       "puesto": 6,
-       "mandil": "4",
-       "caballo": "Abre El Fuego",
-       "jockey": "Villaruel Mauricio Emanuel"
-      },
-      {
-       "puesto": 7,
-       "mandil": "2",
-       "caballo": "Trajanus",
-       "jockey": "Weisheim Enrique Carlos Eduardo"
-      },
-      {
-       "puesto": 8,
-       "mandil": "3",
-       "caballo": "Big Mawari",
-       "jockey": "Arias Daniel Eduardo"
+       "caballo": "FULL TORQUE",
+       "jockey": "ORTIZ JORGE M"
       }
      ],
      "dividendos": [
@@ -332,6 +308,11 @@
       {
        "apuesta": "Doble",
        "mandil": "8/7",
+       "dividendo": "6450.00"
+      },
+      {
+       "apuesta": "Doble",
+       "mandil": "8/6",
        "dividendo": "7450.00"
       }
      ],
@@ -370,10 +351,15 @@
        "apu": "DOB",
        "hit": "02",
        "combinacion": "08-07",
+       "dividendo": "$ 6.450,00"
+      },
+      {
+       "apu": "",
+       "hit": "02",
+       "combinacion": "08-06",
        "dividendo": "$ 7.450,00"
       }
-     ],
-     "fuente": "turfpremium"
+     ]
     },
     {
      "nro": 4,
