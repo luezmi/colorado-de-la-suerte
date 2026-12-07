@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-07 13:30",
+ "actualizado": "2026-12-07 14:45",
  "hipodromos": {
   "San Isidro": null,
   "Palermo": {
@@ -12,11 +12,112 @@
      "nro": 1,
      "hora": "14:30",
      "premio": "KOLLER",
-     "estado": "PROGRAMADA",
+     "estado": "RESULTADO_OFICIAL",
      "distancia": 1600,
-     "llegada": [],
-     "dividendos": [],
-     "extracto": []
+     "llegada": [
+      {
+       "puesto": 1,
+       "mandil": "4",
+       "caballo": "Bohemian",
+       "jockey": "Enrique Brian Rodrigo"
+      },
+      {
+       "puesto": 2,
+       "mandil": "2",
+       "caballo": "The Guantecito",
+       "jockey": "Barrueco Ramiro Rodolfo"
+      },
+      {
+       "puesto": 3,
+       "mandil": "1",
+       "caballo": "Money Money Black",
+       "jockey": "Paoloni Juan Pablo"
+      },
+      {
+       "puesto": 4,
+       "mandil": "7",
+       "caballo": "Coro De Rojas",
+       "jockey": "Pereyra William"
+      },
+      {
+       "puesto": 5,
+       "mandil": "3",
+       "caballo": "Fernetcito",
+       "jockey": "Valle Martín Javier"
+      },
+      {
+       "puesto": 6,
+       "mandil": "5",
+       "caballo": "Runaway Russian",
+       "jockey": "González Lucas Francisco"
+      },
+      {
+       "puesto": 7,
+       "mandil": "6",
+       "caballo": "Cortocircuito",
+       "jockey": "Velázquez Cristian Ernesto"
+      }
+     ],
+     "dividendos": [
+      {
+       "apuesta": "Ganador",
+       "mandil": "4",
+       "dividendo": "3.20"
+      },
+      {
+       "apuesta": "Segundo",
+       "mandil": "4",
+       "dividendo": "1.60"
+      },
+      {
+       "apuesta": "Segundo",
+       "mandil": "2",
+       "dividendo": "2.75"
+      },
+      {
+       "apuesta": "Exacta",
+       "mandil": "4/2",
+       "dividendo": "24100.00"
+      },
+      {
+       "apuesta": "Trifecta",
+       "mandil": "4/2/1",
+       "dividendo": "530150.00"
+      }
+     ],
+     "extracto": [
+      {
+       "apu": "GAN",
+       "hit": "01",
+       "combinacion": "04",
+       "dividendo": "$ 3,20"
+      },
+      {
+       "apu": "SEG",
+       "hit": "01",
+       "combinacion": "04",
+       "dividendo": "$ 1,60"
+      },
+      {
+       "apu": "",
+       "hit": "01",
+       "combinacion": "02",
+       "dividendo": "$ 2,75"
+      },
+      {
+       "apu": "EXA",
+       "hit": "02",
+       "combinacion": "04-02",
+       "dividendo": "$ 24.100,00"
+      },
+      {
+       "apu": "TRI",
+       "hit": "03",
+       "combinacion": "04-02-01",
+       "dividendo": "$ 530.150,00"
+      }
+     ],
+     "fuente": "turfpremium"
     },
     {
      "nro": 2,
