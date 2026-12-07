@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-07 15:57",
+ "actualizado": "2026-12-07 16:27",
  "hipodromos": {
   "San Isidro": null,
   "Palermo": {
@@ -365,11 +365,149 @@
      "nro": 4,
      "hora": "16:00",
      "premio": "ATOMICA ORO",
-     "estado": "PROGRAMADA",
+     "estado": "RESULTADO_OFICIAL",
      "distancia": 1200,
-     "llegada": [],
-     "dividendos": [],
-     "extracto": []
+     "llegada": [
+      {
+       "puesto": 1,
+       "mandil": "4",
+       "caballo": "EXTRA STRIPES",
+       "jockey": "ENRIQUE BRIAN RODRIGO"
+      },
+      {
+       "puesto": 2,
+       "mandil": "3",
+       "caballo": "MIMOSA HI",
+       "jockey": "BALMACEDA LAUTARO EMANUEL"
+      },
+      {
+       "puesto": 3,
+       "mandil": "10",
+       "caballo": "SUBJECTIVIST",
+       "jockey": "CORIA FACUNDO MARCELO"
+      },
+      {
+       "puesto": 4,
+       "mandil": "9",
+       "caballo": "EMY TOM",
+       "jockey": "PAOLONI JUAN PABLO"
+      }
+     ],
+     "dividendos": [
+      {
+       "apuesta": "Ganador",
+       "mandil": "4",
+       "dividendo": "1.80"
+      },
+      {
+       "apuesta": "Segundo",
+       "mandil": "4",
+       "dividendo": "1.35"
+      },
+      {
+       "apuesta": "Segundo",
+       "mandil": "3",
+       "dividendo": "3.80"
+      },
+      {
+       "apuesta": "Tercero",
+       "mandil": "4",
+       "dividendo": "1.10"
+      },
+      {
+       "apuesta": "Tercero",
+       "mandil": "3",
+       "dividendo": "2.75"
+      },
+      {
+       "apuesta": "Tercero",
+       "mandil": "10",
+       "dividendo": "2.50"
+      },
+      {
+       "apuesta": "Imperfecta",
+       "mandil": "3/4",
+       "dividendo": "23200.00"
+      },
+      {
+       "apuesta": "Cuatrifecta",
+       "mandil": "4/3/10/9",
+       "dividendo": "1170625.00"
+      },
+      {
+       "apuesta": "Doble",
+       "mandil": "7/4",
+       "dividendo": "6850.00"
+      },
+      {
+       "apuesta": "Cuaterna",
+       "mandil": "4/8/7/4",
+       "dividendo": "298900.00"
+      }
+     ],
+     "extracto": [
+      {
+       "apu": "GAN",
+       "hit": "01",
+       "combinacion": "04",
+       "dividendo": "$ 1,80"
+      },
+      {
+       "apu": "SEG",
+       "hit": "01",
+       "combinacion": "04",
+       "dividendo": "$ 1,35"
+      },
+      {
+       "apu": "",
+       "hit": "01",
+       "combinacion": "03",
+       "dividendo": "$ 3,80"
+      },
+      {
+       "apu": "TER",
+       "hit": "01",
+       "combinacion": "04",
+       "dividendo": "$ 1,10"
+      },
+      {
+       "apu": "",
+       "hit": "01",
+       "combinacion": "03",
+       "dividendo": "$ 2,75"
+      },
+      {
+       "apu": "",
+       "hit": "01",
+       "combinacion": "10",
+       "dividendo": "$ 2,50"
+      },
+      {
+       "apu": "IMP",
+       "hit": "02",
+       "combinacion": "03-04",
+       "dividendo": "$ 23.200,00"
+      },
+      {
+       "apu": "CTF",
+       "hit": "04",
+       "combinacion": "04-03-10-09",
+       "dividendo": "$ 1.170.625,00"
+      },
+      {
+       "apu": "DOB",
+       "hit": "02",
+       "combinacion": "07-04",
+       "dividendo": "$ 6.850,00"
+      },
+      {
+       "apu": "CTA",
+       "hit": "04",
+       "combinacion": "04-08-07-04",
+       "dividendo": "$ 298.900,00"
+      }
+     ],
+     "fuente": "turfpremium"
     },
     {
      "nro": 5,
