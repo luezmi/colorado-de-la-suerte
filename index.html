@@ -4263,6 +4263,12 @@
         // Turfito section: the hipódromo of today's reunión (DOMINGO or FERIADO_TURF on its fecha), or "".
         window.xTurfHoy = function () {
           var d = nowBA();
+          try {
+            var el = document.getElementById("x-carreras-data");
+            var hs = (JSON.parse(el.textContent) || {}).hipodromos || {};
+            var today = new Intl.DateTimeFormat("en-CA", { timeZone: "America/Argentina/Buenos_Aires", year: "numeric", month: "2-digit", day: "2-digit" }).format(new Date());
+            for (var k in hs) { if (hs[k] && hs[k].fecha === today && hs[k].carreras && hs[k].carreras.length) return k; }
+          } catch (e) {}
           if (turfDay(d)) return DOMINGO.hipodromo;
           if (feriadoTurf(d)) return FERIADO_TURF.hipodromo;
           return "";
