@@ -4451,6 +4451,7 @@
           box.innerHTML = out;
           renderPrev(name);
         }
+        window.__turfRefresh = function () { try { DATA = JSON.parse(document.getElementById("x-carreras-data").textContent || "null"); } catch (e) {} if (current) render(current); };
         function isOf(c) { return c.estado === "RESULTADO_OFICIAL" && c.extracto && c.extracto.length; }
         function raceLi(c, id, isOpen, withNote) {
             var out = "", nro = two(c.nro);
@@ -4619,12 +4620,14 @@
 (function(){try{var y=sessionStorage.getItem("fr_y");if(y){sessionStorage.removeItem("fr_y");addEventListener("load",function(){scrollTo(0,+y);});}}catch(e){}
 function act(s){var m=s.match(/Actualizado:?\s*([^\n<]{6,40})/);return m?m[1].trim():"";}
 function h(s){var x=0;for(var i=0;i<s.length;i++){x=(x*31+s.charCodeAt(i))|0;}return x;}
-var base=act(document.body.innerText),first=null,busy=false;
+var base=act(document.body.innerText),first=null,busy=false,tvOn=false;
+addEventListener("blur",function(){setTimeout(function(){var e=document.activeElement;if(e&&e.tagName==="IFRAME"&&e.closest&&e.closest(".x-turftv,#turf-tv,#turfito,.turfito"))tvOn=true;},0);});
+function soft(t){/* viendo el vivo del hipódromo: actualizar solo los resultados de carreras, sin recargar */var m=t.match(/id="x-carreras-data"[^>]*>([\s\S]*?)<\/script>/);var el=document.getElementById("x-carreras-data");if(!m||!el||!window.__turfRefresh)return false;el.textContent=m[1].replace(/<\\\//g,"</");window.__turfRefresh();return true;}
 function go(){try{sessionStorage.setItem("fr_y",String(scrollY));}catch(e){}location.replace(location.pathname+"?t="+Date.now()+location.hash);}
 function chk(){if(busy||document.hidden||window.__envivoOn)return;busy=true;
 fetch(location.pathname+"?fresh="+Date.now(),{cache:"no-store"}).then(function(r){return r.text();}).then(function(t){busy=false;
 var d=document.createElement("div");d.innerHTML=t.replace(/<script[\s\S]*?<\/script>/gi,"");var nv=act(d.textContent||"");
-if(nv&&base&&nv!==base)return go();var k=h(t);if(first===null)first=k;else if(k!==first)go();}).catch(function(){busy=false;});}
+var k=h(t);var ch=(nv&&base&&nv!==base)||(first!==null&&k!==first);if(first===null)first=k;if(!ch)return;if(tvOn&&soft(t)){base=nv||base;first=k;return;}go();}).catch(function(){busy=false;});}
 setTimeout(chk,1500);setInterval(chk,60000);document.addEventListener("visibilitychange",function(){if(!document.hidden)chk();});})();
 </script>
 <style>
