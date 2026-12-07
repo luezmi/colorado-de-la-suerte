@@ -4612,11 +4612,11 @@ var CH=[["Ciudad","UC3M26J9ge2LTG-uWJO_TqaQ"],["Provincia","UCdIxbLPWHMKQMwJiLNn
 /* ventana: desde 5 min antes de la primera que arranca hasta que termina la última */
 var W=[["Previa",610,640],["Primera",715,750],["Matutina",895,935],["Vespertina",1075,1115],["Nocturna",1255,1305]];
 var ST={def:[615,720,900,1080,1260],Uruguaya:[900,1260]},DUR=30;
-function liveNow(name){var n=now();if(n.w==="Sun"||FER.indexOf(n.d)>=0)return false;var a=ST[name]||ST.def;for(var i=0;i<a.length;i++)if(n.m>=a[i]-2&&n.m<a[i]+DUR)return true;return false;}
+function liveNow(name){var n=now();if(n.w==="Sun"||FER.indexOf(n.d)>=0)return false;var a=ST[name]||ST.def;if(name==="Santa Fe"&&n.w==="Wed")a=[615,720,900,1080,1320];for(var i=0;i<a.length;i++)if(n.m>=a[i]-2&&n.m<a[i]+DUR)return true;return false;}
 function dots(){[].forEach.call(bt.children,function(b,i){b.classList.toggle("on",liveNow(CH[i][0]));});}
 var FER=["2026-12-08","2026-12-25","2027-01-01"];
 function now(){var p=new Intl.DateTimeFormat("en-CA",{timeZone:"America/Argentina/Buenos_Aires",year:"numeric",month:"2-digit",day:"2-digit",hour:"2-digit",minute:"2-digit",hourCycle:"h23",weekday:"short"}).formatToParts(new Date()),o={};p.forEach(function(x){o[x.type]=x.value;});return {d:o.year+"-"+o.month+"-"+o.day,m:(+o.hour)*60+(+o.minute),w:o.weekday};}
-function cur(){if(/[?&]envivo=1/.test(location.search))return W[1];var n=now();if(n.w==="Sun"||FER.indexOf(n.d)>=0)return null;for(var i=0;i<W.length;i++)if(n.m>=W[i][1]&&n.m<W[i][2])return W[i];return null;}
+function cur(){if(/[?&]envivo=1/.test(location.search))return W[1];var n=now();if(n.w==="Sun"||FER.indexOf(n.d)>=0)return null;for(var i=0;i<W.length;i++){var e=W[i][2];if(n.w==="Wed"&&W[i][0]==="Nocturna")e=1355;if(n.m>=W[i][1]&&n.m<e)return W[i];}return null;}
 var co=document.querySelector(".callout");if(!co)return;var head=co.querySelector(".callout__head");
 var box=document.createElement("div");box.className="x-live";
 var sel=0;try{sel=+(sessionStorage.getItem("xlive_ch")||0)||0;}catch(e){}
