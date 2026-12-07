@@ -4562,12 +4562,16 @@
   new MutationObserver(upd).observe(a,{attributes:true,attributeFilter:["href"]});
 })();
 </script>
-<script>/* auto-actualizar: si hay una versión nueva publicada, recargar */
-(function(){function cur(){var m=document.body.innerText.match(/Actualizado:?\s*([^\n]{6,40})/);return m?m[1].trim():"";}
-var base=cur(),busy=false;function chk(){if(busy||document.hidden)return;busy=true;
-fetch(location.pathname+"?fresh="+Date.now(),{cache:"no-store"}).then(function(r){return r.text();}).then(function(t){
-var d=document.createElement("div");d.innerHTML=t.replace(/<script[\s\S]*?<\/script>/gi,"");var m=(d.textContent||"").match(/Actualizado:?\s*([^\n<]{6,40})/);
-var nv=m?m[1].trim():"";if(nv&&base&&nv!==base){location.replace(location.pathname+"?t="+Date.now()+location.hash);}busy=false;}).catch(function(){busy=false;});}
+<script>/* auto-actualizar: si hay una versión nueva publicada (quiniela, turf, pozos), recargar */
+(function(){try{var y=sessionStorage.getItem("fr_y");if(y){sessionStorage.removeItem("fr_y");addEventListener("load",function(){scrollTo(0,+y);});}}catch(e){}
+function act(s){var m=s.match(/Actualizado:?\s*([^\n<]{6,40})/);return m?m[1].trim():"";}
+function h(s){var x=0;for(var i=0;i<s.length;i++){x=(x*31+s.charCodeAt(i))|0;}return x;}
+var base=act(document.body.innerText),first=null,busy=false;
+function go(){try{sessionStorage.setItem("fr_y",String(scrollY));}catch(e){}location.replace(location.pathname+"?t="+Date.now()+location.hash);}
+function chk(){if(busy||document.hidden)return;busy=true;
+fetch(location.pathname+"?fresh="+Date.now(),{cache:"no-store"}).then(function(r){return r.text();}).then(function(t){busy=false;
+var d=document.createElement("div");d.innerHTML=t.replace(/<script[\s\S]*?<\/script>/gi,"");var nv=act(d.textContent||"");
+if(nv&&base&&nv!==base)return go();var k=h(t);if(first===null)first=k;else if(k!==first)go();}).catch(function(){busy=false;});}
 setTimeout(chk,1500);setInterval(chk,60000);document.addEventListener("visibilitychange",function(){if(!document.hidden)chk();});})();
 </script>
 </body>
