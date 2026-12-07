@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-07 17:16",
+ "actualizado": "2026-12-07 17:37",
  "hipodromos": {
   "San Isidro": null,
   "Palermo": {
@@ -67,6 +67,7 @@
        "dividendo": "530150.00"
       }
      ],
+     "fuente": "https://old.palermo.com.ar/es/turf/ver-carrera/219649",
      "extracto": [
       {
        "apu": "GAN",
@@ -184,6 +185,7 @@
        "dividendo": "14050.00"
       }
      ],
+     "fuente": "https://old.palermo.com.ar/es/turf/ver-carrera/219634",
      "extracto": [
       {
        "apu": "GAN",
@@ -316,6 +318,7 @@
        "dividendo": "7450.00"
       }
      ],
+     "fuente": "https://old.palermo.com.ar/es/turf/ver-carrera/219640",
      "extracto": [
       {
        "apu": "GAN",
@@ -451,6 +454,7 @@
        "dividendo": "6850.00"
       }
      ],
+     "fuente": "https://old.palermo.com.ar/es/turf/ver-carrera/219628",
      "extracto": [
       {
        "apu": "GAN",
@@ -589,6 +593,7 @@
        "dividendo": "1100.00"
       }
      ],
+     "fuente": "https://old.palermo.com.ar/es/turf/ver-carrera/219961",
      "extracto": [
       {
        "apu": "GAN",
@@ -644,74 +649,26 @@
       {
        "puesto": 1,
        "mandil": "7",
-       "caballo": "Futurist Mind",
-       "jockey": "Tarragona Rubén Darío"
+       "caballo": "FUTURIST MIND",
+       "jockey": "TARRAGONA RUBEN D"
       },
       {
        "puesto": 2,
        "mandil": "6",
-       "caballo": "Indiana Sound",
-       "jockey": "Fernandes Goncalves Francisco"
+       "caballo": "INDIANA SOUND",
+       "jockey": "GONCALVES FRANCISCO LEANDRO"
       },
       {
        "puesto": 3,
        "mandil": "9",
-       "caballo": "Chamame (Usa)",
-       "jockey": "Miranda Thomas Emanuel"
+       "caballo": "CHAMAME (USA)",
+       "jockey": "MIRANDA THOMAS E"
       },
       {
        "puesto": 4,
        "mandil": "3",
-       "caballo": "La Prudencial",
-       "jockey": "Peralta Jorge Luis"
-      },
-      {
-       "puesto": 5,
-       "mandil": "11",
-       "caballo": "Amiguita Soñada",
-       "jockey": "Roncoli Orlando Pehuen"
-      },
-      {
-       "puesto": 6,
-       "mandil": "4",
-       "caballo": "Dua",
-       "jockey": "Monasterolo Iván Eduardo"
-      },
-      {
-       "puesto": 7,
-       "mandil": "8",
-       "caballo": "Sureña Es",
-       "jockey": "Damelia Adan"
-      },
-      {
-       "puesto": 8,
-       "mandil": "5",
-       "caballo": "Rosita K",
-       "jockey": "Arias Daniel Eduardo"
-      },
-      {
-       "puesto": 9,
-       "mandil": "10",
-       "caballo": "Señora Moto",
-       "jockey": "Muñiz Matías Jesús"
-      },
-      {
-       "puesto": 10,
-       "mandil": "12",
-       "caballo": "Full Serenity",
-       "jockey": "Cardozo Diego Nicolás"
-      },
-      {
-       "puesto": 11,
-       "mandil": "1",
-       "caballo": "Portezuela Del Sol",
-       "jockey": "Villagra Juan Cruz"
-      },
-      {
-       "puesto": 12,
-       "mandil": "2",
-       "caballo": "Sweet Rimout",
-       "jockey": "Mansilla Gonzalo Lautaro"
+       "caballo": "LA PRUDENCIAL",
+       "jockey": "PERALTA JORGE LUIS"
       }
      ],
      "dividendos": [
@@ -723,17 +680,17 @@
       {
        "apuesta": "Segundo",
        "mandil": "7",
-       "dividendo": "8.00"
-      },
-      {
-       "apuesta": "Segundo",
-       "mandil": "6",
-       "dividendo": "5.80"
+       "dividendo": "8.80"
       },
       {
        "apuesta": "Tercero",
        "mandil": "7",
        "dividendo": "3.50"
+      },
+      {
+       "apuesta": "Segundo",
+       "mandil": "6",
+       "dividendo": "5.80"
       },
       {
        "apuesta": "Tercero",
@@ -751,9 +708,10 @@
        "dividendo": "160350.00"
       },
       {
-       "apuesta": "Doble",
-       "mandil": "5/7",
-       "dividendo": "138350.00"
+       "apuesta": "Cuaterna",
+       "mandil": "7/4/5/7",
+       "aciertos": "4 DE 4",
+       "dividendo": "5000000.00"
       },
       {
        "apuesta": "Triplo",
@@ -761,11 +719,17 @@
        "dividendo": "2000000.00"
       },
       {
-       "apuesta": "Cuaterna",
-       "mandil": "7/4/5/7",
-       "dividendo": "5000000.00"
+       "apuesta": "Doble",
+       "mandil": "5/7",
+       "dividendo": "138350.00"
+      },
+      {
+       "apuesta": "Doble",
+       "mandil": "5/6",
+       "dividendo": "13450.00"
       }
      ],
+     "fuente": "https://old.palermo.com.ar/es/turf/ver-carrera/219639",
      "extracto": [
       {
        "apu": "GAN",
@@ -777,7 +741,7 @@
        "apu": "SEG",
        "hit": "01",
        "combinacion": "07",
-       "dividendo": "$ 8,00"
+       "dividendo": "$ 8,80"
       },
       {
        "apu": "",
@@ -816,6 +780,12 @@
        "dividendo": "$ 138.350,00"
       },
       {
+       "apu": "",
+       "hit": "02",
+       "combinacion": "05-06",
+       "dividendo": "$ 13.450,00"
+      },
+      {
        "apu": "TPL",
        "hit": "03",
        "combinacion": "04-05-07",
@@ -827,8 +797,7 @@
        "combinacion": "07-04-05-07",
        "dividendo": "$ 5.000.000,00"
       }
-     ],
-     "fuente": "turfpremium"
+     ]
     },
     {
      "nro": 7,
