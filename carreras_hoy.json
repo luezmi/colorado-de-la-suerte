@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-07 17:47",
+ "actualizado": "2026-12-07 17:57",
  "hipodromos": {
   "San Isidro": null,
   "Palermo": {
@@ -822,13 +822,13 @@
        "puesto": 3,
        "mandil": "6",
        "caballo": "DANCING IN THE LIGHT",
-       "jockey": "VILLAGRA JUAN CRUZ"
+       "jockey": "VILLAGRA JUAN C"
       },
       {
        "puesto": 4,
        "mandil": "1",
        "caballo": "HOY COMO AYER",
-       "jockey": "CARRIZO PABLO DAMIÁN"
+       "jockey": "CARRIZO PABLO D"
       }
      ],
      "dividendos": [
@@ -855,15 +855,20 @@
       {
        "apuesta": "Trifecta",
        "mandil": "2/7/6",
-       "dividendo": "9885.00"
+       "dividendo": "98850.00"
       },
       {
        "apuesta": "Doble",
        "mandil": "7/2",
        "dividendo": "142950.00"
+      },
+      {
+       "apuesta": "Doble",
+       "mandil": "7/7",
+       "dividendo": "125100.00"
       }
      ],
-     "fuente": "turfpremium",
+     "fuente": "https://old.palermo.com.ar/es/turf/ver-carrera/219646",
      "extracto": [
       {
        "apu": "GAN",
@@ -893,13 +898,19 @@
        "apu": "TRI",
        "hit": "03",
        "combinacion": "02-07-06",
-       "dividendo": "$ 9.885,00"
+       "dividendo": "$ 98.850,00"
       },
       {
        "apu": "DOB",
        "hit": "02",
        "combinacion": "07-02",
        "dividendo": "$ 142.950,00"
+      },
+      {
+       "apu": "",
+       "hit": "02",
+       "combinacion": "07-07",
+       "dividendo": "$ 125.100,00"
       }
      ]
     },
