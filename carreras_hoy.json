@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-07 19:46",
+ "actualizado": "2026-12-07 19:57",
  "hipodromos": {
   "San Isidro": null,
   "Palermo": {
@@ -1387,26 +1387,26 @@
       {
        "puesto": 1,
        "mandil": "6",
-       "caballo": "Bruja Bandida",
-       "jockey": "Fernandes Goncalves Francisco"
+       "caballo": "BRUJA BANDIDA",
+       "jockey": "GONCALVES FRANCISCO LEANDRO"
       },
       {
        "puesto": 2,
        "mandil": "5",
-       "caballo": "Queen Ride",
-       "jockey": "Córdoba Luis"
+       "caballo": "QUEEN RIDE",
+       "jockey": "CORDOBA LUIS"
       },
       {
        "puesto": 3,
        "mandil": "1",
-       "caballo": "Happy Romana",
-       "jockey": "Villaruel Mauricio Emanuel"
+       "caballo": "HAPPY ROMANA",
+       "jockey": "VILLARUEL MAURICIO E"
       },
       {
        "puesto": 4,
        "mandil": "2",
-       "caballo": "Wan Conversada",
-       "jockey": "Alegre Hugo Horacio"
+       "caballo": "WAN CONVERSADA",
+       "jockey": "ALEGRE HUGO H"
       }
      ],
      "dividendos": [
@@ -1414,17 +1414,116 @@
        "apuesta": "Ganador",
        "mandil": "6",
        "dividendo": "3.40"
+      },
+      {
+       "apuesta": "Segundo",
+       "mandil": "6",
+       "dividendo": "1.35"
+      },
+      {
+       "apuesta": "Segundo",
+       "mandil": "5",
+       "dividendo": "1.25"
+      },
+      {
+       "apuesta": "Exacta",
+       "mandil": "6/5",
+       "dividendo": "13000.00"
+      },
+      {
+       "apuesta": "Trifecta",
+       "mandil": "6/5/1",
+       "dividendo": "50250.00"
+      },
+      {
+       "apuesta": "Triplo",
+       "mandil": "8/2,6/6",
+       "dividendo": "68350.00"
+      },
+      {
+       "apuesta": "Doble",
+       "mandil": "2/6",
+       "dividendo": "8100.00"
+      },
+      {
+       "apuesta": "Doble",
+       "mandil": "6/6",
+       "dividendo": "8100.00"
+      },
+      {
+       "apuesta": "Doble",
+       "mandil": "2/5",
+       "dividendo": "1100.00"
+      },
+      {
+       "apuesta": "Doble",
+       "mandil": "6/5",
+       "dividendo": "1100.00"
       }
      ],
+     "fuente": "https://old.palermo.com.ar/es/turf/ver-carrera/219636",
      "extracto": [
       {
        "apu": "GAN",
        "hit": "01",
        "combinacion": "06",
        "dividendo": "$ 3,40"
+      },
+      {
+       "apu": "SEG",
+       "hit": "01",
+       "combinacion": "06",
+       "dividendo": "$ 1,35"
+      },
+      {
+       "apu": "",
+       "hit": "01",
+       "combinacion": "05",
+       "dividendo": "$ 1,25"
+      },
+      {
+       "apu": "EXA",
+       "hit": "02",
+       "combinacion": "06-05",
+       "dividendo": "$ 13.000,00"
+      },
+      {
+       "apu": "TRI",
+       "hit": "03",
+       "combinacion": "06-05-01",
+       "dividendo": "$ 50.250,00"
+      },
+      {
+       "apu": "DOB",
+       "hit": "02",
+       "combinacion": "06-06",
+       "dividendo": "$ 8.100,00"
+      },
+      {
+       "apu": "",
+       "hit": "02",
+       "combinacion": "06-05",
+       "dividendo": "$ 1.100,00"
+      },
+      {
+       "apu": "",
+       "hit": "02",
+       "combinacion": "02-06",
+       "dividendo": "$ 8.100,00"
+      },
+      {
+       "apu": "",
+       "hit": "02",
+       "combinacion": "02-05",
+       "dividendo": "$ 1.100,00"
+      },
+      {
+       "apu": "TPL",
+       "hit": "03",
+       "combinacion": "08-2,6-06",
+       "dividendo": "$ 68.350,00"
       }
-     ],
-     "fuente": "turfpremium"
+     ]
     },
     {
      "nro": 12,
