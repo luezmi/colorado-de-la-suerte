@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-07 18:46",
+ "actualizado": "2026-12-07 18:58",
  "hipodromos": {
   "San Isidro": null,
   "Palermo": {
@@ -1095,68 +1095,26 @@
       {
        "puesto": 1,
        "mandil": "8",
-       "caballo": "Santita Candy",
-       "jockey": "Balmaceda Lautaro Emanuel"
+       "caballo": "SANTITA CANDY",
+       "jockey": "BALMACEDA LAUTARO E"
       },
       {
        "puesto": 2,
        "mandil": "7",
-       "caballo": "Eneta",
-       "jockey": "Fernandes Goncalves Francisco"
+       "caballo": "ENETA",
+       "jockey": "GONCALVES FRANCISCO LEANDRO"
       },
       {
        "puesto": 3,
        "mandil": "9",
-       "caballo": "Distinta Rim",
-       "jockey": "Monasterolo Iván Eduardo"
+       "caballo": "DISTINTA RIM",
+       "jockey": "MONASTEROLO IVAN E"
       },
       {
        "puesto": 4,
        "mandil": "2",
-       "caballo": "Todo Toda",
-       "jockey": "Peralta Jorge Luis"
-      },
-      {
-       "puesto": 5,
-       "mandil": "11",
-       "caballo": "Braji",
-       "jockey": "Montoya Martín"
-      },
-      {
-       "puesto": 6,
-       "mandil": "10",
-       "caballo": "Rumba Feroz",
-       "jockey": "Ortíz Rodrigo Alejandro"
-      },
-      {
-       "puesto": 7,
-       "mandil": "3",
-       "caballo": "Moon Scenery",
-       "jockey": "Banegas Kevin"
-      },
-      {
-       "puesto": 8,
-       "mandil": "4",
-       "caballo": "Emma Linda",
-       "jockey": "Enrique Brian Rodrigo"
-      },
-      {
-       "puesto": 9,
-       "mandil": "6",
-       "caballo": "High Rimout",
-       "jockey": "Gómez Dario Ramón"
-      },
-      {
-       "puesto": 10,
-       "mandil": "1",
-       "caballo": "Placida Campiona",
-       "jockey": "Valle Martín Javier"
-      },
-      {
-       "puesto": 12,
-       "mandil": "5",
-       "caballo": "Poli Chiara",
-       "jockey": "Barrueco Ramiro Rodolfo"
+       "caballo": "TODO TODA",
+       "jockey": "PERALTA JORGE LUIS"
       }
      ],
      "dividendos": [
@@ -1171,14 +1129,14 @@
        "dividendo": "2.30"
       },
       {
-       "apuesta": "Segundo",
-       "mandil": "7",
-       "dividendo": "2.40"
-      },
-      {
        "apuesta": "Tercero",
        "mandil": "8",
        "dividendo": "1.60"
+      },
+      {
+       "apuesta": "Segundo",
+       "mandil": "7",
+       "dividendo": "2.40"
       },
       {
        "apuesta": "Tercero",
@@ -1204,8 +1162,14 @@
        "apuesta": "Doble",
        "mandil": "7/8",
        "dividendo": "18350.00"
+      },
+      {
+       "apuesta": "Doble",
+       "mandil": "7/7",
+       "dividendo": "3150.00"
       }
      ],
+     "fuente": "https://old.palermo.com.ar/es/turf/ver-carrera/219635",
      "extracto": [
       {
        "apu": "GAN",
@@ -1260,9 +1224,14 @@
        "hit": "02",
        "combinacion": "07-08",
        "dividendo": "$ 18.350,00"
+      },
+      {
+       "apu": "",
+       "hit": "02",
+       "combinacion": "07-07",
+       "dividendo": "$ 3.150,00"
       }
-     ],
-     "fuente": "turfpremium"
+     ]
     },
     {
      "nro": 10,
