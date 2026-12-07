@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-07 18:58",
+ "actualizado": "2026-12-07 19:18",
  "hipodromos": {
   "San Isidro": null,
   "Palermo": {
@@ -1237,11 +1237,50 @@
      "nro": 10,
      "hora": "19:00",
      "premio": "BELARUSA",
-     "estado": "PROGRAMADA",
+     "estado": "RESULTADO_OFICIAL",
      "distancia": 1400,
-     "llegada": [],
-     "dividendos": [],
-     "extracto": []
+     "llegada": [
+      {
+       "puesto": 1,
+       "mandil": "6",
+       "caballo": "Inner Circle",
+       "jockey": "Monasterolo Iván Eduardo"
+      },
+      {
+       "puesto": 2,
+       "mandil": "5",
+       "caballo": "Moto Oceanica",
+       "jockey": "Guida Lucas"
+      },
+      {
+       "puesto": 3,
+       "mandil": "7",
+       "caballo": "Coni To Sally",
+       "jockey": "Torres Esteban Emanuel"
+      },
+      {
+       "puesto": 4,
+       "mandil": "4",
+       "caballo": "Capisima",
+       "jockey": "Peralta Jorge Luis"
+      }
+     ],
+     "dividendos": [
+      {
+       "apuesta": "Ganador",
+       "mandil": "6",
+       "dividendo": "1.70"
+      }
+     ],
+     "extracto": [
+      {
+       "apu": "GAN",
+       "hit": "01",
+       "combinacion": "06",
+       "dividendo": "$ 1,70"
+      }
+     ],
+     "fuente": "turfpremium"
     },
     {
      "nro": 11,
