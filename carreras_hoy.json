@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-07 19:25",
+ "actualizado": "2026-12-07 19:38",
  "hipodromos": {
   "San Isidro": null,
   "Palermo": {
@@ -1243,38 +1243,26 @@
       {
        "puesto": 1,
        "mandil": "6",
-       "caballo": "Inner Circle",
-       "jockey": "Monasterolo Iván Eduardo"
+       "caballo": "INNER CIRCLE",
+       "jockey": "VILLABONA CRISTIAN P"
       },
       {
        "puesto": 2,
        "mandil": "5",
-       "caballo": "Moto Oceanica",
-       "jockey": "Guida Lucas"
+       "caballo": "MOTO OCEANICA",
+       "jockey": "GUTHMANN JEAN L"
       },
       {
        "puesto": 3,
        "mandil": "7",
-       "caballo": "Coni To Sally",
-       "jockey": "Torres Esteban Emanuel"
+       "caballo": "CONI TO SALLY",
+       "jockey": "MARTUCCI EDGARDO P"
       },
       {
        "puesto": 4,
        "mandil": "4",
-       "caballo": "Capisima",
-       "jockey": "Peralta Jorge Luis"
-      },
-      {
-       "puesto": 5,
-       "mandil": "3",
-       "caballo": "La Agostinelli",
-       "jockey": "González Lucas Francisco"
-      },
-      {
-       "puesto": 6,
-       "mandil": "1",
-       "caballo": "Long Frost",
-       "jockey": "Fernandes Goncalves Francisco"
+       "caballo": "CAPISIMA",
+       "jockey": "SCARPELLO GUSTAVO E"
       }
      ],
      "dividendos": [
@@ -1304,16 +1292,28 @@
        "dividendo": "89450.00"
       },
       {
-       "apuesta": "Doble",
-       "mandil": "8/6",
-       "dividendo": "27550.00"
+       "apuesta": "Cuaterna",
+       "mandil": "2/7/8/2,6",
+       "aciertos": "4 DE 4",
+       "dividendo": "260300.00"
       },
       {
-       "apuesta": "Cuaterna",
-       "mandil": "2/7/8/6",
-       "dividendo": "260300.00"
+       "apuesta": "Doble",
+       "mandil": "8/2",
+       "dividendo": "8250.00"
+      },
+      {
+       "apuesta": "Doble",
+       "mandil": "8/6",
+       "dividendo": "8250.00"
+      },
+      {
+       "apuesta": "Doble",
+       "mandil": "8/5",
+       "dividendo": "27550.00"
       }
      ],
+     "fuente": "https://old.palermo.com.ar/es/turf/ver-carrera/219654",
      "extracto": [
       {
        "apu": "GAN",
@@ -1348,17 +1348,34 @@
       {
        "apu": "DOB",
        "hit": "02",
+       "combinacion": "08-02",
+       "dividendo": "$ 8.250,00"
+      },
+      {
+       "apu": "",
+       "hit": "02",
        "combinacion": "08-06",
+       "dividendo": "$ 8.250,00"
+      },
+      {
+       "apu": "",
+       "hit": "02",
+       "combinacion": "08-05",
        "dividendo": "$ 27.550,00"
       },
       {
        "apu": "CTA",
        "hit": "04",
+       "combinacion": "02-07-08-02",
+       "dividendo": "$ 260.300,00"
+      },
+      {
+       "apu": "",
+       "hit": "04",
        "combinacion": "02-07-08-06",
        "dividendo": "$ 260.300,00"
       }
-     ],
-     "fuente": "turfpremium"
+     ]
     },
     {
      "nro": 11,
