@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-07 15:06",
+ "actualizado": "2026-12-07 15:26",
  "hipodromos": {
   "San Isidro": null,
   "Palermo": {
@@ -104,11 +104,168 @@
      "nro": 2,
      "hora": "15:00",
      "premio": "LINGOTE DE ORO",
-     "estado": "PROGRAMADA",
+     "estado": "RESULTADO_OFICIAL",
      "distancia": 1400,
-     "llegada": [],
-     "dividendos": [],
-     "extracto": []
+     "llegada": [
+      {
+       "puesto": 1,
+       "mandil": "8",
+       "caballo": "Teleo",
+       "jockey": "Lavigna Francisco Jesús"
+      },
+      {
+       "puesto": 2,
+       "mandil": "3",
+       "caballo": "Robert Hit",
+       "jockey": "Larrea Frutos Thiago Ever"
+      },
+      {
+       "puesto": 3,
+       "mandil": "7",
+       "caballo": "Hermes Ride",
+       "jockey": "Paoloni Juan Pablo"
+      },
+      {
+       "puesto": 4,
+       "mandil": "2",
+       "caballo": "Truco Gallo",
+       "jockey": "Banegas Kevin"
+      },
+      {
+       "puesto": 5,
+       "mandil": "1",
+       "caballo": "Sandinero Higness",
+       "jockey": "Pereyra William"
+      },
+      {
+       "puesto": 6,
+       "mandil": "4",
+       "caballo": "Estilo Frances",
+       "jockey": "Fernandes Goncalves Francisco"
+      },
+      {
+       "puesto": 7,
+       "mandil": "6",
+       "caballo": "Philippus",
+       "jockey": "González Lucas Francisco"
+      },
+      {
+       "puesto": 8,
+       "mandil": "5",
+       "caballo": "Te Lo Firmo",
+       "jockey": "Siniani Emiliano Fabrizio"
+      },
+      {
+       "puesto": 9,
+       "mandil": "9",
+       "caballo": "El Bestia",
+       "jockey": "Borda Gonzalo Damián"
+      }
+     ],
+     "dividendos": [
+      {
+       "apuesta": "Ganador",
+       "mandil": "8",
+       "dividendo": "2.30"
+      },
+      {
+       "apuesta": "Segundo",
+       "mandil": "8",
+       "dividendo": "1.45"
+      },
+      {
+       "apuesta": "Segundo",
+       "mandil": "3",
+       "dividendo": "4.05"
+      },
+      {
+       "apuesta": "Tercero",
+       "mandil": "8",
+       "dividendo": "1.20"
+      },
+      {
+       "apuesta": "Tercero",
+       "mandil": "3",
+       "dividendo": "1.80"
+      },
+      {
+       "apuesta": "Tercero",
+       "mandil": "7",
+       "dividendo": "2.00"
+      },
+      {
+       "apuesta": "Imperfecta",
+       "mandil": "3/8",
+       "dividendo": "22700.00"
+      },
+      {
+       "apuesta": "Cuatrifecta",
+       "mandil": "8/3/7/2",
+       "dividendo": "807125.00"
+      },
+      {
+       "apuesta": "Doble",
+       "mandil": "4/8",
+       "dividendo": "16600.00"
+      }
+     ],
+     "extracto": [
+      {
+       "apu": "GAN",
+       "hit": "01",
+       "combinacion": "08",
+       "dividendo": "$ 2,30"
+      },
+      {
+       "apu": "SEG",
+       "hit": "01",
+       "combinacion": "08",
+       "dividendo": "$ 1,45"
+      },
+      {
+       "apu": "",
+       "hit": "01",
+       "combinacion": "03",
+       "dividendo": "$ 4,05"
+      },
+      {
+       "apu": "TER",
+       "hit": "01",
+       "combinacion": "08",
+       "dividendo": "$ 1,20"
+      },
+      {
+       "apu": "",
+       "hit": "01",
+       "combinacion": "03",
+       "dividendo": "$ 1,80"
+      },
+      {
+       "apu": "",
+       "hit": "01",
+       "combinacion": "07",
+       "dividendo": "$ 2,00"
+      },
+      {
+       "apu": "IMP",
+       "hit": "02",
+       "combinacion": "03-08",
+       "dividendo": "$ 22.700,00"
+      },
+      {
+       "apu": "CTF",
+       "hit": "04",
+       "combinacion": "08-03-07-02",
+       "dividendo": "$ 807.125,00"
+      },
+      {
+       "apu": "DOB",
+       "hit": "02",
+       "combinacion": "04-08",
+       "dividendo": "$ 16.600,00"
+      }
+     ],
+     "fuente": "turfpremium"
     },
     {
      "nro": 3,
