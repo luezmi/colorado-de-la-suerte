@@ -4116,6 +4116,13 @@
           if (gifMode) {
             var gname = "cabezas_" + String(FECHA).replace(/\//g, "-") + ".gif";
             var gsrc = gif.getAttribute("src");
+            if ((window.ElegiApp || /; wv\)/.test(navigator.userAgent)) && !/^data:/.test(gsrc)) {
+              // App (WebView): blob downloads don't work; hand the real https file to the phone's browser.
+              var ga = document.createElement("a");
+              ga.href = gif.src; ga.download = gname; ga.style.display = "none";
+              document.body.appendChild(ga); ga.click(); ga.remove();
+              return;
+            }
             busy(qdl, true);
             Promise.resolve().then(function () {
               if (/^data:/.test(gsrc)) return dataBlob(gsrc);
