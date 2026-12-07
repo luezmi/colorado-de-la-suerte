@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-07 19:57",
+ "actualizado": "2026-12-07 20:17",
  "hipodromos": {
   "San Isidro": null,
   "Palermo": {
@@ -1529,11 +1529,50 @@
      "nro": 12,
      "hora": "20:00",
      "premio": "DIDIA",
-     "estado": "PROGRAMADA",
+     "estado": "RESULTADO_OFICIAL",
      "distancia": 1400,
-     "llegada": [],
-     "dividendos": [],
-     "extracto": []
+     "llegada": [
+      {
+       "puesto": 1,
+       "mandil": "6",
+       "caballo": "JACINTA TALENT",
+       "jockey": "NORIEGA COBIAN LUCAS JESÚS"
+      },
+      {
+       "puesto": 2,
+       "mandil": "7",
+       "caballo": "CELINE STYLE",
+       "jockey": "MONASTEROLO IVÁN EDUARDO"
+      },
+      {
+       "puesto": 3,
+       "mandil": "8",
+       "caballo": "ROSITA LA PISTOLERA",
+       "jockey": "PAOLONI JUAN PABLO"
+      },
+      {
+       "puesto": 4,
+       "mandil": "9",
+       "caballo": "ARTISTA PURA",
+       "jockey": "LARREA FRUTOS THIAGO EVER"
+      }
+     ],
+     "dividendos": [
+      {
+       "apuesta": "Ganador",
+       "mandil": "6",
+       "dividendo": "13.90"
+      }
+     ],
+     "extracto": [
+      {
+       "apu": "GAN",
+       "hit": "01",
+       "combinacion": "06",
+       "dividendo": "$ 13,90"
+      }
+     ],
+     "fuente": "turfpremium"
     },
     {
      "nro": 13,
