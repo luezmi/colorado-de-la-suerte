@@ -4641,5 +4641,27 @@ if(w&&!open_&&closedFor!==k)setOpen(true);}
 tick();dots();setInterval(function(){tick();dots();},30000);
 })();
 </script>
+<!-- aviso-actualizar-app -->
+<script>
+(function(){
+  var LATEST = 7;
+  if (!/; wv\)/.test(navigator.userAgent)) return;
+  var v = 0;
+  try { if (window.ElegiApp) v = ElegiApp.getVersion ? ElegiApp.getVersion() : 7; } catch(e) { v = 7; }
+  if (v >= LATEST) return;
+  try { if (sessionStorage.getItem("updHide") == String(LATEST)) return; } catch(e) {}
+  function show(){
+    var d = document.createElement("div");
+    d.id = "aviso-actualizar";
+    d.setAttribute("style","position:fixed;left:10px;right:10px;bottom:12px;z-index:99999;background:#ffd23f;color:#1a1a1a;border-radius:14px;box-shadow:0 6px 20px rgba(0,0,0,.25);padding:12px 14px;font:15px/1.35 system-ui,sans-serif;display:flex;gap:10px;align-items:center");
+    d.innerHTML = '<div style="flex:1"><b>Hay una versión nueva de la app</b><br><span style="font-size:13px">Trae avisos en el horario de cada sorteo.</span></div>'
+      + '<a href="https://luezmi.github.io/elegi-tu-agencia/elegi-tu-agencia.apk" style="background:#1a1a1a;color:#fff;text-decoration:none;font-weight:700;padding:9px 14px;border-radius:999px;white-space:nowrap">Actualizar</a>'
+      + '<button aria-label="Cerrar" style="background:none;border:0;font-size:20px;line-height:1;padding:2px 4px;color:#1a1a1a">×</button>';
+    d.querySelector("button").onclick = function(){ d.remove(); try{ sessionStorage.setItem("updHide", String(LATEST)); }catch(e){} };
+    document.body.appendChild(d);
+  }
+  if (document.body) show(); else document.addEventListener("DOMContentLoaded", show);
+})();
+</script>
 </body>
 </html>
