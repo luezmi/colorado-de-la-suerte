@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-07 15:36",
+ "actualizado": "2026-12-07 15:46",
  "hipodromos": {
   "San Isidro": null,
   "Palermo": {
@@ -251,11 +251,129 @@
      "nro": 3,
      "hora": "15:30",
      "premio": "DEFUNIAK",
-     "estado": "PROGRAMADA",
+     "estado": "RESULTADO_OFICIAL",
      "distancia": 1000,
-     "llegada": [],
-     "dividendos": [],
-     "extracto": []
+     "llegada": [
+      {
+       "puesto": 1,
+       "mandil": "7",
+       "caballo": "Aeropostal",
+       "jockey": "Damelia Adan"
+      },
+      {
+       "puesto": 2,
+       "mandil": "6",
+       "caballo": "Asturiador",
+       "jockey": "Borda Gonzalo Damián"
+      },
+      {
+       "puesto": 3,
+       "mandil": "5",
+       "caballo": "Diamond Thief",
+       "jockey": "Schneider María Eugenia"
+      },
+      {
+       "puesto": 4,
+       "mandil": "8",
+       "caballo": "Full Torque",
+       "jockey": "Ortíz Jorge Marcelino"
+      },
+      {
+       "puesto": 5,
+       "mandil": "1",
+       "caballo": "Carpe Diem",
+       "jockey": "Enrique Brian Rodrigo"
+      },
+      {
+       "puesto": 6,
+       "mandil": "4",
+       "caballo": "Abre El Fuego",
+       "jockey": "Villaruel Mauricio Emanuel"
+      },
+      {
+       "puesto": 7,
+       "mandil": "2",
+       "caballo": "Trajanus",
+       "jockey": "Weisheim Enrique Carlos Eduardo"
+      },
+      {
+       "puesto": 8,
+       "mandil": "3",
+       "caballo": "Big Mawari",
+       "jockey": "Arias Daniel Eduardo"
+      }
+     ],
+     "dividendos": [
+      {
+       "apuesta": "Ganador",
+       "mandil": "7",
+       "dividendo": "2.50"
+      },
+      {
+       "apuesta": "Segundo",
+       "mandil": "7",
+       "dividendo": "1.55"
+      },
+      {
+       "apuesta": "Segundo",
+       "mandil": "6",
+       "dividendo": "3.80"
+      },
+      {
+       "apuesta": "Exacta",
+       "mandil": "7/6",
+       "dividendo": "22200.00"
+      },
+      {
+       "apuesta": "Trifecta",
+       "mandil": "7/6/5",
+       "dividendo": "50500.00"
+      },
+      {
+       "apuesta": "Doble",
+       "mandil": "8/7",
+       "dividendo": "7450.00"
+      }
+     ],
+     "extracto": [
+      {
+       "apu": "GAN",
+       "hit": "01",
+       "combinacion": "07",
+       "dividendo": "$ 2,50"
+      },
+      {
+       "apu": "SEG",
+       "hit": "01",
+       "combinacion": "07",
+       "dividendo": "$ 1,55"
+      },
+      {
+       "apu": "",
+       "hit": "01",
+       "combinacion": "06",
+       "dividendo": "$ 3,80"
+      },
+      {
+       "apu": "EXA",
+       "hit": "02",
+       "combinacion": "07-06",
+       "dividendo": "$ 22.200,00"
+      },
+      {
+       "apu": "TRI",
+       "hit": "03",
+       "combinacion": "07-06-05",
+       "dividendo": "$ 50.500,00"
+      },
+      {
+       "apu": "DOB",
+       "hit": "02",
+       "combinacion": "08-07",
+       "dividendo": "$ 7.450,00"
+      }
+     ],
+     "fuente": "turfpremium"
     },
     {
      "nro": 4,
