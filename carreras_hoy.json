@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-07 15:26",
+ "actualizado": "2026-12-07 15:36",
  "hipodromos": {
   "San Isidro": null,
   "Palermo": {
@@ -110,56 +110,26 @@
       {
        "puesto": 1,
        "mandil": "8",
-       "caballo": "Teleo",
-       "jockey": "Lavigna Francisco Jesús"
+       "caballo": "TELEO",
+       "jockey": "TEPPAZ JORGE E"
       },
       {
        "puesto": 2,
        "mandil": "3",
-       "caballo": "Robert Hit",
-       "jockey": "Larrea Frutos Thiago Ever"
+       "caballo": "ROBERT HIT",
+       "jockey": "GUTIERREZ ROBERTO C"
       },
       {
        "puesto": 3,
        "mandil": "7",
-       "caballo": "Hermes Ride",
-       "jockey": "Paoloni Juan Pablo"
+       "caballo": "HERMES RIDE",
+       "jockey": "SALDIVIA JUAN F"
       },
       {
        "puesto": 4,
        "mandil": "2",
-       "caballo": "Truco Gallo",
-       "jockey": "Banegas Kevin"
-      },
-      {
-       "puesto": 5,
-       "mandil": "1",
-       "caballo": "Sandinero Higness",
-       "jockey": "Pereyra William"
-      },
-      {
-       "puesto": 6,
-       "mandil": "4",
-       "caballo": "Estilo Frances",
-       "jockey": "Fernandes Goncalves Francisco"
-      },
-      {
-       "puesto": 7,
-       "mandil": "6",
-       "caballo": "Philippus",
-       "jockey": "González Lucas Francisco"
-      },
-      {
-       "puesto": 8,
-       "mandil": "5",
-       "caballo": "Te Lo Firmo",
-       "jockey": "Siniani Emiliano Fabrizio"
-      },
-      {
-       "puesto": 9,
-       "mandil": "9",
-       "caballo": "El Bestia",
-       "jockey": "Borda Gonzalo Damián"
+       "caballo": "TRUCO GALLO",
+       "jockey": "VILLABONA CRISTIAN P"
       }
      ],
      "dividendos": [
@@ -174,14 +144,14 @@
        "dividendo": "1.45"
       },
       {
-       "apuesta": "Segundo",
-       "mandil": "3",
-       "dividendo": "4.05"
-      },
-      {
        "apuesta": "Tercero",
        "mandil": "8",
        "dividendo": "1.20"
+      },
+      {
+       "apuesta": "Segundo",
+       "mandil": "3",
+       "dividendo": "4.05"
       },
       {
        "apuesta": "Tercero",
@@ -207,6 +177,11 @@
        "apuesta": "Doble",
        "mandil": "4/8",
        "dividendo": "16600.00"
+      },
+      {
+       "apuesta": "Doble",
+       "mandil": "4/3",
+       "dividendo": "14050.00"
       }
      ],
      "extracto": [
@@ -263,9 +238,14 @@
        "hit": "02",
        "combinacion": "04-08",
        "dividendo": "$ 16.600,00"
+      },
+      {
+       "apu": "",
+       "hit": "02",
+       "combinacion": "04-03",
+       "dividendo": "$ 14.050,00"
       }
-     ],
-     "fuente": "turfpremium"
+     ]
     },
     {
      "nro": 3,
