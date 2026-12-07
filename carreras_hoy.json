@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-07 17:08",
+ "actualizado": "2026-12-07 17:16",
  "hipodromos": {
   "San Isidro": null,
   "Palermo": {
@@ -638,11 +638,197 @@
      "nro": 6,
      "hora": "17:00",
      "premio": "LA LAGUNA AZUL",
-     "estado": "PROGRAMADA",
+     "estado": "RESULTADO_OFICIAL",
      "distancia": 1400,
-     "llegada": [],
-     "dividendos": [],
-     "extracto": []
+     "llegada": [
+      {
+       "puesto": 1,
+       "mandil": "7",
+       "caballo": "Futurist Mind",
+       "jockey": "Tarragona Rubén Darío"
+      },
+      {
+       "puesto": 2,
+       "mandil": "6",
+       "caballo": "Indiana Sound",
+       "jockey": "Fernandes Goncalves Francisco"
+      },
+      {
+       "puesto": 3,
+       "mandil": "9",
+       "caballo": "Chamame (Usa)",
+       "jockey": "Miranda Thomas Emanuel"
+      },
+      {
+       "puesto": 4,
+       "mandil": "3",
+       "caballo": "La Prudencial",
+       "jockey": "Peralta Jorge Luis"
+      },
+      {
+       "puesto": 5,
+       "mandil": "11",
+       "caballo": "Amiguita Soñada",
+       "jockey": "Roncoli Orlando Pehuen"
+      },
+      {
+       "puesto": 6,
+       "mandil": "4",
+       "caballo": "Dua",
+       "jockey": "Monasterolo Iván Eduardo"
+      },
+      {
+       "puesto": 7,
+       "mandil": "8",
+       "caballo": "Sureña Es",
+       "jockey": "Damelia Adan"
+      },
+      {
+       "puesto": 8,
+       "mandil": "5",
+       "caballo": "Rosita K",
+       "jockey": "Arias Daniel Eduardo"
+      },
+      {
+       "puesto": 9,
+       "mandil": "10",
+       "caballo": "Señora Moto",
+       "jockey": "Muñiz Matías Jesús"
+      },
+      {
+       "puesto": 10,
+       "mandil": "12",
+       "caballo": "Full Serenity",
+       "jockey": "Cardozo Diego Nicolás"
+      },
+      {
+       "puesto": 11,
+       "mandil": "1",
+       "caballo": "Portezuela Del Sol",
+       "jockey": "Villagra Juan Cruz"
+      },
+      {
+       "puesto": 12,
+       "mandil": "2",
+       "caballo": "Sweet Rimout",
+       "jockey": "Mansilla Gonzalo Lautaro"
+      }
+     ],
+     "dividendos": [
+      {
+       "apuesta": "Ganador",
+       "mandil": "7",
+       "dividendo": "28.00"
+      },
+      {
+       "apuesta": "Segundo",
+       "mandil": "7",
+       "dividendo": "8.00"
+      },
+      {
+       "apuesta": "Segundo",
+       "mandil": "6",
+       "dividendo": "5.80"
+      },
+      {
+       "apuesta": "Tercero",
+       "mandil": "7",
+       "dividendo": "3.50"
+      },
+      {
+       "apuesta": "Tercero",
+       "mandil": "6",
+       "dividendo": "2.70"
+      },
+      {
+       "apuesta": "Tercero",
+       "mandil": "9",
+       "dividendo": "2.20"
+      },
+      {
+       "apuesta": "Imperfecta",
+       "mandil": "6/7",
+       "dividendo": "160350.00"
+      },
+      {
+       "apuesta": "Doble",
+       "mandil": "5/7",
+       "dividendo": "138350.00"
+      },
+      {
+       "apuesta": "Triplo",
+       "mandil": "4/5/7",
+       "dividendo": "2000000.00"
+      },
+      {
+       "apuesta": "Cuaterna",
+       "mandil": "7/4/5/7",
+       "dividendo": "5000000.00"
+      }
+     ],
+     "extracto": [
+      {
+       "apu": "GAN",
+       "hit": "01",
+       "combinacion": "07",
+       "dividendo": "$ 28,00"
+      },
+      {
+       "apu": "SEG",
+       "hit": "01",
+       "combinacion": "07",
+       "dividendo": "$ 8,00"
+      },
+      {
+       "apu": "",
+       "hit": "01",
+       "combinacion": "06",
+       "dividendo": "$ 5,80"
+      },
+      {
+       "apu": "TER",
+       "hit": "01",
+       "combinacion": "07",
+       "dividendo": "$ 3,50"
+      },
+      {
+       "apu": "",
+       "hit": "01",
+       "combinacion": "06",
+       "dividendo": "$ 2,70"
+      },
+      {
+       "apu": "",
+       "hit": "01",
+       "combinacion": "09",
+       "dividendo": "$ 2,20"
+      },
+      {
+       "apu": "IMP",
+       "hit": "02",
+       "combinacion": "06-07",
+       "dividendo": "$ 160.350,00"
+      },
+      {
+       "apu": "DOB",
+       "hit": "02",
+       "combinacion": "05-07",
+       "dividendo": "$ 138.350,00"
+      },
+      {
+       "apu": "TPL",
+       "hit": "03",
+       "combinacion": "04-05-07",
+       "dividendo": "$ 2.000.000,00"
+      },
+      {
+       "apu": "CTA",
+       "hit": "04",
+       "combinacion": "07-04-05-07",
+       "dividendo": "$ 5.000.000,00"
+      }
+     ],
+     "fuente": "turfpremium"
     },
     {
      "nro": 7,
