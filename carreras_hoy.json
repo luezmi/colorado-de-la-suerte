@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-07 16:50",
+ "actualizado": "2026-12-07 17:08",
  "hipodromos": {
   "San Isidro": null,
   "Palermo": {
@@ -530,26 +530,26 @@
       {
        "puesto": 1,
        "mandil": "5",
-       "caballo": "Ikaris",
-       "jockey": "Borda Gonzalo Damián"
+       "caballo": "IKARIS",
+       "jockey": "MARTUCCI EDGARDO P"
       },
       {
        "puesto": 2,
        "mandil": "7",
-       "caballo": "Daniel Lode",
-       "jockey": "Pereyra William"
+       "caballo": "DANIEL LODE",
+       "jockey": "SALDIVIA JUAN F"
       },
       {
        "puesto": 3,
        "mandil": "8",
-       "caballo": "No Me Retes",
-       "jockey": "Monasterolo Iván Eduardo"
+       "caballo": "NO ME RETES",
+       "jockey": "VILLABONA CRISTIAN P"
       },
       {
        "puesto": 4,
        "mandil": "3",
-       "caballo": "Glorioso Gem",
-       "jockey": "Banegas Kevin"
+       "caballo": "GLORIOSO GEM",
+       "jockey": "BERNS MARIO A"
       }
      ],
      "dividendos": [
@@ -582,6 +582,11 @@
        "apuesta": "Doble",
        "mandil": "4/5",
        "dividendo": "36150.00"
+      },
+      {
+       "apuesta": "Doble",
+       "mandil": "4/7",
+       "dividendo": "1100.00"
       }
      ],
      "extracto": [
@@ -620,9 +625,14 @@
        "hit": "02",
        "combinacion": "04-05",
        "dividendo": "$ 36.150,00"
+      },
+      {
+       "apu": "",
+       "hit": "02",
+       "combinacion": "04-07",
+       "dividendo": "$ 1.100,00"
       }
-     ],
-     "fuente": "turfpremium"
+     ]
     },
     {
      "nro": 6,
