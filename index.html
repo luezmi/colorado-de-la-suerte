@@ -4719,7 +4719,7 @@ tick();dots();setInterval(function(){tick();dots();},30000);
   var wv = /; wv\)/.test(navigator.userAgent);
   if (!wv) {
     try {
-      if (/^android-app:\/\//.test(document.referrer)) localStorage.setItem("appVieja","1");
+      if (/^android-app:\/\//.test(document.referrer) || (window.matchMedia && matchMedia("(display-mode: standalone)").matches)) localStorage.setItem("appVieja","1");
       if (localStorage.getItem("appVieja") != "1") return;
     } catch(e) { return; }
   }
