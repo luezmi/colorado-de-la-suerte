@@ -5312,7 +5312,57 @@
         try { window.top.location.href = NUEVA; } catch (e) {}
       })();
     </script>
-  <script>
+  <!-- juegos-menu: Lucas 07/12/2026 — al tocar "Juegos" se abre una solapita con cada juego; al elegir uno baja y corre la barra hasta ese juego -->
+<style>
+.xjm{position:fixed;z-index:9999;min-width:190px;background:rgba(20,14,10,.97);border:1px solid rgba(232,190,110,.55);border-radius:14px;padding:6px;box-shadow:0 12px 32px rgba(0,0,0,.45);display:none}
+.xjm.on{display:block}
+.xjm button{display:block;width:100%;text-align:left;background:none;border:0;color:#f6e7c8;font:600 15px/1.2 system-ui,sans-serif;padding:11px 14px;border-radius:10px;cursor:pointer}
+.xjm button:hover,.xjm button:focus{background:rgba(232,190,110,.18);outline:none}
+.x-g.xjm-hl{box-shadow:0 0 0 3px #e8be6e,0 0 24px rgba(232,190,110,.6);transition:box-shadow .3s}
+</style>
+<script>
+(function(){
+  var LIST=[["poceada","Poceada"],["quini6","Quini 6"],["lotoplus","Loto Plus"],["brinco","Brinco"],["telekino","Telekino"],["loto5","Loto 5 Plus"]];
+  var menu=document.createElement("div");menu.className="xjm";menu.setAttribute("role","menu");
+  LIST.forEach(function(g){
+    if(!document.querySelector(".x-g--"+g[0]))return;
+    var b=document.createElement("button");b.type="button";b.textContent=g[1];b.setAttribute("role","menuitem");
+    b.addEventListener("click",function(e){e.preventDefault();close();go(g[0]);});
+    menu.appendChild(b);
+  });
+  document.body.appendChild(menu);
+  function close(){menu.classList.remove("on");}
+  function go(k){
+    var card=document.querySelector(".x-g--"+k),sec=document.getElementById("juegos");if(!card)return;
+    var top=(sec||card).getBoundingClientRect().top+window.pageYOffset-80;
+    window.scrollTo({top:top,behavior:"smooth"});
+    var row=card.parentElement;
+    while(row&&row!==document.body&&!(row.scrollWidth>row.clientWidth+4))row=row.parentElement;
+    if(row&&row!==document.body){
+      var l=card.getBoundingClientRect().left-row.getBoundingClientRect().left+row.scrollLeft-(row.clientWidth-card.offsetWidth)/2;
+      row.scrollTo({left:Math.max(0,l),behavior:"smooth"});
+    }
+    card.classList.add("xjm-hl");setTimeout(function(){card.classList.remove("xjm-hl");},1800);
+  }
+  function open(a){
+    var r=a.getBoundingClientRect(),w=200;
+    menu.style.top=Math.min(r.bottom+6,window.innerHeight-menu.childElementCount*42-16)+"px";
+    menu.style.left=Math.max(8,Math.min(r.left,window.innerWidth-w-8))+"px";
+    menu.classList.add("on");
+  }
+  document.addEventListener("click",function(e){
+    var a=e.target.closest&&e.target.closest('a[href="#juegos"]');
+    if(a&&!a.closest(".xjm")){e.preventDefault();e.stopPropagation();
+      if(menu.classList.contains("on"))close();else open(a);return;}
+    if(!e.target.closest||!e.target.closest(".xjm"))close();
+  },true);
+  window.addEventListener("scroll",function(){if(menu.classList.contains("on"))close();},{passive:true});
+  document.addEventListener("keydown",function(e){if(e.key==="Escape")close();});
+})();
+</script>
+<!-- /juegos-menu -->
+
+<script>
 (function(){
   var a=document.getElementById("turf-tv-cover"); if(!a) return;
   function id(h){var m=(h||"").match(/channel\/([^\/]+)\/live/);return m?m[1]:null;}
