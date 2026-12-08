@@ -4800,8 +4800,20 @@
         var gif = document.getElementById("q-gif");
         var GIF_LABEL = '<span aria-hidden="true">⬇</span> Descargar GIF';
         var gifMode = false;
+        function gifReady() {
+          // Lucas 07/12: el GIF se baja recién cuando el turno está completo (todas las loterías + letras).
+          // El GIF se sube con ?v=AAAAMMDD-HHMM solo cuando está completo; tiene que ser de este turno.
+          if (!gif) return false;
+          var m = /[?&]v=(\d{4})(\d{2})(\d{2})-(\d{2})(\d{2})/.exec(gif.getAttribute("src") || "");
+          if (!m) return false;
+          var f = String(FECHA).split("/");
+          if (m[1] !== f[2] || m[2] !== f[1] || m[3] !== f[0]) return false;
+          var t = new Date(Date.now() - 3 * 3600e3), nm = t.getUTCHours() * 60 + t.getUTCMinutes(), dm = null;
+          [615, 720, 900, 1080, 1260].forEach(function (x) { if (nm >= x) dm = x; });
+          return dm != null && (+m[4] * 60 + +m[5]) >= dm + 10;
+        }
         function setGifMode(on) {
-          on = !!(on && gif);
+          on = !!(on && gif && gifReady());
           if (on === gifMode) return;
           gifMode = on;
           if (qdl) qdl.innerHTML = on ? GIF_LABEL : LABEL;
