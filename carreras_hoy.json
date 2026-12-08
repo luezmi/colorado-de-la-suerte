@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-08 15:28",
+ "actualizado": "2026-12-08 15:49",
  "hipodromos": {
   "San Isidro": null,
   "Palermo": null,
@@ -227,18 +227,101 @@
        "combinacion": "05-09",
        "dividendo": "$ 36.400,00"
       }
-     ],
-     "fuente": "turfpremium"
+     ]
     },
     {
      "nro": 3,
      "hora": "15:30",
      "premio": "Luk Joy 2019 Todo Caballo De 6 Años Y Más Ganadores De 2 Carreras.",
-     "estado": "PROGRAMADA",
+     "estado": "RESULTADO_OFICIAL",
      "distancia": 1300,
-     "llegada": [],
-     "dividendos": [],
-     "extracto": []
+     "llegada": [
+      {
+       "puesto": 1,
+       "mandil": "6",
+       "caballo": "Don Evasor",
+       "jockey": "Arias Daniel Eduardo"
+      },
+      {
+       "puesto": 2,
+       "mandil": "1",
+       "caballo": "Bonito Emma",
+       "jockey": "Peralta Jorge Luis"
+      },
+      {
+       "puesto": 3,
+       "mandil": "5",
+       "caballo": "Vitaminico",
+       "jockey": "Rivarola Juan Cruz"
+      },
+      {
+       "puesto": 4,
+       "mandil": "3",
+       "caballo": "Acero Sofisticado",
+       "jockey": "Cabrera Aníbal José"
+      },
+      {
+       "puesto": 5,
+       "mandil": "2",
+       "caballo": "Timoteo In Spring",
+       "jockey": "Salazar Ramiro Exequiel"
+      },
+      {
+       "puesto": 6,
+       "mandil": "4",
+       "caballo": "Vin Gris",
+       "jockey": "Albornoz Marcos Nicolás"
+      }
+     ],
+     "dividendos": [
+      {
+       "apuesta": "Ganador",
+       "mandil": "6",
+       "dividendo": "1.55"
+      },
+      {
+       "apuesta": "Exacta",
+       "mandil": "6/1",
+       "dividendo": "2775.00"
+      },
+      {
+       "apuesta": "Trifecta",
+       "mandil": "6/1/5",
+       "dividendo": "11325.00"
+      },
+      {
+       "apuesta": "Doble",
+       "mandil": "9/6",
+       "dividendo": "6200.00"
+      }
+     ],
+     "extracto": [
+      {
+       "apu": "GAN",
+       "hit": "01",
+       "combinacion": "06",
+       "dividendo": "$ 1,55"
+      },
+      {
+       "apu": "EXA",
+       "hit": "02",
+       "combinacion": "06-01",
+       "dividendo": "$ 2.775,00"
+      },
+      {
+       "apu": "TRI",
+       "hit": "03",
+       "combinacion": "06-01-05",
+       "dividendo": "$ 11.325,00"
+      },
+      {
+       "apu": "DOB",
+       "hit": "02",
+       "combinacion": "09-06",
+       "dividendo": "$ 6.200,00"
+      }
+     ],
+     "fuente": "turfpremium"
     },
     {
      "nro": 4,
