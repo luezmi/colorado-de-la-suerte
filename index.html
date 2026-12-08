@@ -7590,6 +7590,19 @@ if(w&&!open_&&closedFor!==k)setOpen(true);}
 tick();dots();getLV();setInterval(function(){tick();dots();},30000);setInterval(getLV,30000);
 })();
 </script>
+<style id="x-closedwa-css">html.x-closed a[href*="wa.me"],html.x-closed a[href*="whatsapp"]{filter:grayscale(1);opacity:.45;cursor:not-allowed}
+#x-closedwa-toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:#222;color:#fff;padding:12px 18px;border-radius:12px;font:600 15px/1.3 system-ui,sans-serif;z-index:99999;box-shadow:0 6px 20px rgba(0,0,0,.35);text-align:center;max-width:88vw;display:none}</style>
+<script id="x-closedwa">(function(){
+function closed(){var b=document.querySelector(".x-open");return !!(b&&b.classList.contains("is-closed"))}
+function sync(){document.documentElement.classList.toggle("x-closed",closed())}
+function toast(){var t=document.getElementById("x-closedwa-toast");if(!t){t=document.createElement("div");t.id="x-closedwa-toast";document.body.appendChild(t)}
+var b=document.querySelector(".x-open-next");var nx=b&&b.textContent.trim();t.textContent="Estamos cerrados. Escribinos en horario de atención"+(nx?" ("+nx+")":"")+".";t.style.display="block";clearTimeout(t._h);t._h=setTimeout(function(){t.style.display="none"},3500)}
+function isWa(u){return /wa\.me|whatsapp/i.test(u||"")}
+document.addEventListener("click",function(e){if(!closed())return;var a=e.target.closest&&e.target.closest("a");if(a&&isWa(a.href)){e.preventDefault();e.stopImmediatePropagation();toast()}},true);
+var wo=window.open;window.open=function(u){if(closed()&&isWa(u)){toast();return null}return wo.apply(window,arguments)};
+var lh=Object.getOwnPropertyDescriptor(Location.prototype,"assign");
+document.addEventListener("DOMContentLoaded",function(){sync();var b=document.querySelector(".x-open");if(b)new MutationObserver(sync).observe(b,{attributes:true,attributeFilter:["class"]});setInterval(sync,30000)});
+})();</script>
 <!-- aviso-actualizar-app -->
 <script>
 (function(){
