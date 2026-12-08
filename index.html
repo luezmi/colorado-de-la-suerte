@@ -7631,7 +7631,7 @@ document.addEventListener("DOMContentLoaded",function(){sync();var b=document.qu
     var box=document.querySelector("#turfito .x-turf")||document.getElementById("turfito");
     if(!box)return;
     var nt=document.createElement("label");nt.className="x-turf__nt";
-    nt.innerHTML='<input type="checkbox"> Avisarme 30 min antes de la primera carrera';
+    nt.innerHTML='<input type="checkbox"> Avisarme al iniciar la reunión';
     var nc=nt.querySelector("input");
     var ref=document.getElementById("turf-results");
     if(ref&&ref.parentNode===box)box.insertBefore(nt,ref);else box.appendChild(nt);
