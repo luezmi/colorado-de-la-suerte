@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-08 15:49",
+ "actualizado": "2026-12-08 16:16",
  "hipodromos": {
   "San Isidro": null,
   "Palermo": null,
@@ -320,18 +320,111 @@
        "combinacion": "09-06",
        "dividendo": "$ 6.200,00"
       }
-     ],
-     "fuente": "turfpremium"
+     ]
     },
     {
      "nro": 4,
      "hora": "16:00",
      "premio": "Husson Chuck 2024 Potrillos De 3 Años Ganadores De 1 Carrera",
-     "estado": "PROGRAMADA",
+     "estado": "RESULTADO_OFICIAL",
      "distancia": 1400,
-     "llegada": [],
-     "dividendos": [],
-     "extracto": []
+     "llegada": [
+      {
+       "puesto": 1,
+       "mandil": "7",
+       "caballo": "Fuku",
+       "jockey": "Torres Maldonado Wilfrido Andrés"
+      },
+      {
+       "puesto": 2,
+       "mandil": "6",
+       "caballo": "Septimo Cielo",
+       "jockey": "Balmaceda Lautaro Emanuel"
+      },
+      {
+       "puesto": 3,
+       "mandil": "1",
+       "caballo": "Emerit Hit",
+       "jockey": "Peralta Jorge Luis"
+      },
+      {
+       "puesto": 4,
+       "mandil": "3",
+       "caballo": "El Furtivo",
+       "jockey": "Chaves Urbano José"
+      },
+      {
+       "puesto": 5,
+       "mandil": "2",
+       "caballo": "Henry The Champ",
+       "jockey": "La Palma Martín Antonio"
+      },
+      {
+       "puesto": 6,
+       "mandil": "4",
+       "caballo": "Soy Puntual",
+       "jockey": "Weisheim Enrique Carlos Eduardo"
+      }
+     ],
+     "dividendos": [
+      {
+       "apuesta": "Ganador",
+       "mandil": "7",
+       "dividendo": "2.95"
+      },
+      {
+       "apuesta": "Exacta",
+       "mandil": "7/6",
+       "dividendo": "4175.00"
+      },
+      {
+       "apuesta": "Trifecta",
+       "mandil": "7/6/1",
+       "dividendo": "9975.00"
+      },
+      {
+       "apuesta": "Doble",
+       "mandil": "6/7",
+       "dividendo": "3000.00"
+      },
+      {
+       "apuesta": "Cuaterna",
+       "mandil": "5/9/6/7",
+       "dividendo": "91625.00"
+      }
+     ],
+     "extracto": [
+      {
+       "apu": "GAN",
+       "hit": "01",
+       "combinacion": "07",
+       "dividendo": "$ 2,95"
+      },
+      {
+       "apu": "EXA",
+       "hit": "02",
+       "combinacion": "07-06",
+       "dividendo": "$ 4.175,00"
+      },
+      {
+       "apu": "TRI",
+       "hit": "03",
+       "combinacion": "07-06-01",
+       "dividendo": "$ 9.975,00"
+      },
+      {
+       "apu": "DOB",
+       "hit": "02",
+       "combinacion": "06-07",
+       "dividendo": "$ 3.000,00"
+      },
+      {
+       "apu": "CTA",
+       "hit": "04",
+       "combinacion": "05-09-06-07",
+       "dividendo": "$ 91.625,00"
+      }
+     ]
     },
     {
      "nro": 5,
