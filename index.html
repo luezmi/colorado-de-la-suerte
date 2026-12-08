@@ -7603,11 +7603,26 @@ var wo=window.open;window.open=function(u){if(closed()&&isWa(u)){toast();return 
 var lh=Object.getOwnPropertyDescriptor(Location.prototype,"assign");
 document.addEventListener("DOMContentLoaded",function(){sync();var b=document.querySelector(".x-open");if(b)new MutationObserver(sync).observe(b,{attributes:true,attributeFilter:["class"]});setInterval(sync,30000)});
 })();</script>
+<!-- x-closeapp -->
+<style id="x-closeapp-css">.x-closeapp{position:fixed;top:12px;right:12px;z-index:99998;width:44px;height:44px;border-radius:50%;border:0;display:grid;place-items:center;color:#fff;background:linear-gradient(180deg,#e85a4f,#c62828);box-shadow:0 3px 0 #8e1c1c,0 6px 12px rgba(0,0,0,.3),inset 0 1px 0 rgba(255,255,255,.35);-webkit-tap-highlight-color:transparent;cursor:pointer}.x-closeapp:active{transform:translateY(2px);box-shadow:0 1px 0 #8e1c1c}.x-closeapp svg{width:20px;height:20px}</style>
+<script>
+(function(){
+  try{ if(!window.ElegiApp||!ElegiApp.close) return; }catch(e){ return; }
+  function add(){
+    var b=document.createElement("button");
+    b.className="x-closeapp"; b.setAttribute("aria-label","Cerrar la app");
+    b.innerHTML='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="3.2" stroke-linecap="round"/></svg>';
+    b.onclick=function(){ try{ElegiApp.close()}catch(e){} };
+    document.body.appendChild(b);
+  }
+  if(document.body) add(); else document.addEventListener("DOMContentLoaded",add);
+})();
+</script>
 <!-- aviso-actualizar-app -->
 <script>
 (function(){
   try { sessionStorage.removeItem("updHide"); localStorage.removeItem("updHide"); } catch(e) {}
-  var LATEST = 8;
+  var LATEST = 9;
   var SOC = /FBAN|FBAV|FB_IAB|FBIOS|Instagram|Barcelona|Threads|TikTok|musical_ly|Line\/|Twitter/i.test(navigator.userAgent) || (/; wv\)/.test(navigator.userAgent) && !window.ElegiApp);
   if (SOC) return;
   var wv = /; wv\)/.test(navigator.userAgent);
