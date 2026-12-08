@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-08 16:38",
+ "actualizado": "2026-12-08 19:45",
  "hipodromos": {
   "San Isidro": null,
   "Palermo": null,
@@ -430,11 +430,128 @@
      "nro": 5,
      "hora": "16:30",
      "premio": "Tap For Me 2015 Yeguas De 4 Años Que No Hayan Ganado",
-     "estado": "PROGRAMADA",
+     "estado": "RESULTADO_OFICIAL",
      "distancia": 1400,
-     "llegada": [],
-     "dividendos": [],
-     "extracto": []
+     "llegada": [
+      {
+       "puesto": 1,
+       "mandil": "6",
+       "caballo": "Shawelita",
+       "jockey": "Fernández Mario Enrique"
+      },
+      {
+       "puesto": 2,
+       "mandil": "1",
+       "caballo": "Ciudad Oculta",
+       "jockey": "Peralta Jorge Luis"
+      },
+      {
+       "puesto": 3,
+       "mandil": "7",
+       "caballo": "Summer Candy",
+       "jockey": "Leyes Benjamín"
+      },
+      {
+       "puesto": 4,
+       "mandil": "8",
+       "caballo": "Gastonia",
+       "jockey": "Juri Fabián Rubén"
+      },
+      {
+       "puesto": 5,
+       "mandil": "4",
+       "caballo": "South Homi",
+       "jockey": "Salazar Ramiro Exequiel"
+      },
+      {
+       "puesto": 6,
+       "mandil": "5",
+       "caballo": "Let It Ride",
+       "jockey": "Muñiz Matías Jesús"
+      }
+     ],
+     "dividendos": [
+      {
+       "apuesta": "Ganador",
+       "mandil": "6",
+       "dividendo": "1.80"
+      },
+      {
+       "apuesta": "Segundo",
+       "mandil": "6",
+       "dividendo": "1.10"
+      },
+      {
+       "apuesta": "Segundo",
+       "mandil": "1",
+       "dividendo": "1.75"
+      },
+      {
+       "apuesta": "Exacta",
+       "mandil": "6/1",
+       "dividendo": "5350.00"
+      },
+      {
+       "apuesta": "Trifecta",
+       "mandil": "6/1/7",
+       "dividendo": "8850.00"
+      },
+      {
+       "apuesta": "Doble",
+       "mandil": "7/6",
+       "dividendo": "8250.00"
+      },
+      {
+       "apuesta": "Cuaterna",
+       "mandil": "9/6/7/6",
+       "dividendo": "51450.00"
+      }
+     ],
+     "extracto": [
+      {
+       "apu": "GAN",
+       "hit": "01",
+       "combinacion": "06",
+       "dividendo": "$ 1,80"
+      },
+      {
+       "apu": "SEG",
+       "hit": "01",
+       "combinacion": "06",
+       "dividendo": "$ 1,10"
+      },
+      {
+       "apu": "",
+       "hit": "01",
+       "combinacion": "01",
+       "dividendo": "$ 1,75"
+      },
+      {
+       "apu": "EXA",
+       "hit": "02",
+       "combinacion": "06-01",
+       "dividendo": "$ 5.350,00"
+      },
+      {
+       "apu": "TRI",
+       "hit": "03",
+       "combinacion": "06-01-07",
+       "dividendo": "$ 8.850,00"
+      },
+      {
+       "apu": "DOB",
+       "hit": "02",
+       "combinacion": "07-06",
+       "dividendo": "$ 8.250,00"
+      },
+      {
+       "apu": "CTA",
+       "hit": "04",
+       "combinacion": "09-06-07-06",
+       "dividendo": "$ 51.450,00"
+      }
+     ],
+     "fuente": "turfpremium"
     },
     {
      "nro": 6,
