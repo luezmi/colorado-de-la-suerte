@@ -8841,7 +8841,7 @@ document.addEventListener("DOMContentLoaded",function(){sync();var b=document.qu
     var box=document.querySelector("#turfito .x-turf")||document.getElementById("turfito");
     if(!box)return;
     var nt=document.createElement("label");nt.className="x-turf__nt";
-    nt.innerHTML='<input type="checkbox"> Avisarme al iniciar la reunión';
+    nt.innerHTML='<input type="checkbox"> Avisarme 30 min antes de la 1ª carrera';
     var nc=nt.querySelector("input");
     var ref=document.getElementById("turf-results");
     if(ref&&ref.parentNode===box)box.insertBefore(nt,ref);else box.appendChild(nt);
@@ -8907,7 +8907,7 @@ document.addEventListener("DOMContentLoaded",function(){sync();var b=document.qu
 <script>
 (function(){
   try { sessionStorage.removeItem("updHide"); localStorage.removeItem("updHide"); } catch(e) {}
-  var LATEST = 12;
+  var LATEST = 13;
   var SOC = /FBAN|FBAV|FB_IAB|FBIOS|Instagram|Barcelona|Threads|TikTok|musical_ly|Line\/|Twitter/i.test(navigator.userAgent) || (/; wv\)/.test(navigator.userAgent) && !window.ElegiApp);
   if (SOC) return;
   var wv = /; wv\)/.test(navigator.userAgent);
@@ -8920,7 +8920,7 @@ document.addEventListener("DOMContentLoaded",function(){sync();var b=document.qu
     var d = document.createElement("div");
     d.id = "aviso-actualizar";
     d.setAttribute("style","position:fixed;left:10px;right:10px;bottom:12px;z-index:99999;background:#ffd23f;color:#1a1a1a;border-radius:14px;box-shadow:0 6px 20px rgba(0,0,0,.25);padding:12px 14px;font:15px/1.35 system-ui,sans-serif;display:flex;gap:10px;align-items:center");
-    d.innerHTML = '<div style="flex:1"><b>Hay una versión nueva de la app</b><br><span style="font-size:13px">Ahora el aviso de carreras llega al iniciar la reunión.</span></div>'
+    d.innerHTML = '<div style="flex:1"><b>Hay una versión nueva de la app</b><br><span style="font-size:13px">El aviso de carreras ahora llega 30 minutos antes de la largada.</span></div>'
       + '<a href="https://github.com/luezmi/elegi-tu-agencia/raw/main/elegi-tu-agencia.apk" style="background:#1a1a1a;color:#fff;text-decoration:none;font-weight:700;padding:9px 14px;border-radius:999px;white-space:nowrap">Actualizar</a>'
       + '<button aria-label="Cerrar" style="background:none;border:0;font-size:20px;line-height:1;padding:2px 4px;color:#1a1a1a">×</button>';
     d.querySelector("button").onclick = function(){ d.remove(); };
