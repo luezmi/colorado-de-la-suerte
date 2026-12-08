@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-08 09:05",
+ "actualizado": "2026-12-08 14:46",
  "hipodromos": {
   "San Isidro": null,
   "Palermo": null,
@@ -12,11 +12,68 @@
      "nro": 1,
      "hora": "14:30",
      "premio": "Sell Side 2023 Potrancas De 3 Años Ganadoras De 1 Carrera",
-     "estado": "PROGRAMADA",
+     "estado": "RESULTADO_OFICIAL",
      "distancia": 1500,
-     "llegada": [],
-     "dividendos": [],
-     "extracto": []
+     "llegada": [
+      {
+       "puesto": 1,
+       "mandil": "5",
+       "caballo": "Hola Cami",
+       "jockey": "Noriega Juan Carlos"
+      },
+      {
+       "puesto": 2,
+       "mandil": "3",
+       "caballo": "Agua Polar",
+       "jockey": "Peralta Jorge Luis"
+      },
+      {
+       "puesto": 3,
+       "mandil": "6",
+       "caballo": "Invisible Scape",
+       "jockey": "Cabrera Aníbal José"
+      },
+      {
+       "puesto": 4,
+       "mandil": "7",
+       "caballo": "Derry",
+       "jockey": "Arias Daniel Eduardo"
+      },
+      {
+       "puesto": 5,
+       "mandil": "1",
+       "caballo": "Carry Day",
+       "jockey": "Aguirre Walter Ariel"
+      },
+      {
+       "puesto": 6,
+       "mandil": "2",
+       "caballo": "Hala Madrid",
+       "jockey": "Benítez Vera Jorge Ramón"
+      },
+      {
+       "puesto": 7,
+       "mandil": "4",
+       "caballo": "Teruya",
+       "jockey": "Torres Maldonado Wilfrido Andrés"
+      }
+     ],
+     "dividendos": [
+      {
+       "apuesta": "Ganador",
+       "mandil": "5",
+       "dividendo": "6.50"
+      }
+     ],
+     "extracto": [
+      {
+       "apu": "GAN",
+       "hit": "01",
+       "combinacion": "05",
+       "dividendo": "$ 6,50"
+      }
+     ],
+     "fuente": "turfpremium"
     },
     {
      "nro": 2,
