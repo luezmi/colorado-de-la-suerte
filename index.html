@@ -1165,7 +1165,50 @@
       .x-dl-img { display: block; width: 100%; height: auto; max-height: 62vh; object-fit: contain; border-radius: var(--r-s); -webkit-touch-callout: default; }
       .x-dl-acts { display: flex; flex-wrap: wrap; gap: 10px; }
     </style>
-  <style id="x-prem-css">.x-prem{list-style:none;margin:6px 0 10px;padding:0;font-size:.92em}.x-prem li{padding:3px 0;border-bottom:1px dashed var(--g-rule,rgba(0,0,0,.12))}</style><!-- cielo: color segun la hora (Lucas 07/12/2026) -->
+  <style id="x-prem-css">.x-prem{list-style:none;margin:6px 0 10px;padding:0;font-size:.92em}.x-prem li{padding:3px 0;border-bottom:1px dashed var(--g-rule,rgba(0,0,0,.12))}</style><style id="x-hdaynight-css">
+.x-herosky{position:absolute;top:8px;right:10px;width:64px;height:64px;z-index:15;pointer-events:none;font-style:normal}
+.x-herosky svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible;transition:opacity .8s ease,transform .8s ease}
+.x-herosky .x-sun{opacity:0;transform:scale(.6)}.x-herosky .x-moon{opacity:1}
+html.x-hday .x-herosky .x-sun{opacity:1;transform:scale(1)}html.x-hday .x-herosky .x-moon{opacity:0;transform:scale(.6)}
+.x-scene{transition:background 1s ease}
+html.x-hday .x-scene{background:radial-gradient(ellipse 50% 60% at 85% 10%,rgba(255,240,170,.55),transparent 70%),linear-gradient(180deg,#9FDDF9 0%,#C4ECFB 55%,#EAF8FE 100%)!important}
+html.x-hday .x-flake{background:#fff!important;box-shadow:0 0 3px rgba(30,110,170,.55)}
+/* Colorado: hero celeste de dia, noche oscura */
+.hero.x-hero-compact:not(:has(.x-scene)){transition:background 1s ease}
+html:not(.x-hday) .hero.x-hero-compact:not(:has(.x-scene)){background:linear-gradient(180deg,#07122E 0%,#0B2450 55%,#163E72 100%)!important;color:#fff}
+html:not(.x-hday) .hero.x-hero-compact:not(:has(.x-scene)) .hero__img{opacity:.18;filter:saturate(.4) brightness(.6)}
+html:not(.x-hday) .hero.x-hero-compact:not(:has(.x-scene))::after{background:radial-gradient(1.5px 1.5px at 12% 14%,#fff 50%,transparent 51%),radial-gradient(1.5px 1.5px at 30% 6%,rgba(255,255,255,.8) 50%,transparent 51%),radial-gradient(1.5px 1.5px at 58% 12%,#fff 50%,transparent 51%),radial-gradient(1.5px 1.5px at 74% 22%,rgba(255,255,255,.7) 50%,transparent 51%),radial-gradient(1.5px 1.5px at 92% 30%,#fff 50%,transparent 51%)!important}
+html:not(.x-hday) .hero.x-hero-compact:not(:has(.x-scene)) :is(h1,.hero__sub,.hero__meta,.x-open){color:#fff!important;text-shadow:0 1px 2px rgba(0,0,0,.5)!important}
+html:not(.x-hday) .hero.x-hero-compact:not(:has(.x-scene)) .hero__eyebrow{background:rgba(255,255,255,.14)!important;border-color:rgba(255,255,255,.35)!important;color:#fff!important}
+html:not(.x-hday) .hero.x-hero-compact:not(:has(.x-scene)) .x-duende{filter:drop-shadow(0 0 16px rgba(255,220,140,.35)) drop-shadow(0 8px 14px rgba(0,0,0,.6))}
+.x-sun .rays { transform-origin: 50px 50px; animation: x-spin 14s linear infinite; }
+      .x-sun .rays line { animation: x-ray 1.4s ease-in-out infinite; transform-origin: 50px 50px; }
+      .x-sun .rays line:nth-child(even) { animation-delay: .7s; }
+      .x-sun .core { animation: x-glow 2.4s ease-in-out infinite; transform-origin: 50px 50px; }
+      .x-moon .cloud { animation: x-cloud 9s linear infinite; }
+      .x-moon .cloud.c2 { animation-duration: 13s; animation-delay: -6s; }
+      .x-moon .star { animation: x-star 2s ease-in-out infinite; }
+      .x-moon .star.s2 { animation-delay: .8s; } .x-moon .star.s3 { animation-delay: 1.4s; }
+      .x-moon .orb { animation: x-float 4s ease-in-out infinite; }
+      @keyframes x-spin { to { transform: rotate(360deg); } }
+      @keyframes x-ray { 0%,100% { opacity: 1; } 50% { opacity: .35; } }
+      @keyframes x-glow { 0%,100% { transform: scale(1); } 50% { transform: scale(1.07); } }
+      @keyframes x-cloud { 0% { transform: translateX(-70px); opacity: 0; } 12% { opacity: 1; } 88% { opacity: 1; } 100% { transform: translateX(70px); opacity: 0; } }
+      @keyframes x-star { 0%,100% { opacity: .2; } 50% { opacity: 1; } }
+      @keyframes x-float { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-3px); } }
+      @media (prefers-reduced-motion: reduce) { .x-sun .rays, .x-sun .rays line, .x-sun .core, .x-moon .cloud, .x-moon .star, .x-moon .orb { animation: none; } }
+</style>
+<script>
+(function(){
+  // Lucas 07/12/2026: dia 8:00-20:00, noche 20:00-8:00 (hora de Buenos Aires), igual que la entrada de la app
+  function m(){try{var p=new Intl.DateTimeFormat("en-GB",{timeZone:"America/Argentina/Buenos_Aires",hour:"2-digit",minute:"2-digit",hour12:false}).format(new Date()).split(":");return (+p[0]%24)*60+(+p[1])}catch(e){var d=new Date();return d.getHours()*60+d.getMinutes()}}
+  function apply(){var x=m();document.documentElement.classList.toggle("x-hday",x>=480&&x<1200)}
+  function icon(){var h=document.querySelector("section.hero");if(!h||h.querySelector(".x-herosky"))return;var host=h.querySelector(".x-scene")||h;if(getComputedStyle(host).position==="static")host.style.position="relative";host.insertAdjacentHTML("beforeend",'<i class="x-sky x-herosky" aria-hidden="true"><svg class="x-sun" viewBox="0 0 100 100" aria-hidden="true"><defs><radialGradient id="hdsg" cx="40%" cy="38%" r="65%"><stop offset="0" stop-color="#fff7b0"/><stop offset=".55" stop-color="#ffd23f"/><stop offset="1" stop-color="#ff9f1c"/></radialGradient></defs><g class="rays" stroke="#ffd23f" stroke-width="6" stroke-linecap="round"><line x1="50" y1="6" x2="50" y2="18" transform="rotate(0 50 50)"/><line x1="50" y1="6" x2="50" y2="18" transform="rotate(45 50 50)"/><line x1="50" y1="6" x2="50" y2="18" transform="rotate(90 50 50)"/><line x1="50" y1="6" x2="50" y2="18" transform="rotate(135 50 50)"/><line x1="50" y1="6" x2="50" y2="18" transform="rotate(180 50 50)"/><line x1="50" y1="6" x2="50" y2="18" transform="rotate(225 50 50)"/><line x1="50" y1="6" x2="50" y2="18" transform="rotate(270 50 50)"/><line x1="50" y1="6" x2="50" y2="18" transform="rotate(315 50 50)"/></g><circle class="core" cx="50" cy="50" r="22" fill="url(#hdsg)" stroke="#ffb703" stroke-width="2" style="filter:drop-shadow(0 0 6px rgba(255,210,63,.9))"/></svg><svg class="x-moon" viewBox="0 0 100 100" aria-hidden="true"><defs><mask id="hdmm"><rect width="100" height="100" fill="#fff"/><circle cx="62" cy="38" r="22" fill="#000"/></mask><radialGradient id="hdmg" cx="40%" cy="40%" r="70%"><stop offset="0" stop-color="#fffbe6"/><stop offset="1" stop-color="#f3d77a"/></radialGradient></defs><circle class="star" cx="16" cy="18" r="2" fill="#fff"/><circle class="star s2" cx="86" cy="22" r="1.6" fill="#fff"/><circle class="star s3" cx="80" cy="74" r="1.8" fill="#fff"/><g class="orb"><circle cx="50" cy="48" r="26" fill="url(#hdmg)" mask="url(#hdmm)" style="filter:drop-shadow(0 0 6px rgba(255,240,180,.8))"/></g><g class="cloud c1"><g transform="translate(30 58) scale(1)" fill="#eef4fb" opacity=".95"><ellipse cx="0" cy="8" rx="20" ry="9"/><circle cx="-7" cy="3" r="9"/><circle cx="6" cy="0" r="11"/></g></g><g class="cloud c2"><g transform="translate(30 30) scale(0.7)" fill="#eef4fb" opacity=".95"><ellipse cx="0" cy="8" rx="20" ry="9"/><circle cx="-7" cy="3" r="9"/><circle cx="6" cy="0" r="11"/></g></g></svg></i>')}
+  apply();document.addEventListener("DOMContentLoaded",function(){icon();apply()});if(document.readyState!=="loading")icon();
+  setInterval(apply,30000);document.addEventListener("visibilitychange",function(){if(!document.hidden)apply()});
+})();
+</script>
+<!-- cielo: color segun la hora (Lucas 07/12/2026) -->
 <meta name="theme-color" content="#ffffff" id="sky-theme-color">
 <style id="sky-css">html,body{transition:background-color 2s ease,color 2s ease}</style>
 <script>
