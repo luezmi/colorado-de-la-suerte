@@ -5334,7 +5334,7 @@
   function close(){menu.classList.remove("on");}
   function go(k){
     var card=document.querySelector(".x-g--"+k),sec=document.getElementById("juegos");if(!card)return;
-    var top=(sec||card).getBoundingClientRect().top+window.pageYOffset-80;
+    var top=card.getBoundingClientRect().top+window.pageYOffset-90;
     window.scrollTo({top:top,behavior:"smooth"});
     var row=card.parentElement;
     while(row&&row!==document.body&&!(row.scrollWidth>row.clientWidth+4))row=row.parentElement;
