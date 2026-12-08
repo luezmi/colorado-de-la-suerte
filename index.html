@@ -1390,6 +1390,13 @@ html.x-rain .x-sky .x-rcloud{opacity:1;transform:scale(1)}html.x-rain .x-herosky
             <p class="x-wa__num">WhatsApp 11 6360-3490</p>
           </aside>
 <!-- mp-pago -->
+<style id="x-mp-chico">/* Lucas 08/12 20:55: cuadrante MP más chico */
+.x-mp{max-width:400px!important;padding:10px 12px!important;border-radius:14px!important;margin-top:12px!important}
+.x-mp>div{gap:8px!important}.x-mp>div+div{margin-top:6px!important}
+.x-mp a{font-size:15px!important;padding:8px 12px!important;flex-basis:150px!important}
+.x-mp>div>div{flex-basis:140px!important}.x-mp>div>div>div:first-child{font-size:11px!important}.x-mp>div>div>div+div{font-size:16px!important}
+.x-mp button{font-size:13px!important;min-height:36px!important;padding:4px 12px!important;border-width:1.5px!important}
+.x-mp span{font-size:12px!important}</style>
 <div class="x-mp" style="margin:18px auto 0;max-width:560px;background:#fff;border-radius:18px;padding:14px 16px;box-shadow:0 4px 14px rgba(0,0,0,.18);font-family:inherit;color:#0f2359;text-align:left">
  <div style="display:flex;align-items:center;gap:12px;flex-wrap:wrap">
   <a href="#" onclick="return xmpOpen()" style="flex:1 1 180px;display:block;text-align:center;background:#009ee3;color:#fff;font-weight:800;font-size:18px;padding:12px 14px;border-radius:999px;text-decoration:none">Pagar con Mercado Pago</a>
@@ -9293,6 +9300,9 @@ document.addEventListener("DOMContentLoaded",function(){sync();var b=document.qu
     b.innerHTML='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="3.2" stroke-linecap="round"/></svg>';
     b.onclick=function(){ try{ElegiApp.close()}catch(e){} };
     document.body.appendChild(b);
+    // Lucas 08/12 20:54: la cruz va debajo del listón rojo (x-ticker)
+    function pos(){var t=document.querySelector(".x-ticker");var y=t?(t.getBoundingClientRect().bottom+(window.pageYOffset||0)):0;b.style.top=(y>0?Math.round(y+10):12)+"px"}
+    pos();setTimeout(pos,300);setTimeout(pos,1500);window.addEventListener("load",pos);window.addEventListener("resize",pos);
   }
   if(document.body) add(); else document.addEventListener("DOMContentLoaded",add);
 })();
