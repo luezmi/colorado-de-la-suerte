@@ -1265,7 +1265,7 @@ html.x-rain body,html.x-rain .page,html.x-rain .main,html.x-rain .main>.section:
 /* icono sol/luna -> nube con gotitas (app y hero de agencias, mismo lugar y tamaño; Lucas 08/12 20:34); tormenta: rayito ocasional */
 .x-sky .x-rcloud{opacity:0;transform:scale(.6)}
 html.x-rain .x-sky .x-sun,html.x-rain .x-sky .x-moon{opacity:0!important;transform:scale(.6)!important}
-html.x-rain .x-sky .x-rcloud{opacity:1;transform:scale(1)}
+html.x-rain .x-sky{display:none!important} /* Lucas 08/12 20:48: con lluvia sin sol, luna ni nube en botones/hero, solo la lluvia de fondo */
 .x-rcloud .bolt{opacity:0}html.x-storm .x-rcloud .bolt{animation:x-bolt 5.5s linear infinite}.x-sky:nth-of-type(2n) .x-rcloud .bolt{animation-delay:-2.3s}
 @keyframes x-bolt{0%,78%,86%,90%,100%{opacity:0}80%,84%{opacity:1}88%{opacity:.8}}
 .x-rcloud .dr{animation:x-drip .9s linear infinite}.x-rcloud .dr.d2{animation-delay:-.3s}.x-rcloud .dr.d3{animation-delay:-.6s}.x-rcloud .dr.d4{animation-delay:-.15s}
