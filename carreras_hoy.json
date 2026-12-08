@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-08 19:45",
+ "actualizado": "2026-12-08 17:20",
  "hipodromos": {
   "San Isidro": null,
   "Palermo": null,
@@ -557,11 +557,141 @@
      "nro": 6,
      "hora": "17:00",
      "premio": "Try Twice 2016 ( 1º Turno ) Potrancas De 3 Años Que No Hayan Ganado",
-     "estado": "PROGRAMADA",
+     "estado": "RESULTADO_OFICIAL",
      "distancia": 1000,
-     "llegada": [],
-     "dividendos": [],
-     "extracto": []
+     "llegada": [
+      {
+       "puesto": 1,
+       "mandil": "10",
+       "caballo": "Doña Margot",
+       "jockey": "Weisheim Enrique Carlos Eduardo"
+      },
+      {
+       "puesto": 2,
+       "mandil": "4",
+       "caballo": "Queen Of Brazil",
+       "jockey": "Martínez Elías Daniel"
+      },
+      {
+       "puesto": 3,
+       "mandil": "8",
+       "caballo": "Mora Blanca",
+       "jockey": "Cabrera Aníbal José"
+      },
+      {
+       "puesto": 4,
+       "mandil": "9",
+       "caballo": "Sainte Scolastique",
+       "jockey": "Paoloni Juan Pablo"
+      },
+      {
+       "puesto": 5,
+       "mandil": "7",
+       "caballo": "Malenuchi Jack",
+       "jockey": "Guida Joaquín"
+      },
+      {
+       "puesto": 6,
+       "mandil": "1",
+       "caballo": "Candy Stampa",
+       "jockey": "Chávez Lucas Ignacio De Jesús"
+      },
+      {
+       "puesto": 7,
+       "mandil": "5",
+       "caballo": "Margaret Code",
+       "jockey": "Aserito Rodríguez Maximiliano"
+      },
+      {
+       "puesto": 8,
+       "mandil": "6",
+       "caballo": "Linda Retrechera",
+       "jockey": "Fernández Mario Enrique"
+      },
+      {
+       "puesto": 9,
+       "mandil": "2",
+       "caballo": "Ledernier",
+       "jockey": "Arias Daniel Eduardo"
+      },
+      {
+       "puesto": 10,
+       "mandil": "3",
+       "caballo": "Barbaitza",
+       "jockey": "Peralta Jorge Luis"
+      }
+     ],
+     "dividendos": [
+      {
+       "apuesta": "Ganador",
+       "mandil": "10",
+       "dividendo": "4.65"
+      },
+      {
+       "apuesta": "Segundo",
+       "mandil": "10",
+       "dividendo": "3.05"
+      },
+      {
+       "apuesta": "Segundo",
+       "mandil": "4",
+       "dividendo": "1.95"
+      },
+      {
+       "apuesta": "Exacta",
+       "mandil": "10/4",
+       "dividendo": "15650.00"
+      },
+      {
+       "apuesta": "Trifecta",
+       "mandil": "10/4/8",
+       "dividendo": "64575.00"
+      },
+      {
+       "apuesta": "Doble",
+       "mandil": "6/10",
+       "dividendo": "9750.00"
+      }
+     ],
+     "extracto": [
+      {
+       "apu": "GAN",
+       "hit": "01",
+       "combinacion": "10",
+       "dividendo": "$ 4,65"
+      },
+      {
+       "apu": "SEG",
+       "hit": "01",
+       "combinacion": "10",
+       "dividendo": "$ 3,05"
+      },
+      {
+       "apu": "",
+       "hit": "01",
+       "combinacion": "04",
+       "dividendo": "$ 1,95"
+      },
+      {
+       "apu": "EXA",
+       "hit": "02",
+       "combinacion": "10-04",
+       "dividendo": "$ 15.650,00"
+      },
+      {
+       "apu": "TRI",
+       "hit": "03",
+       "combinacion": "10-04-08",
+       "dividendo": "$ 64.575,00"
+      },
+      {
+       "apu": "DOB",
+       "hit": "02",
+       "combinacion": "06-10",
+       "dividendo": "$ 9.750,00"
+      }
+     ],
+     "fuente": "turfpremium"
     },
     {
      "nro": 7,
