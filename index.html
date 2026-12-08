@@ -7608,7 +7608,7 @@ document.addEventListener("DOMContentLoaded",function(){sync();var b=document.qu
 (function(){
   try { sessionStorage.removeItem("updHide"); localStorage.removeItem("updHide"); } catch(e) {}
   var LATEST = 8;
-  var SOC = /FBAN|FBAV|FB_IAB|FBIOS|Instagram|Barcelona|Threads|TikTok|musical_ly|Line\/|Twitter/i.test(navigator.userAgent);
+  var SOC = /FBAN|FBAV|FB_IAB|FBIOS|Instagram|Barcelona|Threads|TikTok|musical_ly|Line\/|Twitter/i.test(navigator.userAgent) || (/; wv\)/.test(navigator.userAgent) && !window.ElegiApp);
   if (SOC) return;
   var wv = /; wv\)/.test(navigator.userAgent);
   if (!wv) {
