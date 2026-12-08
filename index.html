@@ -1261,13 +1261,15 @@ html.x-rain.x-rdusk #x-rainsky .cl{filter:brightness(.72)}
 @keyframes x-flash{0%{opacity:0}6%{opacity:.7}14%{opacity:.12}24%{opacity:.5}50%{opacity:.06}100%{opacity:0}}
 @media (prefers-reduced-motion:reduce){#x-rainsky .cl{animation:none!important}#x-rainsky .fl{display:none}}
 html.x-rain body,html.x-rain .page,html.x-rain .main,html.x-rain .main>.section:not(#turfito),html.x-rain .foot{background-color:transparent!important}
-/* icono de las tarjetas de la app: nube con gotitas (mismo lugar y tamaño) */
+/* icono sol/luna -> nube con gotitas (app y hero de agencias, mismo lugar y tamaño; Lucas 08/12 20:34); tormenta: rayito ocasional */
 .x-sky .x-rcloud{opacity:0;transform:scale(.6)}
-html.x-rain .x-sky:not(.x-herosky) .x-sun,html.x-rain .x-sky:not(.x-herosky) .x-moon{opacity:0!important;transform:scale(.6)!important}
-html.x-rain .x-sky:not(.x-herosky) .x-rcloud{opacity:1;transform:scale(1)}
-.x-rcloud .dr{animation:x-drip 1s linear infinite}.x-rcloud .dr.d2{animation-delay:-.35s}.x-rcloud .dr.d3{animation-delay:-.7s}
-@keyframes x-drip{0%{transform:translate(0,-6px);opacity:0}25%{opacity:1}100%{transform:translate(-3px,14px);opacity:0}}
-@media (prefers-reduced-motion:reduce){.x-rcloud .dr{animation:none;opacity:.9}}
+html.x-rain .x-sky .x-sun,html.x-rain .x-sky .x-moon{opacity:0!important;transform:scale(.6)!important}
+html.x-rain .x-sky .x-rcloud{opacity:1;transform:scale(1)}
+.x-rcloud .bolt{opacity:0}html.x-storm .x-rcloud .bolt{animation:x-bolt 5.5s linear infinite}.x-sky:nth-of-type(2n) .x-rcloud .bolt{animation-delay:-2.3s}
+@keyframes x-bolt{0%,78%,86%,90%,100%{opacity:0}80%,84%{opacity:1}88%{opacity:.8}}
+.x-rcloud .dr{animation:x-drip .9s linear infinite}.x-rcloud .dr.d2{animation-delay:-.3s}.x-rcloud .dr.d3{animation-delay:-.6s}.x-rcloud .dr.d4{animation-delay:-.15s}
+@keyframes x-drip{0%{transform:translate(0,-8px);opacity:0}20%{opacity:1}75%{opacity:1}100%{transform:translate(-4px,22px);opacity:0}}
+@media (prefers-reduced-motion:reduce){.x-rcloud .dr{animation:none;opacity:.9}html.x-storm .x-rcloud .bolt{animation:none;opacity:.9}}
 </style>
 <script>
 (function(){
@@ -1318,7 +1320,7 @@ html.x-rain .x-sky:not(.x-herosky) .x-rcloud{opacity:1;transform:scale(1)}
     var tc=document.getElementById("sky-theme-color");if(tc)tc.setAttribute("content",bg);
     if(document.body)startRain();icons();
   }
-  function icons(){var L=document.querySelectorAll(".x-sky:not(.x-herosky)");for(var i=0;i<L.length;i++){if(L[i].querySelector(".x-rcloud"))continue;L[i].insertAdjacentHTML("beforeend",'<svg class="x-rcloud" viewBox="0 0 100 100" aria-hidden="true"><g fill="#4fb0f0" stroke="#1f6fa8" stroke-width="2.5"><path class="dr" d="M36 70 q3 6 0 9 q-3-3 0-9z"/><path class="dr d2" d="M52 72 q3 6 0 9 q-3-3 0-9z"/><path class="dr d3" d="M68 70 q3 6 0 9 q-3-3 0-9z"/></g><g style="filter:drop-shadow(0 2px 3px rgba(20,40,70,.45))"><ellipse cx="50" cy="56" rx="34" ry="13" fill="#dfe7f0"/><circle cx="36" cy="48" r="13" fill="#e8eef5"/><circle cx="56" cy="40" r="18" fill="#f3f7fb"/><circle cx="72" cy="52" r="10" fill="#e2e9f1"/></g></svg>')}}
+  function icons(){var L=document.querySelectorAll(".x-sky");for(var i=0;i<L.length;i++){if(L[i].querySelector(".x-rcloud"))continue;L[i].insertAdjacentHTML("beforeend",'<svg class="x-rcloud" viewBox="0 0 100 100" aria-hidden="true"><path class="bolt" d="M56 60 L45 80 L54 80 L47 97 L66 73 L56 73 L62 60z" fill="#ffd23f" stroke="#e08a00" stroke-width="2" stroke-linejoin="round" style="filter:drop-shadow(0 0 5px rgba(255,220,80,.95))"/><g fill="#5ab8f5" stroke="#1565a0" stroke-width="2"><path class="dr" d="M30 68 C30 68 24 76 24 80 a6 6 0 0 0 12 0 C36 76 30 68 30 68z"/><path class="dr d2" d="M48 72 C48 72 42 80 42 84 a6 6 0 0 0 12 0 C54 80 48 72 48 72z"/><path class="dr d3" d="M66 68 C66 68 60 76 60 80 a6 6 0 0 0 12 0 C72 76 66 68 66 68z"/><path class="dr d4" d="M80 72 C80 72 75 78 75 81 a5 5 0 0 0 10 0 C85 78 80 72 80 72z"/></g><g style="filter:drop-shadow(0 2px 3px rgba(20,40,70,.45))"><ellipse cx="50" cy="56" rx="34" ry="13" fill="#dfe7f0"/><circle cx="36" cy="48" r="13" fill="#e8eef5"/><circle cx="56" cy="40" r="18" fill="#f3f7fb"/><circle cx="72" cy="52" r="10" fill="#e2e9f1"/></g></svg>')}}
   function mk(L,y0){return{x:Math.random()*(W+200)-100,y:y0==null?Math.random()*H:y0,L:L,k:.75+Math.random()*.5}}
   function size(){if(!cv)return;DPR=Math.min(window.devicePixelRatio||1,1.5);W=RB.clientWidth||innerWidth;H=RB.clientHeight||innerHeight;cv.width=Math.round(W*DPR);cv.height=Math.round(H*DPR);cx.setTransform(DPR,0,0,DPR,0,0);
     var sc=Math.max(.5,Math.min(2.2,W*H/330000))*(slow?.55:1);drops=[];for(var j=0;j<LY.length;j++){var n=Math.round(LY[j].n*sc*(RM?.6:1));for(var q=0;q<n;q++)drops.push(mk(j))}}
