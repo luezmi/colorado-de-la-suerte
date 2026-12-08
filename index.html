@@ -7608,6 +7608,8 @@ document.addEventListener("DOMContentLoaded",function(){sync();var b=document.qu
 (function(){
   try { sessionStorage.removeItem("updHide"); localStorage.removeItem("updHide"); } catch(e) {}
   var LATEST = 8;
+  var SOC = /FBAN|FBAV|FB_IAB|FBIOS|Instagram|Barcelona|Threads|TikTok|musical_ly|Line\/|Twitter/i.test(navigator.userAgent);
+  if (SOC) return;
   var wv = /; wv\)/.test(navigator.userAgent);
   if (!wv) {
     try {
