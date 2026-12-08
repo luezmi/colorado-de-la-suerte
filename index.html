@@ -1264,6 +1264,27 @@ html:not(.x-hday) .hero.x-hero-compact:not(:has(.x-scene)) .x-duende{filter:drop
             </a>
             <p class="x-wa__num">WhatsApp 11 6360-3490</p>
           </aside>
+<!-- mp-pago -->
+<div class="x-mp" style="margin:18px auto 0;max-width:560px;background:#fff;border-radius:18px;padding:14px 16px;box-shadow:0 4px 14px rgba(0,0,0,.18);font-family:inherit;color:#0f2359;text-align:left">
+ <div style="display:flex;align-items:center;gap:12px;flex-wrap:wrap">
+  <a href="#" onclick="return xmpOpen()" style="flex:1 1 180px;display:block;text-align:center;background:#009ee3;color:#fff;font-weight:800;font-size:18px;padding:12px 14px;border-radius:999px;text-decoration:none">Pagar con Mercado Pago</a>
+  <div style="flex:1 1 180px"><div style="font-size:13px;color:#6b7591">Alias</div><div style="font-weight:800;font-size:19px;word-break:break-all">loteria.solis176</div></div>
+ </div>
+ <div style="display:flex;align-items:center;gap:10px;margin-top:10px;flex-wrap:wrap">
+  <button type="button" onclick="xmpCopy(this)" style="border:2px solid #0f2359;background:#fff;color:#0f2359;font-weight:700;font-size:14px;padding:6px 14px;border-radius:999px;cursor:pointer">Copiar alias</button>
+  <span style="font-size:14px;color:#5a6482">Maximiliano Mininni · mandá el comprobante</span>
+ </div>
+</div>
+<script>
+function xmpCopy(b){var a="loteria.solis176";function ok(){b.textContent="¡Copiado!";setTimeout(function(){b.textContent="Copiar alias"},2000)}
+if(navigator.clipboard){navigator.clipboard.writeText(a).then(ok,function(){prompt("Copiá el alias:",a)})}else{prompt("Copiá el alias:",a)}}
+function xmpOpen(){var a="loteria.solis176";try{navigator.clipboard&&navigator.clipboard.writeText(a)}catch(e){}
+var ua=navigator.userAgent;if(/Android/i.test(ua)){location.href="intent://#Intent;scheme=mercadopago;package=com.mercadopago.wallet;S.browser_fallback_url=https%3A%2F%2Fwww.mercadopago.com.ar%2F;end"}
+else if(/iPhone|iPad/i.test(ua)){location.href="mercadopago://";setTimeout(function(){location.href="https://www.mercadopago.com.ar/"},1500)}
+else{window.open("https://www.mercadopago.com.ar/","_blank")}return false}
+</script>
+<!-- /mp-pago -->
+
         </section>
 
         <section class="section" id="aviso" aria-label="Aviso feriado">
