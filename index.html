@@ -7266,7 +7266,7 @@ else{window.open("https://www.mercadopago.com.ar/","_blank")}return false}
       })();
     </script>
     <script type="application/json" id="x-carreras-data">{
- "actualizado": "2026-12-08 19:10",
+ "actualizado": "2026-12-08 19:16",
  "hipodromos": {
   "San Isidro": null,
   "Palermo": null,
@@ -8832,14 +8832,24 @@ function liveNow(name){var n=now();if(n.w==="Sun"||FER.indexOf(n.d)>=0)return fa
 var LV=null;function fresh(){return LV&&LV.ts&&(Date.now()/1000-LV.ts)<1200;}
 function isOn(name){if(fresh())return !!(LV.live&&LV.live[name]);return liveNow(name);}
 function anyOn(){for(var i=0;i<CH.length;i++)if(isOn(CH[i][0]))return true;return false;}
-function getLV(){try{fetch("https://luezmi.github.io/sorteos-envivo/live.json?t="+Date.now(),{cache:"no-store"}).then(function(r){return r.json();}).then(function(j){var prev=fresh()&&LV.live&&LV.live[CH[sel][0]];LV=j;dots();if(open_&&(LV.live&&LV.live[CH[sel][0]])!==prev)load();}).catch(function(){});}catch(e){}}
+/* Lucas 08/12 19:12-19:15: un solo dato para botones y tablero. Cada 30 s se releen juntos live.json (Hark: vivo + cabezas manuales) y quiniela.json (GitHub Actions: cabezas y 20 premios apenas salen); con ese mismo dato se pintan los botones y el tablero (window.__qBoard) en el mismo instante, en las tres páginas. */
+var QP=(location.search.match(/[?&]qprueba=(\w+)/)||[])[1]||"";
+function getLV(){try{var B="https://luezmi.github.io/sorteos-envivo/",t="?t="+Date.now(),o={cache:"no-store"};function j(u){return fetch(u,o).then(function(r){return r.ok?r.json():null;}).catch(function(){return null;});}
+Promise.all([j(B+"live.json"+t),j(B+(QP?"quiniela_prueba.json":"quiniela.json")+t)]).then(function(a){var L=a[0],Q=a[1];if(!L&&!Q)return;var prev=fresh()&&LV.live&&LV.live[CH[sel][0]];
+if(L)LV=L;else if(!LV)LV={live:{},cab:{}};var cab={},f=Q&&Q.fecha;if(QP&&Q){LV.fecha=Q.fecha;}
+if(Q&&Q.cab&&(QP||f===now().d))for(var l in Q.cab)for(var tu in Q.cab[l]){cab[l]=cab[l]||{};cab[l][tu]=Q.cab[l][tu];}
+if(L&&L.cab&&L.fecha===(f||L.fecha)&&(QP||L.fecha===now().d))for(var l2 in L.cab)for(var tu2 in L.cab[l2]){if(L.cab[l2][tu2]){cab[l2]=cab[l2]||{};cab[l2][tu2]=L.cab[l2][tu2];}}
+LV.cab=cab;if(QP)LV.fecha=f;else if(!L)LV.fecha=f;window.__QL={fecha:QP?f:(LV.fecha||f),cab:cab,res:(Q&&Q.fecha===(QP?f:now().d)&&Q.res)||{},prueba:QP};
+dots();if(typeof window.__qBoard==="function")try{window.__qBoard(window.__QL);}catch(e){}
+if(open_&&(fresh()&&LV.live&&LV.live[CH[sel][0]])!==prev)load();});}catch(e){}}
+window.__qliveGet=function(){getLV();};
 /* Cabeza (ubicación 1) debajo del nombre, desde live.json "cab". Lucas 07/12/2026 */
 var TU=["Previa","Primera","Matutina","Vespertina","Nocturna"];
-function cabOf(name){if(!LV||!LV.cab||LV.fecha!==now().d)return "";var d=new Date(Date.now()-3*3600e3),m=d.getUTCHours()*60+d.getUTCMinutes(),k=-1;for(var i=0;i<ST.def.length;i++)if(m>=ST.def[i]&&m<ST.def[i]+60)k=i;if(k<0)return "";var tu=TU[k];if(name==="Uruguaya"&&tu!=="Matutina"&&tu!=="Nocturna")return "";var c=LV.cab[name]||{};return c[tu]||"···";}
+function cabOf(name){if(!LV||!LV.cab||(!QP&&LV.fecha!==now().d))return "";var k=-1;if(QP){k=TU.indexOf(QP);}else{var d=new Date(Date.now()-3*3600e3),m=d.getUTCHours()*60+d.getUTCMinutes();for(var i=0;i<ST.def.length;i++)if(m>=ST.def[i]&&m<ST.def[i]+60)k=i;}if(k<0)return "";var tu=TU[k];if(name==="Uruguaya"&&tu!=="Matutina"&&tu!=="Nocturna")return "";var c=LV.cab[name]||{};return c[tu]||"···";}
 function dots(){[].forEach.call(bt.children,function(b,i){b.classList.toggle("on",isOn(CH[i][0]));var e=b.querySelector(".cb");if(e)e.textContent=cabOf(CH[i][0]);});if(typeof tg!=="undefined")tg.classList.toggle("live",!!cur()&&anyOn());}
 var FER=["2026-12-08","2026-12-25","2027-01-01"];
 function now(){var p=new Intl.DateTimeFormat("en-CA",{timeZone:"America/Argentina/Buenos_Aires",year:"numeric",month:"2-digit",day:"2-digit",hour:"2-digit",minute:"2-digit",hourCycle:"h23",weekday:"short"}).formatToParts(new Date()),o={};p.forEach(function(x){o[x.type]=x.value;});return {d:o.year+"-"+o.month+"-"+o.day,m:(+o.hour)*60+(+o.minute),w:o.weekday};}
-function cur(){if(/[?&]envivo=1/.test(location.search))return W[1];var n=now();if(n.w==="Sun"||FER.indexOf(n.d)>=0)return null;for(var i=0;i<W.length;i++){var e=W[i][2];if(n.w==="Wed"&&W[i][0]==="Nocturna")e=1355;if(n.m>=W[i][1]&&n.m<e)return W[i];}return null;}
+function cur(){if(/[?&]envivo=1/.test(location.search))return W[1];if(QP){for(var q=0;q<W.length;q++)if(W[q][0]===QP)return W[q];}var n=now();if(n.w==="Sun"||FER.indexOf(n.d)>=0)return null;for(var i=0;i<W.length;i++){var e=W[i][2];if(n.w==="Wed"&&W[i][0]==="Nocturna")e=1355;if(n.m>=W[i][1]&&n.m<e)return W[i];}return null;}
 var co=document.querySelector(".callout");if(!co)return;var head=co.querySelector(".callout__head");
 var box=document.createElement("div");box.className="x-live";
 var sel=0;try{sel=+(sessionStorage.getItem("xlive_ch")||0)||0;}catch(e){}
@@ -8860,6 +8870,87 @@ box.querySelector(".x-live__t").textContent=w?"Sorteo "+w[0]:"Transmisiones ofic
 box.querySelector(".x-live__pill").style.display=w?"":"none";
 if(w&&!open_&&closedFor!==k)setOpen(true);}
 tick();dots();getLV();setInterval(function(){tick();dots();},30000);setInterval(getLV,30000);
+})();
+</script>
+<!-- x-quinielive: Lucas 08/12 19:12-19:15. El tablero RESULTADOS toma cabezas y 20 premios del mismo dato y en la misma relectura de 30 s que los botones de Sorteos en vivo (quiniela.json de GitHub Actions + live.json), igual en Venezuela, Colorado y La Fortuna. Solo llena huecos: un número ya cargado no se pisa. -->
+<style>
+.x-qlive{position:absolute;inset:0;pointer-events:none;z-index:3}
+.x-qlive__n{position:absolute;display:flex;align-items:center;justify-content:center;font-family:"Arial Black","Helvetica Neue",Arial,sans-serif;font-weight:900;color:#111;letter-spacing:.01em;line-height:1;text-shadow:0 1px 0 rgba(255,255,255,.6);font-variant-numeric:tabular-nums;animation:xqlpop .6s ease-out}
+@keyframes xqlpop{0%{transform:scale(1.35);opacity:0}100%{transform:scale(1);opacity:1}}
+</style>
+<script>
+(function () {
+  if (typeof RESULTADOS === "undefined" || typeof FECHA === "undefined") return;
+  var sign = document.getElementById("q-sign");
+  var W = 1376, H = 849, CW = 196;
+  var CX = { Previa: 393, Primera: 598, Matutina: 800, Vespertina: 1004, Nocturna: 1209 };
+  var RY = { "Ciudad": [187, 255], "Provincia": [268, 335], "Córdoba": [349, 415], "Santa Fe": [430, 497], "Entre Ríos": [510, 578], "Mendoza": [591, 658], "Uruguaya": [671, 739] };
+  var SOLO = { "Uruguaya": ["Matutina", "Nocturna"] };
+  function lleno(a) { return Array.isArray(a) ? a.some(function (v) { return String(v || "").trim() !== ""; }) : !!String(a || "").trim(); }
+  function pos1(a) { return Array.isArray(a) ? String(a[0] || "").trim() : String(a || "").trim().split(/\s+/)[0] || ""; }
+  // Lo que ya trae la imagen del cartel: la cabeza que estaba en RESULTADOS al cargar la página.
+  var PINTADO = {};
+  for (var l in RESULTADOS) for (var t in RESULTADOS[l]) if (pos1(RESULTADOS[l][t])) PINTADO[l + "|" + t] = 1;
+  var layer = null;
+  function ensureLayer() {
+    if (layer || !sign) return layer;
+    layer = document.createElement("div"); layer.className = "x-qlive"; layer.setAttribute("aria-hidden", "true");
+    sign.appendChild(layer);
+    var fit = function () { if (layer) layer.style.fontSize = (sign.clientWidth * 0.046) + "px"; };
+    fit(); window.addEventListener("resize", fit);
+    return layer;
+  }
+  function overlay(lot, tu, v) {
+    var L = ensureLayer(); if (!L || !RY[lot] || !CX[tu]) return;
+    var id = "xq-" + lot.replace(/\W/g, "") + "-" + tu, e = document.getElementById(id);
+    if (e) { if (e.textContent !== v) e.textContent = v; return; }
+    e = document.createElement("div"); e.id = id; e.className = "x-qlive__n"; e.textContent = v;
+    e.style.left = ((CX[tu] - CW / 2) / W * 100) + "%"; e.style.width = (CW / W * 100) + "%";
+    e.style.top = (RY[lot][0] / H * 100) + "%"; e.style.height = ((RY[lot][1] - RY[lot][0]) / H * 100) + "%";
+    e.style.fontSize = "1em";
+    L.appendChild(e);
+  }
+  function hoyPagina(f) { var p = String(f || "").split("-"); return p.length === 3 && (p[2] + "/" + p[1] + "/" + p[0]) === FECHA; }
+  window.__qBoard = function (Q) {
+    if (!Q || !hoyPagina(Q.fecha)) return;
+    var cambio = false;
+    function fill(lot, tu, i, v) {
+      if (!v || (SOLO[lot] && SOLO[lot].indexOf(tu) < 0)) return;
+      RESULTADOS[lot] = RESULTADOS[lot] || {};
+      var a = RESULTADOS[lot][tu];
+      if (!Array.isArray(a)) { a = lleno(a) ? String(a).trim().split(/\s+/) : []; }
+      while (a.length < 20) a.push("");
+      if (!String(a[i] || "").trim()) { a[i] = v; cambio = true; }
+      RESULTADOS[lot][tu] = a;
+    }
+    var cab = Q.cab || {}, res = Q.res || {};
+    for (var l in cab) for (var t in cab[l]) fill(l, t, 0, cab[l][t]);
+    for (var l2 in res) for (var t2 in res[l2]) (res[l2][t2] || []).forEach(function (v, i) { if (i < 20) fill(l2, t2, i, v); });
+    // cabeza en el cartel (capa encima de la imagen) para lo que la imagen todavía no trae
+    for (var l3 in RESULTADOS) for (var t3 in RESULTADOS[l3]) {
+      var c = pos1(RESULTADOS[l3][t3]);
+      if (c && !PINTADO[l3 + "|" + t3]) overlay(l3, t3, c);
+    }
+    var past = document.getElementById("q-past");
+    if (layer) layer.hidden = !!(past && !past.hidden);
+    if (cambio && (!past || past.hidden) && typeof window.xSignShow === "function") window.xSignShow("");
+  };
+  // al cambiar de fecha en el historial, la capa de hoy se oculta
+  if (typeof window.xSignShow === "function") {
+    var show = window.xSignShow;
+    window.xSignShow = function (f) { show.apply(this, arguments); if (layer) layer.hidden = !!f; };
+  }
+  // Mismo dato y misma relectura que los botones (envivo); si la página no tiene botones, lee sola cada 30 s.
+  if (typeof window.__qliveGet === "function") { window.__qliveGet(); if (window.__QL) window.__qBoard(window.__QL); }
+  else {
+    var QP = (location.search.match(/[?&]qprueba=(\w+)/) || [])[1] || "";
+    var get = function () {
+      fetch("https://luezmi.github.io/sorteos-envivo/" + (QP ? "quiniela_prueba.json" : "quiniela.json") + "?t=" + Date.now(), { cache: "no-store" })
+        .then(function (r) { return r.ok ? r.json() : null; }).then(function (q) { if (q) window.__qBoard(q); }).catch(function () {});
+    };
+    get(); setInterval(get, 30000);
+  }
+  document.addEventListener("visibilitychange", function () { if (!document.hidden && window.__qliveGet) window.__qliveGet(); });
 })();
 </script>
 <style id="x-closedwa-css">html.x-closed a[href*="wa.me"],html.x-closed a[href*="whatsapp"]{filter:grayscale(1);opacity:.45;cursor:not-allowed}
