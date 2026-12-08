@@ -4328,6 +4328,20 @@
           if (feriadoTurf(d)) return FERIADO_TURF.hipodromo;
           return "";
         };
+        // Lun a sáb con Turfito: el local queda abierto hasta la última carrera del día si es después de las 20:50 (Lucas, 07/12/2026).
+        function lastRaceMin() {
+          var best = -1;
+          try {
+            var hs = (JSON.parse(document.getElementById("x-carreras-data").textContent) || {}).hipodromos || {};
+            var today = key(nowBA());
+            for (var k in hs) {
+              var h = hs[k]; if (!h || h.fecha !== today || !h.carreras) continue;
+              h.carreras.forEach(function (c) { if (c && c.hora) best = Math.max(best, hm(c.hora)); });
+            }
+          } catch (e) {}
+          return best;
+        }
+        function fmtHM(m) { return Math.floor(m / 60) + ":" + ("0" + (m % 60)).slice(-2); }
         function status() {
           if (!openBox) return;
           var d = nowBA();
@@ -4353,12 +4367,14 @@
             openNext.textContent = openFer ? "· Turfito hasta las " + FERIADO_TURF.hasta : "· Abrimos hoy a las " + FERIADO_TURF.desde + " (Turfito)";
             return;
           }
-          var open = openDay(d) && mins >= 480 && mins < 1250;
+          var lr = lastRaceMin();
+          var late = lr > 1250;
+          var open = openDay(d) && mins >= 480 && (mins < 1250 || (late && mins <= lr));
           openBox.hidden = false;
           openBox.classList.toggle("is-open", open);
           openBox.classList.toggle("is-closed", !open);
           openChip.textContent = open ? "Abierto" : "Cerrado";
-          if (open) { openNext.textContent = ""; return; }
+          if (open) { openNext.textContent = late ? "· Turfito hasta las " + fmtHM(lr) : ""; return; }
           var when;
           if (openDay(d) && mins < 480) when = "hoy";
           else {
