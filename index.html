@@ -4701,7 +4701,12 @@ var CH=[["Ciudad","UC3M26J9ge2LTG-uWJO_TqaQ"],["Provincia","UCdIxbLPWHMKQMwJiLNn
 var W=[["Previa",610,640],["Primera",715,750],["Matutina",895,935],["Vespertina",1075,1115],["Nocturna",1255,1305]];
 var ST={def:[615,720,900,1080,1260],Uruguaya:[900,1260]},DUR=30;
 function liveNow(name){var n=now();if(n.w==="Sun"||FER.indexOf(n.d)>=0)return false;var a=ST[name]||ST.def;if(name==="Santa Fe"&&n.w==="Wed")a=[615,720,900,1080,1320];for(var i=0;i<a.length;i++)if(n.m>=a[i]-2&&n.m<a[i]+DUR)return true;return false;}
-function dots(){[].forEach.call(bt.children,function(b,i){b.classList.toggle("on",liveNow(CH[i][0]));});}
+/* Puntito verde solo si el canal está transmitiendo de verdad (live.json, chequeo cada ~40 s). Lucas 07/12/2026 */
+var LV=null;function fresh(){return LV&&LV.ts&&(Date.now()/1000-LV.ts)<1200;}
+function isOn(name){if(fresh())return !!(LV.live&&LV.live[name]);return liveNow(name);}
+function anyOn(){for(var i=0;i<CH.length;i++)if(isOn(CH[i][0]))return true;return false;}
+function getLV(){try{fetch("https://luezmi.github.io/sorteos-envivo/live.json?t="+Date.now(),{cache:"no-store"}).then(function(r){return r.json();}).then(function(j){var prev=fresh()&&LV.live&&LV.live[CH[sel][0]];LV=j;dots();if(open_&&(LV.live&&LV.live[CH[sel][0]])!==prev)load();}).catch(function(){});}catch(e){}}
+function dots(){[].forEach.call(bt.children,function(b,i){b.classList.toggle("on",isOn(CH[i][0]));});if(typeof tg!=="undefined")tg.classList.toggle("live",!!cur()&&anyOn());}
 var FER=["2026-12-08","2026-12-25","2027-01-01"];
 function now(){var p=new Intl.DateTimeFormat("en-CA",{timeZone:"America/Argentina/Buenos_Aires",year:"numeric",month:"2-digit",day:"2-digit",hour:"2-digit",minute:"2-digit",hourCycle:"h23",weekday:"short"}).formatToParts(new Date()),o={};p.forEach(function(x){o[x.type]=x.value;});return {d:o.year+"-"+o.month+"-"+o.day,m:(+o.hour)*60+(+o.minute),w:o.weekday};}
 function cur(){if(/[?&]envivo=1/.test(location.search))return W[1];var n=now();if(n.w==="Sun"||FER.indexOf(n.d)>=0)return null;for(var i=0;i<W.length;i++){var e=W[i][2];if(n.w==="Wed"&&W[i][0]==="Nocturna")e=1355;if(n.m>=W[i][1]&&n.m<e)return W[i];}return null;}
@@ -4718,13 +4723,13 @@ var open_=false,closedFor=null;try{closedFor=sessionStorage.getItem("xlive_close
 function setOpen(o){open_=o;tg.setAttribute("aria-expanded",o?"true":"false");window.__envivoOn=o;if(o){box.classList.add("on");co.classList.add("x-live-on");load();}else{box.classList.remove("on");co.classList.remove("x-live-on");box.querySelector(".x-live__vid").innerHTML="";}}
 tg.onclick=function(){setOpen(!open_);if(!open_){closedFor=shown||"x";try{sessionStorage.setItem("xlive_closed",closedFor);}catch(e){}}};
 var shown=null;
-function load(){var c=CH[sel];var yt="https://www.youtube.com/channel/"+c[1]+"/live";if(NOEMB.indexOf(c[0])>=0){box.querySelector(".x-live__vid").innerHTML='<a class="x-live__card" href="'+yt+'" target="_blank" rel="noopener"><span class="x-live__play">▶</span><b>Ver el sorteo de '+c[0]+'</b><small>La lotería de '+c[0]+' no deja verlo dentro de la página. Tocá y se abre en YouTube.</small></a>';box.querySelector(".x-live__yt").href=yt;[].forEach.call(bt.children,function(b,i){b.classList.toggle("sel",i===sel);});return;}box.querySelector(".x-live__vid").innerHTML='<iframe src="https://www.youtube.com/embed/live_stream?channel='+c[1]+'&autoplay=1&mute=1&playsinline=1" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen title="Sorteo en vivo '+c[0]+'"></iframe>';box.querySelector(".x-live__yt").href="https://www.youtube.com/channel/"+c[1]+"/live";[].forEach.call(bt.children,function(b,i){b.classList.toggle("sel",i===sel);});}
+function load(){var c=CH[sel];var yt="https://www.youtube.com/channel/"+c[1]+"/live";if(NOEMB.indexOf(c[0])>=0){box.querySelector(".x-live__vid").innerHTML='<a class="x-live__card" href="'+yt+'" target="_blank" rel="noopener"><span class="x-live__play">▶</span><b>Ver el sorteo de '+c[0]+'</b><small>La lotería de '+c[0]+' no deja verlo dentro de la página. Tocá y se abre en YouTube.</small></a>';box.querySelector(".x-live__yt").href=yt;[].forEach.call(bt.children,function(b,i){b.classList.toggle("sel",i===sel);});return;}var vid=fresh()&&LV.live&&LV.live[c[0]];box.querySelector(".x-live__vid").innerHTML='<iframe src="https://www.youtube.com/embed/'+(vid?vid+'?':'live_stream?channel='+c[1]+'&')+'autoplay=1&mute=1&playsinline=1" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen title="Sorteo en vivo '+c[0]+'"></iframe>';box.querySelector(".x-live__yt").href="https://www.youtube.com/channel/"+c[1]+"/live";[].forEach.call(bt.children,function(b,i){b.classList.toggle("sel",i===sel);});}
 function tick(){var w=cur();var k=w?w[0]:null;if(k===shown)return;shown=k;
-tg.classList.toggle("live",!!w);tg.querySelector(".lb").textContent=w?"Sorteos en vivo · "+w[0]:"Sorteos en vivo";
+tg.classList.toggle("live",!!w&&anyOn());tg.querySelector(".lb").textContent=w?"Sorteos en vivo · "+w[0]:"Sorteos en vivo";
 box.querySelector(".x-live__t").textContent=w?"Sorteo "+w[0]:"Transmisiones oficiales";
 box.querySelector(".x-live__pill").style.display=w?"":"none";
 if(w&&!open_&&closedFor!==k)setOpen(true);}
-tick();dots();setInterval(function(){tick();dots();},30000);
+tick();dots();getLV();setInterval(function(){tick();dots();},30000);setInterval(getLV,30000);
 })();
 </script>
 <!-- aviso-actualizar-app -->
