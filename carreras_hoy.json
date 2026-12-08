@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-08 19:40",
+ "actualizado": "2026-12-08 19:46",
  "hipodromos": {
   "San Isidro": null,
   "Palermo": null,
@@ -1276,6 +1276,30 @@
        "mandil": "6",
        "caballo": "Hamasa",
        "jockey": "González Lucas Francisco"
+      },
+      {
+       "puesto": 7,
+       "mandil": "4",
+       "caballo": "Massai Mara",
+       "jockey": "Marinhas Andrea Soledad"
+      },
+      {
+       "puesto": 8,
+       "mandil": "5",
+       "caballo": "La Dibujante",
+       "jockey": "Weisheim Enrique Carlos Eduardo"
+      },
+      {
+       "puesto": 9,
+       "mandil": "2",
+       "caballo": "First Capa",
+       "jockey": "Cabrera Aníbal José"
+      },
+      {
+       "puesto": 10,
+       "mandil": "8",
+       "caballo": "Linda Y Mimosa",
+       "jockey": "Arias Santiago Nicolás"
       }
      ],
      "dividendos": [
