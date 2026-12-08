@@ -1208,13 +1208,13 @@ html:not(.x-hday) .hero.x-hero-compact:not(:has(.x-scene)) .x-duende{filter:drop
   setInterval(apply,30000);document.addEventListener("visibilitychange",function(){if(!document.hidden)apply()});
 })();
 </script>
-<!-- cielo: color segun la hora (Lucas 07/12/2026) -->
+<!-- cielo: 3 colores (Lucas 07/12/2026 22:40): 8-13 blanco, 13-20 celeste, 20-8 negro -->
 <meta name="theme-color" content="#ffffff" id="sky-theme-color">
 <style id="sky-css">html,body{transition:background-color 2s ease,color 2s ease}</style>
 <script>
 (function(){
   // [minuto del dia, color de fondo] hora de Buenos Aires
-  var K=[[0,"#07070b"],[330,"#07070b"],[390,"#2b2142"],[420,"#e9a98f"],[465,"#fde7cf"],[540,"#ffffff"],[1020,"#ffffff"],[1110,"#fff1dc"],[1170,"#f6b78c"],[1215,"#5b3557"],[1260,"#1a1426"],[1320,"#07070b"],[1440,"#07070b"]];
+  var K=[[0,"#07070b"],[479,"#07070b"],[480,"#ffffff"],[779,"#ffffff"],[780,"#bfe9fb"],[1199,"#bfe9fb"],[1200,"#07070b"],[1440,"#07070b"]];
   function hx(c){return [1,3,5].map(function(i){return parseInt(c.substr(i,2),16)})}
   function mix(a,b,t){a=hx(a);b=hx(b);return a.map(function(v,i){return Math.round(v+(b[i]-v)*t)})}
   function nowMin(){try{var p=new Intl.DateTimeFormat("en-GB",{timeZone:"America/Argentina/Buenos_Aires",hour:"2-digit",minute:"2-digit",hour12:false}).format(new Date()).split(":");return (+p[0]%24)*60+(+p[1])}catch(e){var d=new Date();return d.getHours()*60+d.getMinutes()}}
@@ -1311,17 +1311,17 @@ html:not(.x-hday) .hero.x-hero-compact:not(:has(.x-scene)) .x-duende{filter:drop
             <p class="x-past" id="q-past" hidden><span class="chip chip--solid" id="q-past-label"></span><button type="button" class="x-histback" id="q-today">Volver a hoy</button></p>
             <div class="x-signscroll">
               <div class="x-sign" id="q-sign">
-                <img src="cartel_cabezas_sitio.jpg?v=20261207-2145" width="1376" height="849" alt="Cartel de la agencia con las cabezas del día del lunes 7/12/2026, sorteos Previa, Primera, Matutina, Vespertina y Nocturna: Ciudad, Provincia, Córdoba, Santa Fe, Entre Ríos, Mendoza y Uruguaya" data-fecha="" />
-                <img src="cartel_2026-12-07.jpg?v=20261207-2145" width="1376" height="849" alt="Cartel de la agencia con las cabezas del lunes 7/12/2026" data-fecha="2026-12-07" loading="lazy" hidden />
-                <img src="cartel_2026-12-05.jpg?v=20261207-2145" width="1376" height="849" alt="Cartel de la agencia con las cabezas del sábado 5/12/2026" data-fecha="2026-12-05" loading="lazy" hidden />
-                <img src="cartel_2026-12-04.jpg?v=20261207-2145" width="1376" height="849" alt="Cartel de la agencia con las cabezas del viernes 4/12/2026" data-fecha="2026-12-04" loading="lazy" hidden />
-                <img src="cartel_2026-12-03.jpg?v=20261207-2145" width="1376" height="849" alt="Cartel de la agencia con las cabezas del jueves 3/12/2026" data-fecha="2026-12-03" loading="lazy" hidden />
-                <img src="cartel_2026-12-02.jpg?v=20261207-2145" width="1376" height="849" alt="Cartel de la agencia con las cabezas del miércoles 2/12/2026" data-fecha="2026-12-02" loading="lazy" hidden />
-                <img src="cartel_2026-12-01.jpg?v=20261207-2145" width="1376" height="849" alt="Cartel de la agencia con las cabezas del martes 1/12/2026" data-fecha="2026-12-01" loading="lazy" hidden />
-                <img src="cartel_2026-11-30.jpg?v=20261207-2145" width="1376" height="849" alt="Cartel de la agencia con las cabezas del lunes 30/11/2026" data-fecha="2026-11-30" loading="lazy" hidden />
-                <img src="cartel_2026-11-28.jpg?v=20261207-2145" width="1376" height="849" alt="Cartel de la agencia con las cabezas del sábado 28/11/2026" data-fecha="2026-11-28" loading="lazy" hidden />
-                <img src="cartel_2026-11-27.jpg?v=20261207-2145" width="1376" height="849" alt="Cartel de la agencia con las cabezas del viernes 27/11/2026" data-fecha="2026-11-27" loading="lazy" hidden />
-                <img src="cartel_2026-11-26.jpg?v=20261207-2145" width="1376" height="849" alt="Cartel de la agencia con las cabezas del jueves 26/11/2026" data-fecha="2026-11-26" loading="lazy" hidden />
+                <img src="cartel_cabezas_sitio.jpg?v=20261207-2240" width="1376" height="849" alt="Cartel de la agencia con las cabezas del día del lunes 7/12/2026, sorteos Previa, Primera, Matutina, Vespertina y Nocturna: Ciudad, Provincia, Córdoba, Santa Fe, Entre Ríos, Mendoza y Uruguaya" data-fecha="" />
+                <img src="cartel_2026-12-07.jpg?v=20261207-2240" width="1376" height="849" alt="Cartel de la agencia con las cabezas del lunes 7/12/2026" data-fecha="2026-12-07" loading="lazy" hidden />
+                <img src="cartel_2026-12-05.jpg?v=20261207-2240" width="1376" height="849" alt="Cartel de la agencia con las cabezas del sábado 5/12/2026" data-fecha="2026-12-05" loading="lazy" hidden />
+                <img src="cartel_2026-12-04.jpg?v=20261207-2240" width="1376" height="849" alt="Cartel de la agencia con las cabezas del viernes 4/12/2026" data-fecha="2026-12-04" loading="lazy" hidden />
+                <img src="cartel_2026-12-03.jpg?v=20261207-2240" width="1376" height="849" alt="Cartel de la agencia con las cabezas del jueves 3/12/2026" data-fecha="2026-12-03" loading="lazy" hidden />
+                <img src="cartel_2026-12-02.jpg?v=20261207-2240" width="1376" height="849" alt="Cartel de la agencia con las cabezas del miércoles 2/12/2026" data-fecha="2026-12-02" loading="lazy" hidden />
+                <img src="cartel_2026-12-01.jpg?v=20261207-2240" width="1376" height="849" alt="Cartel de la agencia con las cabezas del martes 1/12/2026" data-fecha="2026-12-01" loading="lazy" hidden />
+                <img src="cartel_2026-11-30.jpg?v=20261207-2240" width="1376" height="849" alt="Cartel de la agencia con las cabezas del lunes 30/11/2026" data-fecha="2026-11-30" loading="lazy" hidden />
+                <img src="cartel_2026-11-28.jpg?v=20261207-2240" width="1376" height="849" alt="Cartel de la agencia con las cabezas del sábado 28/11/2026" data-fecha="2026-11-28" loading="lazy" hidden />
+                <img src="cartel_2026-11-27.jpg?v=20261207-2240" width="1376" height="849" alt="Cartel de la agencia con las cabezas del viernes 27/11/2026" data-fecha="2026-11-27" loading="lazy" hidden />
+                <img src="cartel_2026-11-26.jpg?v=20261207-2240" width="1376" height="849" alt="Cartel de la agencia con las cabezas del jueves 26/11/2026" data-fecha="2026-11-26" loading="lazy" hidden />
               </div>
             </div>
             <p class="x-wabtn-row"><button type="button" class="x-histbtn" id="h-toggle" aria-expanded="false" aria-controls="h-panel"><span aria-hidden="true">📅</span> Ver resultados de otro día</button><button type="button" class="x-dlbtn" id="q-dl"><span aria-hidden="true">⬇</span> Descargar imagen</button><span aria-hidden="true" style="position:absolute!important;width:1px!important;height:1px!important;overflow:hidden!important;clip:rect(0 0 0 0)!important;clip-path:inset(50%)!important;opacity:0!important;pointer-events:none!important;margin:0!important;padding:0!important;border:0!important"><img id="q-gif" src="cabezas_animada.gif?v=20261207-2120" alt="" aria-hidden="true" width="1" height="1" style="width:1px!important;height:1px!important;max-width:1px!important;display:block!important" /></span></p>
