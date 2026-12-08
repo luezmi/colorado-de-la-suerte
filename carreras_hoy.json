@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-08 19:35",
+ "actualizado": "2026-12-08 19:38",
  "hipodromos": {
   "San Isidro": null,
   "Palermo": null,
@@ -1167,7 +1167,7 @@
       {
        "apuesta": "Ganador",
        "mandil": "1",
-       "dividendo": "24.50"
+       "dividendo": "24.55"
       },
       {
        "apuesta": "Segundo",
@@ -1200,7 +1200,7 @@
        "apu": "GAN",
        "hit": "01",
        "combinacion": "01",
-       "dividendo": "$ 24,50"
+       "dividendo": "$ 24,55"
       },
       {
        "apu": "SEG",
@@ -1232,8 +1232,7 @@
        "combinacion": "09-01",
        "dividendo": "$ 108.400,00"
       }
-     ],
-     "fuente": "turfpremium"
+     ]
     },
     {
      "nro": 11,
