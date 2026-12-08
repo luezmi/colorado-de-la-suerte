@@ -8833,7 +8833,7 @@ var LV=null;function fresh(){return LV&&LV.ts&&(Date.now()/1000-LV.ts)<1200;}
 function isOn(name){if(fresh())return !!(LV.live&&LV.live[name]);return liveNow(name);}
 function anyOn(){for(var i=0;i<CH.length;i++)if(isOn(CH[i][0]))return true;return false;}
 /* Lucas 08/12 19:12-19:15: un solo dato para botones y tablero. Cada 30 s se releen juntos live.json (Hark: vivo + cabezas manuales) y quiniela.json (GitHub Actions: cabezas y 20 premios apenas salen); con ese mismo dato se pintan los botones y el tablero (window.__qBoard) en el mismo instante, en las tres páginas. */
-var QP=(location.search.match(/[?&]qprueba=(\w+)/)||[])[1]||"";
+var QP=(function(){var q=(location.search.match(/[?&]qprueba=(\w*)/)||[])[1];try{if(q!=null){if(q)sessionStorage.setItem("xqprueba",q);else sessionStorage.removeItem("xqprueba");}return q||sessionStorage.getItem("xqprueba")||"";}catch(e){return q||"";}})();
 function getLV(){try{var B="https://luezmi.github.io/sorteos-envivo/",t="?t="+Date.now(),o={cache:"no-store"};function j(u){return fetch(u,o).then(function(r){return r.ok?r.json():null;}).catch(function(){return null;});}
 Promise.all([j(B+"live.json"+t),j(B+(QP?"quiniela_prueba.json":"quiniela.json")+t)]).then(function(a){var L=a[0],Q=a[1];if(!L&&!Q)return;var prev=fresh()&&LV.live&&LV.live[CH[sel][0]];
 if(L)LV=L;else if(!LV)LV={live:{},cab:{}};var cab={},f=Q&&Q.fecha;if(QP&&Q){LV.fecha=Q.fecha;}
@@ -8943,7 +8943,7 @@ tick();dots();getLV();setInterval(function(){tick();dots();},30000);setInterval(
   // Mismo dato y misma relectura que los botones (envivo); si la página no tiene botones, lee sola cada 30 s.
   if (typeof window.__qliveGet === "function") { window.__qliveGet(); if (window.__QL) window.__qBoard(window.__QL); }
   else {
-    var QP = (location.search.match(/[?&]qprueba=(\w+)/) || [])[1] || "";
+    var QP = (function(){var q=(location.search.match(/[?&]qprueba=(\w*)/)||[])[1];try{if(q!=null){if(q)sessionStorage.setItem("xqprueba",q);else sessionStorage.removeItem("xqprueba");}return q||sessionStorage.getItem("xqprueba")||"";}catch(e){return q||"";}})();
     var get = function () {
       fetch("https://luezmi.github.io/sorteos-envivo/" + (QP ? "quiniela_prueba.json" : "quiniela.json") + "?t=" + Date.now(), { cache: "no-store" })
         .then(function (r) { return r.ok ? r.json() : null; }).then(function (q) { if (q) window.__qBoard(q); }).catch(function () {});
