@@ -1279,7 +1279,7 @@ html:not(.x-hday) .hero.x-hero-compact:not(:has(.x-scene)) .x-duende{filter:drop
 function xmpCopy(b){var a="loteria.solis176";function ok(){b.textContent="¡Copiado!";setTimeout(function(){b.textContent="Copiar alias"},2000)}
 if(navigator.clipboard){navigator.clipboard.writeText(a).then(ok,function(){prompt("Copiá el alias:",a)})}else{prompt("Copiá el alias:",a)}}
 function xmpOpen(){var a="loteria.solis176";try{navigator.clipboard&&navigator.clipboard.writeText(a)}catch(e){}
-var ua=navigator.userAgent;if(window.ElegiApp||/; wv\)/.test(ua)){location.href="market://launch?id=com.mercadopago.wallet"}else if(/Android/i.test(ua)){location.href="intent:#Intent;action=android.intent.action.MAIN;category=android.intent.category.LAUNCHER;package=com.mercadopago.wallet;S.browser_fallback_url=https%3A%2F%2Fplay.google.com%2Fstore%2Fapps%2Fdetails%3Fid%3Dcom.mercadopago.wallet;end"}
+var ua=navigator.userAgent;if(window.ElegiApp||/; wv\)/.test(ua)){location.href="mercadopago://home"}else if(/Android/i.test(ua)){location.href="intent://home#Intent;scheme=mercadopago;package=com.mercadopago.wallet;S.browser_fallback_url=https%3A%2F%2Fplay.google.com%2Fstore%2Fapps%2Fdetails%3Fid%3Dcom.mercadopago.wallet;end"}
 else if(/iPhone|iPad/i.test(ua)){location.href="mercadopago://";setTimeout(function(){location.href="https://www.mercadopago.com.ar/"},1500)}
 else{window.open("https://www.mercadopago.com.ar/","_blank")}return false}
 </script>
