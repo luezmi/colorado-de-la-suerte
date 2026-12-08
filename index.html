@@ -7611,12 +7611,8 @@ document.addEventListener("DOMContentLoaded",function(){sync();var b=document.qu
   var SOC = /FBAN|FBAV|FB_IAB|FBIOS|Instagram|Barcelona|Threads|TikTok|musical_ly|Line\/|Twitter/i.test(navigator.userAgent) || (/; wv\)/.test(navigator.userAgent) && !window.ElegiApp);
   if (SOC) return;
   var wv = /; wv\)/.test(navigator.userAgent);
-  if (!wv) {
-    try {
-      if (/^android-app:\/\//.test(document.referrer) || (window.matchMedia && matchMedia("(display-mode: standalone)").matches)) localStorage.setItem("appVieja","1");
-      if (localStorage.getItem("appVieja") != "1") return;
-    } catch(e) { return; }
-  }
+  try { localStorage.removeItem("appVieja"); } catch(e) {}
+  if (!wv || !window.ElegiApp) return;
   var v = 0;
   if (wv) try { if (window.ElegiApp) v = ElegiApp.getVersion ? ElegiApp.getVersion() : 7; } catch(e) { v = 7; }
   if (v >= LATEST) return;
