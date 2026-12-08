@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-08 17:20",
+ "actualizado": "2026-12-08 17:50",
  "hipodromos": {
   "San Isidro": null,
   "Palermo": null,
@@ -550,8 +550,7 @@
        "combinacion": "09-06-07-06",
        "dividendo": "$ 51.450,00"
       }
-     ],
-     "fuente": "turfpremium"
+     ]
     },
     {
      "nro": 6,
@@ -690,18 +689,86 @@
        "combinacion": "06-10",
        "dividendo": "$ 9.750,00"
       }
-     ],
-     "fuente": "turfpremium"
+     ]
     },
     {
      "nro": 7,
      "hora": "17:30",
      "premio": "Tio Boy 2021 Todo Caballo De 4 Años Ganadores De 1",
-     "estado": "PROGRAMADA",
+     "estado": "RESULTADO_OFICIAL",
      "distancia": 1200,
-     "llegada": [],
-     "dividendos": [],
-     "extracto": []
+     "llegada": [
+      {
+       "puesto": 1,
+       "mandil": "9",
+       "caballo": "El Negro Enrique",
+       "jockey": "Gómez Dario Ramón"
+      },
+      {
+       "puesto": 2,
+       "mandil": "5",
+       "caballo": "Leñatero Gris",
+       "jockey": "Balmaceda Lautaro Emanuel"
+      },
+      {
+       "puesto": 3,
+       "mandil": "7",
+       "caballo": "Late Roman",
+       "jockey": "Weisheim Enrique Carlos Eduardo"
+      },
+      {
+       "puesto": 4,
+       "mandil": "4",
+       "caballo": "Tetazito Bailarin",
+       "jockey": "García Walter Lautaro"
+      },
+      {
+       "puesto": 5,
+       "mandil": "8",
+       "caballo": "Miralo Bien",
+       "jockey": "Mansilla Gonzalo Lautaro"
+      },
+      {
+       "puesto": 6,
+       "mandil": "1",
+       "caballo": "El Moncho",
+       "jockey": "Menendez Franco Daniel"
+      },
+      {
+       "puesto": 7,
+       "mandil": "2",
+       "caballo": "Fine Thanks",
+       "jockey": "Fernández Mario Enrique"
+      },
+      {
+       "puesto": 8,
+       "mandil": "3",
+       "caballo": "Candy Cato",
+       "jockey": "Aguirre Walter Ariel"
+      },
+      {
+       "puesto": 9,
+       "mandil": "6",
+       "caballo": "Hindu Full",
+       "jockey": "Guida Joaquín"
+      }
+     ],
+     "dividendos": [
+      {
+       "apuesta": "Ganador",
+       "mandil": "9",
+       "dividendo": "1.75"
+      }
+     ],
+     "extracto": [
+      {
+       "apu": "GAN",
+       "hit": "01",
+       "combinacion": "09",
+       "dividendo": "$ 1,75"
+      }
+     ],
+     "fuente": "turfpremium"
     },
     {
      "nro": 8,
