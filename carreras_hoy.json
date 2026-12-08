@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-08 18:46",
+ "actualizado": "2026-12-08 19:03",
  "hipodromos": {
   "San Isidro": null,
   "Palermo": null,
@@ -1167,11 +1167,80 @@
      "nro": 10,
      "hora": "19:00",
      "premio": "Harlan's Blue 2018 Todo caballo de 6 años y más ganadores de 1 carrera",
-     "estado": "PROGRAMADA",
+     "estado": "RESULTADO_OFICIAL",
      "distancia": 1400,
-     "llegada": [],
-     "dividendos": [],
-     "extracto": []
+     "llegada": [
+      {
+       "puesto": 1,
+       "mandil": "1",
+       "caballo": "Chuck Bob",
+       "jockey": "Villegas Romina Del Valle"
+      },
+      {
+       "puesto": 2,
+       "mandil": "4",
+       "caballo": "Vitto Plus",
+       "jockey": "Weisheim Enrique Carlos Eduardo"
+      },
+      {
+       "puesto": 3,
+       "mandil": "8",
+       "caballo": "Port Isaac",
+       "jockey": "Marinhas Andrea Soledad"
+      },
+      {
+       "puesto": 4,
+       "mandil": "7",
+       "caballo": "Juliano Con Botas",
+       "jockey": "Mansilla Gonzalo Lautaro"
+      },
+      {
+       "puesto": 5,
+       "mandil": "9",
+       "caballo": "Convoy Jarana",
+       "jockey": "Torres Maldonado Wilfrido Andrés"
+      },
+      {
+       "puesto": 6,
+       "mandil": "5",
+       "caballo": "Lauren Nak",
+       "jockey": "Cabrera Aníbal José"
+      },
+      {
+       "puesto": 7,
+       "mandil": "2",
+       "caballo": "Crazy Rabid",
+       "jockey": "Delli Quadri Ignacio Daniel"
+      },
+      {
+       "puesto": 8,
+       "mandil": "6",
+       "caballo": "Granmarin",
+       "jockey": "Albornoz Marcos Nicolás"
+      },
+      {
+       "puesto": 9,
+       "mandil": "3",
+       "caballo": "Apolo Sky",
+       "jockey": "Aguirre Ramón Ariel"
+      }
+     ],
+     "dividendos": [
+      {
+       "apuesta": "Ganador",
+       "mandil": "1",
+       "dividendo": "24.50"
+      }
+     ],
+     "extracto": [
+      {
+       "apu": "GAN",
+       "hit": "01",
+       "combinacion": "01",
+       "dividendo": "$ 24,50"
+      }
+     ],
+     "fuente": "turfpremium"
     },
     {
      "nro": 11,
