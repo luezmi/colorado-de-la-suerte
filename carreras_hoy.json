@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-09 19:29",
+ "actualizado": "2026-12-09 19:36",
  "hipodromos": {
   "San Isidro": {
    "hipodromo": "San Isidro",
@@ -1307,25 +1307,29 @@
        "puesto": 1,
        "mandil": "6",
        "caballo": "SHANIDAR",
-       "jockey": "BORDA GONZALO DAMIÁN"
+       "jockey": "BORDA GONZALO DAMIAN",
+       "sport": "1.80"
       },
       {
        "puesto": 2,
        "mandil": "4",
        "caballo": "NILFGAARD",
-       "jockey": "TOÑANEZ RAFAEL FACUNDO"
+       "jockey": "TOÑANEZ RAFAEL FACUNDO",
+       "sport": "9.05"
       },
       {
        "puesto": 3,
        "mandil": "2",
        "caballo": "AYAMONTE",
-       "jockey": "CARABAJAL LUCRECIA MARIANA"
+       "jockey": "CARABAJAL LUCRECIA MARIANA",
+       "sport": "4.15"
       },
       {
        "puesto": 4,
        "mandil": "3",
        "caballo": "FILIPPO",
-       "jockey": "ORTEGA PAVÓN EDUARDO"
+       "jockey": "ORTEGA PAVON EDUARDO",
+       "sport": "2.70"
       }
      ],
      "dividendos": [
@@ -1336,13 +1340,13 @@
       },
       {
        "apuesta": "Segundo",
-       "mandil": "6",
-       "dividendo": "1.30"
+       "mandil": "4",
+       "dividendo": "2.95"
       },
       {
        "apuesta": "Segundo",
-       "mandil": "4",
-       "dividendo": "2.95"
+       "mandil": "6",
+       "dividendo": "1.30"
       },
       {
        "apuesta": "Exacta",
@@ -1365,17 +1369,16 @@
        "dividendo": "571250.00"
       },
       {
-       "apuesta": "Cuaterna",
-       "mandil": "5/9/8/6",
-       "dividendo": "421000.00"
-      },
-      {
        "apuesta": "Quintuplo",
        "mandil": "7/5/9/8/6",
        "dividendo": "2666650.00"
+      },
+      {
+       "apuesta": "Cuaterna",
+       "mandil": "5/9/8/6",
+       "dividendo": "421000.00"
       }
      ],
-     "fuente": "turfpremium",
      "extracto": [
       {
        "apu": "GAN",
