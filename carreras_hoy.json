@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-09 18:00",
+ "actualizado": "2026-12-09 17:57",
  "hipodromos": {
   "San Isidro": {
    "hipodromo": "San Isidro",
@@ -935,20 +935,22 @@
      "nro": 8,
      "hora": "17:45",
      "premio": "HANDICAP TINY",
-     "estado": "RESULTADO_OFICIAL",
+     "estado": "RESULTADO_VIVO",
      "distancia": 1600,
      "llegada": [
       {
        "puesto": 1,
        "mandil": "5",
        "caballo": "Garbiñe",
-       "jockey": "Pereyra William"
+       "jockey": "Pereyra William",
+       "sport": "1.50"
       },
       {
        "puesto": 2,
        "mandil": "2",
        "caballo": "Aspra",
-       "jockey": "Peralta Jorge Luis"
+       "jockey": "Peralta Jorge Luis",
+       "sport": ""
       },
       {
        "puesto": 3,
@@ -977,12 +979,12 @@
       },
       {
        "apuesta": "Segundo",
-       "mandil": "5",
+       "mandil": "2",
        "dividendo": "1.10"
       },
       {
-       "apuesta": "Segundo",
-       "mandil": "2",
+       "apuesta": "Tercero",
+       "mandil": "1",
        "dividendo": "1.35"
       },
       {
@@ -1001,43 +1003,13 @@
        "dividendo": "55100.00"
       }
      ],
-     "fuente": "turfpremium",
+     "fuente": "vivo-youtube",
      "extracto": [
       {
        "apu": "GAN",
        "hit": "01",
        "combinacion": "05",
        "dividendo": "$ 1,50"
-      },
-      {
-       "apu": "SEG",
-       "hit": "01",
-       "combinacion": "05",
-       "dividendo": "$ 1,10"
-      },
-      {
-       "apu": "",
-       "hit": "01",
-       "combinacion": "02",
-       "dividendo": "$ 1,35"
-      },
-      {
-       "apu": "EXA",
-       "hit": "02",
-       "combinacion": "05-02",
-       "dividendo": "$ 13.800,00"
-      },
-      {
-       "apu": "TRI",
-       "hit": "03",
-       "combinacion": "05-02-01",
-       "dividendo": "$ 41.500,00"
-      },
-      {
-       "apu": "DOB",
-       "hit": "02",
-       "combinacion": "07-05",
-       "dividendo": "$ 55.100,00"
       }
      ]
     },
