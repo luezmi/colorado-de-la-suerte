@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-09 16:35",
+ "actualizado": "2026-12-09 16:53",
  "hipodromos": {
   "San Isidro": {
    "hipodromo": "San Isidro",
@@ -644,11 +644,62 @@
      "nro": 6,
      "hora": "16:45",
      "premio": "PREMIO TREJA 2014",
-     "estado": "PROGRAMA_OFICIAL",
+     "estado": "RESULTADO_OFICIAL",
      "distancia": 1400,
-     "llegada": [],
-     "dividendos": [],
-     "extracto": []
+     "llegada": [
+      {
+       "puesto": 1,
+       "mandil": "8",
+       "caballo": "Tegui",
+       "jockey": "Escudero Joaquín Alejandro"
+      },
+      {
+       "puesto": 2,
+       "mandil": "6",
+       "caballo": "Seamaster",
+       "jockey": "Weisheim Enrique Carlos Eduardo"
+      },
+      {
+       "puesto": 3,
+       "mandil": "5",
+       "caballo": "Lomachenko",
+       "jockey": "Colasso Laureano Vladimir"
+      },
+      {
+       "puesto": 4,
+       "mandil": "1",
+       "caballo": "Trapito Carranza",
+       "jockey": "Toñanez Rafael Facundo"
+      },
+      {
+       "puesto": 5,
+       "mandil": "2",
+       "caballo": "Don Master",
+       "jockey": "Ortíz Rodrigo Alejandro"
+      },
+      {
+       "puesto": 6,
+       "mandil": "4",
+       "caballo": "Netu",
+       "jockey": "Cardozo Diego Nicolás"
+      }
+     ],
+     "dividendos": [
+      {
+       "apuesta": "Ganador",
+       "mandil": "8",
+       "dividendo": "2.85"
+      }
+     ],
+     "extracto": [
+      {
+       "apu": "GAN",
+       "hit": "01",
+       "combinacion": "08",
+       "dividendo": "$ 2,85"
+      }
+     ],
+     "fuente": "turfpremium"
     },
     {
      "nro": 7,
