@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-09 19:03",
+ "actualizado": "2026-12-09 19:06",
  "hipodromos": {
   "San Isidro": {
    "hipodromo": "San Isidro",
@@ -1199,38 +1199,30 @@
       {
        "puesto": 1,
        "mandil": "8",
-       "caballo": "Plancina",
-       "jockey": "Córdoba Luis"
+       "caballo": "PLANCINA",
+       "jockey": "CORDOBA LUIS ",
+       "sport": "7.50"
       },
       {
        "puesto": 2,
        "mandil": "1",
-       "caballo": "Sala De Armas",
-       "jockey": "Valle Martín Javier"
+       "caballo": "SALA DE ARMAS",
+       "jockey": "VALLE MARTIN JAVIER",
+       "sport": "1.55"
       },
       {
        "puesto": 3,
        "mandil": "4",
-       "caballo": "Leucotea",
-       "jockey": "Recuero Luciano Matías"
+       "caballo": "LEUCOTEA",
+       "jockey": "RECUERO LUCIANO MATIAS",
+       "sport": "6.05"
       },
       {
        "puesto": 4,
        "mandil": "2",
-       "caballo": "Counting Stars",
-       "jockey": "Aguirre Ramón Ariel"
-      },
-      {
-       "puesto": 5,
-       "mandil": "5",
-       "caballo": "La Dormilona",
-       "jockey": "Giannetti Adrián Maximiliano"
-      },
-      {
-       "puesto": 6,
-       "mandil": "7",
-       "caballo": "Express Beach",
-       "jockey": "Miranda Thomas Emanuel"
+       "caballo": "COUNTING STARS",
+       "jockey": "AGUIRRE RAMON ARIEL",
+       "sport": "14.65"
       }
      ],
      "dividendos": [
@@ -1241,13 +1233,13 @@
       },
       {
        "apuesta": "Segundo",
-       "mandil": "8",
-       "dividendo": "2.85"
+       "mandil": "1",
+       "dividendo": "1.45"
       },
       {
        "apuesta": "Segundo",
-       "mandil": "1",
-       "dividendo": "1.45"
+       "mandil": "8",
+       "dividendo": "2.85"
       },
       {
        "apuesta": "Exacta",
@@ -1265,7 +1257,6 @@
        "dividendo": "89000.00"
       }
      ],
-     "fuente": "turfpremium",
      "extracto": [
       {
        "apu": "GAN",
