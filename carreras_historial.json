@@ -514,7 +514,7 @@
        "dividendo": "$ 7.900,00"
       },
       {
-       "apu": "CTF",
+       "apu":"CUA",
        "hit": "04",
        "combinacion": "06-03-02-01",
        "dividendo": "$ 53.300,00"
@@ -939,7 +939,7 @@
        "dividendo": "$ 37.500,00"
       },
       {
-       "apu": "CTF",
+       "apu":"CUA",
        "hit": "04",
        "combinacion": "03-06-07-05",
        "dividendo": "$ 222.250,00"
@@ -1656,7 +1656,7 @@
        "dividendo": "$ 45.750,00"
       },
       {
-       "apu": "CTF",
+       "apu":"CUA",
        "hit": "04",
        "combinacion": "06-05-09-02",
        "dividendo": "$ 1.047.800,00"
@@ -2187,7 +2187,7 @@
        "dividendo": "$ 68.100,00"
       },
       {
-       "apu": "CTF",
+       "apu":"CUA",
        "hit": "04",
        "combinacion": "03-13-11-10",
        "dividendo": "$ 7.476.550,00"
@@ -2561,7 +2561,7 @@
        "dividendo": "$ 8.600,00"
       },
       {
-       "apu": "CTF",
+       "apu":"CUA",
        "hit": "04",
        "combinacion": "03-05-01-15",
        "dividendo": "$ 69.800,00"
@@ -2959,7 +2959,7 @@
        "dividendo": "$ 44.000,00"
       },
       {
-       "apu": "CTF",
+       "apu":"CUA",
        "hit": "04",
        "combinacion": "16-15-01-11",
        "dividendo": "$ 0,00"
@@ -3400,7 +3400,7 @@
        "dividendo": "$ 13.900,00"
       },
       {
-       "apu": "CTF",
+       "apu":"CUA",
        "hit": "04",
        "combinacion": "10-12-13-09",
        "dividendo": "$ 1.095.300,00"
@@ -3551,7 +3551,7 @@
        "dividendo": "$ 156.000,00"
       },
       {
-       "apu": "CTF",
+       "apu":"CUA",
        "hit": "04",
        "combinacion": "11-12-05-13",
        "dividendo": "$ 2.500.000,00"
@@ -4049,7 +4049,7 @@
        "dividendo": "$ 6.400,00"
       },
       {
-       "apu": "CTF",
+       "apu":"CUA",
        "hit": "04",
        "combinacion": "08-06-05-10",
        "dividendo": "$ 97.650,00"
@@ -4461,7 +4461,7 @@
        "dividendo": "$ 165.000,00"
       },
       {
-       "apu": "CTF",
+       "apu":"CUA",
        "hit": "04",
        "combinacion": "03-01-07-06",
        "dividendo": "$ 0,00"
@@ -4865,7 +4865,7 @@
        "dividendo": "$ 98.800,00"
       },
       {
-       "apu": "CTF",
+       "apu":"CUA",
        "hit": "04",
        "combinacion": "01-08-05-04",
        "dividendo": "$ 1.033.850,00"
@@ -5435,7 +5435,7 @@
        "dividendo": "$ 81.000,00"
       },
       {
-       "apu": "CTF",
+       "apu":"CUA",
        "hit": "04",
        "combinacion": "12-01-02-10",
        "dividendo": "$ 0,00"
@@ -5696,7 +5696,7 @@
        "dividendo": "$ 22.700,00"
       },
       {
-       "apu": "CTF",
+       "apu":"CUA",
        "hit": "04",
        "combinacion": "08-03-07-02",
        "dividendo": "$ 807.125,00"
@@ -5963,7 +5963,7 @@
        "dividendo": "$ 23.200,00"
       },
       {
-       "apu": "CTF",
+       "apu":"CUA",
        "hit": "04",
        "combinacion": "04-03-10-09",
        "dividendo": "$ 1.170.625,00"
@@ -6514,7 +6514,7 @@
        "dividendo": "$ 37.000,00"
       },
       {
-       "apu": "CTF",
+       "apu":"CUA",
        "hit": "04",
        "combinacion": "07-08-03-01",
        "dividendo": "$ 1.016.425,00"
@@ -6673,7 +6673,7 @@
        "dividendo": "$ 8.800,00"
       },
       {
-       "apu": "CTF",
+       "apu":"CUA",
        "hit": "04",
        "combinacion": "08-07-09-02",
        "dividendo": "$ 416.450,00"
@@ -7109,7 +7109,7 @@
        "dividendo": "$ 13.650,00"
       },
       {
-       "apu": "CTF",
+       "apu":"CUA",
        "hit": "04",
        "combinacion": "06-07-08-09",
        "dividendo": "$ 1.180.600,00"
@@ -7790,7 +7790,7 @@
        "dividendo": "$ 17.700,00"
       },
       {
-       "apu": "CTF",
+       "apu":"CUA",
        "hit": "04",
        "combinacion": "10-02-04-11",
        "dividendo": "$ 6.492.125,00"
@@ -8073,7 +8073,7 @@
        "dividendo": "$ 11.900,00"
       },
       {
-       "apu": "CTF",
+       "apu":"CUA",
        "hit": "04",
        "combinacion": "01-04-03-10",
        "dividendo": "$ 270.350,00"
@@ -8387,7 +8387,7 @@
        "dividendo": "$ 7.150,00"
       },
       {
-       "apu": "CTF",
+       "apu":"CUA",
        "hit": "04",
        "combinacion": "05-09-02-04",
        "dividendo": "$ 316.325,00"
@@ -8797,7 +8797,7 @@
        "dividendo": "$ 42.450,00"
       },
       {
-       "apu": "CTF",
+       "apu":"CUA",
        "hit": "04",
        "combinacion": "03-08-05-06",
        "dividendo": "$ 2.073.900,00"
@@ -9365,7 +9365,7 @@
        "dividendo": "$ 71.800,00"
       },
       {
-       "apu": "CTF",
+       "apu":"CUA",
        "hit": "04",
        "combinacion": "11-10-12-04",
        "dividendo": "$ 1.945.600,00"
@@ -9625,7 +9625,7 @@
        "dividendo": "$ 11.800,00"
       },
       {
-       "apu": "CTF",
+       "apu":"CUA",
        "hit": "04",
        "combinacion": "05-07-03-06",
        "dividendo": "$ 153.300,00"
@@ -9892,7 +9892,7 @@
        "dividendo": "$ 44.750,00"
       },
       {
-       "apu": "CTF",
+       "apu":"CUA",
        "hit": "04",
        "combinacion": "05-10-03-06",
        "dividendo": "$ 888.625,00"
@@ -10203,7 +10203,7 @@
        "dividendo": "$ 42.500,00"
       },
       {
-       "apu": "CTF",
+       "apu":"CUA",
        "hit": "04",
        "combinacion": "05-06-09-04",
        "dividendo": "$ 660.500,00"
@@ -10532,7 +10532,7 @@
        "dividendo": "$ 21.850,00"
       },
       {
-       "apu": "CTF",
+       "apu":"CUA",
        "hit": "04",
        "combinacion": "09-03-06-10",
        "dividendo": "$ 244.425,00"
@@ -10936,7 +10936,7 @@
        "dividendo": "$ 2.700,00"
       },
       {
-       "apu": "CTF",
+       "apu":"CUA",
        "hit": "04",
        "combinacion": "06-09-07-10",
        "dividendo": "$ 43.225,00"
@@ -11120,7 +11120,7 @@
        "dividendo": "$ 26.000,00"
       },
       {
-       "apu": "CTF",
+       "apu":"CUA",
        "hit": "04",
        "combinacion": "12-11-14-08",
        "dividendo": "$ 765.750,00"
@@ -13327,7 +13327,7 @@
        "dividendo": "$ 7.025,00"
       },
       {
-       "apu": "CTF",
+       "apu":"CUA",
        "hit": "04",
        "combinacion": "07-03-05-01",
        "dividendo": "$ 86.590,00"
@@ -14416,7 +14416,7 @@
        "dividendo": "$ 5.850,00"
       },
       {
-       "apu": "CTF",
+       "apu":"CUA",
        "hit": "04",
        "combinacion": "15-03-16-09",
        "dividendo": "$ 329.760,00"
@@ -14681,7 +14681,7 @@
        "dividendo": "$ 26.375,00"
       },
       {
-       "apu": "CTF",
+       "apu":"CUA",
        "hit": "04",
        "combinacion": "08-07-06-11",
        "dividendo": "$ 2.785.390,00"
