@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-09 17:37",
+ "actualizado": "2026-12-09 17:47",
  "hipodromos": {
   "San Isidro": {
    "hipodromo": "San Isidro",
@@ -768,50 +768,30 @@
       {
        "puesto": 1,
        "mandil": "7",
-       "caballo": "Humanitas",
-       "jockey": "Acuña Leo Nicolás"
+       "caballo": "HUMANITAS",
+       "jockey": "ACUÑA LEO NICOLAS",
+       "sport": "10.45"
       },
       {
        "puesto": 2,
        "mandil": "4",
-       "caballo": "Marbelle",
-       "jockey": "Paoloni Juan Pablo"
+       "caballo": "MARBELLE",
+       "jockey": "PAOLONI JUAN PABLO",
+       "sport": "13.25"
       },
       {
        "puesto": 3,
        "mandil": "5",
-       "caballo": "La Gran Vedette",
-       "jockey": "Pereyra William"
+       "caballo": "LA GRAN VEDETTE",
+       "jockey": "PEREYRA WILLIAM",
+       "sport": "2.35"
       },
       {
        "puesto": 4,
        "mandil": "2",
-       "caballo": "Crush Victory",
-       "jockey": "Peralta Jorge Luis"
-      },
-      {
-       "puesto": 5,
-       "mandil": "8",
-       "caballo": "Sucusana",
-       "jockey": "Banegas Kevin"
-      },
-      {
-       "puesto": 6,
-       "mandil": "1",
-       "caballo": "Twin Sister",
-       "jockey": "Moreyra Wilson Rosario"
-      },
-      {
-       "puesto": 7,
-       "mandil": "6",
-       "caballo": "Paris Avenue",
-       "jockey": "Fernandes Goncalves Francisco"
-      },
-      {
-       "puesto": 8,
-       "mandil": "3",
-       "caballo": "Doña Isabel",
-       "jockey": "Sánchez José Maximiliano"
+       "caballo": "CRUSH VICTORY",
+       "jockey": "PERALTA JORGE LUIS",
+       "sport": "8.60"
       }
      ],
      "dividendos": [
@@ -822,18 +802,13 @@
       },
       {
        "apuesta": "Segundo",
-       "mandil": "7",
-       "dividendo": "4.15"
-      },
-      {
-       "apuesta": "Segundo",
        "mandil": "4",
        "dividendo": "5.45"
       },
       {
-       "apuesta": "Tercero",
+       "apuesta": "Segundo",
        "mandil": "7",
-       "dividendo": "2.10"
+       "dividendo": "4.15"
       },
       {
        "apuesta": "Tercero",
@@ -846,19 +821,19 @@
        "dividendo": "1.15"
       },
       {
+       "apuesta": "Tercero",
+       "mandil": "7",
+       "dividendo": "2.10"
+      },
+      {
        "apuesta": "Exacta",
        "mandil": "7/4",
        "dividendo": "318300.00"
       },
       {
-       "apuesta": "Cuatrifecta",
-       "mandil": "7/4/5/2",
-       "dividendo": "1239150.00"
-      },
-      {
        "apuesta": "Doble",
        "mandil": "8/7",
-       "dividendo": "84800.00"
+       "dividendo": "84400.00"
       },
       {
        "apuesta": "Triplo",
@@ -871,9 +846,14 @@
        "dividendo": "2000000.00"
       },
       {
-       "apuesta": "5y6",
-       "mandil": "7/5/8/3/8/7",
+       "apuesta": "Cadena",
+       "mandil": "7,9/5/8/3/8/7",
        "dividendo": "16670675.00"
+      },
+      {
+       "apuesta": "Cuatrifecta",
+       "mandil": "7/4/5/2",
+       "dividendo": "1239150.00"
       }
      ],
      "extracto": [
@@ -929,7 +909,7 @@
        "apu": "DOB",
        "hit": "02",
        "combinacion": "08-07",
-       "dividendo": "$ 84.800,00"
+       "dividendo": "$ 84.400,00"
       },
       {
        "apu": "TPL",
@@ -945,12 +925,11 @@
       },
       {
        "apu": "5Y6",
-       "hit": "06",
-       "combinacion": "07-05-08-03-08-07",
+       "hit": "05",
+       "combinacion": "7,9-05-08-03-08-07",
        "dividendo": "$ 16.670.675,00"
       }
-     ],
-     "fuente": "turfpremium"
+     ]
     },
     {
      "nro": 8,
