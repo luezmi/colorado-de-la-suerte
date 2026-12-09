@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-09 18:24",
+ "actualizado": "2026-12-09 21:26",
  "hipodromos": {
   "San Isidro": {
    "hipodromo": "San Isidro",
@@ -1048,38 +1048,38 @@
       {
        "puesto": 1,
        "mandil": "9",
-       "caballo": "Miss Isadora",
-       "jockey": "Miguez Enrique José"
+       "caballo": "MISS ISADORA",
+       "jockey": "MIGUEZ ENRIQUE JOSÉ"
       },
       {
        "puesto": 2,
        "mandil": "3",
-       "caballo": "En Las Vegas",
-       "jockey": "Moreyra Wilson Rosario"
+       "caballo": "EN LAS VEGAS",
+       "jockey": "MOREYRA WILSON ROSARIO"
       },
       {
        "puesto": 3,
        "mandil": "5",
-       "caballo": "Istmina",
-       "jockey": "Alderete Osvaldo Adrián"
+       "caballo": "ISTMINA",
+       "jockey": "ALDERETE OSVALDO ADRIÁN"
       },
       {
        "puesto": 4,
        "mandil": "7",
-       "caballo": "Furia Negra",
-       "jockey": "Miranda Thomas Emanuel"
+       "caballo": "FURIA NEGRA",
+       "jockey": "MIRANDA THOMAS EMANUEL"
       },
       {
        "puesto": 5,
        "mandil": "6",
-       "caballo": "Marjan",
-       "jockey": "Barrueco Ramiro Rodolfo"
+       "caballo": "MARJAN",
+       "jockey": "BARRUECO RAMIRO RODOLFO"
       },
       {
        "puesto": 6,
-       "mandil": "8",
-       "caballo": "Miss Word",
-       "jockey": "Cardozo Diego Nicolás"
+       "mandil": "2",
+       "caballo": "DASHA MASHA",
+       "jockey": "ACUÑA LEO NICOLÁS"
       }
      ],
      "dividendos": [
