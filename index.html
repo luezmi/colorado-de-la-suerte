@@ -9382,6 +9382,39 @@ document.addEventListener("DOMContentLoaded",function(){sync();var b=document.qu
   setTimeout(check, 3000);
 })();
 </script>
+<!-- x-dormidos: Lucas 08/12 21:23. Personajes del hero DORMIDOS de 22:00 a 06:30 (hora argentina). Prueba: ?qhora=AAAA-MM-DDTHH:MM -->
+<style id="x-dormidos-css">html.x-dormido .x-xmas.x-dorm-on{animation:none!important;transform:none!important}</style>
+<script id="x-dormidos">
+(function(){
+  var QH=location.search.match(/[?&]qhora=(\d{4})-(\d{2})-(\d{2})T(\d{2}):(\d{2})/),QOFF=QH?Date.UTC(+QH[1],+QH[2]-1,+QH[3],+QH[4]+3,+QH[5])-Date.now():0;
+  function nowMin(){try{var p=new Intl.DateTimeFormat("en-GB",{timeZone:"America/Argentina/Buenos_Aires",hour:"2-digit",minute:"2-digit",hour12:false}).format(new Date(Date.now()+QOFF)).split(":");return (+p[0]%24)*60+(+p[1])}catch(e){var d=new Date(Date.now()+QOFF);return ((d.getUTCHours()+21)%24)*60+d.getUTCMinutes()}}
+  function isNight(){var m=nowMin();return m>=22*60||m<6*60+30;}
+  // [selector, atributo, archivo de día (contiene), archivo dormido, atributos extra de noche]
+  var R=[
+    [".x-cat image","href","gato_maneki","gato_dormido.webp?v=2",{x:"182.96",y:"24.84",width:"82.23",height:"163.16"}],
+    ["img.x-duende","src","duende_anim","duende_dormido.webp?v=2",null],
+    ["img.x-santa","src","noel3d","noel_dormido.webp?v=2",null],
+    ["img.x-xmas","src","xmas_duende_s","duende_dormido_s.webp?v=2",null],
+    ["img.x-xmas","src","xmas_papanoel_s","noel_dormido_s.webp?v=2",null]
+  ];
+  function apply(){
+    var n=isNight(); document.documentElement.classList.toggle("x-dormido",n);
+    R.forEach(function(r){
+      Array.prototype.forEach.call(document.querySelectorAll(r[0]),function(el){
+        if(!el.__xd){var v=el.getAttribute(r[1])||"";if(v.indexOf(r[2])<0)return;
+          var day={};day[r[1]]=v;if(r[4])for(var k in r[4])day[k]=el.getAttribute(k);el.__xd={day:day,night:(function(){var o={};o[r[1]]=r[3];if(r[4])for(var k in r[4])o[k]=r[4][k];return o})()};}
+        var want=n?el.__xd.night:el.__xd.day, st=n?"n":"d";
+        if(el.__xds===st)return; el.__xds=st;
+        for(var k in want){if(want[k]==null)el.removeAttribute(k);else el.setAttribute(k,want[k]);}
+        el.classList.toggle("x-dorm-on",n);
+      });
+    });
+  }
+  apply(); setInterval(apply,30000);
+  document.addEventListener("visibilitychange",function(){if(!document.hidden)apply();});
+})();
+</script>
+<!-- /x-dormidos -->
 <!-- aviso-actualizar-app -->
 <script>
 (function(){
