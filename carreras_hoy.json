@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-09 16:02",
+ "actualizado": "2026-12-09 16:07",
  "hipodromos": {
   "San Isidro": {
    "hipodromo": "San Isidro",
@@ -392,62 +392,30 @@
       {
        "puesto": 1,
        "mandil": "8",
-       "caballo": "Spaceman",
-       "jockey": "Ortega Pavón Eduardo"
+       "caballo": "SPACEMAN",
+       "jockey": "ORTEGA PAVON EDUARDO",
+       "sport": "2.95"
       },
       {
        "puesto": 2,
        "mandil": "4",
-       "caballo": "Ilario Time",
-       "jockey": "Schneider María Eugenia"
+       "caballo": "ILARIO TIME",
+       "jockey": "SCHNEIDER MARIA EUGENIA",
+       "sport": "18.50"
       },
       {
        "puesto": 3,
        "mandil": "3",
-       "caballo": "Escabiando",
-       "jockey": "Alderete Osvaldo Adrián"
+       "caballo": "ESCABIANDO",
+       "jockey": "ALDERETE OSVALDO ADRIAN",
+       "sport": "6.25"
       },
       {
        "puesto": 4,
        "mandil": "7",
-       "caballo": "Guipuzco",
-       "jockey": "Peralta Jorge Luis"
-      },
-      {
-       "puesto": 5,
-       "mandil": "2",
-       "caballo": "Donde Sea",
-       "jockey": "Barrueco Ramiro Rodolfo"
-      },
-      {
-       "puesto": 6,
-       "mandil": "1",
-       "caballo": "Su Majestad",
-       "jockey": "Fernandes Goncalves Francisco"
-      },
-      {
-       "puesto": 7,
-       "mandil": "6",
-       "caballo": "Maceio",
-       "jockey": "Acuña Leo Nicolás"
-      },
-      {
-       "puesto": 8,
-       "mandil": "9",
-       "caballo": "Silver Red",
-       "jockey": "Recuero Luciano Matías"
-      },
-      {
-       "puesto": 9,
-       "mandil": "5",
-       "caballo": "Happy Dong",
-       "jockey": "Balmaceda Lautaro Emanuel"
-      },
-      {
-       "puesto": 10,
-       "mandil": "10",
-       "caballo": "Libertado",
-       "jockey": "Aserito Rodríguez Maximiliano"
+       "caballo": "GUIPUZCO",
+       "jockey": "PERALTA JORGE LUIS",
+       "sport": "8.50"
       }
      ],
      "dividendos": [
@@ -458,18 +426,18 @@
       },
       {
        "apuesta": "Segundo",
-       "mandil": "8",
-       "dividendo": "1.55"
-      },
-      {
-       "apuesta": "Segundo",
        "mandil": "4",
        "dividendo": "5.15"
       },
       {
-       "apuesta": "Tercero",
+       "apuesta": "Segundo",
        "mandil": "8",
-       "dividendo": "1.25"
+       "dividendo": "1.55"
+      },
+      {
+       "apuesta": "Tercero",
+       "mandil": "3",
+       "dividendo": "2.40"
       },
       {
        "apuesta": "Tercero",
@@ -478,18 +446,13 @@
       },
       {
        "apuesta": "Tercero",
-       "mandil": "3",
-       "dividendo": "2.40"
+       "mandil": "8",
+       "dividendo": "1.25"
       },
       {
        "apuesta": "Exacta",
        "mandil": "8/4",
        "dividendo": "291600.00"
-      },
-      {
-       "apuesta": "Cuatrifecta",
-       "mandil": "8/4/3/7",
-       "dividendo": "2302600.00"
       },
       {
        "apuesta": "Doble",
@@ -498,8 +461,13 @@
       },
       {
        "apuesta": "Cuaterna",
-       "mandil": "8/7/5/8",
+       "mandil": "8/7,9/5/8",
        "dividendo": "216200.00"
+      },
+      {
+       "apuesta": "Cuatrifecta",
+       "mandil": "8/4/3/7",
+       "dividendo": "2302600.00"
       }
      ],
      "extracto": [
@@ -560,11 +528,10 @@
       {
        "apu": "CTA",
        "hit": "04",
-       "combinacion": "08-07-05-08",
+       "combinacion": "08-7,9-05-08",
        "dividendo": "$ 216.200,00"
       }
-     ],
-     "fuente": "turfpremium"
+     ]
     },
     {
      "nro": 5,
