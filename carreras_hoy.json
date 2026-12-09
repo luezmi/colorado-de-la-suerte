@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-09 18:53",
+ "actualizado": "2026-12-09 18:55",
  "hipodromos": {
   "San Isidro": {
    "hipodromo": "San Isidro",
@@ -1240,6 +1240,7 @@
        "dividendo": "7.50"
       }
      ],
+     "fuente": "turfpremium",
      "extracto": [
       {
        "apu": "GAN",
@@ -1247,8 +1248,7 @@
        "combinacion": "08",
        "dividendo": "$ 7,50"
       }
-     ],
-     "fuente": "turfpremium"
+     ]
     },
     {
      "nro": 11,
