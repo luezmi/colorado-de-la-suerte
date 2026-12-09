@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-09 17:24",
+ "actualizado": "2026-12-09 17:26",
  "hipodromos": {
   "San Isidro": {
    "hipodromo": "San Isidro",
@@ -784,16 +784,34 @@
        "jockey": "Pereyra William"
       },
       {
-       "puesto": 5,
+       "puesto": 4,
        "mandil": "2",
        "caballo": "Crush Victory",
        "jockey": "Peralta Jorge Luis"
       },
       {
-       "puesto": 6,
+       "puesto": 5,
        "mandil": "8",
        "caballo": "Sucusana",
        "jockey": "Banegas Kevin"
+      },
+      {
+       "puesto": 6,
+       "mandil": "1",
+       "caballo": "Twin Sister",
+       "jockey": "Moreyra Wilson Rosario"
+      },
+      {
+       "puesto": 7,
+       "mandil": "6",
+       "caballo": "Paris Avenue",
+       "jockey": "Fernandes Goncalves Francisco"
+      },
+      {
+       "puesto": 8,
+       "mandil": "3",
+       "caballo": "Doña Isabel",
+       "jockey": "Sánchez José Maximiliano"
       }
      ],
      "dividendos": [
