@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-09 19:36",
+ "actualizado": "2026-12-09 22:54",
  "hipodromos": {
   "San Isidro": {
    "hipodromo": "San Isidro",
@@ -1440,11 +1440,80 @@
      "nro": 12,
      "hora": "19:45",
      "premio": "PREMIO ORIGEN ROMANO 2010  (ALTERNATIVA)",
-     "estado": "PROGRAMA_OFICIAL",
+     "estado": "RESULTADO_OFICIAL",
      "distancia": 1100,
-     "llegada": [],
-     "dividendos": [],
-     "extracto": []
+     "llegada": [
+      {
+       "puesto": 1,
+       "mandil": "9",
+       "caballo": "Gato Moro",
+       "jockey": "Paoloni Juan Pablo"
+      },
+      {
+       "puesto": 2,
+       "mandil": "4",
+       "caballo": "El Lado Oscuro",
+       "jockey": "Córdoba Luis"
+      },
+      {
+       "puesto": 3,
+       "mandil": "3",
+       "caballo": "Angelito Campeon",
+       "jockey": "Peralta Jorge Luis"
+      },
+      {
+       "puesto": 4,
+       "mandil": "7",
+       "caballo": "Bien Ahi",
+       "jockey": "Noriega Cobian Lucas Jesús"
+      },
+      {
+       "puesto": 5,
+       "mandil": "6",
+       "caballo": "Expresivo Trigger",
+       "jockey": "Cardozo Diego Nicolás"
+      },
+      {
+       "puesto": 6,
+       "mandil": "8",
+       "caballo": "Sabadell",
+       "jockey": "Carrizo Pablo Damián"
+      },
+      {
+       "puesto": 7,
+       "mandil": "5",
+       "caballo": "Buddy Benigno",
+       "jockey": "Colasso Laureano Vladimir"
+      },
+      {
+       "puesto": 8,
+       "mandil": "2",
+       "caballo": "Amiguito Geronimo",
+       "jockey": "Chávez Lucas Ignacio De Jesús"
+      },
+      {
+       "puesto": 9,
+       "mandil": "1",
+       "caballo": "Saltarino",
+       "jockey": "Cuellar César Leonor"
+      }
+     ],
+     "dividendos": [
+      {
+       "apuesta": "Ganador",
+       "mandil": "9",
+       "dividendo": "1.60"
+      }
+     ],
+     "extracto": [
+      {
+       "apu": "GAN",
+       "hit": "01",
+       "combinacion": "09",
+       "dividendo": "$ 1,60"
+      }
+     ],
+     "fuente": "turfpremium"
     },
     {
      "nro": 13,
