@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-09 17:57",
+ "actualizado": "2026-12-09 18:08",
  "hipodromos": {
   "San Isidro": {
    "hipodromo": "San Isidro",
@@ -935,40 +935,36 @@
      "nro": 8,
      "hora": "17:45",
      "premio": "HANDICAP TINY",
-     "estado": "RESULTADO_VIVO",
+     "estado": "RESULTADO_OFICIAL",
      "distancia": 1600,
      "llegada": [
       {
        "puesto": 1,
        "mandil": "5",
-       "caballo": "Garbiñe",
-       "jockey": "Pereyra William",
+       "caballo": "GARBIÑE",
+       "jockey": "PEREYRA WILLIAM",
        "sport": "1.50"
       },
       {
        "puesto": 2,
        "mandil": "2",
-       "caballo": "Aspra",
-       "jockey": "Peralta Jorge Luis",
-       "sport": ""
+       "caballo": "ASPRA",
+       "jockey": "PERALTA JORGE LUIS",
+       "sport": "6.60"
       },
       {
        "puesto": 3,
        "mandil": "1",
-       "caballo": "Reina Casada",
-       "jockey": "Calvente Gustavo Emiliano"
+       "caballo": "REINA CASADA",
+       "jockey": "CALVENTE GUSTAVO EMILIANO",
+       "sport": "6.20"
       },
       {
        "puesto": 4,
        "mandil": "4",
-       "caballo": "Holy Valley",
-       "jockey": "Coria Facundo Marcelo"
-      },
-      {
-       "puesto": 5,
-       "mandil": "3",
-       "caballo": "Charambita",
-       "jockey": "Noriega Cobian Lucas Jesús"
+       "caballo": "HOLY VALLEY",
+       "jockey": "CORIA FACUNDO MARCELO",
+       "sport": "3.65"
       }
      ],
      "dividendos": [
@@ -980,12 +976,12 @@
       {
        "apuesta": "Segundo",
        "mandil": "2",
-       "dividendo": "1.10"
+       "dividendo": "1.35"
       },
       {
-       "apuesta": "Tercero",
-       "mandil": "1",
-       "dividendo": "1.35"
+       "apuesta": "Segundo",
+       "mandil": "5",
+       "dividendo": "1.10"
       },
       {
        "apuesta": "Exacta",
@@ -1003,13 +999,42 @@
        "dividendo": "55100.00"
       }
      ],
-     "fuente": "vivo-youtube",
      "extracto": [
       {
        "apu": "GAN",
        "hit": "01",
        "combinacion": "05",
        "dividendo": "$ 1,50"
+      },
+      {
+       "apu": "SEG",
+       "hit": "01",
+       "combinacion": "05",
+       "dividendo": "$ 1,10"
+      },
+      {
+       "apu": "",
+       "hit": "01",
+       "combinacion": "02",
+       "dividendo": "$ 1,35"
+      },
+      {
+       "apu": "EXA",
+       "hit": "02",
+       "combinacion": "05-02",
+       "dividendo": "$ 13.800,00"
+      },
+      {
+       "apu": "TRI",
+       "hit": "03",
+       "combinacion": "05-02-01",
+       "dividendo": "$ 41.500,00"
+      },
+      {
+       "apu": "DOB",
+       "hit": "02",
+       "combinacion": "07-05",
+       "dividendo": "$ 55.100,00"
       }
      ]
     },
