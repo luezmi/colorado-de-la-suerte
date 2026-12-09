@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-09 15:04",
+ "actualizado": "2026-12-09 15:21",
  "hipodromos": {
   "San Isidro": {
    "hipodromo": "San Isidro",
@@ -301,11 +301,56 @@
      "nro": 3,
      "hora": "15:15",
      "premio": "PREMIO BOMBON QUEEN 2021  (ALTERNATIVA)",
-     "estado": "PROGRAMA_OFICIAL",
+     "estado": "RESULTADO_OFICIAL",
      "distancia": 1400,
-     "llegada": [],
-     "dividendos": [],
-     "extracto": []
+     "llegada": [
+      {
+       "puesto": 1,
+       "mandil": "5",
+       "caballo": "The Great Candy",
+       "jockey": "Fernandes Goncalves Francisco"
+      },
+      {
+       "puesto": 2,
+       "mandil": "2",
+       "caballo": "Bocon Stripes",
+       "jockey": "Pereyra William"
+      },
+      {
+       "puesto": 3,
+       "mandil": "3",
+       "caballo": "Hieratic",
+       "jockey": "Villagra Juan Cruz"
+      },
+      {
+       "puesto": 4,
+       "mandil": "1",
+       "caballo": "Xi (Brz)",
+       "jockey": "Torres Maldonado Wilfrido Andrés"
+      },
+      {
+       "puesto": 5,
+       "mandil": "4",
+       "caballo": "Tlon",
+       "jockey": "Aguirre Ramón Ariel"
+      }
+     ],
+     "dividendos": [
+      {
+       "apuesta": "Ganador",
+       "mandil": "5",
+       "dividendo": "1.30"
+      }
+     ],
+     "extracto": [
+      {
+       "apu": "GAN",
+       "hit": "01",
+       "combinacion": "05",
+       "dividendo": "$ 1,30"
+      }
+     ],
+     "fuente": "turfpremium"
     },
     {
      "nro": 4,
