@@ -1503,6 +1503,46 @@
        "apuesta": "Ganador",
        "mandil": "9",
        "dividendo": "1.60"
+      },
+      {
+       "apuesta": "Segundo",
+       "mandil": "9",
+       "dividendo": "1.15"
+      },
+      {
+       "apuesta": "Segundo",
+       "mandil": "4",
+       "dividendo": "2.40"
+      },
+      {
+       "apuesta": "Tercero",
+       "mandil": "9",
+       "dividendo": "1.10"
+      },
+      {
+       "apuesta": "Tercero",
+       "mandil": "4",
+       "dividendo": "1.40"
+      },
+      {
+       "apuesta": "Tercero",
+       "mandil": "3",
+       "dividendo": "1.40"
+      },
+      {
+       "apuesta": "Exacta",
+       "mandil": "9/4",
+       "dividendo": "21900.00"
+      },
+      {
+       "apuesta": "Trifecta",
+       "mandil": "9/4/3",
+       "dividendo": "71100.00"
+      },
+      {
+       "apuesta": "Doble",
+       "mandil": "6/9",
+       "dividendo": "5700.00"
       }
      ],
      "extracto": [
@@ -1511,6 +1551,54 @@
        "hit": "01",
        "combinacion": "09",
        "dividendo": "$ 1,60"
+      },
+      {
+       "apu": "SEG",
+       "hit": "01",
+       "combinacion": "09",
+       "dividendo": "$ 1,15"
+      },
+      {
+       "apu": "",
+       "hit": "01",
+       "combinacion": "04",
+       "dividendo": "$ 2,40"
+      },
+      {
+       "apu": "TER",
+       "hit": "01",
+       "combinacion": "09",
+       "dividendo": "$ 1,10"
+      },
+      {
+       "apu": "",
+       "hit": "01",
+       "combinacion": "04",
+       "dividendo": "$ 1,40"
+      },
+      {
+       "apu": "",
+       "hit": "01",
+       "combinacion": "03",
+       "dividendo": "$ 1,40"
+      },
+      {
+       "apu": "EXA",
+       "hit": "02",
+       "combinacion": "09-04",
+       "dividendo": "$ 21.900,00"
+      },
+      {
+       "apu": "TRI",
+       "hit": "03",
+       "combinacion": "09-04-03",
+       "dividendo": "$ 71.100,00"
+      },
+      {
+       "apu": "DOB",
+       "hit": "02",
+       "combinacion": "06-09",
+       "dividendo": "$ 5.700,00"
       }
      ],
      "fuente": "turfpremium"
