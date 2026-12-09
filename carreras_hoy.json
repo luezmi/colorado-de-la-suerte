@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-09 18:47",
+ "actualizado": "2026-12-09 18:53",
  "hipodromos": {
   "San Isidro": {
    "hipodromo": "San Isidro",
@@ -1193,11 +1193,62 @@
      "nro": 10,
      "hora": "18:45",
      "premio": "PREMIO AKI MIRAME 2018  (ALTERNATIVA) (OPCIONAL)",
-     "estado": "PROGRAMA_OFICIAL",
+     "estado": "RESULTADO_OFICIAL",
      "distancia": 1400,
-     "llegada": [],
-     "dividendos": [],
-     "extracto": []
+     "llegada": [
+      {
+       "puesto": 1,
+       "mandil": "8",
+       "caballo": "Plancina",
+       "jockey": "Córdoba Luis"
+      },
+      {
+       "puesto": 2,
+       "mandil": "1",
+       "caballo": "Sala De Armas",
+       "jockey": "Valle Martín Javier"
+      },
+      {
+       "puesto": 3,
+       "mandil": "4",
+       "caballo": "Leucotea",
+       "jockey": "Recuero Luciano Matías"
+      },
+      {
+       "puesto": 4,
+       "mandil": "2",
+       "caballo": "Counting Stars",
+       "jockey": "Aguirre Ramón Ariel"
+      },
+      {
+       "puesto": 5,
+       "mandil": "5",
+       "caballo": "La Dormilona",
+       "jockey": "Giannetti Adrián Maximiliano"
+      },
+      {
+       "puesto": 6,
+       "mandil": "7",
+       "caballo": "Express Beach",
+       "jockey": "Miranda Thomas Emanuel"
+      }
+     ],
+     "dividendos": [
+      {
+       "apuesta": "Ganador",
+       "mandil": "8",
+       "dividendo": "7.50"
+      }
+     ],
+     "extracto": [
+      {
+       "apu": "GAN",
+       "hit": "01",
+       "combinacion": "08",
+       "dividendo": "$ 7,50"
+      }
+     ],
+     "fuente": "turfpremium"
     },
     {
      "nro": 11,
