@@ -245,6 +245,54 @@
        "hit": "01",
        "combinacion": "07",
        "dividendo": "$ 2,95"
+      },
+      {
+       "apu": "SEG",
+       "hit": "01",
+       "combinacion": "07",
+       "dividendo": "$ 1,40"
+      },
+      {
+       "apu": "",
+       "hit": "01",
+       "combinacion": "08",
+       "dividendo": "$ 2,75"
+      },
+      {
+       "apu": "TER",
+       "hit": "01",
+       "combinacion": "07",
+       "dividendo": "$ 1,30"
+      },
+      {
+       "apu": "",
+       "hit": "01",
+       "combinacion": "08",
+       "dividendo": "$ 1,20"
+      },
+      {
+       "apu": "",
+       "hit": "01",
+       "combinacion": "06",
+       "dividendo": "$ 1,80"
+      },
+      {
+       "apu": "EXA",
+       "hit": "02",
+       "combinacion": "07-08",
+       "dividendo": "$ 13.700,00"
+      },
+      {
+       "apu": "TRI",
+       "hit": "03",
+       "combinacion": "07-08-06",
+       "dividendo": "$ 87.500,00"
+      },
+      {
+       "apu": "DOB",
+       "hit": "02",
+       "combinacion": "08-07",
+       "dividendo": "$ 14.700,00"
       }
      ],
      "fuente": "hipodromosanisidro.com"
