@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-09 21:26",
+ "actualizado": "2026-12-09 18:34",
  "hipodromos": {
   "San Isidro": {
    "hipodromo": "San Isidro",
@@ -1048,38 +1048,38 @@
       {
        "puesto": 1,
        "mandil": "9",
-       "caballo": "MISS ISADORA",
-       "jockey": "MIGUEZ ENRIQUE JOSÉ"
+       "caballo": "Miss Isadora",
+       "jockey": "Miguez Enrique José"
       },
       {
        "puesto": 2,
        "mandil": "3",
-       "caballo": "EN LAS VEGAS",
-       "jockey": "MOREYRA WILSON ROSARIO"
+       "caballo": "En Las Vegas",
+       "jockey": "Moreyra Wilson Rosario"
       },
       {
        "puesto": 3,
        "mandil": "5",
-       "caballo": "ISTMINA",
-       "jockey": "ALDERETE OSVALDO ADRIÁN"
+       "caballo": "Istmina",
+       "jockey": "Alderete Osvaldo Adrián"
       },
       {
        "puesto": 4,
        "mandil": "7",
-       "caballo": "FURIA NEGRA",
-       "jockey": "MIRANDA THOMAS EMANUEL"
+       "caballo": "Furia Negra",
+       "jockey": "Miranda Thomas Emanuel"
       },
       {
        "puesto": 5,
        "mandil": "6",
-       "caballo": "MARJAN",
-       "jockey": "BARRUECO RAMIRO RODOLFO"
+       "caballo": "Marjan",
+       "jockey": "Barrueco Ramiro Rodolfo"
       },
       {
        "puesto": 6,
        "mandil": "2",
-       "caballo": "DASHA MASHA",
-       "jockey": "ACUÑA LEO NICOLÁS"
+       "caballo": "Dasha Masha",
+       "jockey": "Acuña Leo Nicolás"
       }
      ],
      "dividendos": [
@@ -1087,6 +1087,51 @@
        "apuesta": "Ganador",
        "mandil": "9",
        "dividendo": "2.20"
+      },
+      {
+       "apuesta": "Segundo",
+       "mandil": "9",
+       "dividendo": "1.60"
+      },
+      {
+       "apuesta": "Segundo",
+       "mandil": "3",
+       "dividendo": "1.85"
+      },
+      {
+       "apuesta": "Tercero",
+       "mandil": "9",
+       "dividendo": "1.10"
+      },
+      {
+       "apuesta": "Tercero",
+       "mandil": "3",
+       "dividendo": "1.10"
+      },
+      {
+       "apuesta": "Tercero",
+       "mandil": "5",
+       "dividendo": "1.10"
+      },
+      {
+       "apuesta": "Exacta",
+       "mandil": "9/3",
+       "dividendo": "19100.00"
+      },
+      {
+       "apuesta": "Cuatrifecta",
+       "mandil": "9/3/5/7",
+       "dividendo": "115200.00"
+      },
+      {
+       "apuesta": "Doble",
+       "mandil": "5/9",
+       "dividendo": "18200.00"
+      },
+      {
+       "apuesta": "Cuaterna",
+       "mandil": "8/7/5/9",
+       "dividendo": "428550.00"
       }
      ],
      "extracto": [
@@ -1095,6 +1140,60 @@
        "hit": "01",
        "combinacion": "09",
        "dividendo": "$ 2,20"
+      },
+      {
+       "apu": "SEG",
+       "hit": "01",
+       "combinacion": "09",
+       "dividendo": "$ 1,60"
+      },
+      {
+       "apu": "",
+       "hit": "01",
+       "combinacion": "03",
+       "dividendo": "$ 1,85"
+      },
+      {
+       "apu": "TER",
+       "hit": "01",
+       "combinacion": "09",
+       "dividendo": "$ 1,10"
+      },
+      {
+       "apu": "",
+       "hit": "01",
+       "combinacion": "03",
+       "dividendo": "$ 1,10"
+      },
+      {
+       "apu": "",
+       "hit": "01",
+       "combinacion": "05",
+       "dividendo": "$ 1,10"
+      },
+      {
+       "apu": "EXA",
+       "hit": "02",
+       "combinacion": "09-03",
+       "dividendo": "$ 19.100,00"
+      },
+      {
+       "apu": "CUA",
+       "hit": "04",
+       "combinacion": "09-03-05-07",
+       "dividendo": "$ 115.200,00"
+      },
+      {
+       "apu": "DOB",
+       "hit": "02",
+       "combinacion": "05-09",
+       "dividendo": "$ 18.200,00"
+      },
+      {
+       "apu": "CTA",
+       "hit": "04",
+       "combinacion": "08-07-05-09",
+       "dividendo": "$ 428.550,00"
       }
      ],
      "fuente": "turfpremium"
