@@ -3,7 +3,7 @@
 # Combined bets (base $2000) assumed /2 like EXA/TRI (inferred, not verified on a ticket).
 # Rule verified vs agency ticket San Isidro 06/12 race 1: simples (GAN/SEG/TER) = official x2; EXA/TRI = official / 2.
 import json,sys
-COD={'Ganador':('GAN',1,1.0),'Segundo':('SEG',1,1.0),'Tercero':('TER',1,1.0),'Exacta':('EXA',2,1.0),'Trifecta':('TRI',3,1.0),'Imperfecta':('IMP',2,1.0),'Cuatrifecta':('CTF',4,1.0),'Doble':('DOB',2,1.0),'Triplo':('TPL',3,1.0),'Cuaterna':('CTA',4,1.0),'Quintuplo':('QTP',5,1.0),'Quíntuplo':('QTP',5,1.0),'5y6':('5Y6',6,1.0),'Cinco y Seis':('5Y6',6,1.0),'5 y 6':('5Y6',6,1.0),'5y6 6 aciertos':('5Y6',6,1.0),'5y6 5 aciertos':('5Y6',5,1.0),'5y6 (6 aciertos)':('5Y6',6,1.0),'Cadena':('5Y6',5,1.0)}
+COD={'Ganador':('GAN',1,1.0),'Segundo':('SEG',1,1.0),'Tercero':('TER',1,1.0),'Exacta':('EXA',2,1.0),'Trifecta':('TRI',3,1.0),'Imperfecta':('IMP',2,1.0),'Cuatrifecta':('CUA',4,1.0),'Doble':('DOB',2,1.0),'Triplo':('TPL',3,1.0),'Cuaterna':('CTA',4,1.0),'Quintuplo':('QTP',5,1.0),'Quíntuplo':('QTP',5,1.0),'5y6':('5Y6',6,1.0),'Cinco y Seis':('5Y6',6,1.0),'5 y 6':('5Y6',6,1.0),'5y6 6 aciertos':('5Y6',6,1.0),'5y6 5 aciertos':('5Y6',5,1.0),'5y6 (6 aciertos)':('5Y6',6,1.0),'Cadena':('5Y6',5,1.0)}
 def fmt(x):
     s=f"{x:,.2f}"; return '$ '+s.replace(',','X').replace('.',',').replace('X','.')
 def combo(m):
