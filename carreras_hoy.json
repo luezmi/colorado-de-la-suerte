@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-09 16:57",
+ "actualizado": "2026-12-09 17:00",
  "hipodromos": {
   "San Isidro": {
    "hipodromo": "San Isidro",
@@ -650,26 +650,44 @@
       {
        "puesto": 1,
        "mandil": "8",
-       "caballo": "TEGUI",
-       "jockey": "ESCUDERO JOAQUÍN ALEJANDRO"
+       "caballo": "Tegui",
+       "jockey": "Escudero Joaquín Alejandro"
       },
       {
        "puesto": 2,
        "mandil": "6",
-       "caballo": "SEAMASTER",
-       "jockey": "WEISHEIM ENRIQUE CARLOS EDUARDO"
+       "caballo": "Seamaster",
+       "jockey": "Weisheim Enrique Carlos Eduardo"
       },
       {
        "puesto": 3,
        "mandil": "5",
-       "caballo": "LOMACHENKO",
-       "jockey": "COLASSO LAUREANO VLADIMIR"
+       "caballo": "Lomachenko",
+       "jockey": "Colasso Laureano Vladimir"
       },
       {
        "puesto": 4,
        "mandil": "1",
-       "caballo": "TRAPITO CARRANZA",
-       "jockey": "TOÑANEZ RAFAEL FACUNDO"
+       "caballo": "Trapito Carranza",
+       "jockey": "Toñanez Rafael Facundo"
+      },
+      {
+       "puesto": 5,
+       "mandil": "2",
+       "caballo": "Don Master",
+       "jockey": "Ortíz Rodrigo Alejandro"
+      },
+      {
+       "puesto": 6,
+       "mandil": "7",
+       "caballo": "Latido De Estambul",
+       "jockey": "Córdoba Luis"
+      },
+      {
+       "puesto": 7,
+       "mandil": "4",
+       "caballo": "Netu",
+       "jockey": "Cardozo Diego Nicolás"
       }
      ],
      "dividendos": [
@@ -677,6 +695,36 @@
        "apuesta": "Ganador",
        "mandil": "8",
        "dividendo": "2.85"
+      },
+      {
+       "apuesta": "Segundo",
+       "mandil": "8",
+       "dividendo": "1.30"
+      },
+      {
+       "apuesta": "Segundo",
+       "mandil": "6",
+       "dividendo": "1.95"
+      },
+      {
+       "apuesta": "Exacta",
+       "mandil": "8/6",
+       "dividendo": "33000.00"
+      },
+      {
+       "apuesta": "Trifecta",
+       "mandil": "8/6/5",
+       "dividendo": "61000.00"
+      },
+      {
+       "apuesta": "Doble",
+       "mandil": "3/8",
+       "dividendo": "42400.00"
+      },
+      {
+       "apuesta": "Cuaterna",
+       "mandil": "5/8/3/8",
+       "dividendo": "161275.00"
       }
      ],
      "fuente": "turfpremium",
@@ -686,6 +734,42 @@
        "hit": "01",
        "combinacion": "08",
        "dividendo": "$ 2,85"
+      },
+      {
+       "apu": "SEG",
+       "hit": "01",
+       "combinacion": "08",
+       "dividendo": "$ 1,30"
+      },
+      {
+       "apu": "",
+       "hit": "01",
+       "combinacion": "06",
+       "dividendo": "$ 1,95"
+      },
+      {
+       "apu": "EXA",
+       "hit": "02",
+       "combinacion": "08-06",
+       "dividendo": "$ 33.000,00"
+      },
+      {
+       "apu": "TRI",
+       "hit": "03",
+       "combinacion": "08-06-05",
+       "dividendo": "$ 61.000,00"
+      },
+      {
+       "apu": "DOB",
+       "hit": "02",
+       "combinacion": "03-08",
+       "dividendo": "$ 42.400,00"
+      },
+      {
+       "apu": "CTA",
+       "hit": "04",
+       "combinacion": "05-08-03-08",
+       "dividendo": "$ 161.275,00"
       }
      ]
     },
