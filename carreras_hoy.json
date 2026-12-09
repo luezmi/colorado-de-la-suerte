@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-09 14:22",
+ "actualizado": "2026-12-09 14:24",
  "hipodromos": {
   "San Isidro": {
    "hipodromo": "San Isidro",
@@ -33,15 +33,15 @@
       },
       {
        "puesto": 4,
-       "mandil": "7",
-       "caballo": "Dejenme Vivir",
-       "jockey": "Noriega Cobian Lucas Jesús"
-      },
-      {
-       "puesto": 4,
        "mandil": "9",
        "caballo": "Mendigo Y Rey",
        "jockey": "Cardozo Diego Nicolás"
+      },
+      {
+       "puesto": 5,
+       "mandil": "7",
+       "caballo": "Dejenme Vivir",
+       "jockey": "Noriega Cobian Lucas Jesús"
       },
       {
        "puesto": 6,
@@ -69,6 +69,7 @@
        "dividendo": "3.25"
       }
      ],
+     "fuente": "turfpremium",
      "extracto": [
       {
        "apu": "GAN",
@@ -76,8 +77,7 @@
        "combinacion": "08",
        "dividendo": "$ 3,25"
       }
-     ],
-     "fuente": "turfpremium"
+     ]
     },
     {
      "nro": 2,
