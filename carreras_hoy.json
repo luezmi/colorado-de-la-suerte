@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-09 18:08",
+ "actualizado": "2026-12-09 18:24",
  "hipodromos": {
   "San Isidro": {
    "hipodromo": "San Isidro",
@@ -1042,11 +1042,62 @@
      "nro": 9,
      "hora": "18:15",
      "premio": "PREMIO CORSA KIND 2011 (2° TURNO)  (ALTERNATIVA) (OPCIONAL)",
-     "estado": "PROGRAMA_OFICIAL",
+     "estado": "RESULTADO_OFICIAL",
      "distancia": 1400,
-     "llegada": [],
-     "dividendos": [],
-     "extracto": []
+     "llegada": [
+      {
+       "puesto": 1,
+       "mandil": "9",
+       "caballo": "Miss Isadora",
+       "jockey": "Miguez Enrique José"
+      },
+      {
+       "puesto": 2,
+       "mandil": "3",
+       "caballo": "En Las Vegas",
+       "jockey": "Moreyra Wilson Rosario"
+      },
+      {
+       "puesto": 3,
+       "mandil": "5",
+       "caballo": "Istmina",
+       "jockey": "Alderete Osvaldo Adrián"
+      },
+      {
+       "puesto": 4,
+       "mandil": "7",
+       "caballo": "Furia Negra",
+       "jockey": "Miranda Thomas Emanuel"
+      },
+      {
+       "puesto": 5,
+       "mandil": "6",
+       "caballo": "Marjan",
+       "jockey": "Barrueco Ramiro Rodolfo"
+      },
+      {
+       "puesto": 6,
+       "mandil": "8",
+       "caballo": "Miss Word",
+       "jockey": "Cardozo Diego Nicolás"
+      }
+     ],
+     "dividendos": [
+      {
+       "apuesta": "Ganador",
+       "mandil": "9",
+       "dividendo": "2.20"
+      }
+     ],
+     "extracto": [
+      {
+       "apu": "GAN",
+       "hit": "01",
+       "combinacion": "09",
+       "dividendo": "$ 2,20"
+      }
+     ],
+     "fuente": "turfpremium"
     },
     {
      "nro": 10,
