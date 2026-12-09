@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-09 15:30",
+ "actualizado": "2026-12-09 15:36",
  "hipodromos": {
   "San Isidro": {
    "hipodromo": "San Isidro",
@@ -145,51 +145,30 @@
       {
        "puesto": 1,
        "mandil": "7",
-       "caballo": "Master Spirit",
-       "jockey": "Siniani Emiliano Fabrizio",
+       "caballo": "MASTER SPIRIT",
+       "jockey": "SINIANI EMILIANO FABRIZIO",
        "sport": "2.95"
       },
       {
        "puesto": 2,
        "mandil": "8",
-       "caballo": "Tulio",
-       "jockey": "Carabajal Lucrecia Mariana"
+       "caballo": "TULIO",
+       "jockey": "CARABAJAL LUCRECIA MARIANA",
+       "sport": "3.70"
       },
       {
        "puesto": 3,
        "mandil": "6",
-       "caballo": "Sur Y Viento",
-       "jockey": "Villegas Romina Del Valle"
+       "caballo": "SUR Y VIENTO",
+       "jockey": "VILLEGAS ROMINA DEL VALLE",
+       "sport": "14.90"
       },
       {
        "puesto": 4,
        "mandil": "3",
-       "caballo": "Fade Junior",
-       "jockey": "Cuellar César Leonor"
-      },
-      {
-       "puesto": 5,
-       "mandil": "4",
-       "caballo": "Sonsito In",
-       "jockey": "Valdéz Agustina Belén"
-      },
-      {
-       "puesto": 6,
-       "mandil": "2",
-       "caballo": "Disco Triunfal",
-       "jockey": "Capra Pablo Aramis Sahir"
-      },
-      {
-       "puesto": 7,
-       "mandil": "5",
-       "caballo": "Sol Patriota",
-       "jockey": "Roncoli Orlando Pehuen"
-      },
-      {
-       "puesto": 8,
-       "mandil": "1",
-       "caballo": "Virolo",
-       "jockey": "Recuero Luciano Matías"
+       "caballo": "FADE JUNIOR",
+       "jockey": "CUELLAR CESAR LEONOR",
+       "sport": "16.15"
       }
      ],
      "dividendos": [
@@ -294,8 +273,7 @@
        "combinacion": "08-07",
        "dividendo": "$ 14.700,00"
       }
-     ],
-     "fuente": "hipodromosanisidro.com"
+     ]
     },
     {
      "nro": 3,
@@ -307,32 +285,30 @@
       {
        "puesto": 1,
        "mandil": "5",
-       "caballo": "The Great Candy",
-       "jockey": "Fernandes Goncalves Francisco"
+       "caballo": "THE GREAT CANDY",
+       "jockey": "FERNANDES GONCALVES FRANCISCO",
+       "sport": "1.80"
       },
       {
        "puesto": 2,
        "mandil": "2",
-       "caballo": "Bocon Stripes",
-       "jockey": "Pereyra William"
+       "caballo": "BOCON STRIPES",
+       "jockey": "PEREYRA WILLIAM",
+       "sport": "5.20"
       },
       {
        "puesto": 3,
        "mandil": "3",
-       "caballo": "Hieratic",
-       "jockey": "Villagra Juan Cruz"
+       "caballo": "HIERATIC",
+       "jockey": "VILLAGRA JUAN CRUZ",
+       "sport": "5.60"
       },
       {
        "puesto": 4,
        "mandil": "1",
-       "caballo": "Xi (Brz)",
-       "jockey": "Torres Maldonado Wilfrido Andrés"
-      },
-      {
-       "puesto": 5,
-       "mandil": "4",
-       "caballo": "Tlon",
-       "jockey": "Aguirre Ramón Ariel"
+       "caballo": "XI (BRZ)",
+       "jockey": "TORRES MALDONADO WILFRIDO A.",
+       "sport": "14.55"
       }
      ],
      "dividendos": [
@@ -343,13 +319,13 @@
       },
       {
        "apuesta": "Segundo",
-       "mandil": "5",
-       "dividendo": "1.10"
+       "mandil": "2",
+       "dividendo": "1.15"
       },
       {
        "apuesta": "Segundo",
-       "mandil": "2",
-       "dividendo": "1.15"
+       "mandil": "5",
+       "dividendo": "1.10"
       },
       {
        "apuesta": "Exacta",
@@ -367,7 +343,6 @@
        "dividendo": "7800.00"
       }
      ],
-     "fuente": "turfpremium",
      "extracto": [
       {
        "apu": "GAN",
