@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-09 09:10",
+ "actualizado": "2026-12-09 14:21",
  "hipodromos": {
   "San Isidro": {
    "hipodromo": "San Isidro",
@@ -10,11 +10,49 @@
      "nro": 1,
      "hora": "14:15",
      "premio": "PREMIO CENTOLLA JET 2012 (1° TURNO)  (ALTERNATIVA) (OPCIONAL)",
-     "estado": "PROGRAMA_OFICIAL",
+     "estado": "RESULTADO_OFICIAL",
      "distancia": 1400,
-     "llegada": [],
+     "llegada": [
+      {
+       "puesto": 1,
+       "mandil": "8",
+       "caballo": "Safety Poey",
+       "jockey": "Peralta Jorge Luis"
+      },
+      {
+       "puesto": 2,
+       "mandil": "3",
+       "caballo": "Catalino Si",
+       "jockey": "Barrueco Ramiro Rodolfo"
+      },
+      {
+       "puesto": 3,
+       "mandil": "2",
+       "caballo": "Bandurrion",
+       "jockey": "Alderete Osvaldo Adrián"
+      },
+      {
+       "puesto": 4,
+       "mandil": "7",
+       "caballo": "Dejenme Vivir",
+       "jockey": "Noriega Cobian Lucas Jesús"
+      },
+      {
+       "puesto": 4,
+       "mandil": "9",
+       "caballo": "Mendigo Y Rey",
+       "jockey": "Cardozo Diego Nicolás"
+      },
+      {
+       "puesto": 6,
+       "mandil": "6",
+       "caballo": "Hi Greedo",
+       "jockey": "Villagra Juan Cruz"
+      }
+     ],
      "dividendos": [],
-     "extracto": []
+     "extracto": [],
+     "fuente": "turfpremium"
     },
     {
      "nro": 2,
