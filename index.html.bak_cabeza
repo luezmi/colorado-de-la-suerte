@@ -1303,7 +1303,7 @@ else{window.open("https://www.mercadopago.com.ar/","_blank")}return false}
             <p class="x-past" id="q-past" hidden><span class="chip chip--solid" id="q-past-label"></span><button type="button" class="x-histback" id="q-today">Volver a hoy</button></p>
             <div class="x-signscroll">
               <div class="x-sign" id="q-sign">
-                <img src="cartel_cabezas_sitio.jpg?v=1796829057" width="1376" height="849" alt="Cartel de la agencia con las cabezas del día del miércoles 9/12/2026, sorteos Previa, Primera, Matutina, Vespertina y Nocturna: Ciudad, Provincia, Córdoba, Santa Fe, Entre Ríos, Mendoza y Uruguaya" data-fecha="" />
+                <img src="cartel_cabezas_sitio.jpg?v=1796829673" width="1376" height="849" alt="Cartel de la agencia con las cabezas del día del miércoles 9/12/2026, sorteos Previa, Primera, Matutina, Vespertina y Nocturna: Ciudad, Provincia, Córdoba, Santa Fe, Entre Ríos, Mendoza y Uruguaya" data-fecha="" />
                 <img src="cartel_2026-12-07.jpg?v=20261207-2240" width="1376" height="849" alt="Cartel de la agencia con las cabezas del lunes 7/12/2026" data-fecha="2026-12-07" loading="lazy" hidden />
                 <img src="cartel_2026-12-05.jpg?v=20261207-2240" width="1376" height="849" alt="Cartel de la agencia con las cabezas del sábado 5/12/2026" data-fecha="2026-12-05" loading="lazy" hidden />
                 <img src="cartel_2026-12-04.jpg?v=20261207-2240" width="1376" height="849" alt="Cartel de la agencia con las cabezas del viernes 4/12/2026" data-fecha="2026-12-04" loading="lazy" hidden />
@@ -1585,6 +1585,28 @@ else{window.open("https://www.mercadopago.com.ar/","_blank")}return false}
         "Ciudad": {
           "Previa": [
             "5914",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "Primera": [
+            "3352",
             "",
             "",
             "",
@@ -2998,7 +3020,7 @@ else{window.open("https://www.mercadopago.com.ar/","_blank")}return false}
       })();
     </script>
     <script type="application/json" id="x-carreras-data">{
- "actualizado": "2026-12-09 09:10",
+ "actualizado": "2026-12-09 15:04",
  "hipodromos": {
   "San Isidro": {
    "hipodromo": "San Isidro",
@@ -3009,21 +3031,244 @@ else{window.open("https://www.mercadopago.com.ar/","_blank")}return false}
      "nro": 1,
      "hora": "14:15",
      "premio": "PREMIO CENTOLLA JET 2012 (1° TURNO)  (ALTERNATIVA) (OPCIONAL)",
-     "estado": "PROGRAMA_OFICIAL",
+     "estado": "RESULTADO_OFICIAL",
      "distancia": 1400,
-     "llegada": [],
-     "dividendos": [],
-     "extracto": []
+     "llegada": [
+      {
+       "puesto": 1,
+       "mandil": "8",
+       "caballo": "SAFETY POEY",
+       "jockey": "PERALTA JORGE LUIS",
+       "sport": "3.25"
+      },
+      {
+       "puesto": 2,
+       "mandil": "3",
+       "caballo": "CATALINO SI",
+       "jockey": "BARRUECO RAMIRO RODOLFO",
+       "sport": "29.10"
+      },
+      {
+       "puesto": 3,
+       "mandil": "2",
+       "caballo": "BANDURRION",
+       "jockey": "ALDERETE OSVALDO ADRIAN",
+       "sport": "2.80"
+      },
+      {
+       "puesto": 4,
+       "mandil": "9",
+       "caballo": "MENDIGO Y REY",
+       "jockey": "CARDOZO DIEGO NICOLAS",
+       "sport": "26.40"
+      }
+     ],
+     "dividendos": [
+      {
+       "apuesta": "Ganador",
+       "mandil": "8",
+       "dividendo": "3.25"
+      },
+      {
+       "apuesta": "Segundo",
+       "mandil": "3",
+       "dividendo": "3.40"
+      },
+      {
+       "apuesta": "Segundo",
+       "mandil": "8",
+       "dividendo": "2.10"
+      },
+      {
+       "apuesta": "Tercero",
+       "mandil": "2",
+       "dividendo": "1.10"
+      },
+      {
+       "apuesta": "Tercero",
+       "mandil": "3",
+       "dividendo": "1.10"
+      },
+      {
+       "apuesta": "Tercero",
+       "mandil": "8",
+       "dividendo": "1.10"
+      },
+      {
+       "apuesta": "Exacta",
+       "mandil": "8/3",
+       "dividendo": "80300.00"
+      },
+      {
+       "apuesta": "Trifecta",
+       "mandil": "8/3/2",
+       "dividendo": "276700.00"
+      }
+     ],
+     "extracto": [
+      {
+       "apu": "GAN",
+       "hit": "01",
+       "combinacion": "08",
+       "dividendo": "$ 3,25"
+      },
+      {
+       "apu": "SEG",
+       "hit": "01",
+       "combinacion": "08",
+       "dividendo": "$ 2,10"
+      },
+      {
+       "apu": "",
+       "hit": "01",
+       "combinacion": "03",
+       "dividendo": "$ 3,40"
+      },
+      {
+       "apu": "TER",
+       "hit": "01",
+       "combinacion": "08",
+       "dividendo": "$ 1,10"
+      },
+      {
+       "apu": "",
+       "hit": "01",
+       "combinacion": "03",
+       "dividendo": "$ 1,10"
+      },
+      {
+       "apu": "",
+       "hit": "01",
+       "combinacion": "02",
+       "dividendo": "$ 1,10"
+      },
+      {
+       "apu": "EXA",
+       "hit": "02",
+       "combinacion": "08-03",
+       "dividendo": "$ 80.300,00"
+      },
+      {
+       "apu": "TRI",
+       "hit": "03",
+       "combinacion": "08-03-02",
+       "dividendo": "$ 276.700,00"
+      }
+     ]
     },
     {
      "nro": 2,
      "hora": "14:45",
      "premio": "PREMIO SHY DANZARINA 2013",
-     "estado": "PROGRAMA_OFICIAL",
+     "estado": "RESULTADO_OFICIAL",
      "distancia": 1400,
-     "llegada": [],
-     "dividendos": [],
-     "extracto": []
+     "llegada": [
+      {
+       "puesto": 1,
+       "mandil": "7",
+       "caballo": "Master Spirit",
+       "jockey": "Siniani Emiliano Fabrizio",
+       "sport": "2.95"
+      },
+      {
+       "puesto": 2,
+       "mandil": "8",
+       "caballo": "Tulio",
+       "jockey": "Carabajal Lucrecia Mariana"
+      },
+      {
+       "puesto": 3,
+       "mandil": "6",
+       "caballo": "Sur Y Viento",
+       "jockey": "Villegas Romina Del Valle"
+      },
+      {
+       "puesto": 4,
+       "mandil": "3",
+       "caballo": "Fade Junior",
+       "jockey": "Cuellar César Leonor"
+      },
+      {
+       "puesto": 5,
+       "mandil": "4",
+       "caballo": "Sonsito In",
+       "jockey": "Valdéz Agustina Belén"
+      },
+      {
+       "puesto": 6,
+       "mandil": "2",
+       "caballo": "Disco Triunfal",
+       "jockey": "Capra Pablo Aramis Sahir"
+      },
+      {
+       "puesto": 7,
+       "mandil": "5",
+       "caballo": "Sol Patriota",
+       "jockey": "Roncoli Orlando Pehuen"
+      },
+      {
+       "puesto": 8,
+       "mandil": "1",
+       "caballo": "Virolo",
+       "jockey": "Recuero Luciano Matías"
+      }
+     ],
+     "dividendos": [
+      {
+       "apuesta": "Ganador",
+       "mandil": "7",
+       "dividendo": "2.95"
+      },
+      {
+       "apuesta": "Segundo",
+       "mandil": "7",
+       "dividendo": "1.40"
+      },
+      {
+       "apuesta": "Segundo",
+       "mandil": "8",
+       "dividendo": "2.75"
+      },
+      {
+       "apuesta": "Tercero",
+       "mandil": "6",
+       "dividendo": "1.80"
+      },
+      {
+       "apuesta": "Tercero",
+       "mandil": "7",
+       "dividendo": "1.30"
+      },
+      {
+       "apuesta": "Tercero",
+       "mandil": "8",
+       "dividendo": "1.20"
+      },
+      {
+       "apuesta": "Exacta",
+       "mandil": "7/8",
+       "dividendo": "13700.00"
+      },
+      {
+       "apuesta": "Trifecta",
+       "mandil": "7/8/6",
+       "dividendo": "87500.00"
+      },
+      {
+       "apuesta": "Doble",
+       "mandil": "8/7",
+       "dividendo": "14700.00"
+      }
+     ],
+     "extracto": [
+      {
+       "apu": "GAN",
+       "hit": "01",
+       "combinacion": "07",
+       "dividendo": "$ 2,95"
+      }
+     ],
+     "fuente": "hipodromosanisidro.com"
     },
     {
      "nro": 3,
