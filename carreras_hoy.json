@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-09 14:37",
+ "actualizado": "2026-12-09 14:58",
  "hipodromos": {
   "San Isidro": {
    "hipodromo": "San Isidro",
@@ -139,11 +139,74 @@
      "nro": 2,
      "hora": "14:45",
      "premio": "PREMIO SHY DANZARINA 2013",
-     "estado": "PROGRAMA_OFICIAL",
+     "estado": "RESULTADO_OFICIAL",
      "distancia": 1400,
-     "llegada": [],
-     "dividendos": [],
-     "extracto": []
+     "llegada": [
+      {
+       "puesto": 1,
+       "mandil": "7",
+       "caballo": "Master Spirit",
+       "jockey": "Siniani Emiliano Fabrizio"
+      },
+      {
+       "puesto": 2,
+       "mandil": "8",
+       "caballo": "Tulio",
+       "jockey": "Carabajal Lucrecia Mariana"
+      },
+      {
+       "puesto": 3,
+       "mandil": "6",
+       "caballo": "Sur Y Viento",
+       "jockey": "Villegas Romina Del Valle"
+      },
+      {
+       "puesto": 4,
+       "mandil": "3",
+       "caballo": "Fade Junior",
+       "jockey": "Cuellar César Leonor"
+      },
+      {
+       "puesto": 5,
+       "mandil": "4",
+       "caballo": "Sonsito In",
+       "jockey": "Valdéz Agustina Belén"
+      },
+      {
+       "puesto": 6,
+       "mandil": "2",
+       "caballo": "Disco Triunfal",
+       "jockey": "Capra Pablo Aramis Sahir"
+      },
+      {
+       "puesto": 7,
+       "mandil": "5",
+       "caballo": "Sol Patriota",
+       "jockey": "Roncoli Orlando Pehuen"
+      },
+      {
+       "puesto": 8,
+       "mandil": "1",
+       "caballo": "Virolo",
+       "jockey": "Recuero Luciano Matías"
+      }
+     ],
+     "dividendos": [
+      {
+       "apuesta": "Ganador",
+       "mandil": "7",
+       "dividendo": "2.95"
+      }
+     ],
+     "extracto": [
+      {
+       "apu": "GAN",
+       "hit": "01",
+       "combinacion": "07",
+       "dividendo": "$ 2,95"
+      }
+     ],
+     "fuente": "turfpremium"
     },
     {
      "nro": 3,
