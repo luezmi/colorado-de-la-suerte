@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-09 20:16",
+ "actualizado": "2026-12-09 20:20",
  "hipodromos": {
   "San Isidro": {
    "hipodromo": "San Isidro",
@@ -1580,11 +1580,62 @@
      "nro": 13,
      "hora": "20:15",
      "premio": "PREMIO MR. CACHT 2009",
-     "estado": "PROGRAMA_OFICIAL",
+     "estado": "RESULTADO_OFICIAL",
      "distancia": 1400,
-     "llegada": [],
-     "dividendos": [],
-     "extracto": []
+     "llegada": [
+      {
+       "puesto": 1,
+       "mandil": "9",
+       "caballo": "Hi Navy",
+       "jockey": "Aserito Rodríguez Maximiliano"
+      },
+      {
+       "puesto": 2,
+       "mandil": "3",
+       "caballo": "El Tacuralense",
+       "jockey": "La Palma Martín Antonio"
+      },
+      {
+       "puesto": 3,
+       "mandil": "6",
+       "caballo": "Gran Raymond",
+       "jockey": "Soto Sejas Axel Adrián"
+      },
+      {
+       "puesto": 4,
+       "mandil": "5",
+       "caballo": "Fixyou Sam",
+       "jockey": "Mansilla Gonzalo Lautaro"
+      },
+      {
+       "puesto": 5,
+       "mandil": "8",
+       "caballo": "Moledo",
+       "jockey": "Paoloni Juan Pablo"
+      },
+      {
+       "puesto": 6,
+       "mandil": "11",
+       "caballo": "Rompe El Silencio",
+       "jockey": "Díaz Isaias Andrés"
+      }
+     ],
+     "dividendos": [
+      {
+       "apuesta": "Ganador",
+       "mandil": "9",
+       "dividendo": "3.70"
+      }
+     ],
+     "extracto": [
+      {
+       "apu": "GAN",
+       "hit": "01",
+       "combinacion": "09",
+       "dividendo": "$ 3,70"
+      }
+     ],
+     "fuente": "turfpremium"
     }
    ]
   },
