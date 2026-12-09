@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-09 16:25",
+ "actualizado": "2026-12-09 16:30",
  "hipodromos": {
   "San Isidro": {
    "hipodromo": "San Isidro",
@@ -545,6 +545,30 @@
        "mandil": "3",
        "caballo": "Hanna",
        "jockey": "Fernandes Goncalves Francisco"
+      },
+      {
+       "puesto": 2,
+       "mandil": "1",
+       "caballo": "Phoenix (Brz)",
+       "jockey": "Giannetti Adrián Maximiliano"
+      },
+      {
+       "puesto": 3,
+       "mandil": "2",
+       "caballo": "Gentela",
+       "jockey": "Borda Gonzalo Damián"
+      },
+      {
+       "puesto": 3,
+       "mandil": "4",
+       "caballo": "Maquina De Sangre",
+       "jockey": "Pereyra William"
+      },
+      {
+       "puesto": 5,
+       "mandil": "5",
+       "caballo": "Lit A Bomb",
+       "jockey": "Veliz Jeremías Raúl"
       }
      ],
      "dividendos": [
@@ -554,9 +578,29 @@
        "dividendo": "10.55"
       },
       {
-       "apuesta": "Tercero",
+       "apuesta": "Segundo",
        "mandil": "3",
-       "dividendo": "2.40"
+       "dividendo": "3.40"
+      },
+      {
+       "apuesta": "Segundo",
+       "mandil": "1",
+       "dividendo": "2.50"
+      },
+      {
+       "apuesta": "Exacta",
+       "mandil": "3/1",
+       "dividendo": "65300.00"
+      },
+      {
+       "apuesta": "Trifecta",
+       "mandil": "3/1/2",
+       "dividendo": "271100.00"
+      },
+      {
+       "apuesta": "Doble",
+       "mandil": "8/3",
+       "dividendo": "72300.00"
       }
      ],
      "fuente": "turfpremium",
@@ -565,13 +609,37 @@
        "apu": "GAN",
        "hit": "01",
        "combinacion": "03",
-       "dividendo": "$ 6,50"
+       "dividendo": "$ 10,55"
       },
       {
-       "apu": "TER",
+       "apu": "SEG",
        "hit": "01",
        "combinacion": "03",
-       "dividendo": "$ 2,40"
+       "dividendo": "$ 3,40"
+      },
+      {
+       "apu": "",
+       "hit": "01",
+       "combinacion": "01",
+       "dividendo": "$ 2,50"
+      },
+      {
+       "apu": "EXA",
+       "hit": "02",
+       "combinacion": "03-01",
+       "dividendo": "$ 65.300,00"
+      },
+      {
+       "apu": "TRI",
+       "hit": "03",
+       "combinacion": "03-01-02",
+       "dividendo": "$ 271.100,00"
+      },
+      {
+       "apu": "DOB",
+       "hit": "02",
+       "combinacion": "08-03",
+       "dividendo": "$ 72.300,00"
       }
      ]
     },
