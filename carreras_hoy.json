@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-09 14:21",
+ "actualizado": "2026-12-09 14:22",
  "hipodromos": {
   "San Isidro": {
    "hipodromo": "San Isidro",
@@ -48,10 +48,35 @@
        "mandil": "6",
        "caballo": "Hi Greedo",
        "jockey": "Villagra Juan Cruz"
+      },
+      {
+       "puesto": 7,
+       "mandil": "5",
+       "caballo": "Discando",
+       "jockey": "Soto Sejas Axel Adrián"
+      },
+      {
+       "puesto": 8,
+       "mandil": "1",
+       "caballo": "Secreto De Estado",
+       "jockey": "Ortíz Jorge Marcelino"
       }
      ],
-     "dividendos": [],
-     "extracto": [],
+     "dividendos": [
+      {
+       "apuesta": "Ganador",
+       "mandil": "8",
+       "dividendo": "3.25"
+      }
+     ],
+     "extracto": [
+      {
+       "apu": "GAN",
+       "hit": "01",
+       "combinacion": "08",
+       "dividendo": "$ 3,25"
+      }
+     ],
      "fuente": "turfpremium"
     },
     {
