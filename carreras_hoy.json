@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-09 17:57",
+ "actualizado": "2026-12-09 18:00",
  "hipodromos": {
   "San Isidro": {
    "hipodromo": "San Isidro",
@@ -974,6 +974,31 @@
        "apuesta": "Ganador",
        "mandil": "5",
        "dividendo": "1.50"
+      },
+      {
+       "apuesta": "Segundo",
+       "mandil": "5",
+       "dividendo": "1.10"
+      },
+      {
+       "apuesta": "Segundo",
+       "mandil": "2",
+       "dividendo": "1.35"
+      },
+      {
+       "apuesta": "Exacta",
+       "mandil": "5/2",
+       "dividendo": "13800.00"
+      },
+      {
+       "apuesta": "Trifecta",
+       "mandil": "5/2/1",
+       "dividendo": "41500.00"
+      },
+      {
+       "apuesta": "Doble",
+       "mandil": "7/5",
+       "dividendo": "55100.00"
       }
      ],
      "fuente": "turfpremium",
@@ -983,6 +1008,36 @@
        "hit": "01",
        "combinacion": "05",
        "dividendo": "$ 1,50"
+      },
+      {
+       "apu": "SEG",
+       "hit": "01",
+       "combinacion": "05",
+       "dividendo": "$ 1,10"
+      },
+      {
+       "apu": "",
+       "hit": "01",
+       "combinacion": "02",
+       "dividendo": "$ 1,35"
+      },
+      {
+       "apu": "EXA",
+       "hit": "02",
+       "combinacion": "05-02",
+       "dividendo": "$ 13.800,00"
+      },
+      {
+       "apu": "TRI",
+       "hit": "03",
+       "combinacion": "05-02-01",
+       "dividendo": "$ 41.500,00"
+      },
+      {
+       "apu": "DOB",
+       "hit": "02",
+       "combinacion": "07-05",
+       "dividendo": "$ 55.100,00"
       }
      ]
     },
