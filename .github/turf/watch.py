@@ -35,7 +35,7 @@ def pendientes(d, n):
             if m is None: continue
             if m < 3: futuras = True; continue
             oficial = c.get('estado') == 'RESULTADO_OFICIAL' and c.get('fuente') != 'turfpremium'
-            if not oficial and m <= 75:
+            if not oficial and m <= 120:  # 2 h para tomar incrementos tardios
                 out.setdefault(name, []).append(c)
     return out, futuras
 
@@ -56,7 +56,10 @@ def paso():
             x = r.get(str(c['nro']))
             if not x or not x.get('llegada'): continue
             nueva = len(x.get('dividendos', [])); vieja = len(c.get('dividendos') or [])
-            if c.get('llegada') and nueva <= vieja: continue
+            # Lucas 09/12: el hipodromo puede dar un INCREMENTO despues (ej. Ganador 6.50 -> 10.55):
+            # actualizar tambien cuando cambia algun valor, no solo cuando hay mas dividendos.
+            k = lambda L: sorted((y.get('apuesta'), y.get('mandil'), y.get('dividendo')) for y in (L or []))
+            if c.get('llegada') and (nueva < vieja or k(x.get('dividendos')) == k(c.get('dividendos'))): continue
             c['llegada'] = x['llegada']; c['dividendos'] = x['dividendos']
             c['estado'] = 'RESULTADO_OFICIAL'; c['fuente'] = 'turfpremium'
             cambio = True
