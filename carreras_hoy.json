@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-09 15:53",
+ "actualizado": "2026-12-09 15:54",
  "hipodromos": {
   "San Isidro": {
    "hipodromo": "San Isidro",
@@ -442,10 +442,29 @@
        "mandil": "5",
        "caballo": "Happy Dong",
        "jockey": "Balmaceda Lautaro Emanuel"
+      },
+      {
+       "puesto": 10,
+       "mandil": "10",
+       "caballo": "Libertado",
+       "jockey": "Aserito Rodríguez Maximiliano"
       }
      ],
-     "dividendos": [],
-     "extracto": [],
+     "dividendos": [
+      {
+       "apuesta": "Ganador",
+       "mandil": "8",
+       "dividendo": "2.95"
+      }
+     ],
+     "extracto": [
+      {
+       "apu": "GAN",
+       "hit": "01",
+       "combinacion": "08",
+       "dividendo": "$ 2,95"
+      }
+     ],
      "fuente": "turfpremium"
     },
     {
