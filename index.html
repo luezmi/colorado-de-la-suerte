@@ -9383,7 +9383,7 @@ document.addEventListener("DOMContentLoaded",function(){sync();var b=document.qu
 })();
 </script>
 <!-- x-dormidos: Lucas 08/12 21:23. Personajes del hero DORMIDOS de 22:00 a 06:30 (hora argentina). Prueba: ?qhora=AAAA-MM-DDTHH:MM -->
-<style id="x-dormidos-css">html.x-dormido .x-xmas.x-dorm-on{animation:none!important;transform:none!important}</style>
+<style id="x-dormidos-css">html.x-dormido .x-xmas.x-dorm-on{animation:none!important;transform:none!important}html.x-dormido img.x-santa.x-dorm-on{transform:translateY(7px) scale(1.18)!important;transform-origin:88% 100%!important}</style>
 <script id="x-dormidos">
 (function(){
   var QH=location.search.match(/[?&]qhora=(\d{4})-(\d{2})-(\d{2})T(\d{2}):(\d{2})/),QOFF=QH?Date.UTC(+QH[1],+QH[2]-1,+QH[3],+QH[4]+3,+QH[5])-Date.now():0;
