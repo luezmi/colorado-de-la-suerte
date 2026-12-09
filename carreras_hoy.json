@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-09 17:00",
+ "actualizado": "2026-12-09 17:05",
  "hipodromos": {
   "San Isidro": {
    "hipodromo": "San Isidro",
@@ -650,44 +650,30 @@
       {
        "puesto": 1,
        "mandil": "8",
-       "caballo": "Tegui",
-       "jockey": "Escudero Joaquín Alejandro"
+       "caballo": "TEGUI",
+       "jockey": "ESCUDERO JOAQUIN ALEJANDRO",
+       "sport": "2.85"
       },
       {
        "puesto": 2,
        "mandil": "6",
-       "caballo": "Seamaster",
-       "jockey": "Weisheim Enrique Carlos Eduardo"
+       "caballo": "SEAMASTER",
+       "jockey": "WEISHEIM ENRIQUE CARLOS E.",
+       "sport": "4.60"
       },
       {
        "puesto": 3,
        "mandil": "5",
-       "caballo": "Lomachenko",
-       "jockey": "Colasso Laureano Vladimir"
+       "caballo": "LOMACHENKO",
+       "jockey": "COLASSO LAUREANO VLADIMIR",
+       "sport": "2.25"
       },
       {
        "puesto": 4,
        "mandil": "1",
-       "caballo": "Trapito Carranza",
-       "jockey": "Toñanez Rafael Facundo"
-      },
-      {
-       "puesto": 5,
-       "mandil": "2",
-       "caballo": "Don Master",
-       "jockey": "Ortíz Rodrigo Alejandro"
-      },
-      {
-       "puesto": 6,
-       "mandil": "7",
-       "caballo": "Latido De Estambul",
-       "jockey": "Córdoba Luis"
-      },
-      {
-       "puesto": 7,
-       "mandil": "4",
-       "caballo": "Netu",
-       "jockey": "Cardozo Diego Nicolás"
+       "caballo": "TRAPITO CARRANZA",
+       "jockey": "TOÑANEZ RAFAEL FACUNDO",
+       "sport": "6.50"
       }
      ],
      "dividendos": [
@@ -698,13 +684,13 @@
       },
       {
        "apuesta": "Segundo",
-       "mandil": "8",
-       "dividendo": "1.30"
+       "mandil": "6",
+       "dividendo": "1.95"
       },
       {
        "apuesta": "Segundo",
-       "mandil": "6",
-       "dividendo": "1.95"
+       "mandil": "8",
+       "dividendo": "1.60"
       },
       {
        "apuesta": "Exacta",
@@ -727,7 +713,6 @@
        "dividendo": "161275.00"
       }
      ],
-     "fuente": "turfpremium",
      "extracto": [
       {
        "apu": "GAN",
@@ -739,7 +724,7 @@
        "apu": "SEG",
        "hit": "01",
        "combinacion": "08",
-       "dividendo": "$ 1,30"
+       "dividendo": "$ 1,60"
       },
       {
        "apu": "",
