@@ -8057,6 +8057,12 @@ tick();dots();getLV();setInterval(function(){tick();dots();},30000);setInterval(
       RESULTADOS[lot][tu] = a;
     }
     var cab = Q.cab || {}, res = Q.res || {};
+    // Lucas 10/12: un turno que todavía no se sorteó nunca se dibuja (descarta números de otro día)
+    var HQ = { Previa: 615, Primera: 720, Matutina: 900, Vespertina: 1080, Nocturna: 1260 }, mq = baQ().m;
+    function aTiempo(t) { return !Q.prueba ? mq >= (HQ[t] || 0) : true; }
+    var cab0 = cab, res0 = res; cab = {}; res = {};
+    for (var la in cab0) for (var ta in cab0[la]) if (aTiempo(ta)) { cab[la] = cab[la] || {}; cab[la][ta] = cab0[la][ta]; }
+    for (var lb in res0) for (var tb in res0[lb]) if (aTiempo(tb)) { res[lb] = res[lb] || {}; res[lb][tb] = res0[lb][tb]; }
     for (var l in cab) for (var t in cab[l]) fill(l, t, 0, cab[l][t]);
     for (var l2 in res) for (var t2 in res[l2]) (res[l2][t2] || []).forEach(function (v, i) { if (i < 20) fill(l2, t2, i, v); });
     // cabeza en el cartel (capa encima de la imagen) para lo que la imagen todavía no trae
