@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-10 18:46",
+ "actualizado": "2026-12-10 19:03",
  "hipodromos": {
   "San Isidro": null,
   "Palermo": null,
@@ -1030,11 +1030,74 @@
      "nro": 10,
      "hora": "19:00",
      "premio": "Caro (Ire) Todo Caballo De 5 Años Y Más Ganadores De 1",
-     "estado": "PROGRAMADA",
+     "estado": "RESULTADO_OFICIAL",
      "distancia": 1000,
-     "llegada": [],
-     "dividendos": [],
-     "extracto": []
+     "llegada": [
+      {
+       "puesto": 1,
+       "mandil": "4",
+       "caballo": "Super Caballero",
+       "jockey": "Martínez Elías Daniel"
+      },
+      {
+       "puesto": 2,
+       "mandil": "7",
+       "caballo": "The Flying Cat",
+       "jockey": "Arias Daniel Eduardo"
+      },
+      {
+       "puesto": 2,
+       "mandil": "8",
+       "caballo": "Cramberry",
+       "jockey": "Menendez Franco Daniel"
+      },
+      {
+       "puesto": 4,
+       "mandil": "2",
+       "caballo": "Gran Kiran",
+       "jockey": "Leyes Benjamín"
+      },
+      {
+       "puesto": 5,
+       "mandil": "1",
+       "caballo": "Batty Fantasy",
+       "jockey": "Mansilla Gonzalo Lautaro"
+      },
+      {
+       "puesto": 6,
+       "mandil": "5",
+       "caballo": "Provocator",
+       "jockey": "Cabrera Aníbal José"
+      },
+      {
+       "puesto": 7,
+       "mandil": "3",
+       "caballo": "Amiguito Santo",
+       "jockey": "Sosa Miguel Ángel Omar"
+      },
+      {
+       "puesto": 8,
+       "mandil": "6",
+       "caballo": "Que Pretexto",
+       "jockey": "Weisheim Enrique Carlos Eduardo"
+      }
+     ],
+     "dividendos": [
+      {
+       "apuesta": "Ganador",
+       "mandil": "4",
+       "dividendo": "7.55"
+      }
+     ],
+     "extracto": [
+      {
+       "apu": "GAN",
+       "hit": "01",
+       "combinacion": "04",
+       "dividendo": "$ 7,55"
+      }
+     ],
+     "fuente": "turfpremium"
     },
     {
      "nro": 11,
