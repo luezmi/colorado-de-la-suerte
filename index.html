@@ -9489,7 +9489,7 @@ if(open_&&(fresh()&&LV.live&&LV.live[CH[sel][0]])!==prev)load();});}catch(e){}}
 window.__qliveGet=function(){getLV();};
 /* Cabeza (ubicación 1) debajo del nombre, desde live.json "cab". Lucas 07/12/2026 */
 var TU=["Previa","Primera","Matutina","Vespertina","Nocturna"];
-function cabOf(name){if(!LV||!LV.cab||(!QP&&LV.fecha!==now().d))return "";var k=-1;if(QP){k=TU.indexOf(QP);}else{var d=new Date(Date.now()-3*3600e3),m=d.getUTCHours()*60+d.getUTCMinutes();for(var i=0;i<ST.def.length;i++)if(m>=ST.def[i]&&m<ST.def[i]+60)k=i;}if(k<0)return "";var tu=TU[k];if(name==="Uruguaya"&&tu!=="Matutina"&&tu!=="Nocturna")return "";var c=LV.cab[name]||{};return c[tu]||"···";}
+function cabOf(name){if(!LV||!LV.cab||(!QP&&LV.fecha!==now().d))return "";var k=-1;if(QP){k=TU.indexOf(QP);}else{var d=new Date(Date.now()-3*3600e3),m=d.getUTCHours()*60+d.getUTCMinutes();for(var i=0;i<ST.def.length;i++){var dur=(d.getUTCDay()===3&&ST.def[i]===1260)?90:60;if(m>=ST.def[i]&&m<ST.def[i]+dur)k=i;}}if(k<0)return "";var tu=TU[k];if(name==="Uruguaya"&&tu!=="Matutina"&&tu!=="Nocturna")return "";var c=LV.cab[name]||{};return c[tu]||"···";}
 function dots(){[].forEach.call(bt.children,function(b,i){b.classList.toggle("on",isOn(CH[i][0]));var e=b.querySelector(".cb");if(e)e.textContent=cabOf(CH[i][0]);});if(typeof tg!=="undefined")tg.classList.toggle("live",!!cur()&&anyOn());}
 var FER=["2026-12-08","2026-12-25","2027-01-01"];
 function now(){var p=new Intl.DateTimeFormat("en-CA",{timeZone:"America/Argentina/Buenos_Aires",year:"numeric",month:"2-digit",day:"2-digit",hour:"2-digit",minute:"2-digit",hourCycle:"h23",weekday:"short"}).formatToParts(new Date()),o={};p.forEach(function(x){o[x.type]=x.value;});return {d:o.year+"-"+o.month+"-"+o.day,m:(+o.hour)*60+(+o.minute),w:o.weekday};}
@@ -9760,6 +9760,7 @@ document.addEventListener("DOMContentLoaded",function(){sync();var b=document.qu
   // [selector, atributo, archivo de día (contiene), archivo dormido, atributos extra de noche]
   var R=[
     [".x-cat image","href","gato_maneki","gato_dormido.webp?v=2",{x:"182.96",y:"24.84",width:"82.23",height:"163.16"}],
+    [".x-cat foreignObject img","src","gato_maneki","gato_dormido.webp?v=2",null],
     ["img.x-duende","src","duende_anim","duende_dormido.webp?v=2",null],
     ["img.x-santa","src","noel3d","noel_dormido.webp?v=2",null],
     ["img.x-xmas","src","xmas_duende_s","duende_dormido_s.webp?v=2",null],
@@ -9779,6 +9780,10 @@ document.addEventListener("DOMContentLoaded",function(){sync();var b=document.qu
       });
     });
   }
+  // 09/12 22:05: el gato de La Fortuna ahora va en <foreignObject><img>; de noche se agranda el cuadro como el dormido original
+  var _ap=apply; apply=function(){_ap();var n=isNight();Array.prototype.forEach.call(document.querySelectorAll(".x-cat foreignObject"),function(fo){
+    if(!fo.__xd)fo.__xd={x:fo.getAttribute("x"),y:fo.getAttribute("y"),width:fo.getAttribute("width"),height:fo.getAttribute("height")};
+    var w=n?{x:"182.96",y:"24.84",width:"82.23",height:"163.16"}:fo.__xd;for(var k in w)fo.setAttribute(k,w[k]);});};
   apply(); setInterval(apply,30000);
   document.addEventListener("visibilitychange",function(){if(!document.hidden)apply();});
 })();
