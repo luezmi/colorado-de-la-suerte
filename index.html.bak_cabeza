@@ -1228,7 +1228,8 @@ else{window.open("https://www.mercadopago.com.ar/","_blank")}return false}
 
         <section class="section" id="aviso-pellegrini" aria-label="Gran Premio Carlos Pellegrini">
 <style>
-#aviso-pellegrini .x-pelle{position:relative;overflow:hidden;border-radius:22px;background:linear-gradient(180deg,#8cd2f5 0%,#5ab4eb 100%);padding:16px 16px 0;color:#0a1e46;box-shadow:0 6px 18px rgba(20,80,140,.18)}
+#aviso-pellegrini .x-pelle{position:relative;overflow:hidden;border-radius:22px;background:#73c3f0 linear-gradient(180deg,#8cd2f5 0%,#5ab4eb 100%);padding:16px 16px 0;color:#0a1e46;box-shadow:0 6px 18px rgba(20,80,140,.18)}
+#aviso-pellegrini .x-pelle{background-color:#73c3f0!important}
 #aviso-pellegrini .x-pelle__head{display:flex;align-items:center;gap:8px;margin:0;font-weight:800;font-size:12px;letter-spacing:.05em;text-transform:uppercase;color:#0a2a5a}
 #aviso-pellegrini .x-pelle__head::before{content:"";width:9px;height:9px;border-radius:50%;background:#ffd60a;box-shadow:0 0 0 2px rgba(255,255,255,.6)}
 #aviso-pellegrini .x-pelle p{margin:6px 0 0;font-size:16px;line-height:1.35}
@@ -1296,14 +1297,14 @@ else{window.open("https://www.mercadopago.com.ar/","_blank")}return false}
           <div class="head">
             <p class="head__eyebrow">Quiniela · miércoles 9 de diciembre de 2026</p>
             <h2>Las cabezas del día, en nuestro cartel.</h2>
-            <p class="head__sub x-updated">Actualizado: miércoles 09/12/2026, 15:35</p>
+            <p class="head__sub x-updated">Actualizado: miércoles 09/12/2026, 18:35</p>
           </div>
           <div>
             <p class="x-hint">Tocá un número para ver los 20 premios</p>
             <p class="x-past" id="q-past" hidden><span class="chip chip--solid" id="q-past-label"></span><button type="button" class="x-histback" id="q-today">Volver a hoy</button></p>
             <div class="x-signscroll">
               <div class="x-sign" id="q-sign">
-                <img src="cartel_cabezas_sitio.jpg?v=1796850713" width="1376" height="849" alt="Cartel de la agencia con las cabezas del día del miércoles 9/12/2026, sorteos Previa, Primera, Matutina, Vespertina y Nocturna: Ciudad, Provincia, Córdoba, Santa Fe, Entre Ríos, Mendoza y Uruguaya" data-fecha="" />
+                <img src="cartel_cabezas_sitio.jpg?v=1796851735" width="1376" height="849" alt="Cartel de la agencia con las cabezas del día del miércoles 9/12/2026, sorteos Previa, Primera, Matutina, Vespertina y Nocturna: Ciudad, Provincia, Córdoba, Santa Fe, Entre Ríos, Mendoza y Uruguaya" data-fecha="" />
                 <img src="cartel_2026-12-07.jpg?v=20261207-2240" width="1376" height="849" alt="Cartel de la agencia con las cabezas del lunes 7/12/2026" data-fecha="2026-12-07" loading="lazy" hidden />
                 <img src="cartel_2026-12-05.jpg?v=20261207-2240" width="1376" height="849" alt="Cartel de la agencia con las cabezas del sábado 5/12/2026" data-fecha="2026-12-05" loading="lazy" hidden />
                 <img src="cartel_2026-12-04.jpg?v=20261207-2240" width="1376" height="849" alt="Cartel de la agencia con las cabezas del viernes 4/12/2026" data-fecha="2026-12-04" loading="lazy" hidden />
@@ -1316,7 +1317,7 @@ else{window.open("https://www.mercadopago.com.ar/","_blank")}return false}
                 <img src="cartel_2026-11-26.jpg?v=20261207-2240" width="1376" height="849" alt="Cartel de la agencia con las cabezas del jueves 26/11/2026" data-fecha="2026-11-26" loading="lazy" hidden />
               </div>
             </div>
-            <p class="x-wabtn-row"><button type="button" class="x-histbtn" id="h-toggle" aria-expanded="false" aria-controls="h-panel"><span aria-hidden="true">📅</span> Ver resultados de otro día</button><button type="button" class="x-dlbtn" id="q-dl"><span aria-hidden="true">⬇</span> Descargar imagen</button><span aria-hidden="true" style="position:absolute!important;width:1px!important;height:1px!important;overflow:hidden!important;clip:rect(0 0 0 0)!important;clip-path:inset(50%)!important;opacity:0!important;pointer-events:none!important;margin:0!important;padding:0!important;border:0!important"><img id="q-gif" src="cabezas_animada.gif?v=20261209-1520" alt="" aria-hidden="true" width="1" height="1" style="width:1px!important;height:1px!important;max-width:1px!important;display:block!important" /></span></p>
+            <p class="x-wabtn-row"><button type="button" class="x-histbtn" id="h-toggle" aria-expanded="false" aria-controls="h-panel"><span aria-hidden="true">📅</span> Ver resultados de otro día</button><button type="button" class="x-dlbtn" id="q-dl"><span aria-hidden="true">⬇</span> Descargar imagen</button><span aria-hidden="true" style="position:absolute!important;width:1px!important;height:1px!important;overflow:hidden!important;clip:rect(0 0 0 0)!important;clip-path:inset(50%)!important;opacity:0!important;pointer-events:none!important;margin:0!important;padding:0!important;border:0!important"><img id="q-gif" src="cabezas_animada.gif?v=20261209-1828" alt="" aria-hidden="true" width="1" height="1" style="width:1px!important;height:1px!important;max-width:1px!important;display:block!important" /></span></p>
             <div class="x-hist" id="h-panel" hidden>
               <div class="x-hist__top">
                 <p class="x-hist__title">Resultados anteriores · elegí la fecha</p>
@@ -1552,7 +1553,8 @@ else{window.open("https://www.mercadopago.com.ar/","_blank")}return false}
             loading="lazy"
             referrerpolicy="no-referrer-when-downgrade"
           ></iframe>
-          <div class="links">
+          <style>.x-solidlinks a.btn{background-color:var(--fill-primary-on)!important;color:var(--text-primary)!important;opacity:1!important}</style>
+          <div class="links x-solidlinks">
             <a class="btn" href="https://www.google.com/maps/dir/?api=1&amp;destination=Sol%C3%ADs%20176%2C%20Congreso%2C%20CABA%2C%20Argentina" target="_blank" rel="noopener">Cómo llegar</a>
             <a class="btn" href="https://wa.me/5491163603490?text=Hola!%20Quiero%20hacer%20una%20jugada" target="_blank" rel="noopener">Escribinos por WhatsApp</a>
           </div>
@@ -1651,25 +1653,25 @@ else{window.open("https://www.mercadopago.com.ar/","_blank")}return false}
           ],
           "Vespertina": [
             "8499",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            ""
+            "6584",
+            "7595",
+            "5079",
+            "8328",
+            "8269",
+            "9012",
+            "9616",
+            "1095",
+            "1867",
+            "0292",
+            "4191",
+            "8960",
+            "0182",
+            "4623",
+            "2091",
+            "0341",
+            "9254",
+            "0182",
+            "3800"
           ]
         },
         "Provincia": {
@@ -1741,25 +1743,25 @@ else{window.open("https://www.mercadopago.com.ar/","_blank")}return false}
           ],
           "Vespertina": [
             "2200",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            ""
+            "8109",
+            "8837",
+            "7647",
+            "2444",
+            "8070",
+            "0309",
+            "0310",
+            "4915",
+            "8430",
+            "6772",
+            "2490",
+            "0133",
+            "7869",
+            "8877",
+            "2808",
+            "0184",
+            "1534",
+            "1599",
+            "9195"
           ]
         },
         "Córdoba": {
@@ -2008,6 +2010,28 @@ else{window.open("https://www.mercadopago.com.ar/","_blank")}return false}
             "4500",
             "1437",
             "9408"
+          ],
+          "Vespertina": [
+            "0910",
+            "3278",
+            "2315",
+            "4247",
+            "7196",
+            "1765",
+            "6135",
+            "3856",
+            "4946",
+            "5381",
+            "5274",
+            "0609",
+            "1464",
+            "9900",
+            "3578",
+            "4006",
+            "8813",
+            "3814",
+            "1174",
+            "1267"
           ]
         },
         "Mendoza": {
@@ -2079,25 +2103,25 @@ else{window.open("https://www.mercadopago.com.ar/","_blank")}return false}
           ],
           "Vespertina": [
             "1321",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            ""
+            "4045",
+            "4061",
+            "3737",
+            "4430",
+            "5706",
+            "9719",
+            "7335",
+            "3307",
+            "8771",
+            "3253",
+            "8338",
+            "5286",
+            "7832",
+            "0019",
+            "0047",
+            "0189",
+            "6697",
+            "7680",
+            "9299"
           ]
         },
         "Uruguaya": {
@@ -3285,7 +3309,7 @@ else{window.open("https://www.mercadopago.com.ar/","_blank")}return false}
       })();
     </script>
     <script type="application/json" id="x-carreras-data">{
- "actualizado": "2026-12-09 18:08",
+ "actualizado": "2026-12-09 20:36",
  "hipodromos": {
   "San Isidro": {
    "hipodromo": "San Isidro",
@@ -4328,51 +4352,701 @@ else{window.open("https://www.mercadopago.com.ar/","_blank")}return false}
      "nro": 9,
      "hora": "18:15",
      "premio": "PREMIO CORSA KIND 2011 (2° TURNO)  (ALTERNATIVA) (OPCIONAL)",
-     "estado": "PROGRAMA_OFICIAL",
+     "estado": "RESULTADO_OFICIAL",
      "distancia": 1400,
-     "llegada": [],
-     "dividendos": [],
-     "extracto": []
+     "llegada": [
+      {
+       "puesto": 1,
+       "mandil": "9",
+       "caballo": "MISS ISADORA",
+       "jockey": "FERNANDES GONCALVES FRANCISCO",
+       "sport": "2.20"
+      },
+      {
+       "puesto": 2,
+       "mandil": "3",
+       "caballo": "EN LAS VEGAS",
+       "jockey": "MOREYRA WILSON ROSARIO",
+       "sport": "3.35"
+      },
+      {
+       "puesto": 3,
+       "mandil": "5",
+       "caballo": "ISTMINA",
+       "jockey": "ALDERETE OSVALDO ADRIAN",
+       "sport": "5.35"
+      },
+      {
+       "puesto": 4,
+       "mandil": "7",
+       "caballo": "FURIA NEGRA",
+       "jockey": "MIRANDA THOMAS EMANUEL",
+       "sport": "11.85"
+      }
+     ],
+     "dividendos": [
+      {
+       "apuesta": "Ganador",
+       "mandil": "9",
+       "dividendo": "2.20"
+      },
+      {
+       "apuesta": "Segundo",
+       "mandil": "3",
+       "dividendo": "1.85"
+      },
+      {
+       "apuesta": "Segundo",
+       "mandil": "9",
+       "dividendo": "1.60"
+      },
+      {
+       "apuesta": "Tercero",
+       "mandil": "3",
+       "dividendo": "1.10"
+      },
+      {
+       "apuesta": "Tercero",
+       "mandil": "5",
+       "dividendo": "1.10"
+      },
+      {
+       "apuesta": "Tercero",
+       "mandil": "9",
+       "dividendo": "1.10"
+      },
+      {
+       "apuesta": "Exacta",
+       "mandil": "9/3",
+       "dividendo": "19100.00"
+      },
+      {
+       "apuesta": "Doble",
+       "mandil": "5/9",
+       "dividendo": "18200.00"
+      },
+      {
+       "apuesta": "Cuaterna",
+       "mandil": "8/7/5/9",
+       "dividendo": "428550.00"
+      },
+      {
+       "apuesta": "Cuatrifecta",
+       "mandil": "9/3/5/7",
+       "dividendo": "115200.00"
+      }
+     ],
+     "extracto": [
+      {
+       "apu": "GAN",
+       "hit": "01",
+       "combinacion": "09",
+       "dividendo": "$ 2,20"
+      },
+      {
+       "apu": "SEG",
+       "hit": "01",
+       "combinacion": "09",
+       "dividendo": "$ 1,60"
+      },
+      {
+       "apu": "",
+       "hit": "01",
+       "combinacion": "03",
+       "dividendo": "$ 1,85"
+      },
+      {
+       "apu": "TER",
+       "hit": "01",
+       "combinacion": "09",
+       "dividendo": "$ 1,10"
+      },
+      {
+       "apu": "",
+       "hit": "01",
+       "combinacion": "03",
+       "dividendo": "$ 1,10"
+      },
+      {
+       "apu": "",
+       "hit": "01",
+       "combinacion": "05",
+       "dividendo": "$ 1,10"
+      },
+      {
+       "apu": "EXA",
+       "hit": "02",
+       "combinacion": "09-03",
+       "dividendo": "$ 19.100,00"
+      },
+      {
+       "apu": "CUA",
+       "hit": "04",
+       "combinacion": "09-03-05-07",
+       "dividendo": "$ 115.200,00"
+      },
+      {
+       "apu": "DOB",
+       "hit": "02",
+       "combinacion": "05-09",
+       "dividendo": "$ 18.200,00"
+      },
+      {
+       "apu": "CTA",
+       "hit": "04",
+       "combinacion": "08-07-05-09",
+       "dividendo": "$ 428.550,00"
+      }
+     ]
     },
     {
      "nro": 10,
      "hora": "18:45",
      "premio": "PREMIO AKI MIRAME 2018  (ALTERNATIVA) (OPCIONAL)",
-     "estado": "PROGRAMA_OFICIAL",
+     "estado": "RESULTADO_OFICIAL",
      "distancia": 1400,
-     "llegada": [],
-     "dividendos": [],
-     "extracto": []
+     "llegada": [
+      {
+       "puesto": 1,
+       "mandil": "8",
+       "caballo": "PLANCINA",
+       "jockey": "CORDOBA LUIS ",
+       "sport": "7.50"
+      },
+      {
+       "puesto": 2,
+       "mandil": "1",
+       "caballo": "SALA DE ARMAS",
+       "jockey": "VALLE MARTIN JAVIER",
+       "sport": "1.55"
+      },
+      {
+       "puesto": 3,
+       "mandil": "4",
+       "caballo": "LEUCOTEA",
+       "jockey": "RECUERO LUCIANO MATIAS",
+       "sport": "6.05"
+      },
+      {
+       "puesto": 4,
+       "mandil": "2",
+       "caballo": "COUNTING STARS",
+       "jockey": "AGUIRRE RAMON ARIEL",
+       "sport": "14.65"
+      }
+     ],
+     "dividendos": [
+      {
+       "apuesta": "Ganador",
+       "mandil": "8",
+       "dividendo": "7.50"
+      },
+      {
+       "apuesta": "Segundo",
+       "mandil": "1",
+       "dividendo": "1.45"
+      },
+      {
+       "apuesta": "Segundo",
+       "mandil": "8",
+       "dividendo": "2.85"
+      },
+      {
+       "apuesta": "Exacta",
+       "mandil": "8/1",
+       "dividendo": "31200.00"
+      },
+      {
+       "apuesta": "Trifecta",
+       "mandil": "8/1/4",
+       "dividendo": "172600.00"
+      },
+      {
+       "apuesta": "Doble",
+       "mandil": "9/8",
+       "dividendo": "89000.00"
+      }
+     ],
+     "extracto": [
+      {
+       "apu": "GAN",
+       "hit": "01",
+       "combinacion": "08",
+       "dividendo": "$ 7,50"
+      },
+      {
+       "apu": "SEG",
+       "hit": "01",
+       "combinacion": "08",
+       "dividendo": "$ 2,85"
+      },
+      {
+       "apu": "",
+       "hit": "01",
+       "combinacion": "01",
+       "dividendo": "$ 1,45"
+      },
+      {
+       "apu": "EXA",
+       "hit": "02",
+       "combinacion": "08-01",
+       "dividendo": "$ 31.200,00"
+      },
+      {
+       "apu": "TRI",
+       "hit": "03",
+       "combinacion": "08-01-04",
+       "dividendo": "$ 172.600,00"
+      },
+      {
+       "apu": "DOB",
+       "hit": "02",
+       "combinacion": "09-08",
+       "dividendo": "$ 89.000,00"
+      }
+     ]
     },
     {
      "nro": 11,
      "hora": "19:15",
      "premio": "PREMIO ASTURIOLA 2020  (ALTERNATIVA) (OPCIONAL)",
-     "estado": "PROGRAMA_OFICIAL",
+     "estado": "RESULTADO_OFICIAL",
      "distancia": 1400,
-     "llegada": [],
-     "dividendos": [],
-     "extracto": []
+     "llegada": [
+      {
+       "puesto": 1,
+       "mandil": "6",
+       "caballo": "SHANIDAR",
+       "jockey": "BORDA GONZALO DAMIAN",
+       "sport": "1.80"
+      },
+      {
+       "puesto": 2,
+       "mandil": "4",
+       "caballo": "NILFGAARD",
+       "jockey": "TOÑANEZ RAFAEL FACUNDO",
+       "sport": "9.05"
+      },
+      {
+       "puesto": 3,
+       "mandil": "2",
+       "caballo": "AYAMONTE",
+       "jockey": "CARABAJAL LUCRECIA MARIANA",
+       "sport": "4.15"
+      },
+      {
+       "puesto": 4,
+       "mandil": "3",
+       "caballo": "FILIPPO",
+       "jockey": "ORTEGA PAVON EDUARDO",
+       "sport": "2.70"
+      }
+     ],
+     "dividendos": [
+      {
+       "apuesta": "Ganador",
+       "mandil": "6",
+       "dividendo": "1.80"
+      },
+      {
+       "apuesta": "Segundo",
+       "mandil": "4",
+       "dividendo": "2.95"
+      },
+      {
+       "apuesta": "Segundo",
+       "mandil": "6",
+       "dividendo": "1.30"
+      },
+      {
+       "apuesta": "Exacta",
+       "mandil": "6/4",
+       "dividendo": "17100.00"
+      },
+      {
+       "apuesta": "Trifecta",
+       "mandil": "6/4/2",
+       "dividendo": "86600.00"
+      },
+      {
+       "apuesta": "Doble",
+       "mandil": "8/6",
+       "dividendo": "31800.00"
+      },
+      {
+       "apuesta": "Triplo",
+       "mandil": "9/8/6",
+       "dividendo": "571250.00"
+      },
+      {
+       "apuesta": "Quintuplo",
+       "mandil": "7/5/9/8/6",
+       "dividendo": "2666650.00"
+      },
+      {
+       "apuesta": "Cuaterna",
+       "mandil": "5/9/8/6",
+       "dividendo": "421000.00"
+      }
+     ],
+     "extracto": [
+      {
+       "apu": "GAN",
+       "hit": "01",
+       "combinacion": "06",
+       "dividendo": "$ 1,80"
+      },
+      {
+       "apu": "SEG",
+       "hit": "01",
+       "combinacion": "06",
+       "dividendo": "$ 1,30"
+      },
+      {
+       "apu": "",
+       "hit": "01",
+       "combinacion": "04",
+       "dividendo": "$ 2,95"
+      },
+      {
+       "apu": "EXA",
+       "hit": "02",
+       "combinacion": "06-04",
+       "dividendo": "$ 17.100,00"
+      },
+      {
+       "apu": "TRI",
+       "hit": "03",
+       "combinacion": "06-04-02",
+       "dividendo": "$ 86.600,00"
+      },
+      {
+       "apu": "DOB",
+       "hit": "02",
+       "combinacion": "08-06",
+       "dividendo": "$ 31.800,00"
+      },
+      {
+       "apu": "TPL",
+       "hit": "03",
+       "combinacion": "09-08-06",
+       "dividendo": "$ 571.250,00"
+      },
+      {
+       "apu": "CTA",
+       "hit": "04",
+       "combinacion": "05-09-08-06",
+       "dividendo": "$ 421.000,00"
+      },
+      {
+       "apu": "QTP",
+       "hit": "05",
+       "combinacion": "07-05-09-08-06",
+       "dividendo": "$ 2.666.650,00"
+      }
+     ]
     },
     {
      "nro": 12,
      "hora": "19:45",
      "premio": "PREMIO ORIGEN ROMANO 2010  (ALTERNATIVA)",
-     "estado": "PROGRAMA_OFICIAL",
+     "estado": "RESULTADO_OFICIAL",
      "distancia": 1100,
-     "llegada": [],
-     "dividendos": [],
-     "extracto": []
+     "llegada": [
+      {
+       "puesto": 1,
+       "mandil": "9",
+       "caballo": "GATO MORO",
+       "jockey": "PAOLONI JUAN PABLO",
+       "sport": "1.60"
+      },
+      {
+       "puesto": 2,
+       "mandil": "4",
+       "caballo": "EL LADO OSCURO",
+       "jockey": "CORDOBA LUIS ",
+       "sport": "8.40"
+      },
+      {
+       "puesto": 3,
+       "mandil": "3",
+       "caballo": "ANGELITO CAMPEON",
+       "jockey": "PERALTA JORGE LUIS",
+       "sport": "7.70"
+      },
+      {
+       "puesto": 4,
+       "mandil": "7",
+       "caballo": "BIEN AHI",
+       "jockey": "NORIEGA COBIAN LUCAS JESUS",
+       "sport": "7.40"
+      }
+     ],
+     "dividendos": [
+      {
+       "apuesta": "Ganador",
+       "mandil": "9",
+       "dividendo": "1.60"
+      },
+      {
+       "apuesta": "Segundo",
+       "mandil": "4",
+       "dividendo": "2.40"
+      },
+      {
+       "apuesta": "Segundo",
+       "mandil": "9",
+       "dividendo": "1.15"
+      },
+      {
+       "apuesta": "Tercero",
+       "mandil": "3",
+       "dividendo": "1.40"
+      },
+      {
+       "apuesta": "Tercero",
+       "mandil": "4",
+       "dividendo": "1.40"
+      },
+      {
+       "apuesta": "Tercero",
+       "mandil": "9",
+       "dividendo": "1.10"
+      },
+      {
+       "apuesta": "Exacta",
+       "mandil": "9/4",
+       "dividendo": "21900.00"
+      },
+      {
+       "apuesta": "Trifecta",
+       "mandil": "9/4/3",
+       "dividendo": "71100.00"
+      },
+      {
+       "apuesta": "Doble",
+       "mandil": "6/9",
+       "dividendo": "5700.00"
+      }
+     ],
+     "extracto": [
+      {
+       "apu": "GAN",
+       "hit": "01",
+       "combinacion": "09",
+       "dividendo": "$ 1,60"
+      },
+      {
+       "apu": "SEG",
+       "hit": "01",
+       "combinacion": "09",
+       "dividendo": "$ 1,15"
+      },
+      {
+       "apu": "",
+       "hit": "01",
+       "combinacion": "04",
+       "dividendo": "$ 2,40"
+      },
+      {
+       "apu": "TER",
+       "hit": "01",
+       "combinacion": "09",
+       "dividendo": "$ 1,10"
+      },
+      {
+       "apu": "",
+       "hit": "01",
+       "combinacion": "04",
+       "dividendo": "$ 1,40"
+      },
+      {
+       "apu": "",
+       "hit": "01",
+       "combinacion": "03",
+       "dividendo": "$ 1,40"
+      },
+      {
+       "apu": "EXA",
+       "hit": "02",
+       "combinacion": "09-04",
+       "dividendo": "$ 21.900,00"
+      },
+      {
+       "apu": "TRI",
+       "hit": "03",
+       "combinacion": "09-04-03",
+       "dividendo": "$ 71.100,00"
+      },
+      {
+       "apu": "DOB",
+       "hit": "02",
+       "combinacion": "06-09",
+       "dividendo": "$ 5.700,00"
+      }
+     ]
     },
     {
      "nro": 13,
      "hora": "20:15",
      "premio": "PREMIO MR. CACHT 2009",
-     "estado": "PROGRAMA_OFICIAL",
+     "estado": "RESULTADO_OFICIAL",
      "distancia": 1400,
-     "llegada": [],
-     "dividendos": [],
-     "extracto": []
+     "llegada": [
+      {
+       "puesto": 1,
+       "mandil": "9",
+       "caballo": "HI NAVY",
+       "jockey": "ASERITO RODRIGUEZ MAXIMILIANO",
+       "sport": "0.00"
+      },
+      {
+       "puesto": 2,
+       "mandil": "3",
+       "caballo": "EL TACURALENSE",
+       "jockey": "LA PALMA MARTIN ANTONIO",
+       "sport": "0.00"
+      },
+      {
+       "puesto": 3,
+       "mandil": "6",
+       "caballo": "GRAN RAYMOND",
+       "jockey": "SOTO SEJAS AXEL ADRIAN",
+       "sport": "0.00"
+      },
+      {
+       "puesto": 4,
+       "mandil": "5",
+       "caballo": "FIXYOU SAM",
+       "jockey": "MANSILLA GONZALO LAUTARO",
+       "sport": "0.00"
+      }
+     ],
+     "dividendos": [
+      {
+       "apuesta": "Ganador",
+       "mandil": "9",
+       "dividendo": "3.70"
+      },
+      {
+       "apuesta": "Segundo",
+       "mandil": "3",
+       "dividendo": "2.80"
+      },
+      {
+       "apuesta": "Segundo",
+       "mandil": "9",
+       "dividendo": "2.70"
+      },
+      {
+       "apuesta": "Tercero",
+       "mandil": "3",
+       "dividendo": "1.65"
+      },
+      {
+       "apuesta": "Tercero",
+       "mandil": "6",
+       "dividendo": "2.00"
+      },
+      {
+       "apuesta": "Tercero",
+       "mandil": "9",
+       "dividendo": "1.15"
+      },
+      {
+       "apuesta": "Imperfecta",
+       "mandil": "3/9",
+       "dividendo": "41750.00"
+      },
+      {
+       "apuesta": "Doble",
+       "mandil": "9/9",
+       "dividendo": "32250.00"
+      },
+      {
+       "apuesta": "Triplo",
+       "mandil": "6/9/9",
+       "dividendo": "47500.00"
+      },
+      {
+       "apuesta": "Cuaterna",
+       "mandil": "8/6/9/9",
+       "dividendo": "350800.00"
+      },
+      {
+       "apuesta": "Cuatrifecta",
+       "mandil": "9/3/6/5",
+       "dividendo": "1299800.00"
+      }
+     ],
+     "extracto": [
+      {
+       "apu": "GAN",
+       "hit": "01",
+       "combinacion": "09",
+       "dividendo": "$ 3,70"
+      },
+      {
+       "apu": "SEG",
+       "hit": "01",
+       "combinacion": "09",
+       "dividendo": "$ 2,70"
+      },
+      {
+       "apu": "",
+       "hit": "01",
+       "combinacion": "03",
+       "dividendo": "$ 2,80"
+      },
+      {
+       "apu": "TER",
+       "hit": "01",
+       "combinacion": "09",
+       "dividendo": "$ 1,15"
+      },
+      {
+       "apu": "",
+       "hit": "01",
+       "combinacion": "03",
+       "dividendo": "$ 1,65"
+      },
+      {
+       "apu": "",
+       "hit": "01",
+       "combinacion": "06",
+       "dividendo": "$ 2,00"
+      },
+      {
+       "apu": "IMP",
+       "hit": "02",
+       "combinacion": "03-09",
+       "dividendo": "$ 41.750,00"
+      },
+      {
+       "apu": "CUA",
+       "hit": "04",
+       "combinacion": "09-03-06-05",
+       "dividendo": "$ 1.299.800,00"
+      },
+      {
+       "apu": "DOB",
+       "hit": "02",
+       "combinacion": "09-09",
+       "dividendo": "$ 32.250,00"
+      },
+      {
+       "apu": "TPL",
+       "hit": "03",
+       "combinacion": "06-09-09",
+       "dividendo": "$ 47.500,00"
+      },
+      {
+       "apu": "CTA",
+       "hit": "04",
+       "combinacion": "08-06-09-09",
+       "dividendo": "$ 350.800,00"
+      }
+     ]
     }
    ]
   },
