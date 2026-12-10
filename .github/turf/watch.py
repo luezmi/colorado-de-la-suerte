@@ -26,14 +26,18 @@ def mins(c, n):
 def sh(*a):
     return subprocess.run(a, capture_output=True, text=True)
 
+prox = [9999]  # minutos hasta la proxima carrera de hoy
+
 def pendientes(d, n):
+    prox[0] = 9999
     hoy = n.strftime('%Y-%m-%d'); out = {}; futuras = False
     for name, h in (d.get('hipodromos') or {}).items():
         if not h or h.get('fecha') != hoy: continue
         for c in h.get('carreras', []):
             m = mins(c, n)
             if m is None: continue
-            if m < 3: futuras = True; continue
+            if m < 3:
+                futuras = True; prox[0] = min(prox[0], -m); continue
             oficial = c.get('estado') == 'RESULTADO_OFICIAL' and c.get('fuente') != 'turfpremium'
             if not oficial and m <= 120:  # 2 h para tomar incrementos tardios
                 out.setdefault(name, []).append(c)
@@ -45,6 +49,8 @@ def paso():
     n = now()
     pend, futuras = pendientes(d, n)
     if not pend:
+        if futuras and prox[0] > 15:  # Lucas 10/12: arrancar recien 15 min antes de la 1.a carrera
+            print('proxima carrera en', round(prox[0]), 'min: salgo'); return False
         return futuras
     cambio = False
     for name, cs in pend.items():
