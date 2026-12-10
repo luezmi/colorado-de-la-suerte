@@ -1438,7 +1438,7 @@ else{window.open("https://www.mercadopago.com.ar/","_blank")}return false}
             <p class="x-past" id="q-past" hidden><span class="chip chip--solid" id="q-past-label"></span><button type="button" class="x-histback" id="q-today">Volver a hoy</button></p>
             <div class="x-signscroll">
               <div class="x-sign" id="q-sign">
-                <img src="cartel_cabezas_sitio.jpg?v=1796915258" width="1376" height="849" alt="Cartel de la agencia con las cabezas del día del miércoles 9/12/2026, sorteos Previa, Primera, Matutina, Vespertina y Nocturna: Ciudad, Provincia, Córdoba, Santa Fe, Entre Ríos, Mendoza y Uruguaya" data-fecha="" />
+                <img src="cartel_cabezas_sitio.jpg?v=1796915427" width="1376" height="849" alt="Cartel de la agencia con las cabezas del día del miércoles 9/12/2026, sorteos Previa, Primera, Matutina, Vespertina y Nocturna: Ciudad, Provincia, Córdoba, Santa Fe, Entre Ríos, Mendoza y Uruguaya" data-fecha="" />
                 <img src="cartel_2026-12-07.jpg?v=20261207-2240" width="1376" height="849" alt="Cartel de la agencia con las cabezas del lunes 7/12/2026" data-fecha="2026-12-07" loading="lazy" hidden />
                 <img src="cartel_2026-12-05.jpg?v=20261207-2240" width="1376" height="849" alt="Cartel de la agencia con las cabezas del sábado 5/12/2026" data-fecha="2026-12-05" loading="lazy" hidden />
                 <img src="cartel_2026-12-04.jpg?v=20261207-2240" width="1376" height="849" alt="Cartel de la agencia con las cabezas del viernes 4/12/2026" data-fecha="2026-12-04" loading="lazy" hidden />
@@ -1451,7 +1451,7 @@ else{window.open("https://www.mercadopago.com.ar/","_blank")}return false}
                 <img src="cartel_2026-11-26.jpg?v=20261207-2240" width="1376" height="849" alt="Cartel de la agencia con las cabezas del jueves 26/11/2026" data-fecha="2026-11-26" loading="lazy" hidden />
               </div>
             </div>
-            <p class="x-wabtn-row"><button type="button" class="x-histbtn" id="h-toggle" aria-expanded="false" aria-controls="h-panel"><span aria-hidden="true">📅</span> Ver resultados de otro día</button><button type="button" class="x-dlbtn" id="q-dl"><span aria-hidden="true">⬇</span> Descargar imagen</button><span aria-hidden="true" style="position:absolute!important;width:1px!important;height:1px!important;overflow:hidden!important;clip:rect(0 0 0 0)!important;clip-path:inset(50%)!important;opacity:0!important;pointer-events:none!important;margin:0!important;padding:0!important;border:0!important"><img id="q-gif" src="cabezas_animada.gif?v=20261210-1206" alt="" aria-hidden="true" width="1" height="1" style="width:1px!important;height:1px!important;max-width:1px!important;display:block!important" /></span></p>
+            <p class="x-wabtn-row"><button type="button" class="x-histbtn" id="h-toggle" aria-expanded="false" aria-controls="h-panel"><span aria-hidden="true">📅</span> Ver resultados de otro día</button><button type="button" class="x-dlbtn" id="q-dl"><span aria-hidden="true">⬇</span> Descargar imagen</button><span aria-hidden="true" style="position:absolute!important;width:1px!important;height:1px!important;overflow:hidden!important;clip:rect(0 0 0 0)!important;clip-path:inset(50%)!important;opacity:0!important;pointer-events:none!important;margin:0!important;padding:0!important;border:0!important"><img id="q-gif" src="cabezas_animada.gif?v=20261210-1210" alt="" aria-hidden="true" width="1" height="1" style="width:1px!important;height:1px!important;max-width:1px!important;display:block!important" /></span></p>
             <div class="x-hist" id="h-panel" hidden>
               <div class="x-hist__top">
                 <p class="x-hist__title">Resultados anteriores · elegí la fecha</p>
@@ -7871,7 +7871,7 @@ var pend=false;function ban(){if(document.getElementById("xNuevo"))return;var b=
 function chk(){if(pend){if(!window.__envivoOn)go();return;}if(busy||document.hidden)return;busy=true;
 fetch(location.pathname+"?fresh="+Date.now(),{cache:"no-store"}).then(function(r){return r.text();}).then(function(t){busy=false;
 var d=document.createElement("div");d.innerHTML=t.replace(/<script[\s\S]*?<\/script>/gi,"");var nv=act(d.textContent||"");
-var k=h(t);var ch=(nv&&base&&nv!==base)||(first!==null&&k!==first);if(first===null)first=k;if(!ch)return;if(tvOn&&soft(t)){base=nv||base;first=k;return;}if(window.__envivoOn){pend=true;ban();return;}go();}).catch(function(){busy=false;});}
+var k=h(t);var ch=(nv&&base&&nv!==base)||(first!==null&&k!==first);if(first===null)first=k;if(!ch)return;if(tvOn&&soft(t)){base=nv||base;first=k;return;}if(window.__envivoOn){pend=true;return;}/* Lucas 10/12: sin cartel; se recarga solo cuando termina el vivo */go();}).catch(function(){busy=false;});}
 setTimeout(chk,1500);setInterval(chk,20000);document.addEventListener("visibilitychange",function(){if(!document.hidden)chk();});})();
 </script>
 <style>
