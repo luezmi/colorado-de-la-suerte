@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-10 18:11",
+ "actualizado": "2026-12-10 18:33",
  "hipodromos": {
   "San Isidro": null,
   "Palermo": null,
@@ -812,11 +812,50 @@
      "nro": 9,
      "hora": "18:30",
      "premio": "Candy Stripes (Usa) Potrillos De 3 Años Que No Hayan Ganado",
-     "estado": "PROGRAMADA",
+     "estado": "RESULTADO_OFICIAL",
      "distancia": 1400,
-     "llegada": [],
-     "dividendos": [],
-     "extracto": []
+     "llegada": [
+      {
+       "puesto": 1,
+       "mandil": "7",
+       "caballo": "Via Del Corso",
+       "jockey": "Enrique Brian Rodrigo"
+      },
+      {
+       "puesto": 2,
+       "mandil": "5",
+       "caballo": "Tiffo",
+       "jockey": "Bascuñan Rodrigo Daniel"
+      },
+      {
+       "puesto": 3,
+       "mandil": "4",
+       "caballo": "Rio Guapo",
+       "jockey": "Borda Gonzalo Damián"
+      },
+      {
+       "puesto": 4,
+       "mandil": "8",
+       "caballo": "Hills Wind",
+       "jockey": "Valdéz Agustina Belén"
+      }
+     ],
+     "dividendos": [
+      {
+       "apuesta": "Ganador",
+       "mandil": "7",
+       "dividendo": "2.20"
+      }
+     ],
+     "extracto": [
+      {
+       "apu": "GAN",
+       "hit": "01",
+       "combinacion": "07",
+       "dividendo": "$ 2,20"
+      }
+     ],
+     "fuente": "turfpremium"
     },
     {
      "nro": 10,
