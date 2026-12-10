@@ -7925,7 +7925,7 @@ Promise.all([j(B+"live.json"+t),j(B+(QP?"quiniela_prueba.json":"quiniela.json")+
 if(L)LV=L;else if(!LV)LV={live:{},cab:{}};var cab={},f=Q&&Q.fecha;if(QP&&Q){LV.fecha=Q.fecha;}
 if(Q&&Q.cab&&(QP||f===now().d))for(var l in Q.cab)for(var tu in Q.cab[l]){cab[l]=cab[l]||{};cab[l][tu]=Q.cab[l][tu];}
 if(L&&L.cab&&L.fecha===(f||L.fecha)&&(QP||L.fecha===now().d))for(var l2 in L.cab)for(var tu2 in L.cab[l2]){if(L.cab[l2][tu2]){cab[l2]=cab[l2]||{};cab[l2][tu2]=L.cab[l2][tu2];}}
-LV.cab=cab;if(QP)LV.fecha=f;else if(!L)LV.fecha=f;window.__QL={fecha:QP?f:(LV.fecha||f),cab:cab,res:(Q&&Q.fecha===(QP?f:now().d)&&Q.res)||{},prueba:QP};
+LV.cab=cab;if(QP)LV.fecha=f;else if(!L)LV.fecha=f;window.__QL={fecha:QP?f:(LV.fecha||f),cab:cab,res:(Q&&Q.fecha===(QP?f:now().d)&&Q.res)||{},letras:(Q&&Q.fecha===(QP?f:now().d)&&Q.letras)||{},prueba:QP};
 dots();if(typeof window.__qBoard==="function")try{window.__qBoard(window.__QL);}catch(e){}
 if(open_&&(fresh()&&LV.live&&LV.live[CH[sel][0]])!==prev)load();});}catch(e){}}
 window.__qliveGet=function(){getLV();};
@@ -8022,7 +8022,7 @@ tick();dots();getLV();setInterval(function(){tick();dots();},30000);setInterval(
     if ((!past || past.hidden) && typeof window.xSignShow === "function") window.xSignShow("");
     return true;
   }
-  var cambiado = vacio();
+  var cambiado = vacio(); var VACIO = cambiado;
   function ensureLayer() {
     if (layer || !sign) return layer;
     layer = document.createElement("div"); layer.className = "x-qlive"; layer.setAttribute("aria-hidden", "true");
@@ -8062,6 +8062,16 @@ tick();dots();getLV();setInterval(function(){tick();dots();},30000);setInterval(
       var c = pos1(RESULTADOS[l3][t3]);
       if (c && !PINTADO[l3 + "|" + t3]) overlay(l3, t3, c);
     }
+    // Lucas 10/12: letras de Ciudad en la fila Letras cuando el cartel es el vacío de hoy
+    var LET = Q.letras || {};
+    if (VACIO) for (var t4 in LET) if (LET[t4] && CX[t4]) {
+      var Lr = ensureLayer(); if (!Lr) break;
+      var id4 = "xq-letras-" + t4, e4 = document.getElementById(id4);
+      if (!e4) { e4 = document.createElement("div"); e4.id = id4; e4.className = "x-qlive__n";
+        e4.style.left = ((CX[t4] - CW / 2) / W * 100) + "%"; e4.style.width = (CW / W * 100) + "%";
+        e4.style.top = (752 / H * 100) + "%"; e4.style.height = (68 / H * 100) + "%"; e4.style.fontSize = "1em"; e4.style.color = "#b3121b"; Lr.appendChild(e4); }
+      if (e4.textContent !== LET[t4]) e4.textContent = LET[t4];
+    }
     var past = document.getElementById("q-past");
     if (layer) layer.hidden = !!(past && !past.hidden);
     if (cambio && (!past || past.hidden) && typeof window.xSignShow === "function") window.xSignShow("");
@@ -8072,7 +8082,7 @@ tick();dots();getLV();setInterval(function(){tick();dots();},30000);setInterval(
     window.xSignShow = function (f) { show.apply(this, arguments); if (layer) layer.hidden = !!f; if (fechaTxt) fechaTxt.hidden = !!f; };
   }
   // página abierta a las 09:59: a las 10:00 cambia sola y vuelve a leer el dato
-  if (!cambiado) var tv = setInterval(function () { if (vacio()) { clearInterval(tv); if (window.__qliveGet) window.__qliveGet(); else if (window.__qGet) window.__qGet(); } }, 15000);
+  if (!cambiado) var tv = setInterval(function () { if (vacio()) { VACIO = true; clearInterval(tv); if (window.__qliveGet) window.__qliveGet(); else if (window.__qGet) window.__qGet(); } }, 15000);
   // Mismo dato y misma relectura que los botones (envivo); si la página no tiene botones, lee sola cada 30 s.
   if (typeof window.__qliveGet === "function") { window.__qliveGet(); if (window.__QL) window.__qBoard(window.__QL); }
   else {
