@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-10 19:10",
+ "actualizado": "2026-12-10 19:55",
  "hipodromos": {
   "San Isidro": null,
   "Palermo": null,
@@ -1158,11 +1158,123 @@
      "nro": 11,
      "hora": "19:30",
      "premio": "Gentle Song Yeguas De 5 Años Y Más Ganadoras De 1 Carrera",
-     "estado": "PROGRAMADA",
+     "estado": "RESULTADO_OFICIAL",
      "distancia": 1200,
-     "llegada": [],
-     "dividendos": [],
-     "extracto": []
+     "llegada": [
+      {
+       "puesto": 1,
+       "mandil": "8",
+       "caballo": "Rare Spun",
+       "jockey": "Weisheim Enrique Carlos Eduardo"
+      },
+      {
+       "puesto": 2,
+       "mandil": "5",
+       "caballo": "Personal Dream",
+       "jockey": "Díaz Isaias Andrés"
+      },
+      {
+       "puesto": 3,
+       "mandil": "9",
+       "caballo": "Gisse",
+       "jockey": "Ortíz Jorge Marcelino"
+      },
+      {
+       "puesto": 4,
+       "mandil": "1",
+       "caballo": "Cinematica Money",
+       "jockey": "Salazar Ramiro Exequiel"
+      },
+      {
+       "puesto": 5,
+       "mandil": "3",
+       "caballo": "Belleza Diversa",
+       "jockey": "Chaves Urbano José"
+      },
+      {
+       "puesto": 6,
+       "mandil": "7",
+       "caballo": "Niata Eva",
+       "jockey": "Borda Gonzalo Damián"
+      },
+      {
+       "puesto": 7,
+       "mandil": "4",
+       "caballo": "Rosa Canina",
+       "jockey": "Villegas Romina Del Valle"
+      }
+     ],
+     "dividendos": [
+      {
+       "apuesta": "Ganador",
+       "mandil": "8",
+       "dividendo": "4.70"
+      },
+      {
+       "apuesta": "Exacta",
+       "mandil": "8/5",
+       "dividendo": "67200.00"
+      },
+      {
+       "apuesta": "Trifecta",
+       "mandil": "8/5/9",
+       "dividendo": "354400.00"
+      },
+      {
+       "apuesta": "Doble",
+       "mandil": "4/8",
+       "dividendo": "128400.00"
+      },
+      {
+       "apuesta": "Triplo",
+       "mandil": "7/4/8",
+       "dividendo": "303700.00"
+      },
+      {
+       "apuesta": "Cuaterna",
+       "mandil": "9/7/4/8",
+       "dividendo": "911500.00"
+      }
+     ],
+     "extracto": [
+      {
+       "apu": "GAN",
+       "hit": "01",
+       "combinacion": "08",
+       "dividendo": "$ 4,70"
+      },
+      {
+       "apu": "EXA",
+       "hit": "02",
+       "combinacion": "08-05",
+       "dividendo": "$ 67.200,00"
+      },
+      {
+       "apu": "TRI",
+       "hit": "03",
+       "combinacion": "08-05-09",
+       "dividendo": "$ 354.400,00"
+      },
+      {
+       "apu": "DOB",
+       "hit": "02",
+       "combinacion": "04-08",
+       "dividendo": "$ 128.400,00"
+      },
+      {
+       "apu": "TPL",
+       "hit": "03",
+       "combinacion": "07-04-08",
+       "dividendo": "$ 303.700,00"
+      },
+      {
+       "apu": "CTA",
+       "hit": "04",
+       "combinacion": "09-07-04-08",
+       "dividendo": "$ 911.500,00"
+      }
+     ],
+     "fuente": "turfpremium"
     }
    ]
   }
