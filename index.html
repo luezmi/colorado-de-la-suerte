@@ -8046,7 +8046,7 @@ tick();dots();getLV();setInterval(function(){tick();dots();},30000);setInterval(
     if (!Q || !hoyPagina(Q.fecha)) return;
     var cambio = false;
     // Lucas 10/12: con el cartel vacío de hoy, el tablero se rearma desde cero en cada lectura, así un número falso que después se corrige desaparece sin recargar.
-    if (VACIO) { for (var k0 in RESULTADOS) delete RESULTADOS[k0]; if (layer) Array.prototype.slice.call(layer.children).forEach(function (e0) { if (e0.id.indexOf("xq-letras-") !== 0) e0.parentNode.removeChild(e0); }); }
+    if (VACIO) { for (var k0 in RESULTADOS) delete RESULTADOS[k0]; }
     function fill(lot, tu, i, v) {
       if (!v || (SOLO[lot] && SOLO[lot].indexOf(tu) < 0)) return;
       RESULTADOS[lot] = RESULTADOS[lot] || {};
@@ -8064,6 +8064,11 @@ tick();dots();getLV();setInterval(function(){tick();dots();},30000);setInterval(
       var c = pos1(RESULTADOS[l3][t3]);
       if (c && !PINTADO[l3 + "|" + t3]) overlay(l3, t3, c);
     }
+    if (VACIO && layer) Array.prototype.slice.call(layer.children).forEach(function (e0) {
+      var m0 = e0.id.match(/^xq-(.+)-(Previa|Primera|Matutina|Vespertina|Nocturna)$/); if (!m0 || m0[1] === "letras") return;
+      var ok0 = false; for (var l5 in RESULTADOS) if (l5.replace(/\W/g, "") === m0[1] && pos1(RESULTADOS[l5][m0[2]])) ok0 = true;
+      if (!ok0) e0.parentNode.removeChild(e0);
+    });
     // Lucas 10/12: letras de Ciudad en la fila Letras cuando el cartel es el vacío de hoy
     var LET = Q.letras || {};
     if (VACIO) for (var t4 in LET) if (LET[t4] && CX[t4]) {
