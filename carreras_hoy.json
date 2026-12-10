@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-10 16:10",
+ "actualizado": "2026-12-10 17:00",
  "hipodromos": {
   "San Isidro": null,
   "Palermo": null,
@@ -392,11 +392,106 @@
      "nro": 5,
      "hora": "16:30",
      "premio": "Clásico Candy's Daughter Yeguas de 4 años y más Edad. Peso por Edad",
-     "estado": "PROGRAMADA",
+     "estado": "RESULTADO_OFICIAL",
      "distancia": 1600,
-     "llegada": [],
-     "dividendos": [],
-     "extracto": []
+     "llegada": [
+      {
+       "puesto": 1,
+       "mandil": "6",
+       "caballo": "End Of Spring",
+       "jockey": "Villagra Juan Cruz"
+      },
+      {
+       "puesto": 2,
+       "mandil": "1",
+       "caballo": "Cancha Rayada",
+       "jockey": "Menendez Franco Daniel"
+      },
+      {
+       "puesto": 3,
+       "mandil": "3",
+       "caballo": "Bachata Queen",
+       "jockey": "Pereyra William"
+      },
+      {
+       "puesto": 4,
+       "mandil": "5",
+       "caballo": "Red Chilly",
+       "jockey": "Guida Lucas"
+      },
+      {
+       "puesto": 5,
+       "mandil": "2",
+       "caballo": "Nipotina",
+       "jockey": "Lencinas Darío Ezequiel"
+      },
+      {
+       "puesto": 6,
+       "mandil": "4",
+       "caballo": "Podoroska",
+       "jockey": "Arias Daniel Eduardo"
+      }
+     ],
+     "dividendos": [
+      {
+       "apuesta": "Ganador",
+       "mandil": "6",
+       "dividendo": "2.20"
+      },
+      {
+       "apuesta": "Exacta",
+       "mandil": "6/1",
+       "dividendo": "4450.00"
+      },
+      {
+       "apuesta": "Trifecta",
+       "mandil": "6/1/3",
+       "dividendo": "8100.00"
+      },
+      {
+       "apuesta": "Doble",
+       "mandil": "3/6",
+       "dividendo": "10600.00"
+      },
+      {
+       "apuesta": "Cuaterna",
+       "mandil": "6/1/3/6",
+       "dividendo": "193000.00"
+      }
+     ],
+     "extracto": [
+      {
+       "apu": "GAN",
+       "hit": "01",
+       "combinacion": "06",
+       "dividendo": "$ 2,20"
+      },
+      {
+       "apu": "EXA",
+       "hit": "02",
+       "combinacion": "06-01",
+       "dividendo": "$ 4.450,00"
+      },
+      {
+       "apu": "TRI",
+       "hit": "03",
+       "combinacion": "06-01-03",
+       "dividendo": "$ 8.100,00"
+      },
+      {
+       "apu": "DOB",
+       "hit": "02",
+       "combinacion": "03-06",
+       "dividendo": "$ 10.600,00"
+      },
+      {
+       "apu": "CTA",
+       "hit": "04",
+       "combinacion": "06-01-03-06",
+       "dividendo": "$ 193.000,00"
+      }
+     ],
+     "fuente": "turfpremium"
     },
     {
      "nro": 6,
