@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-10 17:08",
+ "actualizado": "2026-12-10 17:09",
  "hipodromos": {
   "San Isidro": null,
   "Palermo": null,
@@ -508,15 +508,15 @@
       },
       {
        "puesto": 2,
-       "mandil": "3",
-       "caballo": "Delicioso",
-       "jockey": "Borda Gonzalo Damián"
-      },
-      {
-       "puesto": 2,
        "mandil": "6",
        "caballo": "Misticon",
        "jockey": "Arias Daniel Eduardo"
+      },
+      {
+       "puesto": 3,
+       "mandil": "3",
+       "caballo": "Delicioso",
+       "jockey": "Borda Gonzalo Damián"
       },
       {
        "puesto": 4,
