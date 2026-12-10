@@ -1,6 +1,6 @@
 {
-  "iteration": 0,
-  "url": "https://hark-media-prod.s3.us-west-2.amazonaws.com/sessions/e40ae38e-c639-4230-a10f-b41d0f2bcbf1/artifacts/f140652a-fb8/website/index.html?X-Amz-Algorithm=AWS4-HMAC-SHA256\u0026X-Amz-Checksum-Mode=ENABLED\u0026X-Amz-Credential=ASIAYDK6IPIW47J3FN4X%2F20261210%2Fus-west-2%2Fs3%2Faws4_request\u0026X-Amz-Date=20261210T152814Z\u0026X-Amz-Expires=900\u0026X-Amz-Security-Token=IQoJb3JpZ2luX2VjEEcaCXVzLXdlc3QtMiJIMEYCIQCM6CQesnCwucWW7l5nDuq30OibFR6Pms%2FeeuluhQz5uQIhAMRBHAZWnGZ6mAhi5PXOrYxR%2FVj7fZ%2BDngxmA8gzSFeVKvMECA8QABoMNTU2OTMyODIzNTk3IgwwT%2BQfBx8AgPzgTAMq0ARBcWH5NIww72%2BsOn6QkFIASFVwi%2BHo9x4jCfGii%2B6vBRyNw1u2nrQQY%2F85Hrhy%2B3tCSiAG%2FKBxG6uz87bPdq2oE5teA5tX1WdNztXOIhKE3IUqQMo8lBJPI9gTZ9M%2BHs8%2FKN7qembhMWSoQVNqz0QyHduOKvkcpMrJV3%2Fe%2FTLyH4cPX1Tj5IzfWEroUEYpU6qgGusMxCLcTj6jk0y7LGNXtVzdJ0QJOq2kEHt%2BvAokKAlKIWPVz06dmP4Iwc1RnDVqfFS6uShfqiOyQNq0f1GXFqyDt7e9V57WHBtiWXL4k4nkSNoqxsH6n%2Fc7LldyGCgmDBvB7a7eoGB2%2F1blXXk0d7DPQlqISZzylYW4drq7sPZr7GOEMoLoDnZW7iMUaizgv8AigffRyqYIDuLakLc22yyfGTXXv%2BxLBuo2YW4Um%2Fk9xIAEREbDyBOK7zRPi7o38MjQ0G8%2FpAmSJRslMwngxh%2B2QmwrWmJ6JbYc7b1m40EyJKUeG956RXMYeN3w6RK4VJNxYBvNwE4QNjJWcyMbtcV6totWxGcAVNy1xiJhtGN41nwdRVdrTXZC%2BvLXGk6Ihz6ypbtn6htZFI4AKzAZXj4ytYuYMjXiQwyvRmGy33CIVo2WbILHdVQ79idJOH8j7%2B%2FjA04RKWJXlmiO9SniaRQLXhQWUZxIz5Xjg5avn6RsxPd9sBR2S8%2BcS%2FjxwJgCtqqxmxoCgsFVUBs0rCdWfSIN8N5A51G2jkCCCl%2FKcH3bHhqjZVXBnpk2EaxO7OgI6QfDAc65xxBOn2HbYyOXMI366tgGOpcBl%2Bo3PGZ2Vu6u0usPib%2BuxqAxaMLkCGM%2FjOc15Vr44IgI1SeT5ANmKmb0vvMyGU6Ux0QW7cwWol9bAsCm5iHo0VB4JO7XtFazhec1SEcUswLkvZKNUIaKFtoiyEH3qTVGgOZ5ZSrpNWI7l5YmW%2B2cLj1wbbW3WjIAII3HrEQmZwL1gnje39S5MQ1StVhZ%2BHSt8mcMI5jqGQ%3D%3D\u0026X-Amz-SignedHeaders=host\u0026x-id=GetObject\u0026X-Amz-Signature=ea843186548e8cb71a4fa704b078adc8ba344270076749fae060f39910228383",
+  "iteration": 2,
+  "url": "https://hark-media-prod.s3.us-west-2.amazonaws.com/sessions/e40ae38e-c639-4230-a10f-b41d0f2bcbf1/artifacts/f2531858-4d5/website/index.html?X-Amz-Algorithm=AWS4-HMAC-SHA256\u0026X-Amz-Checksum-Mode=ENABLED\u0026X-Amz-Credential=ASIAYDK6IPIW47J3FN4X%2F20261210%2Fus-west-2%2Fs3%2Faws4_request\u0026X-Amz-Date=20261210T153020Z\u0026X-Amz-Expires=900\u0026X-Amz-Security-Token=IQoJb3JpZ2luX2VjEEcaCXVzLXdlc3QtMiJIMEYCIQCM6CQesnCwucWW7l5nDuq30OibFR6Pms%2FeeuluhQz5uQIhAMRBHAZWnGZ6mAhi5PXOrYxR%2FVj7fZ%2BDngxmA8gzSFeVKvMECA8QABoMNTU2OTMyODIzNTk3IgwwT%2BQfBx8AgPzgTAMq0ARBcWH5NIww72%2BsOn6QkFIASFVwi%2BHo9x4jCfGii%2B6vBRyNw1u2nrQQY%2F85Hrhy%2B3tCSiAG%2FKBxG6uz87bPdq2oE5teA5tX1WdNztXOIhKE3IUqQMo8lBJPI9gTZ9M%2BHs8%2FKN7qembhMWSoQVNqz0QyHduOKvkcpMrJV3%2Fe%2FTLyH4cPX1Tj5IzfWEroUEYpU6qgGusMxCLcTj6jk0y7LGNXtVzdJ0QJOq2kEHt%2BvAokKAlKIWPVz06dmP4Iwc1RnDVqfFS6uShfqiOyQNq0f1GXFqyDt7e9V57WHBtiWXL4k4nkSNoqxsH6n%2Fc7LldyGCgmDBvB7a7eoGB2%2F1blXXk0d7DPQlqISZzylYW4drq7sPZr7GOEMoLoDnZW7iMUaizgv8AigffRyqYIDuLakLc22yyfGTXXv%2BxLBuo2YW4Um%2Fk9xIAEREbDyBOK7zRPi7o38MjQ0G8%2FpAmSJRslMwngxh%2B2QmwrWmJ6JbYc7b1m40EyJKUeG956RXMYeN3w6RK4VJNxYBvNwE4QNjJWcyMbtcV6totWxGcAVNy1xiJhtGN41nwdRVdrTXZC%2BvLXGk6Ihz6ypbtn6htZFI4AKzAZXj4ytYuYMjXiQwyvRmGy33CIVo2WbILHdVQ79idJOH8j7%2B%2FjA04RKWJXlmiO9SniaRQLXhQWUZxIz5Xjg5avn6RsxPd9sBR2S8%2BcS%2FjxwJgCtqqxmxoCgsFVUBs0rCdWfSIN8N5A51G2jkCCCl%2FKcH3bHhqjZVXBnpk2EaxO7OgI6QfDAc65xxBOn2HbYyOXMI366tgGOpcBl%2Bo3PGZ2Vu6u0usPib%2BuxqAxaMLkCGM%2FjOc15Vr44IgI1SeT5ANmKmb0vvMyGU6Ux0QW7cwWol9bAsCm5iHo0VB4JO7XtFazhec1SEcUswLkvZKNUIaKFtoiyEH3qTVGgOZ5ZSrpNWI7l5YmW%2B2cLj1wbbW3WjIAII3HrEQmZwL1gnje39S5MQ1StVhZ%2BHSt8mcMI5jqGQ%3D%3D\u0026X-Amz-SignedHeaders=host\u0026x-id=GetObject\u0026X-Amz-Signature=b6b289a5d6af143d9925311bceb25307b0aab1a7508c8f94d622d5cd528d2547",
   "viewports": [
     {
       "width": 375,
@@ -15,115 +15,19 @@
           "required": 4.5
         },
         {
-          "selector": "#xq-Ciudad-Previa",
-          "text": "2694",
-          "ratio": 1.32,
-          "fg": "#111111",
-          "bg": "#2a2a2d",
+          "selector": "aside.callout.x-live-on \u003e div.x-live.on \u003e div.x-live__btns \u003e button",
+          "text": "Ciudad",
+          "ratio": 1.09,
+          "fg": "#f5f5f7",
+          "bg": "#ffffff",
           "required": 3
         },
         {
-          "selector": "#xq-Ciudad-Primera",
+          "selector": "div.x-live.on \u003e div.x-live__btns \u003e button \u003e span.cb",
           "text": "7224",
-          "ratio": 1.32,
-          "fg": "#111111",
-          "bg": "#2a2a2d",
-          "required": 3
-        },
-        {
-          "selector": "#xq-Provincia-Previa",
-          "text": "4697",
-          "ratio": 1.32,
-          "fg": "#111111",
-          "bg": "#2a2a2d",
-          "required": 3
-        },
-        {
-          "selector": "#xq-Provincia-Primera",
-          "text": "0609",
-          "ratio": 1.32,
-          "fg": "#111111",
-          "bg": "#2a2a2d",
-          "required": 3
-        },
-        {
-          "selector": "#xq-Crdoba-Previa",
-          "text": "5023",
-          "ratio": 1.32,
-          "fg": "#111111",
-          "bg": "#2a2a2d",
-          "required": 3
-        },
-        {
-          "selector": "#xq-Crdoba-Primera",
-          "text": "9877",
-          "ratio": 1.32,
-          "fg": "#111111",
-          "bg": "#2a2a2d",
-          "required": 3
-        },
-        {
-          "selector": "#xq-EntreRos-Previa",
-          "text": "2804",
-          "ratio": 1.32,
-          "fg": "#111111",
-          "bg": "#2a2a2d",
-          "required": 3
-        },
-        {
-          "selector": "#xq-EntreRos-Primera",
-          "text": "1720",
-          "ratio": 1.32,
-          "fg": "#111111",
-          "bg": "#2a2a2d",
-          "required": 3
-        },
-        {
-          "selector": "#xq-Mendoza-Previa",
-          "text": "9273",
-          "ratio": 1.32,
-          "fg": "#111111",
-          "bg": "#2a2a2d",
-          "required": 3
-        },
-        {
-          "selector": "#xq-Mendoza-Primera",
-          "text": "1615",
-          "ratio": 1.32,
-          "fg": "#111111",
-          "bg": "#2a2a2d",
-          "required": 3
-        },
-        {
-          "selector": "#xq-SantaFe-Previa",
-          "text": "3998",
-          "ratio": 1.32,
-          "fg": "#111111",
-          "bg": "#2a2a2d",
-          "required": 3
-        },
-        {
-          "selector": "#xq-SantaFe-Primera",
-          "text": "8802",
-          "ratio": 1.32,
-          "fg": "#111111",
-          "bg": "#2a2a2d",
-          "required": 3
-        },
-        {
-          "selector": "#xq-letras-Previa",
-          "text": "ALNX",
-          "ratio": 2.06,
-          "fg": "#b3121b",
-          "bg": "#2a2a2d",
-          "required": 3
-        },
-        {
-          "selector": "#xq-letras-Primera",
-          "text": "AEZZ",
-          "ratio": 2.06,
-          "fg": "#b3121b",
-          "bg": "#2a2a2d",
+          "ratio": 1.09,
+          "fg": "#f5f5f7",
+          "bg": "#ffffff",
           "required": 3
         },
         {
@@ -139,156 +43,8 @@
     {
       "width": 768,
       "height": 1024,
-      "buttons_skipped": true
-    },
-    {
-      "width": 1280,
-      "height": 800,
+      "buttons_skipped": true,
       "low_contrast": [
-        {
-          "selector": "div.page \u003e header.nav.glass \u003e nav.seg \u003e a",
-          "text": "Quiniela",
-          "ratio": 1.09,
-          "fg": "#f5f5f7",
-          "bg": "#ffffff",
-          "required": 4.5
-        },
-        {
-          "selector": "#xq-Ciudad-Previa",
-          "text": "2694",
-          "ratio": 1.32,
-          "fg": "#111111",
-          "bg": "#2a2a2d",
-          "required": 3
-        },
-        {
-          "selector": "#xq-Ciudad-Primera",
-          "text": "7224",
-          "ratio": 1.32,
-          "fg": "#111111",
-          "bg": "#2a2a2d",
-          "required": 3
-        },
-        {
-          "selector": "#xq-Provincia-Previa",
-          "text": "4697",
-          "ratio": 1.32,
-          "fg": "#111111",
-          "bg": "#2a2a2d",
-          "required": 3
-        },
-        {
-          "selector": "#xq-Provincia-Primera",
-          "text": "0609",
-          "ratio": 1.32,
-          "fg": "#111111",
-          "bg": "#2a2a2d",
-          "required": 3
-        },
-        {
-          "selector": "#xq-Crdoba-Previa",
-          "text": "5023",
-          "ratio": 1.32,
-          "fg": "#111111",
-          "bg": "#2a2a2d",
-          "required": 3
-        },
-        {
-          "selector": "#xq-Crdoba-Primera",
-          "text": "9877",
-          "ratio": 1.32,
-          "fg": "#111111",
-          "bg": "#2a2a2d",
-          "required": 3
-        },
-        {
-          "selector": "#xq-EntreRos-Previa",
-          "text": "2804",
-          "ratio": 1.32,
-          "fg": "#111111",
-          "bg": "#2a2a2d",
-          "required": 3
-        },
-        {
-          "selector": "#xq-EntreRos-Primera",
-          "text": "1720",
-          "ratio": 1.32,
-          "fg": "#111111",
-          "bg": "#2a2a2d",
-          "required": 3
-        },
-        {
-          "selector": "#xq-Mendoza-Previa",
-          "text": "9273",
-          "ratio": 1.32,
-          "fg": "#111111",
-          "bg": "#2a2a2d",
-          "required": 3
-        },
-        {
-          "selector": "#xq-Mendoza-Primera",
-          "text": "1615",
-          "ratio": 1.32,
-          "fg": "#111111",
-          "bg": "#2a2a2d",
-          "required": 3
-        },
-        {
-          "selector": "#xq-SantaFe-Previa",
-          "text": "3998",
-          "ratio": 1.32,
-          "fg": "#111111",
-          "bg": "#2a2a2d",
-          "required": 3
-        },
-        {
-          "selector": "#xq-SantaFe-Primera",
-          "text": "8802",
-          "ratio": 1.32,
-          "fg": "#111111",
-          "bg": "#2a2a2d",
-          "required": 3
-        },
-        {
-          "selector": "#xq-letras-Previa",
-          "text": "ALNX",
-          "ratio": 2.06,
-          "fg": "#b3121b",
-          "bg": "#2a2a2d",
-          "required": 3
-        },
-        {
-          "selector": "#xq-letras-Primera",
-          "text": "AEZZ",
-          "ratio": 2.06,
-          "fg": "#b3121b",
-          "bg": "#2a2a2d",
-          "required": 3
-        },
-        {
-          "selector": "#q-modal-title",
-          "text": "Lotería de Mendoza · Primera · 10/12/202",
-          "ratio": 1.09,
-          "fg": "#f5f5f7",
-          "bg": "#ffffff",
-          "required": 3
-        },
-        {
-          "selector": "div.x-premios \u003e ol \u003e li.is-cabeza \u003e span.x-premios__pos",
-          "text": "1 · Cabeza",
-          "ratio": 1.09,
-          "fg": "#f5f5f7",
-          "bg": "#ffffff",
-          "required": 4.5
-        },
-        {
-          "selector": "div.x-premios \u003e ol \u003e li.is-cabeza \u003e span.x-premios__num",
-          "text": "1615",
-          "ratio": 1.09,
-          "fg": "#f5f5f7",
-          "bg": "#ffffff",
-          "required": 3
-        },
         {
           "selector": "main.main \u003e section.section \u003e div.links.x-solidlinks \u003e a.btn",
           "text": "Cómo llegar",
@@ -298,6 +54,10 @@
           "required": 4.5
         }
       ]
+    },
+    {
+      "width": 1280,
+      "height": 800
     }
   ]
 }
