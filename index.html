@@ -1427,6 +1427,53 @@ else{window.open("https://www.mercadopago.com.ar/","_blank")}return false}
 
         
 
+        <section class="section" id="quiniela" data-nav="Quiniela">
+          <div class="head">
+            <p class="head__eyebrow">Quiniela · miércoles 9 de diciembre de 2026</p>
+            <h2>Las cabezas del día, en nuestro cartel.</h2>
+            <p class="head__sub x-updated">Actualizado: miércoles 09/12/2026, 21:32</p>
+          </div>
+          <div>
+            <p class="x-hint">Tocá un número para ver los 20 premios</p>
+            <p class="x-past" id="q-past" hidden><span class="chip chip--solid" id="q-past-label"></span><button type="button" class="x-histback" id="q-today">Volver a hoy</button></p>
+            <div class="x-signscroll">
+              <div class="x-sign" id="q-sign">
+                <img src="cartel_cabezas_sitio.jpg?v=1796865057" width="1376" height="849" alt="Cartel de la agencia con las cabezas del día del miércoles 9/12/2026, sorteos Previa, Primera, Matutina, Vespertina y Nocturna: Ciudad, Provincia, Córdoba, Santa Fe, Entre Ríos, Mendoza y Uruguaya" data-fecha="" />
+                <img src="cartel_2026-12-07.jpg?v=20261207-2240" width="1376" height="849" alt="Cartel de la agencia con las cabezas del lunes 7/12/2026" data-fecha="2026-12-07" loading="lazy" hidden />
+                <img src="cartel_2026-12-05.jpg?v=20261207-2240" width="1376" height="849" alt="Cartel de la agencia con las cabezas del sábado 5/12/2026" data-fecha="2026-12-05" loading="lazy" hidden />
+                <img src="cartel_2026-12-04.jpg?v=20261207-2240" width="1376" height="849" alt="Cartel de la agencia con las cabezas del viernes 4/12/2026" data-fecha="2026-12-04" loading="lazy" hidden />
+                <img src="cartel_2026-12-03.jpg?v=20261207-2240" width="1376" height="849" alt="Cartel de la agencia con las cabezas del jueves 3/12/2026" data-fecha="2026-12-03" loading="lazy" hidden />
+                <img src="cartel_2026-12-02.jpg?v=20261207-2240" width="1376" height="849" alt="Cartel de la agencia con las cabezas del miércoles 2/12/2026" data-fecha="2026-12-02" loading="lazy" hidden />
+                <img src="cartel_2026-12-01.jpg?v=20261207-2240" width="1376" height="849" alt="Cartel de la agencia con las cabezas del martes 1/12/2026" data-fecha="2026-12-01" loading="lazy" hidden />
+                <img src="cartel_2026-11-30.jpg?v=20261207-2240" width="1376" height="849" alt="Cartel de la agencia con las cabezas del lunes 30/11/2026" data-fecha="2026-11-30" loading="lazy" hidden />
+                <img src="cartel_2026-11-28.jpg?v=20261207-2240" width="1376" height="849" alt="Cartel de la agencia con las cabezas del sábado 28/11/2026" data-fecha="2026-11-28" loading="lazy" hidden />
+                <img src="cartel_2026-11-27.jpg?v=20261207-2240" width="1376" height="849" alt="Cartel de la agencia con las cabezas del viernes 27/11/2026" data-fecha="2026-11-27" loading="lazy" hidden />
+                <img src="cartel_2026-11-26.jpg?v=20261207-2240" width="1376" height="849" alt="Cartel de la agencia con las cabezas del jueves 26/11/2026" data-fecha="2026-11-26" loading="lazy" hidden />
+              </div>
+            </div>
+            <p class="x-wabtn-row"><button type="button" class="x-histbtn" id="h-toggle" aria-expanded="false" aria-controls="h-panel"><span aria-hidden="true">📅</span> Ver resultados de otro día</button><button type="button" class="x-dlbtn" id="q-dl"><span aria-hidden="true">⬇</span> Descargar imagen</button><span aria-hidden="true" style="position:absolute!important;width:1px!important;height:1px!important;overflow:hidden!important;clip:rect(0 0 0 0)!important;clip-path:inset(50%)!important;opacity:0!important;pointer-events:none!important;margin:0!important;padding:0!important;border:0!important"><img id="q-gif" src="cabezas_animada.gif?v=20261209-1828" alt="" aria-hidden="true" width="1" height="1" style="width:1px!important;height:1px!important;max-width:1px!important;display:block!important" /></span></p>
+            <div class="x-hist" id="h-panel" hidden>
+              <div class="x-hist__top">
+                <p class="x-hist__title">Resultados anteriores · elegí la fecha</p>
+                <button type="button" class="x-histback" id="h-close">Volver</button>
+              </div>
+              <div class="x-dates" id="h-dates" role="group" aria-label="Fechas de los últimos 10 días de sorteo"></div>
+            </div>
+            <p class="x-wabtn-row"><a class="x-wabtn" href="https://wa.me/5491163603490?text=Hola!%20Quiero%20jugar%20a%20la%20Quiniela" target="_blank" rel="noopener"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><use href="#x-wa-ico" /></svg>Jugá por WhatsApp</a></p>
+          </div>
+          <dialog class="x-modal" id="q-modal" aria-labelledby="q-modal-title">
+            <div class="x-modal__in">
+              <div class="x-modal__top">
+                <h3 class="x-modal__title" id="q-modal-title"></h3>
+                <button type="button" class="x-modal__close" id="q-modal-close" aria-label="Cerrar">
+                  <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg>
+                </button>
+              </div>
+              <div class="x-premios" id="q-premios"></div>
+            </div>
+          </dialog>
+        </section>
+
         <section class="section" id="aviso-pellegrini" aria-label="Gran Premio Carlos Pellegrini">
 <style>
 #aviso-pellegrini .x-pelle{position:relative;overflow:hidden;border-radius:22px;background:#73c3f0 linear-gradient(180deg,#8cd2f5 0%,#5ab4eb 100%);padding:16px 16px 0;color:#0a1e46;box-shadow:0 6px 18px rgba(20,80,140,.18)}
@@ -1492,53 +1539,6 @@ else{window.open("https://www.mercadopago.com.ar/","_blank")}return false}
             <p class="x-wabtn-row" id="turf-revista"><a class="x-histbtn" href="revista_turf.pdf?v=20261210" download="Jueves 10-12.pdf" target="_blank" rel="noopener"><span aria-hidden="true">📥</span> Descargar revista <span id="turf-revista-name">(Jueves 10-12)</span></a></p>
             <p class="x-wabtn-row"><a class="x-wabtn" href="https://wa.me/5491163603490?text=Hola!%20Quiero%20jugar%20al%20Turfito" target="_blank" rel="noopener"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><use href="#x-wa-ico" /></svg>Jugá Turfito por WhatsApp</a></p>
           </div>
-        </section>
-
-        <section class="section" id="quiniela" data-nav="Quiniela">
-          <div class="head">
-            <p class="head__eyebrow">Quiniela · miércoles 9 de diciembre de 2026</p>
-            <h2>Las cabezas del día, en nuestro cartel.</h2>
-            <p class="head__sub x-updated">Actualizado: miércoles 09/12/2026, 21:32</p>
-          </div>
-          <div>
-            <p class="x-hint">Tocá un número para ver los 20 premios</p>
-            <p class="x-past" id="q-past" hidden><span class="chip chip--solid" id="q-past-label"></span><button type="button" class="x-histback" id="q-today">Volver a hoy</button></p>
-            <div class="x-signscroll">
-              <div class="x-sign" id="q-sign">
-                <img src="cartel_cabezas_sitio.jpg?v=1796865057" width="1376" height="849" alt="Cartel de la agencia con las cabezas del día del miércoles 9/12/2026, sorteos Previa, Primera, Matutina, Vespertina y Nocturna: Ciudad, Provincia, Córdoba, Santa Fe, Entre Ríos, Mendoza y Uruguaya" data-fecha="" />
-                <img src="cartel_2026-12-07.jpg?v=20261207-2240" width="1376" height="849" alt="Cartel de la agencia con las cabezas del lunes 7/12/2026" data-fecha="2026-12-07" loading="lazy" hidden />
-                <img src="cartel_2026-12-05.jpg?v=20261207-2240" width="1376" height="849" alt="Cartel de la agencia con las cabezas del sábado 5/12/2026" data-fecha="2026-12-05" loading="lazy" hidden />
-                <img src="cartel_2026-12-04.jpg?v=20261207-2240" width="1376" height="849" alt="Cartel de la agencia con las cabezas del viernes 4/12/2026" data-fecha="2026-12-04" loading="lazy" hidden />
-                <img src="cartel_2026-12-03.jpg?v=20261207-2240" width="1376" height="849" alt="Cartel de la agencia con las cabezas del jueves 3/12/2026" data-fecha="2026-12-03" loading="lazy" hidden />
-                <img src="cartel_2026-12-02.jpg?v=20261207-2240" width="1376" height="849" alt="Cartel de la agencia con las cabezas del miércoles 2/12/2026" data-fecha="2026-12-02" loading="lazy" hidden />
-                <img src="cartel_2026-12-01.jpg?v=20261207-2240" width="1376" height="849" alt="Cartel de la agencia con las cabezas del martes 1/12/2026" data-fecha="2026-12-01" loading="lazy" hidden />
-                <img src="cartel_2026-11-30.jpg?v=20261207-2240" width="1376" height="849" alt="Cartel de la agencia con las cabezas del lunes 30/11/2026" data-fecha="2026-11-30" loading="lazy" hidden />
-                <img src="cartel_2026-11-28.jpg?v=20261207-2240" width="1376" height="849" alt="Cartel de la agencia con las cabezas del sábado 28/11/2026" data-fecha="2026-11-28" loading="lazy" hidden />
-                <img src="cartel_2026-11-27.jpg?v=20261207-2240" width="1376" height="849" alt="Cartel de la agencia con las cabezas del viernes 27/11/2026" data-fecha="2026-11-27" loading="lazy" hidden />
-                <img src="cartel_2026-11-26.jpg?v=20261207-2240" width="1376" height="849" alt="Cartel de la agencia con las cabezas del jueves 26/11/2026" data-fecha="2026-11-26" loading="lazy" hidden />
-              </div>
-            </div>
-            <p class="x-wabtn-row"><button type="button" class="x-histbtn" id="h-toggle" aria-expanded="false" aria-controls="h-panel"><span aria-hidden="true">📅</span> Ver resultados de otro día</button><button type="button" class="x-dlbtn" id="q-dl"><span aria-hidden="true">⬇</span> Descargar imagen</button><span aria-hidden="true" style="position:absolute!important;width:1px!important;height:1px!important;overflow:hidden!important;clip:rect(0 0 0 0)!important;clip-path:inset(50%)!important;opacity:0!important;pointer-events:none!important;margin:0!important;padding:0!important;border:0!important"><img id="q-gif" src="cabezas_animada.gif?v=20261209-1828" alt="" aria-hidden="true" width="1" height="1" style="width:1px!important;height:1px!important;max-width:1px!important;display:block!important" /></span></p>
-            <div class="x-hist" id="h-panel" hidden>
-              <div class="x-hist__top">
-                <p class="x-hist__title">Resultados anteriores · elegí la fecha</p>
-                <button type="button" class="x-histback" id="h-close">Volver</button>
-              </div>
-              <div class="x-dates" id="h-dates" role="group" aria-label="Fechas de los últimos 10 días de sorteo"></div>
-            </div>
-            <p class="x-wabtn-row"><a class="x-wabtn" href="https://wa.me/5491163603490?text=Hola!%20Quiero%20jugar%20a%20la%20Quiniela" target="_blank" rel="noopener"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><use href="#x-wa-ico" /></svg>Jugá por WhatsApp</a></p>
-          </div>
-          <dialog class="x-modal" id="q-modal" aria-labelledby="q-modal-title">
-            <div class="x-modal__in">
-              <div class="x-modal__top">
-                <h3 class="x-modal__title" id="q-modal-title"></h3>
-                <button type="button" class="x-modal__close" id="q-modal-close" aria-label="Cerrar">
-                  <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg>
-                </button>
-              </div>
-              <div class="x-premios" id="q-premios"></div>
-            </div>
-          </dialog>
         </section>
 
         <section class="section" id="juegos" data-nav="Juegos">
