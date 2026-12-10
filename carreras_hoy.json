@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-10 18:33",
+ "actualizado": "2026-12-10 18:37",
  "hipodromos": {
   "San Isidro": null,
   "Palermo": null,
@@ -838,6 +838,54 @@
        "mandil": "8",
        "caballo": "Hills Wind",
        "jockey": "Valdéz Agustina Belén"
+      },
+      {
+       "puesto": 5,
+       "mandil": "11",
+       "caballo": "Puro Misterio",
+       "jockey": "Villagra Juan Cruz"
+      },
+      {
+       "puesto": 6,
+       "mandil": "6",
+       "caballo": "Nochero Lu",
+       "jockey": "Chaves Urbano José"
+      },
+      {
+       "puesto": 7,
+       "mandil": "2",
+       "caballo": "Gaziler",
+       "jockey": "Martínez Elías Daniel"
+      },
+      {
+       "puesto": 8,
+       "mandil": "9",
+       "caballo": "Nashville Song",
+       "jockey": "Fernández Luis Miguel"
+      },
+      {
+       "puesto": 9,
+       "mandil": "12",
+       "caballo": "Sol Risk",
+       "jockey": "Noriega Cobian Lucas Jesús"
+      },
+      {
+       "puesto": 10,
+       "mandil": "10",
+       "caballo": "Viejo Bagual",
+       "jockey": "Paoloni Juan Pablo"
+      },
+      {
+       "puesto": 11,
+       "mandil": "3",
+       "caballo": "Belmondo",
+       "jockey": "Leyes Benjamín"
+      },
+      {
+       "puesto": 12,
+       "mandil": "1",
+       "caballo": "El Achispado",
+       "jockey": "Mendez Kevin Emmanuel"
       }
      ],
      "dividendos": [
