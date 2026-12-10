@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-10 14:48",
+ "actualizado": "2026-12-10 15:07",
  "hipodromos": {
   "San Isidro": null,
   "Palermo": null,
@@ -117,11 +117,56 @@
      "nro": 2,
      "hora": "15:00",
      "premio": "City Girl Yeguas De 5 Años Y Más Ganadoras De 2 Carreras",
-     "estado": "PROGRAMADA",
+     "estado": "RESULTADO_OFICIAL",
      "distancia": 1100,
-     "llegada": [],
-     "dividendos": [],
-     "extracto": []
+     "llegada": [
+      {
+       "puesto": 1,
+       "mandil": "6",
+       "caballo": "Marine Force",
+       "jockey": "Weisheim Enrique Carlos Eduardo"
+      },
+      {
+       "puesto": 2,
+       "mandil": "1",
+       "caballo": "La Gota Dulce",
+       "jockey": "Enrique Brian Rodrigo"
+      },
+      {
+       "puesto": 3,
+       "mandil": "7",
+       "caballo": "Lady Trigger",
+       "jockey": "Pereyra William"
+      },
+      {
+       "puesto": 4,
+       "mandil": "5",
+       "caballo": "Marian Hit",
+       "jockey": "Larrea Frutos Thiago Ever"
+      },
+      {
+       "puesto": 5,
+       "mandil": "4",
+       "caballo": "Must Be Talking",
+       "jockey": "Fernández Mario Enrique"
+      }
+     ],
+     "dividendos": [
+      {
+       "apuesta": "Ganador",
+       "mandil": "6",
+       "dividendo": "8.20"
+      }
+     ],
+     "extracto": [
+      {
+       "apu": "GAN",
+       "hit": "01",
+       "combinacion": "06",
+       "dividendo": "$ 8,20"
+      }
+     ],
+     "fuente": "turfpremium"
     },
     {
      "nro": 3,
