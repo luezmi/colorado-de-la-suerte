@@ -1230,14 +1230,14 @@ else{window.open("https://www.mercadopago.com.ar/","_blank")}return false}
           <div class="head">
             
             <h2>Las cabezas del día, en nuestro cartel.</h2>
-            <p class="head__sub x-updated">Actualizado: jueves 10/12/2026, 12:27</p>
+            <p class="head__sub x-updated">Actualizado: jueves 10/12/2026, 15:32</p>
           </div>
           <div>
             <p class="x-hint">Tocá un número para ver los 20 premios</p>
             <p class="x-past" id="q-past" hidden><span class="chip chip--solid" id="q-past-label"></span><button type="button" class="x-histback" id="q-today">Volver a hoy</button></p>
             <div class="x-signscroll">
               <div class="x-sign" id="q-sign">
-                <img src="cartel_cabezas_sitio.jpg?v=1796926445" width="1376" height="849" alt="Cartel de la agencia con las cabezas del día del jueves 10/12/2026, sorteos Previa, Primera, Matutina, Vespertina y Nocturna: Ciudad, Provincia, Córdoba, Santa Fe, Entre Ríos, Mendoza y Uruguaya" data-fecha="" />
+                <img src="cartel_cabezas_sitio.jpg?v=1012m" width="1376" height="849" alt="Cartel de la agencia con las cabezas del día del jueves 10/12/2026, sorteos Previa, Primera, Matutina, Vespertina y Nocturna: Ciudad, Provincia, Córdoba, Santa Fe, Entre Ríos, Mendoza y Uruguaya" data-fecha="" />
                 <img src="cartel_2026-12-07.jpg?v=20261207-2240" width="1376" height="849" alt="Cartel de la agencia con las cabezas del lunes 7/12/2026" data-fecha="2026-12-07" loading="lazy" hidden />
                 <img src="cartel_2026-12-05.jpg?v=20261207-2240" width="1376" height="849" alt="Cartel de la agencia con las cabezas del sábado 5/12/2026" data-fecha="2026-12-05" loading="lazy" hidden />
                 <img src="cartel_2026-12-04.jpg?v=20261207-2240" width="1376" height="849" alt="Cartel de la agencia con las cabezas del viernes 4/12/2026" data-fecha="2026-12-04" loading="lazy" hidden />
@@ -1250,7 +1250,7 @@ else{window.open("https://www.mercadopago.com.ar/","_blank")}return false}
                 <img src="cartel_2026-11-26.jpg?v=20261207-2240" width="1376" height="849" alt="Cartel de la agencia con las cabezas del jueves 26/11/2026" data-fecha="2026-11-26" loading="lazy" hidden />
               </div>
             </div>
-            <p class="x-wabtn-row"><button type="button" class="x-histbtn" id="h-toggle" aria-expanded="false" aria-controls="h-panel"><span aria-hidden="true">📅</span> Ver resultados de otro día</button><button type="button" class="x-dlbtn" id="q-dl"><span aria-hidden="true">⬇</span> Descargar imagen</button><span aria-hidden="true" style="position:absolute!important;width:1px!important;height:1px!important;overflow:hidden!important;clip:rect(0 0 0 0)!important;clip-path:inset(50%)!important;opacity:0!important;pointer-events:none!important;margin:0!important;padding:0!important;border:0!important"><img id="q-gif" src="cabezas_animada.gif?v=20261210-1512" alt="" aria-hidden="true" width="1" height="1" style="width:1px!important;height:1px!important;max-width:1px!important;display:block!important" /></span></p>
+            <p class="x-wabtn-row"><button type="button" class="x-histbtn" id="h-toggle" aria-expanded="false" aria-controls="h-panel"><span aria-hidden="true">📅</span> Ver resultados de otro día</button><button type="button" class="x-dlbtn" id="q-dl"><span aria-hidden="true">⬇</span> Descargar imagen</button><span aria-hidden="true" style="position:absolute!important;width:1px!important;height:1px!important;overflow:hidden!important;clip:rect(0 0 0 0)!important;clip-path:inset(50%)!important;opacity:0!important;pointer-events:none!important;margin:0!important;padding:0!important;border:0!important"><img id="q-gif" src="cabezas_animada.gif?v=20261210-1515" alt="" aria-hidden="true" width="1" height="1" style="width:1px!important;height:1px!important;max-width:1px!important;display:block!important" /></span></p>
             <div class="x-hist" id="h-panel" hidden>
               <div class="x-hist__top">
                 <p class="x-hist__title">Resultados anteriores · elegí la fecha</p>
@@ -1599,50 +1599,8 @@ else{window.open("https://www.mercadopago.com.ar/","_blank")}return false}
             "3999",
             "9691"
           ],
-          "Primera": [
-            "7224",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            ""
-          ],
-          "Matutina": [
-            "4219",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            ""
-          ],
+          "Primera": ["7224","1481","8413","1291","3913","1918","5895","6039","1859","4005","4540","4987","1733","3677","1678","3300","8073","4062","7542","3503"],
+          "Matutina": ["4219","1055","1911","7340","5428","7659","1309","0973","6001","7077","5326","4634","1715","8149","0537","2559","9050","6178","3694","0433"],
           "Vespertina": [],
           "Nocturna": []
         },
@@ -1669,50 +1627,8 @@ else{window.open("https://www.mercadopago.com.ar/","_blank")}return false}
             "9462",
             "5540"
           ],
-          "Primera": [
-            "0609",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            ""
-          ],
-          "Matutina": [
-            "5055",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            ""
-          ],
+          "Primera": ["0609","6554","5979","8807","5869","4586","3650","6782","0930","8486","1201","7702","2960","8475","0372","8070","1487","9870","3970","0930"],
+          "Matutina": ["5055","8830","7414","8410","4927","1377","7417","1530","0617","3660","2666","1027","1208","4302","2592","6671","0102","6852","1700","7123"],
           "Vespertina": [],
           "Nocturna": []
         },
@@ -1739,28 +1655,7 @@ else{window.open("https://www.mercadopago.com.ar/","_blank")}return false}
             "4162",
             "0447"
           ],
-          "Primera": [
-            "9877",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            ""
-          ],
+          "Primera": ["9877","0573","9540","5343","9501","1393","9730","3719","1533","3238","0702","6514","1304","0687","3201","3984","6687","2856","2574","2095"],
           "Matutina": [
             "5704",
             "",
@@ -1809,29 +1704,8 @@ else{window.open("https://www.mercadopago.com.ar/","_blank")}return false}
             "5312",
             "1772"
           ],
-          "Primera": [
-            "8802",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            ""
-          ],
-          "Matutina": [],
+          "Primera": ["8802","3145","8611","7529","4754","9734","6454","4564","7152","5407","0337","3198","4747","0336","5292","4255","2586","2210","6923","7402"],
+          "Matutina": ["5731","7921","5170","3886","9583","0345","8399","0422","6364","6469","9239","3170","8908","7419","9463","8738","2340","2783","0894","1262"],
           "Vespertina": [],
           "Nocturna": []
         },
@@ -1858,28 +1732,7 @@ else{window.open("https://www.mercadopago.com.ar/","_blank")}return false}
             "8392",
             "0972"
           ],
-          "Primera": [
-            "1720",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            ""
-          ],
+          "Primera": ["1720","2067","6648","1562","5006","3777","7381","3524","5074","4774","1023","5240","2160","4929","1132","2350","1550","8400","7495","2831"],
           "Matutina": [
             "5390",
             "",
@@ -1978,28 +1831,7 @@ else{window.open("https://www.mercadopago.com.ar/","_blank")}return false}
         "Uruguaya": {
           "Previa": [],
           "Primera": [],
-          "Matutina": [
-            "4665",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            ""
-          ],
+          "Matutina": ["4665","4835","4546","4273","4026","4939","4818","4495","4167","4408","4201","4256","4002","4742","4004","4091","4119","4833","4831","4470"],
           "Vespertina": [],
           "Nocturna": []
         }
@@ -3164,7 +2996,7 @@ else{window.open("https://www.mercadopago.com.ar/","_blank")}return false}
       })();
     </script>
     <script type="application/json" id="x-carreras-data">{
- "actualizado": "2026-12-10 15:11",
+ "actualizado": "2026-12-10 17:42",
  "hipodromos": {
   "San Isidro": null,
   "Palermo": null,
@@ -3370,51 +3202,492 @@ else{window.open("https://www.mercadopago.com.ar/","_blank")}return false}
      "nro": 3,
      "hora": "15:30",
      "premio": "Candy Ride Todo Caballo De 4 Años Ganadores De 2/3 carreras",
-     "estado": "PROGRAMADA",
+     "estado": "RESULTADO_OFICIAL",
      "distancia": 1300,
-     "llegada": [],
-     "dividendos": [],
-     "extracto": []
+     "llegada": [
+      {
+       "puesto": 1,
+       "mandil": "1",
+       "caballo": "King Of Bomb",
+       "jockey": "Machado Maximiliano Hernán"
+      },
+      {
+       "puesto": 2,
+       "mandil": "4",
+       "caballo": "Zevi Time",
+       "jockey": "Rivarola Juan Cruz"
+      },
+      {
+       "puesto": 3,
+       "mandil": "3",
+       "caballo": "Evronte",
+       "jockey": "Chaves Urbano José"
+      },
+      {
+       "puesto": 4,
+       "mandil": "2",
+       "caballo": "Muchacho Calavera",
+       "jockey": "Paoloni Juan Pablo"
+      },
+      {
+       "puesto": 5,
+       "mandil": "5",
+       "caballo": "Llebrenc",
+       "jockey": "Menendez Franco Daniel"
+      }
+     ],
+     "dividendos": [
+      {
+       "apuesta": "Ganador",
+       "mandil": "1",
+       "dividendo": "2.05"
+      },
+      {
+       "apuesta": "Exacta",
+       "mandil": "1/4",
+       "dividendo": "1975.00"
+      },
+      {
+       "apuesta": "Trifecta",
+       "mandil": "1/4/3",
+       "dividendo": "9975.00"
+      },
+      {
+       "apuesta": "Doble",
+       "mandil": "6/1",
+       "dividendo": "18800.00"
+      }
+     ],
+     "extracto": [
+      {
+       "apu": "GAN",
+       "hit": "01",
+       "combinacion": "01",
+       "dividendo": "$ 2,05"
+      },
+      {
+       "apu": "EXA",
+       "hit": "02",
+       "combinacion": "01-04",
+       "dividendo": "$ 1.975,00"
+      },
+      {
+       "apu": "TRI",
+       "hit": "03",
+       "combinacion": "01-04-03",
+       "dividendo": "$ 9.975,00"
+      },
+      {
+       "apu": "DOB",
+       "hit": "02",
+       "combinacion": "06-01",
+       "dividendo": "$ 18.800,00"
+      }
+     ],
+     "fuente": "turfpremium"
     },
     {
      "nro": 4,
      "hora": "16:00",
      "premio": "Ride The Rails (Usa) Todo Caballo De 5 Años Y Más Ganadores De 2/3 Carreras",
-     "estado": "PROGRAMADA",
+     "estado": "RESULTADO_OFICIAL",
      "distancia": 2000,
-     "llegada": [],
-     "dividendos": [],
-     "extracto": []
+     "llegada": [
+      {
+       "puesto": 1,
+       "mandil": "3",
+       "caballo": "El Quetrihue",
+       "jockey": "Guida Lucas"
+      },
+      {
+       "puesto": 2,
+       "mandil": "1",
+       "caballo": "Glorioso Mister",
+       "jockey": "Villagra Juan Cruz"
+      },
+      {
+       "puesto": 3,
+       "mandil": "4",
+       "caballo": "Serengueti",
+       "jockey": "Borda Gonzalo Damián"
+      },
+      {
+       "puesto": 4,
+       "mandil": "5",
+       "caballo": "So Long Away",
+       "jockey": "Pereyra William"
+      },
+      {
+       "puesto": 5,
+       "mandil": "6",
+       "caballo": "Julis Bomb",
+       "jockey": "Gallego Ariel Arnaldo"
+      }
+     ],
+     "dividendos": [
+      {
+       "apuesta": "Ganador",
+       "mandil": "3",
+       "dividendo": "3.35"
+      },
+      {
+       "apuesta": "Exacta",
+       "mandil": "3/1",
+       "dividendo": "6025.00"
+      },
+      {
+       "apuesta": "Trifecta",
+       "mandil": "3/1/4",
+       "dividendo": "11575.00"
+      },
+      {
+       "apuesta": "Doble",
+       "mandil": "1/3",
+       "dividendo": "8350.00"
+      },
+      {
+       "apuesta": "Cuaterna",
+       "mandil": "3/6/1/3",
+       "dividendo": "108900.00"
+      }
+     ],
+     "extracto": [
+      {
+       "apu": "GAN",
+       "hit": "01",
+       "combinacion": "03",
+       "dividendo": "$ 3,35"
+      },
+      {
+       "apu": "EXA",
+       "hit": "02",
+       "combinacion": "03-01",
+       "dividendo": "$ 6.025,00"
+      },
+      {
+       "apu": "TRI",
+       "hit": "03",
+       "combinacion": "03-01-04",
+       "dividendo": "$ 11.575,00"
+      },
+      {
+       "apu": "DOB",
+       "hit": "02",
+       "combinacion": "01-03",
+       "dividendo": "$ 8.350,00"
+      },
+      {
+       "apu": "CTA",
+       "hit": "04",
+       "combinacion": "03-06-01-03",
+       "dividendo": "$ 108.900,00"
+      }
+     ],
+     "fuente": "turfpremium"
     },
     {
      "nro": 5,
      "hora": "16:30",
      "premio": "Clásico Candy's Daughter Yeguas de 4 años y más Edad. Peso por Edad",
-     "estado": "PROGRAMADA",
+     "estado": "RESULTADO_OFICIAL",
      "distancia": 1600,
-     "llegada": [],
-     "dividendos": [],
-     "extracto": []
+     "llegada": [
+      {
+       "puesto": 1,
+       "mandil": "6",
+       "caballo": "End Of Spring",
+       "jockey": "Villagra Juan Cruz"
+      },
+      {
+       "puesto": 2,
+       "mandil": "1",
+       "caballo": "Cancha Rayada",
+       "jockey": "Menendez Franco Daniel"
+      },
+      {
+       "puesto": 3,
+       "mandil": "3",
+       "caballo": "Bachata Queen",
+       "jockey": "Pereyra William"
+      },
+      {
+       "puesto": 4,
+       "mandil": "5",
+       "caballo": "Red Chilly",
+       "jockey": "Guida Lucas"
+      },
+      {
+       "puesto": 5,
+       "mandil": "2",
+       "caballo": "Nipotina",
+       "jockey": "Lencinas Darío Ezequiel"
+      },
+      {
+       "puesto": 6,
+       "mandil": "4",
+       "caballo": "Podoroska",
+       "jockey": "Arias Daniel Eduardo"
+      }
+     ],
+     "dividendos": [
+      {
+       "apuesta": "Ganador",
+       "mandil": "6",
+       "dividendo": "2.20"
+      },
+      {
+       "apuesta": "Exacta",
+       "mandil": "6/1",
+       "dividendo": "4450.00"
+      },
+      {
+       "apuesta": "Trifecta",
+       "mandil": "6/1/3",
+       "dividendo": "8100.00"
+      },
+      {
+       "apuesta": "Doble",
+       "mandil": "3/6",
+       "dividendo": "10600.00"
+      },
+      {
+       "apuesta": "Cuaterna",
+       "mandil": "6/1/3/6",
+       "dividendo": "193000.00"
+      }
+     ],
+     "extracto": [
+      {
+       "apu": "GAN",
+       "hit": "01",
+       "combinacion": "06",
+       "dividendo": "$ 2,20"
+      },
+      {
+       "apu": "EXA",
+       "hit": "02",
+       "combinacion": "06-01",
+       "dividendo": "$ 4.450,00"
+      },
+      {
+       "apu": "TRI",
+       "hit": "03",
+       "combinacion": "06-01-03",
+       "dividendo": "$ 8.100,00"
+      },
+      {
+       "apu": "DOB",
+       "hit": "02",
+       "combinacion": "03-06",
+       "dividendo": "$ 10.600,00"
+      },
+      {
+       "apu": "CTA",
+       "hit": "04",
+       "combinacion": "06-01-03-06",
+       "dividendo": "$ 193.000,00"
+      }
+     ],
+     "fuente": "turfpremium"
     },
     {
      "nro": 6,
      "hora": "17:00",
      "premio": "Cozzene (Usa) Todo Caballo De 4 Años Y Más Ganadores De 1 Carrera",
-     "estado": "PROGRAMADA",
+     "estado": "RESULTADO_OFICIAL",
      "distancia": 1600,
-     "llegada": [],
-     "dividendos": [],
-     "extracto": []
+     "llegada": [
+      {
+       "puesto": 1,
+       "mandil": "5",
+       "caballo": "Excellent Champ",
+       "jockey": "Ortíz Jorge Marcelino"
+      },
+      {
+       "puesto": 2,
+       "mandil": "6",
+       "caballo": "Misticon",
+       "jockey": "Arias Daniel Eduardo"
+      },
+      {
+       "puesto": 3,
+       "mandil": "3",
+       "caballo": "Delicioso",
+       "jockey": "Borda Gonzalo Damián"
+      },
+      {
+       "puesto": 4,
+       "mandil": "1",
+       "caballo": "Don Escape",
+       "jockey": "Rivarola Juan Cruz"
+      },
+      {
+       "puesto": 5,
+       "mandil": "7",
+       "caballo": "Elvis",
+       "jockey": "García Walter Lautaro"
+      },
+      {
+       "puesto": 6,
+       "mandil": "4",
+       "caballo": "Petit Luc",
+       "jockey": "Aguirre Walter Ariel"
+      }
+     ],
+     "dividendos": [
+      {
+       "apuesta": "Ganador",
+       "mandil": "5",
+       "dividendo": "2.25"
+      },
+      {
+       "apuesta": "Exacta",
+       "mandil": "5/6",
+       "dividendo": "4100.00"
+      },
+      {
+       "apuesta": "Trifecta",
+       "mandil": "5/6/3",
+       "dividendo": "10425.00"
+      },
+      {
+       "apuesta": "Doble",
+       "mandil": "6/5",
+       "dividendo": "6850.00"
+      }
+     ],
+     "extracto": [
+      {
+       "apu": "GAN",
+       "hit": "01",
+       "combinacion": "05",
+       "dividendo": "$ 2,25"
+      },
+      {
+       "apu": "EXA",
+       "hit": "02",
+       "combinacion": "05-06",
+       "dividendo": "$ 4.100,00"
+      },
+      {
+       "apu": "TRI",
+       "hit": "03",
+       "combinacion": "05-06-03",
+       "dividendo": "$ 10.425,00"
+      },
+      {
+       "apu": "DOB",
+       "hit": "02",
+       "combinacion": "06-05",
+       "dividendo": "$ 6.850,00"
+      }
+     ],
+     "fuente": "turfpremium"
     },
     {
      "nro": 7,
      "hora": "17:30",
      "premio": "Italian Riviera Potrancas De 3 Años Ganadoras De 1/2 carreras",
-     "estado": "PROGRAMADA",
+     "estado": "RESULTADO_OFICIAL",
      "distancia": 1000,
-     "llegada": [],
-     "dividendos": [],
-     "extracto": []
+     "llegada": [
+      {
+       "puesto": 1,
+       "mandil": "3",
+       "caballo": "Carrousell",
+       "jockey": "Mendez Kevin Emmanuel"
+      },
+      {
+       "puesto": 2,
+       "mandil": "6",
+       "caballo": "Juara",
+       "jockey": "Torres Maldonado Wilfrido Andrés"
+      },
+      {
+       "puesto": 3,
+       "mandil": "1",
+       "caballo": "Crazy Train",
+       "jockey": "Arias Daniel Eduardo"
+      },
+      {
+       "puesto": 4,
+       "mandil": "4",
+       "caballo": "Marquise Zenda",
+       "jockey": "Cabrera Aníbal José"
+      },
+      {
+       "puesto": 5,
+       "mandil": "2",
+       "caballo": "Les Tiro La Recta",
+       "jockey": "Borda Gonzalo Damián"
+      },
+      {
+       "puesto": 6,
+       "mandil": "5",
+       "caballo": "Pasionaria Pass",
+       "jockey": "Aguirre Walter Ariel"
+      }
+     ],
+     "dividendos": [
+      {
+       "apuesta": "Ganador",
+       "mandil": "3",
+       "dividendo": "2.65"
+      },
+      {
+       "apuesta": "Exacta",
+       "mandil": "3/6",
+       "dividendo": "10625.00"
+      },
+      {
+       "apuesta": "Trifecta",
+       "mandil": "3/6/1",
+       "dividendo": "62225.00"
+      },
+      {
+       "apuesta": "Doble",
+       "mandil": "5/3",
+       "dividendo": "7250.00"
+      },
+      {
+       "apuesta": "Cuaterna",
+       "mandil": "3/6/5/3",
+       "dividendo": "76800.00"
+      }
+     ],
+     "extracto": [
+      {
+       "apu": "GAN",
+       "hit": "01",
+       "combinacion": "03",
+       "dividendo": "$ 2,65"
+      },
+      {
+       "apu": "EXA",
+       "hit": "02",
+       "combinacion": "03-06",
+       "dividendo": "$ 10.625,00"
+      },
+      {
+       "apu": "TRI",
+       "hit": "03",
+       "combinacion": "03-06-01",
+       "dividendo": "$ 62.225,00"
+      },
+      {
+       "apu": "DOB",
+       "hit": "02",
+       "combinacion": "05-03",
+       "dividendo": "$ 7.250,00"
+      },
+      {
+       "apu": "CTA",
+       "hit": "04",
+       "combinacion": "03-06-05-03",
+       "dividendo": "$ 76.800,00"
+      }
+     ],
+     "fuente": "turfpremium"
     },
     {
      "nro": 8,
