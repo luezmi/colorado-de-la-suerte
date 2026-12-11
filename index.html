@@ -4959,6 +4959,8 @@ html body .callout .x-live .x-live__btns>button.on,html body .callout .x-live .x
 w();setInterval(w,1000);})();</script>
 <script id="x-stats">(function(){try{
 var CODE="elegitagencia";
+// Lucas 11/12: celulares propios no cuentan. Link con ?nocontar=1 marca el dispositivo (localStorage); ?contar=1 lo desmarca.
+var q=location.search;if(/[?&]nocontar=1/.test(q))localStorage.setItem("x-nocontar","1");if(/[?&]contar=1/.test(q))localStorage.removeItem("x-nocontar");if(localStorage.getItem("x-nocontar")==="1"){if(/nocontar=1/.test(q)&&!sessionStorage.getItem("x-nc-ok")){sessionStorage.setItem("x-nc-ok","1");setTimeout(function(){alert("Listo: este celular ya no se cuenta en las estadísticas.");},800);}return;}
 var UA=navigator.userAgent,ios=/iPhone|iPad|iPod/.test(UA)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1);
 var app=!!window.ElegiApp,pwa=(window.navigator.standalone===true)||(window.matchMedia&&matchMedia('(display-mode: standalone)').matches);
 var o=app?'app-android':ios?(pwa?'iphone-safari-app':'iphone-safari'):(/Android/i.test(UA)?'android-navegador':'computadora');
