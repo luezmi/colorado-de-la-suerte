@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-11 18:26",
+ "actualizado": "2026-12-11 18:36",
  "hipodromos": {
   "San Isidro": null,
   "Palermo": {
@@ -1609,11 +1609,74 @@
      "nro": 11,
      "hora": "18:30",
      "premio": "Tit Ruler",
-     "estado": "PROGRAMADA",
+     "estado": "RESULTADO_OFICIAL",
      "distancia": 1400,
-     "llegada": [],
-     "dividendos": [],
-     "extracto": []
+     "llegada": [
+      {
+       "puesto": 1,
+       "mandil": "2",
+       "caballo": "Fiesta Pop",
+       "jockey": "Calvente Gustavo Emiliano"
+      },
+      {
+       "puesto": 2,
+       "mandil": "1",
+       "caballo": "Miriam Stripes",
+       "jockey": "Banegas Kevin"
+      },
+      {
+       "puesto": 3,
+       "mandil": "8",
+       "caballo": "Carina Cat",
+       "jockey": "Fernandes Goncalves Francisco"
+      },
+      {
+       "puesto": 4,
+       "mandil": "3",
+       "caballo": "Pura Fuerza",
+       "jockey": "Larrea Frutos Thiago Ever"
+      },
+      {
+       "puesto": 5,
+       "mandil": "7",
+       "caballo": "Sabatini",
+       "jockey": "Borda Gonzalo Damián"
+      },
+      {
+       "puesto": 6,
+       "mandil": "5",
+       "caballo": "Burguesa Frank",
+       "jockey": "Enrique Brian Rodrigo"
+      },
+      {
+       "puesto": 7,
+       "mandil": "4",
+       "caballo": "Nyborg",
+       "jockey": "Recuero Eduardo Alberto"
+      },
+      {
+       "puesto": 8,
+       "mandil": "6",
+       "caballo": "Pura Victoria",
+       "jockey": "Pereyra William"
+      }
+     ],
+     "dividendos": [
+      {
+       "apuesta": "Ganador",
+       "mandil": "2",
+       "dividendo": "3.55"
+      }
+     ],
+     "extracto": [
+      {
+       "apu": "GAN",
+       "hit": "01",
+       "combinacion": "02",
+       "dividendo": "$ 3,55"
+      }
+     ],
+     "fuente": "turfpremium"
     },
     {
      "nro": 12,
