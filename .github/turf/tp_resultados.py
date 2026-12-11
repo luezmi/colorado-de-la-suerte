@@ -24,10 +24,10 @@ LEGS = {'Doble': 2, 'Triplo': 3, 'Cuaterna': 4, 'Quintuplo': 5, '5y6': 6}
 RENAME = {'Cuaterna 4a': 'Cuaterna', 'Quintuplo 5a': 'Quintuplo', 'Quíntuplo 5a': 'Quintuplo', 'Quíntuplo': 'Quintuplo',
           'Cadena 6a': '5y6', 'Cadena': '5y6', 'Ap. 5 y 6 6a': '5y6', 'Pick 4': 'Cuaterna'}
 # not in the wanted list -> skipped quietly: consolation pools (5 of 6, 4 of 5), Doble Place, Palermo's Pick 4
-SKIP = re.compile(r'(Cadena|Ap\. 5 y 6) 5a|Quíntuplo 4a|Quintuplo 4a|Doble Place')
+SKIP = re.compile(r'(Cadena|Ap\. 5 y 6) 5a|Quíntuplo 4a|Quintuplo 4a')
 POOL = {'Exacta': 2, 'Imperfecta': 2, 'Trifecta': 3, 'Cuatrifecta': 4}
 ALLOWED = ['Ganador', 'Segundo', 'Tercero', 'Exacta', 'Imperfecta', 'Trifecta', 'Cuatrifecta',
-           'Doble', 'Triplo', 'Cuaterna', 'Quintuplo', '5y6']
+           'Doble Place', 'Doble', 'Triplo', 'Cuaterna', 'Quintuplo', '5y6']
 
 _cj = http.cookiejar.CookieJar()
 _op = urllib.request.build_opener(urllib.request.HTTPCookieProcessor(_cj))
@@ -136,6 +136,10 @@ def resultados(hip, fecha, meta=None):
                 if len(orden) < k:
                     continue
                 legs = sorted(orden[:2], key=int) if name == 'Imperfecta' else orden[:k]
+            elif name == 'Doble Place':  # Lucas 11/12: Palermo paga doble place (ganador anterior + 2.º de esta)
+                if (n - 1) not in win or len(orden) < 2:
+                    continue
+                legs = [win[n - 1], orden[1]]
             elif name in LEGS:
                 rr = range(n - LEGS[name] + 1, n + 1)
                 if any(x not in win for x in rr):

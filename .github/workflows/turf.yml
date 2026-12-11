@@ -12,17 +12,13 @@ concurrency:
 jobs:
   vigilar:
     runs-on: ubuntu-latest
-    timeout-minutes: 350
+    timeout-minutes: 58
     steps:
       - uses: actions/checkout@v4
+      - run: command -v pdftotext || (sudo apt-get update -qq && sudo apt-get install -y -qq poppler-utils) || true
       - run: |
           git config user.name "turf-bot"
           git config user.email "turf-bot@users.noreply.github.com"
-          # Hoy 2026-12-09: queda prendido toda la reunion hasta 20:50 ART (pedido de Lucas)
-          if [ "$(TZ=America/Argentina/Buenos_Aires date +%F)" = "2026-12-09" ]; then
-            FIN=$(TZ=America/Argentina/Buenos_Aires date -d '2026-12-09 20:50' +%s); M=$(( (FIN - $(date +%s)) / 60 ))
-            if [ "$M" -gt 52 ]; then export MAX_MIN=$M; fi
-          fi
           python3 .github/turf/watch.py
         env:
           MAX_MIN: '52'
