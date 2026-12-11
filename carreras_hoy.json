@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-11 19:39",
+ "actualizado": "2026-12-11 19:46",
  "hipodromos": {
   "San Isidro": null,
   "Palermo": {
@@ -1995,7 +1995,7 @@
        "jockey": "Enrique Brian Rodrigo"
       },
       {
-       "puesto": 2,
+       "puesto": 3,
        "mandil": "7",
        "caballo": "Rompemarcas Stripes",
        "jockey": "Alegre Hugo Horacio"
@@ -2030,6 +2030,36 @@
        "apuesta": "Ganador",
        "mandil": "2",
        "dividendo": "1.65"
+      },
+      {
+       "apuesta": "Segundo",
+       "mandil": "2",
+       "dividendo": "1.25"
+      },
+      {
+       "apuesta": "Segundo",
+       "mandil": "1",
+       "dividendo": "1.65"
+      },
+      {
+       "apuesta": "Exacta",
+       "mandil": "2/1",
+       "dividendo": "6050.00"
+      },
+      {
+       "apuesta": "Trifecta",
+       "mandil": "2/1/7",
+       "dividendo": "42650.00"
+      },
+      {
+       "apuesta": "Doble",
+       "mandil": "11/2",
+       "dividendo": "4900.00"
+      },
+      {
+       "apuesta": "Doble Place",
+       "mandil": "11/1",
+       "dividendo": "1800.00"
       }
      ],
      "extracto": [
@@ -2038,6 +2068,42 @@
        "hit": "01",
        "combinacion": "02",
        "dividendo": "$ 1,65"
+      },
+      {
+       "apu": "SEG",
+       "hit": "01",
+       "combinacion": "02",
+       "dividendo": "$ 1,25"
+      },
+      {
+       "apu": "",
+       "hit": "01",
+       "combinacion": "01",
+       "dividendo": "$ 1,65"
+      },
+      {
+       "apu": "EXA",
+       "hit": "02",
+       "combinacion": "02-01",
+       "dividendo": "$ 6.050,00"
+      },
+      {
+       "apu": "TRI",
+       "hit": "03",
+       "combinacion": "02-01-07",
+       "dividendo": "$ 42.650,00"
+      },
+      {
+       "apu": "DBL",
+       "hit": "02",
+       "combinacion": "11-01",
+       "dividendo": "$ 1.800,00"
+      },
+      {
+       "apu": "",
+       "hit": "02",
+       "combinacion": "11-02",
+       "dividendo": "$ 4.900,00"
       }
      ],
      "fuente": "turfpremium"
