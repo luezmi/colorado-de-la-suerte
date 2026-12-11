@@ -110,7 +110,7 @@
        "dividendo": "$ 49.550,00"
       }
      ],
-     "fuente": "turfpremium"
+     "fuente": "oficial"
     },
     {
      "nro": 2,
@@ -228,14 +228,14 @@
        "dividendo": "1984750.00"
       },
       {
-       "apuesta": "Doble",
-       "mandil": "6/11",
-       "dividendo": "26650.00"
-      },
-      {
        "apuesta": "Doble Place",
        "mandil": "6/5",
        "dividendo": "2350.00"
+      },
+      {
+       "apuesta": "Doble",
+       "mandil": "6/11",
+       "dividendo": "26650.00"
       }
      ],
      "extracto": [
@@ -288,13 +288,19 @@
        "dividendo": "$ 1.984.750,00"
       },
       {
-       "apu": "DOB",
+       "apu": "DBL",
+       "hit": "02",
+       "combinacion": "06-05",
+       "dividendo": "$ 2.350,00"
+      },
+      {
+       "apu": "",
        "hit": "02",
        "combinacion": "06-11",
        "dividendo": "$ 26.650,00"
       }
      ],
-     "fuente": "turfpremium"
+     "fuente": "oficial"
     },
     {
      "nro": 3,
@@ -421,13 +427,19 @@
        "dividendo": "$ 44.450,00"
       },
       {
-       "apu": "DOB",
+       "apu": "DBL",
+       "hit": "02",
+       "combinacion": "11-03",
+       "dividendo": "$ 5.950,00"
+      },
+      {
+       "apu": "",
        "hit": "02",
        "combinacion": "11-08",
        "dividendo": "$ 25.550,00"
       }
      ],
-     "fuente": "turfpremium"
+     "fuente": "oficial"
     },
     {
      "nro": 4,
@@ -545,18 +557,18 @@
        "dividendo": "1092350.00"
       },
       {
-       "apuesta": "Doble",
-       "mandil": "8/11",
-       "dividendo": "3100.00"
-      },
-      {
        "apuesta": "Doble Place",
        "mandil": "8/1",
        "dividendo": "13800.00"
       },
       {
+       "apuesta": "Doble",
+       "mandil": "8/11",
+       "dividendo": "3100.00"
+      },
+      {
        "apuesta": "Cuaterna",
-       "mandil": "6/11/8/11",
+       "mandil": "6/11/8/9,11",
        "dividendo": "541300.00"
       }
      ],
@@ -610,7 +622,13 @@
        "dividendo": "$ 1.092.350,00"
       },
       {
-       "apu": "DOB",
+       "apu": "DBL",
+       "hit": "02",
+       "combinacion": "08-01",
+       "dividendo": "$ 13.800,00"
+      },
+      {
+       "apu": "",
        "hit": "02",
        "combinacion": "08-11",
        "dividendo": "$ 3.100,00"
@@ -618,7 +636,7 @@
       {
        "apu": "CTA",
        "hit": "04",
-       "combinacion": "06-11-08-11",
+       "combinacion": "06-11-08-09,11",
        "dividendo": "$ 541.300,00"
       }
      ],
@@ -701,14 +719,14 @@
        "dividendo": "41250.00"
       },
       {
-       "apuesta": "Doble",
-       "mandil": "11/5",
-       "dividendo": "2950.00"
-      },
-      {
        "apuesta": "Doble Place",
        "mandil": "11/3",
        "dividendo": "1100.00"
+      },
+      {
+       "apuesta": "Doble",
+       "mandil": "11/5",
+       "dividendo": "2950.00"
       }
      ],
      "extracto": [
@@ -743,13 +761,19 @@
        "dividendo": "$ 41.250,00"
       },
       {
-       "apu": "DOB",
+       "apu": "DBL",
+       "hit": "02",
+       "combinacion": "11-03",
+       "dividendo": "$ 1.100,00"
+      },
+      {
+       "apu": "",
        "hit": "02",
        "combinacion": "11-05",
        "dividendo": "$ 2.950,00"
       }
      ],
-     "fuente": "turfpremium"
+     "fuente": "oficial"
     },
     {
      "nro": 6,
@@ -861,14 +885,14 @@
        "dividendo": "1296175.00"
       },
       {
-       "apuesta": "Doble",
-       "mandil": "5/6",
-       "dividendo": "4800.00"
-      },
-      {
        "apuesta": "Doble Place",
        "mandil": "5/2",
        "dividendo": "100200.00"
+      },
+      {
+       "apuesta": "Doble",
+       "mandil": "5/6",
+       "dividendo": "4800.00"
       },
       {
        "apuesta": "Triplo",
@@ -877,7 +901,7 @@
       },
       {
        "apuesta": "Cuaterna",
-       "mandil": "8/11/5/6",
+       "mandil": "8/9,11/5/6",
        "dividendo": "32500.00"
       }
      ],
@@ -931,7 +955,13 @@
        "dividendo": "$ 1.296.175,00"
       },
       {
-       "apu": "DOB",
+       "apu": "DBL",
+       "hit": "02",
+       "combinacion": "05-02",
+       "dividendo": "$ 100.200,00"
+      },
+      {
+       "apu": "",
        "hit": "02",
        "combinacion": "05-06",
        "dividendo": "$ 4.800,00"
@@ -939,13 +969,13 @@
       {
        "apu": "TPL",
        "hit": "03",
-       "combinacion": "9,11-05-06",
+       "combinacion": "09,11-05-06",
        "dividendo": "$ 12.500,00"
       },
       {
        "apu": "CTA",
        "hit": "04",
-       "combinacion": "08-11-05-06",
+       "combinacion": "08-09,11-05-06",
        "dividendo": "$ 32.500,00"
       }
      ],
@@ -1028,9 +1058,9 @@
        "dividendo": "113900.00"
       },
       {
-       "apuesta": "Doble",
-       "mandil": "6/2",
-       "dividendo": "31450.00"
+       "apuesta": "Doble Place",
+       "mandil": "6/3",
+       "dividendo": "1100.00"
       },
       {
        "apuesta": "Doble Place",
@@ -1038,14 +1068,14 @@
        "dividendo": "1100.00"
       },
       {
-       "apuesta": "5y6",
-       "mandil": "11/8/11/5/6/2",
-       "dividendo": "15370700.00"
+       "apuesta": "Doble",
+       "mandil": "6/2",
+       "dividendo": "31450.00"
       },
       {
-       "apuesta": "Doble Place",
-       "mandil": "6/3",
-       "dividendo": "1100.00"
+       "apuesta": "5y6",
+       "mandil": "11/8/9,11/5/6/2",
+       "dividendo": "15370700.00"
       }
      ],
      "extracto": [
@@ -1080,7 +1110,19 @@
        "dividendo": "$ 113.900,00"
       },
       {
-       "apu": "DOB",
+       "apu": "DBL",
+       "hit": "02",
+       "combinacion": "06-03",
+       "dividendo": "$ 1.100,00"
+      },
+      {
+       "apu": "",
+       "hit": "02",
+       "combinacion": "06-08",
+       "dividendo": "$ 1.100,00"
+      },
+      {
+       "apu": "",
        "hit": "02",
        "combinacion": "06-02",
        "dividendo": "$ 31.450,00"
@@ -1088,7 +1130,7 @@
       {
        "apu": "5Y6",
        "hit": "06",
-       "combinacion": "11-08-11-05-06-02",
+       "combinacion": "11-08-09,11-05-06-02",
        "dividendo": "$ 15.370.700,00"
       }
      ],
@@ -1204,14 +1246,14 @@
        "dividendo": "1353650.00"
       },
       {
-       "apuesta": "Doble",
-       "mandil": "2/8",
-       "dividendo": "27150.00"
-      },
-      {
        "apuesta": "Doble Place",
        "mandil": "2/3",
        "dividendo": "3850.00"
+      },
+      {
+       "apuesta": "Doble",
+       "mandil": "2/8",
+       "dividendo": "27150.00"
       },
       {
        "apuesta": "Triplo",
@@ -1274,7 +1316,13 @@
        "dividendo": "$ 1.353.650,00"
       },
       {
-       "apu": "DOB",
+       "apu": "DBL",
+       "hit": "02",
+       "combinacion": "02-03",
+       "dividendo": "$ 3.850,00"
+      },
+      {
+       "apu": "",
        "hit": "02",
        "combinacion": "02-08",
        "dividendo": "$ 27.150,00"
@@ -1292,7 +1340,7 @@
        "dividendo": "$ 1.000.000,00"
       }
      ],
-     "fuente": "turfpremium"
+     "fuente": "oficial"
     },
     {
      "nro": 9,
@@ -1371,14 +1419,14 @@
        "dividendo": "23400.00"
       },
       {
-       "apuesta": "Doble",
-       "mandil": "8/2",
-       "dividendo": "14550.00"
-      },
-      {
        "apuesta": "Doble Place",
        "mandil": "8/3",
        "dividendo": "8250.00"
+      },
+      {
+       "apuesta": "Doble",
+       "mandil": "8/2",
+       "dividendo": "14550.00"
       }
      ],
      "extracto": [
@@ -1413,13 +1461,19 @@
        "dividendo": "$ 23.400,00"
       },
       {
-       "apu": "DOB",
+       "apu": "DBL",
+       "hit": "02",
+       "combinacion": "08-03",
+       "dividendo": "$ 8.250,00"
+      },
+      {
+       "apu": "",
        "hit": "02",
        "combinacion": "08-02",
        "dividendo": "$ 14.550,00"
       }
      ],
-     "fuente": "turfpremium"
+     "fuente": "oficial"
     },
     {
      "nro": 10,
@@ -1525,14 +1579,14 @@
        "dividendo": "114300.00"
       },
       {
-       "apuesta": "Doble",
-       "mandil": "2/4",
-       "dividendo": "3150.00"
-      },
-      {
        "apuesta": "Doble Place",
        "mandil": "2/9",
        "dividendo": "1650.00"
+      },
+      {
+       "apuesta": "Doble",
+       "mandil": "2/4",
+       "dividendo": "3150.00"
       },
       {
        "apuesta": "Triplo",
@@ -1595,7 +1649,13 @@
        "dividendo": "$ 114.300,00"
       },
       {
-       "apu": "DOB",
+       "apu": "DBL",
+       "hit": "02",
+       "combinacion": "02-09",
+       "dividendo": "$ 1.650,00"
+      },
+      {
+       "apu": "",
        "hit": "02",
        "combinacion": "02-04",
        "dividendo": "$ 3.150,00"
@@ -1613,7 +1673,7 @@
        "dividendo": "$ 333.300,00"
       }
      ],
-     "fuente": "turfpremium"
+     "fuente": "oficial"
     },
     {
      "nro": 11,
@@ -1698,14 +1758,14 @@
        "dividendo": "38000.00"
       },
       {
-       "apuesta": "Doble",
-       "mandil": "4/2",
-       "dividendo": "6800.00"
-      },
-      {
        "apuesta": "Doble Place",
        "mandil": "4/1",
        "dividendo": "1100.00"
+      },
+      {
+       "apuesta": "Doble",
+       "mandil": "4/2",
+       "dividendo": "6800.00"
       }
      ],
      "extracto": [
@@ -1740,13 +1800,19 @@
        "dividendo": "$ 38.000,00"
       },
       {
-       "apu": "DOB",
+       "apu": "DBL",
+       "hit": "02",
+       "combinacion": "04-01",
+       "dividendo": "$ 1.100,00"
+      },
+      {
+       "apu": "",
        "hit": "02",
        "combinacion": "04-02",
        "dividendo": "$ 6.800,00"
       }
      ],
-     "fuente": "turfpremium"
+     "fuente": "oficial"
     },
     {
      "nro": 12,
@@ -1883,7 +1949,7 @@
        "dividendo": "$ 257.100,00"
       },
       {
-       "apu": "DOB",
+       "apu": "DBL",
        "hit": "02",
        "combinacion": "02-06",
        "dividendo": "$ 10.250,00"
@@ -1903,25 +1969,7 @@
       {
        "apu": "CTA",
        "hit": "04",
-       "combinacion": "02-04-02-07",
-       "dividendo": "$ 43.650,00"
-      },
-      {
-       "apu": "",
-       "hit": "04",
-       "combinacion": "02-04-02-08",
-       "dividendo": "$ 43.650,00"
-      },
-      {
-       "apu": "",
-       "hit": "04",
-       "combinacion": "02-04-02-10",
-       "dividendo": "$ 43.650,00"
-      },
-      {
-       "apu": "",
-       "hit": "04",
-       "combinacion": "02-04-02-11",
+       "combinacion": "02-04-02-07,08,10,11",
        "dividendo": "$ 43.650,00"
       }
      ],
