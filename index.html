@@ -1438,7 +1438,7 @@ else{window.open("https://www.mercadopago.com.ar/","_blank")}return false}
             <p class="x-past" id="q-past" hidden><span class="chip chip--solid" id="q-past-label"></span><button type="button" class="x-histback" id="q-today">Volver a hoy</button></p>
             <div class="x-signscroll">
               <div class="x-sign" id="q-sign">
-                <img src="cartel_cabezas_sitio.jpg?v=1797012236" width="1376" height="849" alt="Cartel de la agencia con las cabezas del día del viernes 11/12/2026, sorteos Previa, Primera, Matutina, Vespertina y Nocturna: Ciudad, Provincia, Córdoba, Santa Fe, Entre Ríos, Mendoza y Uruguaya" data-fecha="" />
+                <img src="cartel_cabezas_sitio.jpg?v=1797012568" width="1376" height="849" alt="Cartel de la agencia con las cabezas del día del viernes 11/12/2026, sorteos Previa, Primera, Matutina, Vespertina y Nocturna: Ciudad, Provincia, Córdoba, Santa Fe, Entre Ríos, Mendoza y Uruguaya" data-fecha="" />
                 <img src="cartel_2026-12-10.jpg?v=20261210-2145" width="1376" height="849" alt="Cartel de la agencia con las cabezas del viernes 11/12/2026" data-fecha="2026-12-10" loading="lazy" hidden />
                 <img src="cartel_2026-12-09.jpg?v=20261210-2128" width="1376" height="849" alt="Cartel de la agencia con las cabezas del miércoles 9/12/2026" data-fecha="2026-12-09" loading="lazy" hidden />
                 <img src="cartel_2026-12-07.jpg?v=20261207-2240" width="1376" height="849" alt="Cartel de la agencia con las cabezas del lunes 7/12/2026" data-fecha="2026-12-07" loading="lazy" hidden />
@@ -1864,7 +1864,28 @@ else{window.open("https://www.mercadopago.com.ar/","_blank")}return false}
             "0174",
             "1222"
           ],
-          "Matutina": [],
+          "Matutina": [
+            "3194",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
           "Vespertina": [],
           "Nocturna": []
         },
@@ -1983,7 +2004,28 @@ else{window.open("https://www.mercadopago.com.ar/","_blank")}return false}
             "7924",
             "6261"
           ],
-          "Matutina": [],
+          "Matutina": [
+            "3856",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
           "Vespertina": [],
           "Nocturna": []
         },
@@ -4157,6 +4199,7 @@ setTimeout(chk,1500);setInterval(chk,20000);document.addEventListener("visibilit
 .x-live__vid{position:relative;width:100%;aspect-ratio:16/9;border-radius:14px;overflow:hidden;background:#000}
 .x-live__vid iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
 .x-live__lbl{margin:12px 0 8px;font-weight:700;font-size:.9rem;opacity:.85}
+.x-live__lrow{display:flex;align-items:center;justify-content:space-between;gap:10px}.x-live__lrow .x-live__lbl{margin:0}.x-live__snd{flex:none;width:52px;height:52px;border-radius:50%;border:none;background:#fff;font-size:1.5rem;line-height:1;cursor:pointer;box-shadow:0 4px 0 #9aa3ad,0 6px 10px rgba(0,0,0,.18);margin:6px 2px 10px}.x-live__snd:active{transform:translateY(3px);box-shadow:0 1px 0 #9aa3ad}.x-live__snd.on{background:#22c55e;color:#fff;box-shadow:0 4px 0 #15803d,0 6px 10px rgba(0,0,0,.18)}
 .x-live__btns{display:grid;grid-template-columns:1fr 1fr;gap:8px}
 .x-live__btns button{border-radius:999px;padding:10px 6px;font-weight:700;font-size:.95rem;border:1.5px solid rgba(230,190,130,.8);background:rgba(255,255,255,.08);color:inherit;cursor:pointer}
 .x-live__btns button:last-child{grid-column:1/-1}
@@ -4212,7 +4255,12 @@ function cur(){if(/[?&]envivo=1/.test(location.search))return W[1];if(QP){for(va
 var co=document.querySelector(".callout");if(!co)return;var head=co.querySelector(".callout__head");
 var box=document.createElement("div");box.className="x-live";
 var sel=0;try{sel=+(sessionStorage.getItem("xlive_ch")||0)||0;}catch(e){}
-box.innerHTML='<div class="x-live__top"><span class="x-live__pill"><i></i>EN VIVO</span><span class="x-live__t"></span></div><div class="x-live__vid"></div><p class="x-live__lbl">Elegí la transmisión:</p><div class="x-live__btns"></div><a class="x-live__yt" target="_blank" rel="noopener">¿No se ve? Abrir en YouTube</a><label class="x-live__nt"><input type="checkbox"> Recibir notificación en el horario del sorteo</label>';
+box.innerHTML='<div class="x-live__top"><span class="x-live__pill"><i></i>EN VIVO</span><span class="x-live__t"></span></div><div class="x-live__vid"></div><div class="x-live__lrow"><p class="x-live__lbl">Elegí la transmisión:</p><button type="button" class="x-live__snd" aria-label="Activar sonido">🔇</button></div><div class="x-live__btns"></div><a class="x-live__yt" target="_blank" rel="noopener">¿No se ve? Abrir en YouTube</a><label class="x-live__nt"><input type="checkbox"> Recibir notificación en el horario del sorteo</label>';
+
+(function(){function cmd(f,a){var fr=box.querySelector(".x-live__vid iframe");if(fr&&fr.contentWindow)fr.contentWindow.postMessage(JSON.stringify({event:"command",func:f,args:a||[]}),"*");}
+var sb=box.querySelector(".x-live__snd");function paint(){sb.textContent=window.__xsnd?"🔊":"🔇";sb.classList.toggle("on",!!window.__xsnd);sb.setAttribute("aria-label",window.__xsnd?"Silenciar":"Activar sonido");}
+sb.addEventListener("click",function(){window.__xsnd=!window.__xsnd;if(window.__xsnd){cmd("unMute");cmd("setVolume",[100]);cmd("playVideo");}else cmd("mute");paint();});
+new MutationObserver(function(){var fr=box.querySelector(".x-live__vid iframe");if(fr&&!fr.__xs){fr.__xs=1;fr.addEventListener("load",function(){if(window.__xsnd){setTimeout(function(){cmd("unMute");cmd("setVolume",[100]);cmd("playVideo");},600);}});}}).observe(box.querySelector(".x-live__vid"),{childList:true});paint();})();
 var bt=box.querySelector(".x-live__btns");
 if(window.ElegiApp){var nt=box.querySelector(".x-live__nt"),nc=nt.querySelector("input");nt.style.display="flex";try{nc.checked=!!ElegiApp.isNotifOn();}catch(e){}nc.onchange=function(){try{ElegiApp.setNotif(nc.checked);}catch(e){}};window.__elegiNotif=function(v){nc.checked=!!v;};}
 CH.forEach(function(c,i){var b=document.createElement("button");b.type="button";b.innerHTML='<span class="ld"></span>'+c[0]+'<span class="cb"></span>';b.onclick=function(){sel=i;try{sessionStorage.setItem("xlive_ch",i);}catch(e){}load();};bt.appendChild(b);});
@@ -4222,7 +4270,7 @@ var open_=false,closedFor=null;try{closedFor=sessionStorage.getItem("xlive_close
 function setOpen(o){open_=o;tg.setAttribute("aria-expanded",o?"true":"false");window.__envivoOn=o;if(o){box.classList.add("on");co.classList.add("x-live-on");load();}else{box.classList.remove("on");co.classList.remove("x-live-on");box.querySelector(".x-live__vid").innerHTML="";}}
 tg.onclick=function(){setOpen(!open_);if(!open_){closedFor=shown||"x";try{sessionStorage.setItem("xlive_closed",closedFor);}catch(e){}}};
 var shown=null;
-function load(){var c=CH[sel];var yt="https://www.youtube.com/channel/"+c[1]+"/live";if(NOEMB.indexOf(c[0])>=0){box.querySelector(".x-live__vid").innerHTML='<a class="x-live__card" href="'+yt+'" target="_blank" rel="noopener"><span class="x-live__play">▶</span><b>Ver el sorteo de '+c[0]+'</b><small>La lotería de '+c[0]+' no deja verlo dentro de la página. Tocá y se abre en YouTube.</small></a>';box.querySelector(".x-live__yt").href=yt;[].forEach.call(bt.children,function(b,i){b.classList.toggle("sel",i===sel);});return;}var vid=fresh()&&LV.live&&LV.live[c[0]];box.querySelector(".x-live__vid").innerHTML='<iframe src="https://www.youtube.com/embed/'+(vid?vid+'?':'live_stream?channel='+c[1]+'&')+'autoplay=1&playsinline=1" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen title="Sorteo en vivo '+c[0]+'"></iframe>';box.querySelector(".x-live__yt").href="https://www.youtube.com/channel/"+c[1]+"/live";[].forEach.call(bt.children,function(b,i){b.classList.toggle("sel",i===sel);});}
+function load(){var c=CH[sel];var yt="https://www.youtube.com/channel/"+c[1]+"/live";if(NOEMB.indexOf(c[0])>=0){box.querySelector(".x-live__vid").innerHTML='<a class="x-live__card" href="'+yt+'" target="_blank" rel="noopener"><span class="x-live__play">▶</span><b>Ver el sorteo de '+c[0]+'</b><small>La lotería de '+c[0]+' no deja verlo dentro de la página. Tocá y se abre en YouTube.</small></a>';box.querySelector(".x-live__yt").href=yt;[].forEach.call(bt.children,function(b,i){b.classList.toggle("sel",i===sel);});return;}var vid=fresh()&&LV.live&&LV.live[c[0]];box.querySelector(".x-live__vid").innerHTML='<iframe src="https://www.youtube.com/embed/'+(vid?vid+'?':'live_stream?channel='+c[1]+'&')+'autoplay=1&playsinline=1&enablejsapi=1'+(window.__xsnd?'':'&mute=1')+'" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen title="Sorteo en vivo '+c[0]+'"></iframe>';box.querySelector(".x-live__yt").href="https://www.youtube.com/channel/"+c[1]+"/live";[].forEach.call(bt.children,function(b,i){b.classList.toggle("sel",i===sel);});}
 function tick(){var w=cur();var k=w?w[0]:null;if(k===shown)return;shown=k;
 tg.classList.toggle("live",!!w&&anyOn());tg.querySelector(".lb").textContent=w?"Sorteos en vivo · "+w[0]:"Sorteos en vivo";
 box.querySelector(".x-live__t").textContent=w?"Sorteo "+w[0]:"Transmisiones oficiales";
