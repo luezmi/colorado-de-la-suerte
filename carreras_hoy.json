@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-11 13:41",
+ "actualizado": "2026-12-11 13:42",
  "hipodromos": {
   "San Isidro": null,
   "Palermo": {
@@ -51,8 +51,21 @@
        "jockey": "Arias Daniel Eduardo"
       }
      ],
-     "dividendos": [],
-     "extracto": [],
+     "dividendos": [
+      {
+       "apuesta": "Ganador",
+       "mandil": "6",
+       "dividendo": "4.85"
+      }
+     ],
+     "extracto": [
+      {
+       "apu": "GAN",
+       "hit": "01",
+       "combinacion": "06",
+       "dividendo": "$ 4,85"
+      }
+     ],
      "fuente": "turfpremium"
     },
     {
