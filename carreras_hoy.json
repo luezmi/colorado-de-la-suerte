@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-11 15:11",
+ "actualizado": "2026-12-11 15:12",
  "hipodromos": {
   "San Isidro": null,
   "Palermo": {
@@ -495,6 +495,12 @@
        "mandil": "3",
        "caballo": "Princesa De Gales",
        "jockey": "Enrique Brian Rodrigo"
+      },
+      {
+       "puesto": 9,
+       "mandil": "6",
+       "caballo": "Sinestesia",
+       "jockey": "Giorgis Abel Luján José"
       }
      ],
      "dividendos": [
