@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-11 08:03",
+ "actualizado": "2026-12-11 13:41",
  "hipodromos": {
   "San Isidro": null,
   "Palermo": {
@@ -11,11 +11,49 @@
      "nro": 1,
      "hora": "13:30",
      "premio": "Fiesta Dorada",
-     "estado": "PROGRAMADA",
+     "estado": "RESULTADO_OFICIAL",
      "distancia": 1000,
-     "llegada": [],
+     "llegada": [
+      {
+       "puesto": 1,
+       "mandil": "6",
+       "caballo": "Romaine",
+       "jockey": "Enrique Brian Rodrigo"
+      },
+      {
+       "puesto": 2,
+       "mandil": "4",
+       "caballo": "La Kiny",
+       "jockey": "Schneider María Eugenia"
+      },
+      {
+       "puesto": 3,
+       "mandil": "5",
+       "caballo": "Bluegrass Diva",
+       "jockey": "Fernandes Goncalves Francisco"
+      },
+      {
+       "puesto": 4,
+       "mandil": "1",
+       "caballo": "Irishtea",
+       "jockey": "Coria Facundo Marcelo"
+      },
+      {
+       "puesto": 5,
+       "mandil": "2",
+       "caballo": "Chica Global",
+       "jockey": "Noriega Cobian Lucas Jesús"
+      },
+      {
+       "puesto": 6,
+       "mandil": "3",
+       "caballo": "Lapuli",
+       "jockey": "Arias Daniel Eduardo"
+      }
+     ],
      "dividendos": [],
-     "extracto": []
+     "extracto": [],
+     "fuente": "turfpremium"
     },
     {
      "nro": 2,
