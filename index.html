@@ -4498,6 +4498,10 @@ document.addEventListener("DOMContentLoaded",function(){sync();var b=document.qu
 .x-live__btns>button,.x-live__btns>button.on,.x-live__btns>button.sel,.x-live__btns>button:not(.on){border:1.5px solid #c9ced6!important;border-bottom:4px solid #9aa1ab!important;box-shadow:0 3px 6px rgba(0,0,0,.18),inset 0 2px 0 #fff,inset 0 -2px 4px rgba(0,0,0,.06)!important;transition:transform .08s,box-shadow .08s,border-bottom-width .08s}
 .x-live__btns>button:active{transform:translateY(3px)!important;border-bottom-width:1.5px!important;box-shadow:0 1px 2px rgba(0,0,0,.18),inset 0 2px 4px rgba(0,0,0,.08)!important}
 </style>
+<style id="x-btn-white2">/* Lucas 11/12 10:27: los botones en vivo no se ponen negros */
+html body .callout .x-live .x-live__btns>button.on,html body .callout .x-live .x-live__btns>button,:root[data-theme] body .callout .x-live .x-live__btns>button.on{background:#fff!important;background-color:#fff!important;color:#1d1d1f!important}
+</style><script>(function(){function w(){[].forEach.call(document.querySelectorAll(".x-live__btns>button"),function(b){b.style.setProperty("background","#fff","important");b.style.setProperty("color","#1d1d1f","important");});}
+w();setInterval(w,1000);})();</script>
 <script id="x-stats">(function(){try{
 var CODE="elegitagencia";
 var UA=navigator.userAgent,ios=/iPhone|iPad|iPod/.test(UA)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1);
