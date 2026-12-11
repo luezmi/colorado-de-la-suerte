@@ -288,7 +288,13 @@
        "dividendo": "$ 1.984.750,00"
       },
       {
-       "apu": "DOB",
+       "apu": "DBL",
+       "hit": "02",
+       "combinacion": "06-05",
+       "dividendo": "$ 2.350,00"
+      },
+      {
+       "apu": "",
        "hit": "02",
        "combinacion": "06-11",
        "dividendo": "$ 26.650,00"
@@ -421,7 +427,13 @@
        "dividendo": "$ 44.450,00"
       },
       {
-       "apu": "DOB",
+       "apu": "DBL",
+       "hit": "02",
+       "combinacion": "11-03",
+       "dividendo": "$ 5.950,00"
+      },
+      {
+       "apu": "",
        "hit": "02",
        "combinacion": "11-08",
        "dividendo": "$ 25.550,00"
