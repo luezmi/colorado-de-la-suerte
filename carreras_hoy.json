@@ -288,7 +288,13 @@
        "dividendo": "$ 1.984.750,00"
       },
       {
-       "apu": "DOB",
+       "apu": "DBL",
+       "hit": "02",
+       "combinacion": "06-05",
+       "dividendo": "$ 2.350,00"
+      },
+      {
+       "apu": "",
        "hit": "02",
        "combinacion": "06-11",
        "dividendo": "$ 26.650,00"
@@ -421,7 +427,13 @@
        "dividendo": "$ 44.450,00"
       },
       {
-       "apu": "DOB",
+       "apu": "DBL",
+       "hit": "02",
+       "combinacion": "11-03",
+       "dividendo": "$ 5.950,00"
+      },
+      {
+       "apu": "",
        "hit": "02",
        "combinacion": "11-08",
        "dividendo": "$ 25.550,00"
@@ -610,7 +622,13 @@
        "dividendo": "$ 1.092.350,00"
       },
       {
-       "apu": "DOB",
+       "apu": "DBL",
+       "hit": "02",
+       "combinacion": "08-01",
+       "dividendo": "$ 3.100,00"
+      },
+      {
+       "apu": "",
        "hit": "02",
        "combinacion": "08-11",
        "dividendo": "$ 13.800,00"
@@ -743,7 +761,13 @@
        "dividendo": "$ 41.250,00"
       },
       {
-       "apu": "DOB",
+       "apu": "DBL",
+       "hit": "02",
+       "combinacion": "11-03",
+       "dividendo": "$ 1.100,00"
+      },
+      {
+       "apu": "",
        "hit": "02",
        "combinacion": "11-05",
        "dividendo": "$ 2.950,00"
@@ -931,7 +955,13 @@
        "dividendo": "$ 1.296.175,00"
       },
       {
-       "apu": "DOB",
+       "apu": "DBL",
+       "hit": "02",
+       "combinacion": "05-02",
+       "dividendo": "$ 100.200,00"
+      },
+      {
+       "apu": "",
        "hit": "02",
        "combinacion": "05-06",
        "dividendo": "$ 4.800,00"
