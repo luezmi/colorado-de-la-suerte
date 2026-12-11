@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-11 15:09",
+ "actualizado": "2026-12-11 15:10",
  "hipodromos": {
   "San Isidro": null,
   "Palermo": {
@@ -228,14 +228,14 @@
        "dividendo": "1984750.00"
       },
       {
-       "apuesta": "Doble Place",
-       "mandil": "6/5",
-       "dividendo": "2350.00"
-      },
-      {
        "apuesta": "Doble",
        "mandil": "6/11",
        "dividendo": "26650.00"
+      },
+      {
+       "apuesta": "Doble Place",
+       "mandil": "6/5",
+       "dividendo": "2350.00"
       }
      ],
      "extracto": [
