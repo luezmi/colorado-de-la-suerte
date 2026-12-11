@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-11 19:07",
+ "actualizado": "2026-12-11 19:08",
  "hipodromos": {
   "San Isidro": null,
   "Palermo": {
@@ -1752,12 +1752,6 @@
      "llegada": [
       {
        "puesto": 1,
-       "mandil": "1",
-       "caballo": "Misilero",
-       "jockey": "Peralta Jorge Luis"
-      },
-      {
-       "puesto": 1,
        "mandil": "11",
        "caballo": "Sincerado Encuentro",
        "jockey": "Coria Facundo Marcelo"
@@ -1787,14 +1781,33 @@
        "jockey": "Enrique Brian Rodrigo"
       },
       {
+       "puesto": 6,
+       "mandil": "1",
+       "caballo": "Misilero",
+       "jockey": "Peralta Jorge Luis"
+      },
+      {
        "puesto": 7,
        "mandil": "2",
        "caballo": "Listen",
        "jockey": "Borda Gonzalo Damián"
       }
      ],
-     "dividendos": [],
-     "extracto": [],
+     "dividendos": [
+      {
+       "apuesta": "Ganador",
+       "mandil": "11",
+       "dividendo": "2.55"
+      }
+     ],
+     "extracto": [
+      {
+       "apu": "GAN",
+       "hit": "01",
+       "combinacion": "11",
+       "dividendo": "$ 2,55"
+      }
+     ],
      "fuente": "turfpremium"
     },
     {
