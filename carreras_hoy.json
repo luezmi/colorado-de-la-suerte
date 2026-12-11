@@ -288,13 +288,7 @@
        "dividendo": "$ 1.984.750,00"
       },
       {
-       "apu": "DBL",
-       "hit": "02",
-       "combinacion": "06-05",
-       "dividendo": "$ 2.350,00"
-      },
-      {
-       "apu": "",
+       "apu": "DOB",
        "hit": "02",
        "combinacion": "06-11",
        "dividendo": "$ 26.650,00"
@@ -427,13 +421,7 @@
        "dividendo": "$ 44.450,00"
       },
       {
-       "apu": "DBL",
-       "hit": "02",
-       "combinacion": "11-03",
-       "dividendo": "$ 5.950,00"
-      },
-      {
-       "apu": "",
+       "apu": "DOB",
        "hit": "02",
        "combinacion": "11-08",
        "dividendo": "$ 25.550,00"
@@ -622,13 +610,7 @@
        "dividendo": "$ 1.092.350,00"
       },
       {
-       "apu": "DBL",
-       "hit": "02",
-       "combinacion": "08-01",
-       "dividendo": "$ 3.100,00"
-      },
-      {
-       "apu": "",
+       "apu": "DOB",
        "hit": "02",
        "combinacion": "08-11",
        "dividendo": "$ 13.800,00"
@@ -697,6 +679,31 @@
        "apuesta": "Ganador",
        "mandil": "5",
        "dividendo": "2.55"
+      },
+      {
+       "apuesta": "Segundo",
+       "mandil": "5",
+       "dividendo": "1.40"
+      },
+      {
+       "apuesta": "Segundo",
+       "mandil": "3",
+       "dividendo": "1.40"
+      },
+      {
+       "apuesta": "Exacta",
+       "mandil": "5/3",
+       "dividendo": "5100.00"
+      },
+      {
+       "apuesta": "Trifecta",
+       "mandil": "5/3/4",
+       "dividendo": "41250.00"
+      },
+      {
+       "apuesta": "Doble",
+       "mandil": "11/5",
+       "dividendo": "2950.00"
       }
      ],
      "extracto": [
@@ -705,6 +712,36 @@
        "hit": "01",
        "combinacion": "05",
        "dividendo": "$ 2,55"
+      },
+      {
+       "apu": "SEG",
+       "hit": "01",
+       "combinacion": "05",
+       "dividendo": "$ 1,40"
+      },
+      {
+       "apu": "",
+       "hit": "01",
+       "combinacion": "03",
+       "dividendo": "$ 1,40"
+      },
+      {
+       "apu": "EXA",
+       "hit": "02",
+       "combinacion": "05-03",
+       "dividendo": "$ 5.100,00"
+      },
+      {
+       "apu": "TRI",
+       "hit": "03",
+       "combinacion": "05-03-04",
+       "dividendo": "$ 41.250,00"
+      },
+      {
+       "apu": "DOB",
+       "hit": "02",
+       "combinacion": "11-05",
+       "dividendo": "$ 2.950,00"
       }
      ],
      "fuente": "turfpremium"
