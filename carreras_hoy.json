@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-11 18:21",
+ "actualizado": "2026-12-11 18:16",
  "hipodromos": {
   "San Isidro": null,
   "Palermo": {
@@ -288,7 +288,13 @@
        "dividendo": "$ 1.984.750,00"
       },
       {
-       "apu": "DOB",
+       "apu": "DBL",
+       "hit": "02",
+       "combinacion": "06-05",
+       "dividendo": "$ 2.350,00"
+      },
+      {
+       "apu": "",
        "hit": "02",
        "combinacion": "06-11",
        "dividendo": "$ 26.650,00"
@@ -421,7 +427,13 @@
        "dividendo": "$ 44.450,00"
       },
       {
-       "apu": "DOB",
+       "apu": "DBL",
+       "hit": "02",
+       "combinacion": "11-03",
+       "dividendo": "$ 5.950,00"
+      },
+      {
+       "apu": "",
        "hit": "02",
        "combinacion": "11-08",
        "dividendo": "$ 25.550,00"
@@ -610,7 +622,13 @@
        "dividendo": "$ 1.092.350,00"
       },
       {
-       "apu": "DOB",
+       "apu": "DBL",
+       "hit": "02",
+       "combinacion": "08-01",
+       "dividendo": "$ 3.100,00"
+      },
+      {
+       "apu": "",
        "hit": "02",
        "combinacion": "08-11",
        "dividendo": "$ 13.800,00"
@@ -743,7 +761,13 @@
        "dividendo": "$ 41.250,00"
       },
       {
-       "apu": "DOB",
+       "apu": "DBL",
+       "hit": "02",
+       "combinacion": "11-03",
+       "dividendo": "$ 1.100,00"
+      },
+      {
+       "apu": "",
        "hit": "02",
        "combinacion": "11-05",
        "dividendo": "$ 2.950,00"
@@ -931,7 +955,13 @@
        "dividendo": "$ 1.296.175,00"
       },
       {
-       "apu": "DOB",
+       "apu": "DBL",
+       "hit": "02",
+       "combinacion": "05-02",
+       "dividendo": "$ 100.200,00"
+      },
+      {
+       "apu": "",
        "hit": "02",
        "combinacion": "05-06",
        "dividendo": "$ 4.800,00"
@@ -1075,7 +1105,13 @@
        "dividendo": "$ 113.900,00"
       },
       {
-       "apu": "DOB",
+       "apu": "DBL",
+       "hit": "02",
+       "combinacion": "06-08",
+       "dividendo": "$ 1.100,00"
+      },
+      {
+       "apu": "",
        "hit": "02",
        "combinacion": "06-02",
        "dividendo": "$ 31.450,00"
@@ -1269,7 +1305,13 @@
        "dividendo": "$ 1.353.650,00"
       },
       {
-       "apu": "DOB",
+       "apu": "DBL",
+       "hit": "02",
+       "combinacion": "02-03",
+       "dividendo": "$ 3.850,00"
+      },
+      {
+       "apu": "",
        "hit": "02",
        "combinacion": "02-08",
        "dividendo": "$ 27.150,00"
@@ -1408,7 +1450,13 @@
        "dividendo": "$ 23.400,00"
       },
       {
-       "apu": "DOB",
+       "apu": "DBL",
+       "hit": "02",
+       "combinacion": "08-03",
+       "dividendo": "$ 8.250,00"
+      },
+      {
+       "apu": "",
        "hit": "02",
        "combinacion": "08-02",
        "dividendo": "$ 14.550,00"
@@ -1431,15 +1479,15 @@
       },
       {
        "puesto": 2,
-       "mandil": "9",
-       "caballo": "Tiara Canela",
-       "jockey": "Lavigna Francisco Jesús"
-      },
-      {
-       "puesto": 3,
        "mandil": "6",
        "caballo": "Shakira De Oro",
        "jockey": "Flores Jairo Emanuel"
+      },
+      {
+       "puesto": 3,
+       "mandil": "9",
+       "caballo": "Tiara Canela",
+       "jockey": "Lavigna Francisco Jesús"
       },
       {
        "puesto": 4,
@@ -1491,7 +1539,7 @@
       },
       {
        "apuesta": "Segundo",
-       "mandil": "9",
+       "mandil": "6",
        "dividendo": "1.50"
       },
       {
@@ -1501,22 +1549,22 @@
       },
       {
        "apuesta": "Tercero",
-       "mandil": "9",
+       "mandil": "6",
        "dividendo": "1.20"
       },
       {
        "apuesta": "Tercero",
-       "mandil": "6",
+       "mandil": "9",
        "dividendo": "2.00"
       },
       {
        "apuesta": "Imperfecta",
-       "mandil": "4/9",
+       "mandil": "4/6",
        "dividendo": "4800.00"
       },
       {
        "apuesta": "Cuatrifecta",
-       "mandil": "4/9/6/3",
+       "mandil": "4/6/9/3",
        "dividendo": "114300.00"
       },
       {
@@ -1551,7 +1599,7 @@
       {
        "apu": "",
        "hit": "01",
-       "combinacion": "09",
+       "combinacion": "06",
        "dividendo": "$ 1,50"
       },
       {
@@ -1563,29 +1611,29 @@
       {
        "apu": "",
        "hit": "01",
-       "combinacion": "09",
+       "combinacion": "06",
        "dividendo": "$ 1,20"
       },
       {
        "apu": "",
        "hit": "01",
-       "combinacion": "06",
+       "combinacion": "09",
        "dividendo": "$ 2,00"
       },
       {
        "apu": "IMP",
        "hit": "02",
-       "combinacion": "04-09",
+       "combinacion": "04-06",
        "dividendo": "$ 4.800,00"
       },
       {
        "apu": "CUA",
        "hit": "04",
-       "combinacion": "04-09-06-03",
+       "combinacion": "04-06-09-03",
        "dividendo": "$ 114.300,00"
       },
       {
-       "apu": "DOB",
+       "apu": "DBL",
        "hit": "02",
        "combinacion": "02-04",
        "dividendo": "$ 3.150,00"
