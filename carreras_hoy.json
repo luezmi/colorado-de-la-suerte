@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-11 20:43",
+ "actualizado": "2026-12-11 20:44",
  "hipodromos": {
   "San Isidro": null,
   "Palermo": {
@@ -2311,10 +2311,41 @@
        "mandil": "4",
        "caballo": "Fiel Vision",
        "jockey": "González Lucas Francisco"
+      },
+      {
+       "puesto": 7,
+       "mandil": "10",
+       "caballo": "Bolt Prometeo",
+       "jockey": "Alderete Osvaldo Adrián"
+      },
+      {
+       "puesto": 8,
+       "mandil": "11",
+       "caballo": "Stormy Therapy",
+       "jockey": "Schneider María Eugenia"
+      },
+      {
+       "puesto": 9,
+       "mandil": "1",
+       "caballo": "El Hackman",
+       "jockey": "Enrique Brian Rodrigo"
       }
      ],
-     "dividendos": [],
-     "extracto": [],
+     "dividendos": [
+      {
+       "apuesta": "Ganador",
+       "mandil": "8",
+       "dividendo": "3.55"
+      }
+     ],
+     "extracto": [
+      {
+       "apu": "GAN",
+       "hit": "01",
+       "combinacion": "08",
+       "dividendo": "$ 3,55"
+      }
+     ],
      "fuente": "turfpremium"
     },
     {
