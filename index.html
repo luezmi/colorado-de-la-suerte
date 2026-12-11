@@ -5597,6 +5597,16 @@ document.addEventListener("DOMContentLoaded",function(){sync();var b=document.qu
 .x-mp button:active{transform:translateY(3px)!important;border-bottom-width:1.5px!important;box-shadow:inset 0 2px 3px rgba(0,0,0,.2)!important}
 @media (prefers-reduced-motion:reduce){.x-wa,.x-wabtn,.x-fab,.x-mp a,.x-mp button{transition:none!important}}
 </style>
+<script id="x-stats">(function(){try{
+var CODE="elegitagencia";
+var UA=navigator.userAgent,ios=/iPhone|iPad|iPod/.test(UA)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1);
+var app=!!window.ElegiApp,pwa=(window.navigator.standalone===true)||(window.matchMedia&&matchMedia('(display-mode: standalone)').matches);
+var o=app?'app-android':ios?(pwa?'iphone-safari-app':'iphone-safari'):(/Android/i.test(UA)?'android-navegador':'computadora');
+var ag=(location.pathname.split('/')[1]||'inicio');
+function hit(p,t){var i=new Image();i.src='https://'+CODE+'.goatcounter.com/count?p='+encodeURIComponent(p)+'&t='+encodeURIComponent(t)+'&e=true&rnd='+Math.random();}
+if(!sessionStorage.getItem('x-st')){sessionStorage.setItem('x-st','1');hit('/abre/'+ag,'Abre página: '+ag);hit('/origen/'+o,'Origen: '+o);hit('/total','Total');}
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a');if(a&&/\.apk(\?|$)/i.test(a.href||''))hit('/descarga-apk','Descarga APK');},true);
+}catch(e){}})();</script>
 <!-- aviso-actualizar-app -->
 <script>
 (function(){
