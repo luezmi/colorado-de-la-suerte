@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-11 13:43",
+ "actualizado": "2026-12-11 14:11",
  "hipodromos": {
   "San Isidro": null,
   "Palermo": {
@@ -116,11 +116,38 @@
      "nro": 2,
      "hora": "14:00",
      "premio": "Violeta M",
-     "estado": "PROGRAMADA",
+     "estado": "RESULTADO_OFICIAL",
      "distancia": 1000,
-     "llegada": [],
-     "dividendos": [],
-     "extracto": []
+     "llegada": [
+      {
+       "puesto": 1,
+       "mandil": "11",
+       "caballo": "Tokyo Vice",
+       "jockey": "Ortíz Jorge Marcelino"
+      },
+      {
+       "puesto": 2,
+       "mandil": "5",
+       "caballo": "Capulettos",
+       "jockey": "Borda Gonzalo Damián"
+      }
+     ],
+     "dividendos": [
+      {
+       "apuesta": "Ganador",
+       "mandil": "11",
+       "dividendo": "16.50"
+      }
+     ],
+     "extracto": [
+      {
+       "apu": "GAN",
+       "hit": "01",
+       "combinacion": "11",
+       "dividendo": "$ 16,50"
+      }
+     ],
+     "fuente": "turfpremium"
     },
     {
      "nro": 3,
