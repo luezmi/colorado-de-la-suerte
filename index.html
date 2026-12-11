@@ -4960,6 +4960,8 @@ w();setInterval(w,1000);})();</script>
 <script id="x-stats">(function(){try{
 var CODE="elegitagencia";
 // Lucas 11/12: celulares propios no cuentan. Link con ?nocontar=1 marca el dispositivo (localStorage); ?contar=1 lo desmarca.
+// Lucas 11/12: en la app (sin barra de direcciones) se marca tocando 7 veces seguidas la línea "Actualizado:"
+(function(){var n=0,tm;document.addEventListener('click',function(e){var el=e.target;if(!el||!el.closest)return;var u=el.closest('#q-updated,.q-updated,[id*="updated"]');if(!u&&!/^Actualizado/.test((el.textContent||'').trim()))return;n++;clearTimeout(tm);tm=setTimeout(function(){n=0;},2500);if(n>=7){n=0;localStorage.setItem("x-nocontar","1");alert("Listo: este celular ya no se cuenta en las estadísticas.");}},true);})();
 var q=location.search;if(/[?&]nocontar=1/.test(q))localStorage.setItem("x-nocontar","1");if(/[?&]contar=1/.test(q))localStorage.removeItem("x-nocontar");if(localStorage.getItem("x-nocontar")==="1"){if(/nocontar=1/.test(q)&&!sessionStorage.getItem("x-nc-ok")){sessionStorage.setItem("x-nc-ok","1");setTimeout(function(){alert("Listo: este celular ya no se cuenta en las estadísticas.");},800);}return;}
 var UA=navigator.userAgent,ios=/iPhone|iPad|iPod/.test(UA)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1);
 var app=!!window.ElegiApp,pwa=(window.navigator.standalone===true)||(window.matchMedia&&matchMedia('(display-mode: standalone)').matches);
