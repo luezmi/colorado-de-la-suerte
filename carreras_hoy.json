@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-11 17:12",
+ "actualizado": "2026-12-11 17:14",
  "hipodromos": {
   "San Isidro": null,
   "Palermo": {
@@ -1125,10 +1125,53 @@
        "mandil": "7",
        "caballo": "Orphila",
        "jockey": "Banegas Kevin"
+      },
+      {
+       "puesto": 6,
+       "mandil": "9",
+       "caballo": "Sir Brave",
+       "jockey": "Fernandes Goncalves Francisco"
+      },
+      {
+       "puesto": 7,
+       "mandil": "10",
+       "caballo": "Blessed Shine",
+       "jockey": "Coria Facundo Marcelo"
+      },
+      {
+       "puesto": 8,
+       "mandil": "5",
+       "caballo": "Adi Shakti",
+       "jockey": "Pereyra William"
+      },
+      {
+       "puesto": 9,
+       "mandil": "1",
+       "caballo": "Kalady",
+       "jockey": "Calvente Gustavo Emiliano"
+      },
+      {
+       "puesto": 10,
+       "mandil": "4",
+       "caballo": "Majestic Rim",
+       "jockey": "Villagra Juan Cruz"
       }
      ],
-     "dividendos": [],
-     "extracto": [],
+     "dividendos": [
+      {
+       "apuesta": "Ganador",
+       "mandil": "8",
+       "dividendo": "11.15"
+      }
+     ],
+     "extracto": [
+      {
+       "apu": "GAN",
+       "hit": "01",
+       "combinacion": "08",
+       "dividendo": "$ 11,15"
+      }
+     ],
      "fuente": "turfpremium"
     },
     {
