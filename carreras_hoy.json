@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-11 20:12",
+ "actualizado": "2026-12-11 20:16",
  "hipodromos": {
   "San Isidro": null,
   "Palermo": {
@@ -2169,6 +2169,46 @@
        "apuesta": "Ganador",
        "mandil": "6",
        "dividendo": "14.25"
+      },
+      {
+       "apuesta": "Segundo",
+       "mandil": "6",
+       "dividendo": "4.95"
+      },
+      {
+       "apuesta": "Segundo",
+       "mandil": "8",
+       "dividendo": "1.95"
+      },
+      {
+       "apuesta": "Exacta",
+       "mandil": "6/8",
+       "dividendo": "62650.00"
+      },
+      {
+       "apuesta": "Trifecta",
+       "mandil": "6/8/4",
+       "dividendo": "808950.00"
+      },
+      {
+       "apuesta": "Doble",
+       "mandil": "2/6",
+       "dividendo": "19800.00"
+      },
+      {
+       "apuesta": "Doble Place",
+       "mandil": "2/8",
+       "dividendo": "1100.00"
+      },
+      {
+       "apuesta": "Triplo",
+       "mandil": "11/2/6",
+       "dividendo": "181800.00"
+      },
+      {
+       "apuesta": "Cuaterna",
+       "mandil": "2/11/2/6",
+       "dividendo": "625000.00"
       }
      ],
      "extracto": [
@@ -2177,6 +2217,54 @@
        "hit": "01",
        "combinacion": "06",
        "dividendo": "$ 14,25"
+      },
+      {
+       "apu": "SEG",
+       "hit": "01",
+       "combinacion": "06",
+       "dividendo": "$ 4,95"
+      },
+      {
+       "apu": "",
+       "hit": "01",
+       "combinacion": "08",
+       "dividendo": "$ 1,95"
+      },
+      {
+       "apu": "EXA",
+       "hit": "02",
+       "combinacion": "06-08",
+       "dividendo": "$ 62.650,00"
+      },
+      {
+       "apu": "TRI",
+       "hit": "03",
+       "combinacion": "06-08-04",
+       "dividendo": "$ 808.950,00"
+      },
+      {
+       "apu": "DBL",
+       "hit": "02",
+       "combinacion": "02-08",
+       "dividendo": "$ 1.100,00"
+      },
+      {
+       "apu": "",
+       "hit": "02",
+       "combinacion": "02-06",
+       "dividendo": "$ 19.800,00"
+      },
+      {
+       "apu": "TPL",
+       "hit": "03",
+       "combinacion": "11-02-06",
+       "dividendo": "$ 181.800,00"
+      },
+      {
+       "apu": "CTA",
+       "hit": "04",
+       "combinacion": "02-11-02-06",
+       "dividendo": "$ 625.000,00"
       }
      ],
      "fuente": "turfpremium"
