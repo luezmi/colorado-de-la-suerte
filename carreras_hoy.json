@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-12 17:12",
+ "actualizado": "2026-12-12 17:13",
  "hipodromos": {
   "San Isidro": {
    "hipodromo": "San Isidro",
@@ -1857,6 +1857,12 @@
        "mandil": "8",
        "caballo": "Lochness",
        "jockey": "Coria Facundo Marcelo"
+      },
+      {
+       "puesto": 14,
+       "mandil": "14",
+       "caballo": "Efecto Domino",
+       "jockey": "Moreyra Wilson Rosario"
       }
      ],
      "dividendos": [],
