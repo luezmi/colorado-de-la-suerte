@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-12 14:00",
+ "actualizado": "2026-12-12 14:04",
  "hipodromos": {
   "San Isidro": {
    "hipodromo": "San Isidro",
@@ -574,6 +574,18 @@
        "mandil": "8",
        "caballo": "Encuesta",
        "jockey": "Balmaceda Lautaro Emanuel"
+      },
+      {
+       "puesto": 9,
+       "mandil": "9",
+       "caballo": "Indira",
+       "jockey": "Fernandes Goncalves Francisco"
+      },
+      {
+       "puesto": 10,
+       "mandil": "10",
+       "caballo": "No Hay Plata",
+       "jockey": "Flores Jairo Emanuel"
       }
      ],
      "dividendos": [
@@ -679,7 +691,7 @@
        "dividendo": "$ 14.800,00"
       }
      ],
-     "fuente": "turfpremium"
+     "fuente": "oficial"
     },
     {
      "nro": 5,
