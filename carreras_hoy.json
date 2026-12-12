@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-12 13:43",
+ "actualizado": "2026-12-12 13:53",
  "hipodromos": {
   "San Isidro": {
    "hipodromo": "San Isidro",
@@ -524,11 +524,37 @@
      "nro": 4,
      "hora": "13:45",
      "premio": "PREMIO LIMPIOLUX 60 AÑOS",
-     "estado": "PROGRAMADA",
+     "estado": "RESULTADO_OFICIAL",
      "distancia": 1600,
-     "llegada": [],
+     "llegada": [
+      {
+       "puesto": 1,
+       "mandil": "2",
+       "caballo": "Intense Beauty",
+       "jockey": "Silva Juan Pablo"
+      },
+      {
+       "puesto": 2,
+       "mandil": "7",
+       "caballo": "Medalla Rara",
+       "jockey": "Banegas Kevin"
+      },
+      {
+       "puesto": 3,
+       "mandil": "4",
+       "caballo": "La Tetaze",
+       "jockey": "Pereyra William"
+      },
+      {
+       "puesto": 4,
+       "mandil": "1",
+       "caballo": "Cresta Roja Pass",
+       "jockey": "Monasterolo Iván Eduardo"
+      }
+     ],
      "dividendos": [],
-     "extracto": []
+     "extracto": [],
+     "fuente": "turfpremium"
     },
     {
      "nro": 5,
