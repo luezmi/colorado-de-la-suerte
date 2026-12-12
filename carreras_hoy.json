@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-12 13:00",
+ "actualizado": "2026-12-12 13:04",
  "hipodromos": {
   "San Isidro": {
    "hipodromo": "San Isidro",
@@ -228,6 +228,18 @@
        "mandil": "1",
        "caballo": "Diguillin",
        "jockey": "Banegas Kevin"
+      },
+      {
+       "puesto": 10,
+       "mandil": "10",
+       "caballo": "Veranero Wizard",
+       "jockey": "Pereyra William"
+      },
+      {
+       "puesto": 11,
+       "mandil": "6",
+       "caballo": "Tukaram",
+       "jockey": "Arias Daniel Eduardo"
       }
      ],
      "dividendos": [
@@ -333,7 +345,7 @@
        "dividendo": "$ 15.200,00"
       }
      ],
-     "fuente": "turfpremium"
+     "fuente": "oficial"
     },
     {
      "nro": 3,
