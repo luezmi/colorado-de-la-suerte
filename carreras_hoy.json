@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-12 16:39",
+ "actualizado": "2026-12-12 16:44",
  "hipodromos": {
   "San Isidro": {
    "hipodromo": "San Isidro",
@@ -1382,12 +1382,6 @@
        "mandil": "12",
        "caballo": "Sangria",
        "jockey": "Córdoba Luis"
-      },
-      {
-       "puesto": 15,
-       "mandil": "11",
-       "caballo": "Dourada",
-       "jockey": "Weisheim Enrique Carlos Eduardo"
       }
      ],
      "dividendos": [
