@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-12 19:11",
+ "actualizado": "2026-12-12 19:53",
  "hipodromos": {
   "San Isidro": {
    "hipodromo": "San Isidro",
@@ -2483,11 +2483,43 @@
      "nro": 14,
      "hora": "19:30",
      "premio": "GRAN PREMIO CARLOS PELLEGRINI - INTERNACIONAL G1",
-     "estado": "PROGRAMADA",
+     "estado": "RESULTADO_OFICIAL",
      "distancia": 2400,
-     "llegada": [],
+     "llegada": [
+      {
+       "puesto": 1,
+       "mandil": "2",
+       "caballo": "Stay Tune",
+       "jockey": "Fernandes Goncalves Francisco"
+      },
+      {
+       "puesto": 2,
+       "mandil": "14",
+       "caballo": "The Gladiator's Hat",
+       "jockey": "Ortega Pavón Eduardo"
+      },
+      {
+       "puesto": 3,
+       "mandil": "12",
+       "caballo": "Camadigato (Brz)",
+       "jockey": "Gulart Acedenir (Uru)"
+      },
+      {
+       "puesto": 4,
+       "mandil": "4",
+       "caballo": "Charm",
+       "jockey": "Valle Martín Javier"
+      },
+      {
+       "puesto": 5,
+       "mandil": "5",
+       "caballo": "Honest Boy",
+       "jockey": "Giannetti Adrián Maximiliano"
+      }
+     ],
      "dividendos": [],
-     "extracto": []
+     "extracto": [],
+     "fuente": "turfpremium"
     },
     {
      "nro": 15,
