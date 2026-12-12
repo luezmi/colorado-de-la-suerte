@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-12 17:45",
+ "actualizado": "2026-12-12 17:54",
  "hipodromos": {
   "San Isidro": {
    "hipodromo": "San Isidro",
@@ -2018,6 +2018,18 @@
        "mandil": "9",
        "caballo": "Perfect Port",
        "jockey": "Mansilla Gonzalo Lautaro"
+      },
+      {
+       "puesto": 8,
+       "mandil": "5",
+       "caballo": "Irlandes",
+       "jockey": "Gil Santino"
+      },
+      {
+       "puesto": 9,
+       "mandil": "2",
+       "caballo": "Purple Nich",
+       "jockey": "Arreguy Francisco Agustín"
       }
      ],
      "dividendos": [],
