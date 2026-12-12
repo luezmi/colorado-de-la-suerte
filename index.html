@@ -1462,7 +1462,7 @@ else{window.open("https://www.mercadopago.com.ar/","_blank")}return false}
                 <img src="cartel_2026-11-30.jpg?v=20261211-2145" width="1376" height="849" alt="Cartel de la agencia con las cabezas del lunes 30/11/2026" data-fecha="2026-11-30" loading="lazy" hidden />
               </div>
             </div>
-            <p class="x-wabtn-row"><button type="button" class="x-histbtn" id="h-toggle" aria-expanded="false" aria-controls="h-panel"><span aria-hidden="true">📅</span> Ver resultados de otro día</button><button type="button" class="x-dlbtn" id="q-dl"><span aria-hidden="true">⬇</span> Descargar imagen</button><span aria-hidden="true" style="position:absolute!important;width:1px!important;height:1px!important;overflow:hidden!important;clip:rect(0 0 0 0)!important;clip-path:inset(50%)!important;opacity:0!important;pointer-events:none!important;margin:0!important;padding:0!important;border:0!important"><img id="q-gif" src="cabezas_animada.gif?v=20261212-1026" alt="" aria-hidden="true" width="1" height="1" style="width:1px!important;height:1px!important;max-width:1px!important;display:block!important" /></span></p>
+            <p class="x-wabtn-row"><button type="button" class="x-histbtn" id="h-toggle" aria-expanded="false" aria-controls="h-panel"><span aria-hidden="true">📅</span> Ver resultados de otro día</button><button type="button" class="x-dlbtn" id="q-dl"><span aria-hidden="true">⬇</span> Descargar imagen</button><span aria-hidden="true" style="position:absolute!important;width:1px!important;height:1px!important;overflow:hidden!important;clip:rect(0 0 0 0)!important;clip-path:inset(50%)!important;opacity:0!important;pointer-events:none!important;margin:0!important;padding:0!important;border:0!important"><img id="q-gif" src="cabezas_animada.gif?v=20261212-1027" alt="" aria-hidden="true" width="1" height="1" style="width:1px!important;height:1px!important;max-width:1px!important;display:block!important" /></span></p>
             <div class="x-hist" id="h-panel" hidden>
               <div class="x-hist__top">
                 <p class="x-hist__title">Resultados anteriores · elegí la fecha</p>
@@ -8007,7 +8007,7 @@ Promise.all([jj("live.json",t,o),jj(QP?"quiniela_prueba.json":"quiniela.json",t,
 if(L)LV=L;else if(!LV)LV={live:{},cab:{}};var cab={},f=Q&&Q.fecha;if(QP&&Q){LV.fecha=Q.fecha;}
 if(Q&&Q.cab&&(QP||f===now().d))for(var l in Q.cab)for(var tu in Q.cab[l]){cab[l]=cab[l]||{};cab[l][tu]=Q.cab[l][tu];}
 if(L&&L.cab&&L.fecha===(f||L.fecha)&&(QP||L.fecha===now().d))for(var l2 in L.cab)for(var tu2 in L.cab[l2]){if(L.cab[l2][tu2]){cab[l2]=cab[l2]||{};cab[l2][tu2]=L.cab[l2][tu2];}}
-LV.cab=cab;if(QP)LV.fecha=f;else if(!L)LV.fecha=f;window.__QL={fecha:QP?f:(LV.fecha||f),cab:cab,res:(Q&&Q.fecha===(QP?f:now().d)&&Q.res)||{},letras:(Q&&Q.fecha===(QP?f:now().d)&&Q.letras)||{},prueba:QP};
+LV.cab=cab;if(QP)LV.fecha=f;else if(!L)LV.fecha=f;window.__QL={fecha:QP?f:(LV.fecha||f),cab:cab,res:(Q&&Q.fecha===(QP?f:now().d)&&Q.res)||{},letras:(function(){var o={},a=(Q&&Q.fecha===(QP?f:now().d)&&Q.letras)||{},b=(L&&L.letras&&L.fecha===now().d)?L.letras:{};for(var k in a)o[k]=a[k];for(var k2 in b)if(b[k2])o[k2]=b[k2];return o;})(),prueba:QP};
 dots();if(typeof window.__qBoard==="function")try{window.__qBoard(window.__QL);}catch(e){}
 if(open_&&(fresh()&&LV.live&&LV.live[CH[sel][0]])!==prev)load();});}catch(e){}}
 window.__qliveGet=function(){getLV();};
