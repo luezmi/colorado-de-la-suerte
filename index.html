@@ -7454,9 +7454,8 @@ else{window.open("https://www.mercadopago.com.ar/","_blank")}return false}
       (function () {
         function fix() {
           [].forEach.call(document.querySelectorAll(".x-live-tg"), function (b) {
-            if (b.style.getPropertyValue("background-color") !== "rgb(29, 29, 31)" || b.style.getPropertyPriority("background-color") !== "important") {
-              b.style.setProperty("background", "#1d1d1f", "important");
-              b.style.setProperty("background-color", "#1d1d1f", "important");
+            if (b.style.getPropertyValue("opacity") !== "1") {
+              /* Lucas 12/12: sin fondo negro; el color lo pone x-tg-verde (verde en vivo, rojo fuera) */
               b.style.setProperty("opacity", "1", "important");
             }
             [].forEach.call(b.querySelectorAll(".lb, .car"), function (s) {
