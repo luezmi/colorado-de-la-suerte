@@ -8043,7 +8043,7 @@ tg.classList.toggle("live",!!w&&anyOn());tg.querySelector(".lb").textContent=w?"
 box.querySelector(".x-live__t").textContent=w?"Sorteo "+w[0]:"Transmisiones oficiales";
 box.querySelector(".x-live__pill").style.display=w?"":"none";
 if(w&&!open_&&closedFor!==k)setOpen(true);}
-tick();dots();getLV();setInterval(function(){tick();dots();},30000);setInterval(getLV,7000);
+tick();dots();getLV();setInterval(function(){tick();dots();},30000);setInterval(getLV,15000);
 })();
 </script>
 <!-- x-quinielive: Lucas 08/12 19:12-19:15 (+19:40: tablero vacío con la fecha de hoy a las 10:00). El tablero RESULTADOS toma cabezas y 20 premios del mismo dato y en la misma relectura de 30 s que los botones de Sorteos en vivo (quiniela.json de GitHub Actions + live.json), igual en Venezuela, Colorado y La Fortuna. Solo llena huecos: un número ya cargado no se pisa. -->
@@ -8194,7 +8194,7 @@ tick();dots();getLV();setInterval(function(){tick();dots();},30000);setInterval(
       jj(QP ? "quiniela_prueba.json" : "quiniela.json", "?t=" + Date.now(), { cache: "no-store" })
         .then(function (q) { if (q) window.__qBoard(q); }).catch(function () {});
     };
-    window.__qGet = get; get(); setInterval(get, 7000);
+    window.__qGet = get; get(); setInterval(get, 15000);
   }
   document.addEventListener("visibilitychange", function () { if (!document.hidden && window.__qliveGet) window.__qliveGet(); });
 })();
@@ -8480,6 +8480,7 @@ document.addEventListener("DOMContentLoaded",function(){sync();var b=document.qu
 html body .callout .x-live .x-live__btns>button.on,html body .callout .x-live .x-live__btns>button,:root[data-theme] body .callout .x-live .x-live__btns>button.on{background:#fff!important;background-color:#fff!important;color:#1d1d1f!important}
 </style><script>(function(){function w(){[].forEach.call(document.querySelectorAll(".x-live__btns>button"),function(b){b.style.setProperty("background","#fff","important");b.style.setProperty("color","#1d1d1f","important");});}
 w();setInterval(w,1000);})();</script>
+<style id="x-tg-verde">/* Lucas 12/12: el botón Sorteos en vivo se veía negro en vivo (estilo viejo x-contrast-live #1d1d1f); verde en vivo, rojo fuera */html body #top#top#top .x-live-tg.live,html body #top#top#top#top .x-live-tg.live,html body .x-live-tg.live{background:linear-gradient(180deg,#5ef08f 0%,#2fbf5f 42%,#1e9e4a 58%,#167f3a 100%)!important;background-color:#1e9e4a!important;color:#fff!important}</style><script>(function(){function f(){[].forEach.call(document.querySelectorAll(".x-live-tg"),function(b){var on=b.classList.contains("live");b.style.setProperty("background",on?"linear-gradient(180deg,#5ef08f 0%,#2fbf5f 42%,#1e9e4a 58%,#167f3a 100%)":"linear-gradient(180deg,#ff7a70 0%,#e53935 42%,#c62828 58%,#a51d1d 100%)","important");b.style.setProperty("color","#fff","important");});}f();setInterval(f,1000);})();</script>
 <script id="x-stats">(function(){try{
 var CODE="elegitagencia";
 // Lucas 11/12: celulares propios no cuentan. Link con ?nocontar=1 marca el dispositivo (localStorage); ?contar=1 lo desmarca.
