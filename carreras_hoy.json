@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-12 15:54",
+ "actualizado": "2026-12-12 15:55",
  "hipodromos": {
   "San Isidro": {
    "hipodromo": "San Isidro",
@@ -1322,6 +1322,54 @@
        "mandil": "13",
        "caballo": "Tina's Ride",
        "jockey": "Pereyra William"
+      },
+      {
+       "puesto": 5,
+       "mandil": "1",
+       "caballo": "A Bailar",
+       "jockey": "Ortíz Jorge Marcelino"
+      },
+      {
+       "puesto": 6,
+       "mandil": "16",
+       "caballo": "Hold Me Tight",
+       "jockey": "Gil Santino"
+      },
+      {
+       "puesto": 7,
+       "mandil": "7",
+       "caballo": "Tamiko",
+       "jockey": "Villagra Juan Cruz"
+      },
+      {
+       "puesto": 8,
+       "mandil": "5",
+       "caballo": "Art Nou",
+       "jockey": "Calvente Gustavo Emiliano"
+      },
+      {
+       "puesto": 9,
+       "mandil": "6",
+       "caballo": "Start Joy",
+       "jockey": "Acuña Leo Nicolás"
+      },
+      {
+       "puesto": 10,
+       "mandil": "9",
+       "caballo": "Guanalera",
+       "jockey": "Enrique Brian Rodrigo"
+      },
+      {
+       "puesto": 11,
+       "mandil": "10",
+       "caballo": "Tan Esplendida",
+       "jockey": "Villaruel Mauricio Emanuel"
+      },
+      {
+       "puesto": 12,
+       "mandil": "3",
+       "caballo": "Dobrava",
+       "jockey": "Noriega Cobian Lucas Jesús"
       }
      ],
      "dividendos": [],
