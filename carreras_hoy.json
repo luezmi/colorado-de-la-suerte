@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-12 15:30",
+ "actualizado": "2026-12-12 15:40",
  "hipodromos": {
   "San Isidro": {
    "hipodromo": "San Isidro",
@@ -1017,14 +1017,19 @@
        "dividendo": "218700.00"
       },
       {
-       "apuesta": "Cuatrifecta",
-       "mandil": "5/3/9/7",
+       "apuesta": "Trifecta",
+       "mandil": "5/3/9",
        "dividendo": "3160900.00"
       },
       {
        "apuesta": "Doble",
        "mandil": "9/5",
        "dividendo": "41000.00"
+      },
+      {
+       "apuesta": "Cuatrifecta",
+       "mandil": "5/3/9/7",
+       "dividendo": "3160900.00"
       }
      ],
      "extracto": [
@@ -1071,6 +1076,12 @@
        "dividendo": "$ 218.700,00"
       },
       {
+       "apu": "TRI",
+       "hit": "03",
+       "combinacion": "05-03-09",
+       "dividendo": "$ 3.160.900,00"
+      },
+      {
        "apu": "CUA",
        "hit": "04",
        "combinacion": "05-03-09-07",
@@ -1083,7 +1094,7 @@
        "dividendo": "$ 41.000,00"
       }
      ],
-     "fuente": "turfpremium"
+     "fuente": "oficial"
     },
     {
      "nro": 7,
@@ -1279,7 +1290,7 @@
        "dividendo": "$ 180.900,00"
       }
      ],
-     "fuente": "turfpremium"
+     "fuente": "oficial"
     },
     {
      "nro": 8,
