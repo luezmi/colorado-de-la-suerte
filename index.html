@@ -7999,8 +7999,11 @@ function isOn(name){if(fresh())return !!(LV.live&&LV.live[name]);return liveNow(
 function anyOn(){for(var i=0;i<CH.length;i++)if(isOn(CH[i][0]))return true;return false;}
 /* Lucas 08/12 19:12-19:15: un solo dato para botones y tablero. Cada 30 s se releen juntos live.json (Hark: vivo + cabezas manuales) y quiniela.json (GitHub Actions: cabezas y 20 premios apenas salen); con ese mismo dato se pintan los botones y el tablero (window.__qBoard) en el mismo instante, en las tres páginas. */
 var QP=(function(){var q=(location.search.match(/[?&]qprueba=(\w*)/)||[])[1];try{if(q!=null){if(q)sessionStorage.setItem("xqprueba",q);else sessionStorage.removeItem("xqprueba");}return q||sessionStorage.getItem("xqprueba")||"";}catch(e){return q||"";}})();
-function getLV(){try{var B="https://luezmi.github.io/sorteos-envivo/",t="?t="+Date.now(),o={cache:"no-store"};function j(u){return fetch(u,o).then(function(r){return r.ok?r.json():null;}).catch(function(){return null;});}
-Promise.all([j(B+"live.json"+t),j(B+(QP?"quiniela_prueba.json":"quiniela.json")+t)]).then(function(a){var L=a[0],Q=a[1];if(!L&&!Q)return;var prev=fresh()&&LV.live&&LV.live[CH[sel][0]];
+/* Lucas 12/12: los números se leen de Cloudflare (al segundo) y de GitHub a la vez; gana el más nuevo. */
+function jj(n,t,o){var C="https://quiniela.elegitagencia.workers.dev/",G="https://luezmi.github.io/sorteos-envivo/";function j(u){return fetch(u,o).then(function(r){return r.ok?r.json():null;}).catch(function(){return null;});}
+return Promise.all([j(C+n+t),j(G+n+t)]).then(function(a){var c=a[0],g=a[1];if(!c)return g;if(!g)return c;var k=function(x){return (x.fecha||"")+"|"+String(x.ts||0).padStart(12,"0");};return k(g)>k(c)?g:c;});}
+function getLV(){try{var t="?t="+Date.now(),o={cache:"no-store"};
+Promise.all([jj("live.json",t,o),jj(QP?"quiniela_prueba.json":"quiniela.json",t,o)]).then(function(a){var L=a[0],Q=a[1];if(!L&&!Q)return;var prev=fresh()&&LV.live&&LV.live[CH[sel][0]];
 if(L)LV=L;else if(!LV)LV={live:{},cab:{}};var cab={},f=Q&&Q.fecha;if(QP&&Q){LV.fecha=Q.fecha;}
 if(Q&&Q.cab&&(QP||f===now().d))for(var l in Q.cab)for(var tu in Q.cab[l]){cab[l]=cab[l]||{};cab[l][tu]=Q.cab[l][tu];}
 if(L&&L.cab&&L.fecha===(f||L.fecha)&&(QP||L.fecha===now().d))for(var l2 in L.cab)for(var tu2 in L.cab[l2]){if(L.cab[l2][tu2]){cab[l2]=cab[l2]||{};cab[l2][tu2]=L.cab[l2][tu2];}}
@@ -8040,7 +8043,7 @@ tg.classList.toggle("live",!!w&&anyOn());tg.querySelector(".lb").textContent=w?"
 box.querySelector(".x-live__t").textContent=w?"Sorteo "+w[0]:"Transmisiones oficiales";
 box.querySelector(".x-live__pill").style.display=w?"":"none";
 if(w&&!open_&&closedFor!==k)setOpen(true);}
-tick();dots();getLV();setInterval(function(){tick();dots();},30000);setInterval(getLV,30000);
+tick();dots();getLV();setInterval(function(){tick();dots();},30000);setInterval(getLV,15000);
 })();
 </script>
 <!-- x-quinielive: Lucas 08/12 19:12-19:15 (+19:40: tablero vacío con la fecha de hoy a las 10:00). El tablero RESULTADOS toma cabezas y 20 premios del mismo dato y en la misma relectura de 30 s que los botones de Sorteos en vivo (quiniela.json de GitHub Actions + live.json), igual en Venezuela, Colorado y La Fortuna. Solo llena huecos: un número ya cargado no se pisa. -->
@@ -8185,11 +8188,13 @@ tick();dots();getLV();setInterval(function(){tick();dots();},30000);setInterval(
   if (typeof window.__qliveGet === "function") { window.__qliveGet(); if (window.__QL) window.__qBoard(window.__QL); }
   else {
     var QP = (function(){var q=(location.search.match(/[?&]qprueba=(\w*)/)||[])[1];try{if(q!=null){if(q)sessionStorage.setItem("xqprueba",q);else sessionStorage.removeItem("xqprueba");}return q||sessionStorage.getItem("xqprueba")||"";}catch(e){return q||"";}})();
+    function jj(n,t,o){var C="https://quiniela.elegitagencia.workers.dev/",G="https://luezmi.github.io/sorteos-envivo/";function j(u){return fetch(u,o).then(function(r){return r.ok?r.json():null;}).catch(function(){return null;});}
+    return Promise.all([j(C+n+t),j(G+n+t)]).then(function(a){var c=a[0],g=a[1];if(!c)return g;if(!g)return c;var k=function(x){return (x.fecha||"")+"|"+String(x.ts||0).padStart(12,"0");};return k(g)>k(c)?g:c;});}
     var get = function () {
-      fetch("https://luezmi.github.io/sorteos-envivo/" + (QP ? "quiniela_prueba.json" : "quiniela.json") + "?t=" + Date.now(), { cache: "no-store" })
-        .then(function (r) { return r.ok ? r.json() : null; }).then(function (q) { if (q) window.__qBoard(q); }).catch(function () {});
+      jj(QP ? "quiniela_prueba.json" : "quiniela.json", "?t=" + Date.now(), { cache: "no-store" })
+        .then(function (q) { if (q) window.__qBoard(q); }).catch(function () {});
     };
-    window.__qGet = get; get(); setInterval(get, 30000);
+    window.__qGet = get; get(); setInterval(get, 15000);
   }
   document.addEventListener("visibilitychange", function () { if (!document.hidden && window.__qliveGet) window.__qliveGet(); });
 })();
