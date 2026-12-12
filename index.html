@@ -6098,9 +6098,9 @@ else{window.open("https://www.mercadopago.com.ar/","_blank")}return false}
         function nums(lot, draw) {
           var r = RESULTADOS[lot] && RESULTADOS[lot][draw];
           if (Array.isArray(r)) {
-            var a = r.slice(0, 20).map(function (v) { return v != null && String(v).trim() !== "" ? String(v).trim() : "—"; });
+            var a = r.map(function (v) { return v != null && String(v).trim() !== "" ? String(v).trim() : "—"; });
             while (a.length < 20) a.push("—");
-            return a.some(function (v) { return v !== "—"; }) ? a : null;
+            return a.some(function (v) { return v !== "—"; }) ? a.slice(0, 20) : null;
           }
           var n = r ? String(r).trim().split(/\s+/) : [];
           return n.length === 20 ? n : null;
@@ -6315,7 +6315,7 @@ else{window.open("https://www.mercadopago.com.ar/","_blank")}return false}
           SORTEOS.forEach(function (t) {
             for (var lot in RESULTADOS) {
               var r = RESULTADOS[lot] && RESULTADOS[lot][t];
-              if (r && String(r).trim() !== "") { last = t; break; }
+              if (r && String(r).replace(/,/g, "").trim() !== "") { last = t; break; }
             }
           });
           return last;
