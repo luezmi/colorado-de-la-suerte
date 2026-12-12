@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-12 15:55",
+ "actualizado": "2026-12-12 16:06",
  "hipodromos": {
   "San Isidro": {
    "hipodromo": "San Isidro",
@@ -1372,8 +1372,131 @@
        "jockey": "Noriega Cobian Lucas Jesús"
       }
      ],
-     "dividendos": [],
-     "extracto": [],
+     "dividendos": [
+      {
+       "apuesta": "Ganador",
+       "mandil": "8",
+       "dividendo": "25.60"
+      },
+      {
+       "apuesta": "Segundo",
+       "mandil": "8",
+       "dividendo": "5.35"
+      },
+      {
+       "apuesta": "Segundo",
+       "mandil": "14",
+       "dividendo": "2.85"
+      },
+      {
+       "apuesta": "Tercero",
+       "mandil": "8",
+       "dividendo": "2.40"
+      },
+      {
+       "apuesta": "Tercero",
+       "mandil": "14",
+       "dividendo": "1.65"
+      },
+      {
+       "apuesta": "Tercero",
+       "mandil": "4",
+       "dividendo": "1.45"
+      },
+      {
+       "apuesta": "Imperfecta",
+       "mandil": "8/14",
+       "dividendo": "89500.00"
+      },
+      {
+       "apuesta": "Cuatrifecta",
+       "mandil": "8/14/4/13",
+       "dividendo": "1532775.00"
+      },
+      {
+       "apuesta": "Doble",
+       "mandil": "1/8",
+       "dividendo": "89500.00"
+      },
+      {
+       "apuesta": "Doble Place",
+       "mandil": "1/14",
+       "dividendo": "4900.00"
+      },
+      {
+       "apuesta": "5y6",
+       "mandil": "6/2/9/5/1/8",
+       "dividendo": "32421525.00"
+      }
+     ],
+     "extracto": [
+      {
+       "apu": "GAN",
+       "hit": "01",
+       "combinacion": "08",
+       "dividendo": "$ 25,60"
+      },
+      {
+       "apu": "SEG",
+       "hit": "01",
+       "combinacion": "08",
+       "dividendo": "$ 5,35"
+      },
+      {
+       "apu": "",
+       "hit": "01",
+       "combinacion": "14",
+       "dividendo": "$ 2,85"
+      },
+      {
+       "apu": "TER",
+       "hit": "01",
+       "combinacion": "08",
+       "dividendo": "$ 2,40"
+      },
+      {
+       "apu": "",
+       "hit": "01",
+       "combinacion": "14",
+       "dividendo": "$ 1,65"
+      },
+      {
+       "apu": "",
+       "hit": "01",
+       "combinacion": "04",
+       "dividendo": "$ 1,45"
+      },
+      {
+       "apu": "IMP",
+       "hit": "02",
+       "combinacion": "08-14",
+       "dividendo": "$ 89.500,00"
+      },
+      {
+       "apu": "CUA",
+       "hit": "04",
+       "combinacion": "08-14-04-13",
+       "dividendo": "$ 1.532.775,00"
+      },
+      {
+       "apu": "DBL",
+       "hit": "02",
+       "combinacion": "01-14",
+       "dividendo": "$ 4.900,00"
+      },
+      {
+       "apu": "",
+       "hit": "02",
+       "combinacion": "01-08",
+       "dividendo": "$ 89.500,00"
+      },
+      {
+       "apu": "5Y6",
+       "hit": "06",
+       "combinacion": "06-02-09-05-01-08",
+       "dividendo": "$ 32.421.525,00"
+      }
+     ],
      "fuente": "turfpremium"
     },
     {
