@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-11 21:17",
+ "actualizado": "2026-12-11 21:18",
  "hipodromos": {
   "San Isidro": null,
   "Palermo": {
@@ -2555,10 +2555,29 @@
        "mandil": "14",
        "caballo": "Don Festejo",
        "jockey": "Giorgis Abel Luján José"
+      },
+      {
+       "puesto": 16,
+       "mandil": "7",
+       "caballo": "Patio Con Lavandas",
+       "jockey": "Enrique Brian Rodrigo"
       }
      ],
-     "dividendos": [],
-     "extracto": [],
+     "dividendos": [
+      {
+       "apuesta": "Ganador",
+       "mandil": "3",
+       "dividendo": "16.65"
+      }
+     ],
+     "extracto": [
+      {
+       "apu": "GAN",
+       "hit": "01",
+       "combinacion": "03",
+       "dividendo": "$ 16,65"
+      }
+     ],
      "fuente": "turfpremium"
     }
    ]
