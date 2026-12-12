@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-12 08:01",
+ "actualizado": "2026-12-12 12:23",
  "hipodromos": {
   "San Isidro": {
    "hipodromo": "San Isidro",
@@ -10,11 +10,86 @@
      "nro": 1,
      "hora": "12:15",
      "premio": "PREMIO REPÚBLICA DEL PERÚ",
-     "estado": "PROGRAMADA",
+     "estado": "RESULTADO_OFICIAL",
      "distancia": 1600,
-     "llegada": [],
-     "dividendos": [],
-     "extracto": []
+     "llegada": [
+      {
+       "puesto": 1,
+       "mandil": "4",
+       "caballo": "Patience Escalier",
+       "jockey": "Moreyra Wilson Rosario"
+      },
+      {
+       "puesto": 2,
+       "mandil": "7",
+       "caballo": "The Golden Disk",
+       "jockey": "Enrique Brian Rodrigo"
+      },
+      {
+       "puesto": 3,
+       "mandil": "3",
+       "caballo": "Full Jano",
+       "jockey": "Calvente Gustavo Emiliano"
+      },
+      {
+       "puesto": 4,
+       "mandil": "9",
+       "caballo": "Nice Garden",
+       "jockey": "Paiz Leandro Javier"
+      },
+      {
+       "puesto": 5,
+       "mandil": "6",
+       "caballo": "Puerto Lapi",
+       "jockey": "La Palma Martín Antonio"
+      },
+      {
+       "puesto": 6,
+       "mandil": "1",
+       "caballo": "Caribeño Win",
+       "jockey": "Carrizo Pablo Damián"
+      },
+      {
+       "puesto": 7,
+       "mandil": "8",
+       "caballo": "Dato Del Dia",
+       "jockey": "Villagra Juan Cruz"
+      },
+      {
+       "puesto": 8,
+       "mandil": "2",
+       "caballo": "Pagos Del Tiempo",
+       "jockey": "Fernandes Goncalves Francisco"
+      },
+      {
+       "puesto": 9,
+       "mandil": "5",
+       "caballo": "De Estocolmo",
+       "jockey": "Arce Darío"
+      },
+      {
+       "puesto": 10,
+       "mandil": "10",
+       "caballo": "The Great Excelsum",
+       "jockey": "Ortega Pavón Eduardo"
+      }
+     ],
+     "dividendos": [
+      {
+       "apuesta": "Ganador",
+       "mandil": "4",
+       "dividendo": "3.35"
+      }
+     ],
+     "extracto": [
+      {
+       "apu": "GAN",
+       "hit": "01",
+       "combinacion": "04",
+       "dividendo": "$ 3,35"
+      }
+     ],
+     "fuente": "turfpremium"
     },
     {
      "nro": 2,
