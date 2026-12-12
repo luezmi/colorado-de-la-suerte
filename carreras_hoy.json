@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-12 14:23",
+ "actualizado": "2026-12-12 14:26",
  "hipodromos": {
   "San Isidro": {
    "hipodromo": "San Isidro",
@@ -720,9 +720,9 @@
       },
       {
        "puesto": 4,
-       "mandil": "4",
-       "caballo": "Rocket Queen (Brz)",
-       "jockey": "Giannetti Adrián Maximiliano"
+       "mandil": "12",
+       "caballo": "Sabia Epona",
+       "jockey": "Coria Facundo Marcelo"
       },
       {
        "puesto": 5,
@@ -768,9 +768,9 @@
       },
       {
        "puesto": 12,
-       "mandil": "12",
-       "caballo": "Sabia Epona",
-       "jockey": "Coria Facundo Marcelo"
+       "mandil": "4",
+       "caballo": "Rocket Queen (Brz)",
+       "jockey": "Giannetti Adrián Maximiliano"
       }
      ],
      "dividendos": [],
