@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-12 14:26",
+ "actualizado": "2026-12-12 14:31",
  "hipodromos": {
   "San Isidro": {
    "hipodromo": "San Isidro",
@@ -773,8 +773,131 @@
        "jockey": "Giannetti Adrián Maximiliano"
       }
      ],
-     "dividendos": [],
-     "extracto": [],
+     "dividendos": [
+      {
+       "apuesta": "Ganador",
+       "mandil": "9",
+       "dividendo": "5.05"
+      },
+      {
+       "apuesta": "Segundo",
+       "mandil": "9",
+       "dividendo": "2.65"
+      },
+      {
+       "apuesta": "Segundo",
+       "mandil": "1",
+       "dividendo": "2.50"
+      },
+      {
+       "apuesta": "Tercero",
+       "mandil": "9",
+       "dividendo": "2.20"
+      },
+      {
+       "apuesta": "Tercero",
+       "mandil": "1",
+       "dividendo": "3.10"
+      },
+      {
+       "apuesta": "Tercero",
+       "mandil": "8",
+       "dividendo": "2.60"
+      },
+      {
+       "apuesta": "Imperfecta",
+       "mandil": "1/9",
+       "dividendo": "24200.00"
+      },
+      {
+       "apuesta": "Cuatrifecta",
+       "mandil": "9/1/8/12",
+       "dividendo": "899575.00"
+      },
+      {
+       "apuesta": "Doble",
+       "mandil": "2/9",
+       "dividendo": "27100.00"
+      },
+      {
+       "apuesta": "Cuaterna",
+       "mandil": "9/6/2/9",
+       "dividendo": "309200.00"
+      },
+      {
+       "apuesta": "Quintuplo",
+       "mandil": "4/9/6/2/9",
+       "dividendo": "663300.00"
+      }
+     ],
+     "extracto": [
+      {
+       "apu": "GAN",
+       "hit": "01",
+       "combinacion": "09",
+       "dividendo": "$ 5,05"
+      },
+      {
+       "apu": "SEG",
+       "hit": "01",
+       "combinacion": "09",
+       "dividendo": "$ 2,65"
+      },
+      {
+       "apu": "",
+       "hit": "01",
+       "combinacion": "01",
+       "dividendo": "$ 2,50"
+      },
+      {
+       "apu": "TER",
+       "hit": "01",
+       "combinacion": "09",
+       "dividendo": "$ 2,20"
+      },
+      {
+       "apu": "",
+       "hit": "01",
+       "combinacion": "01",
+       "dividendo": "$ 3,10"
+      },
+      {
+       "apu": "",
+       "hit": "01",
+       "combinacion": "08",
+       "dividendo": "$ 2,60"
+      },
+      {
+       "apu": "IMP",
+       "hit": "02",
+       "combinacion": "01-09",
+       "dividendo": "$ 24.200,00"
+      },
+      {
+       "apu": "CUA",
+       "hit": "04",
+       "combinacion": "09-01-08-12",
+       "dividendo": "$ 899.575,00"
+      },
+      {
+       "apu": "DBL",
+       "hit": "02",
+       "combinacion": "02-09",
+       "dividendo": "$ 27.100,00"
+      },
+      {
+       "apu": "CTA",
+       "hit": "04",
+       "combinacion": "09-06-02-09",
+       "dividendo": "$ 309.200,00"
+      },
+      {
+       "apu": "QTP",
+       "hit": "05",
+       "combinacion": "04-09-06-02-09",
+       "dividendo": "$ 663.300,00"
+      }
+     ],
      "fuente": "turfpremium"
     },
     {
