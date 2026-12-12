@@ -7992,7 +7992,7 @@ var CH=[["Ciudad","UC3M26J9ge2LTG-uWJO_TqaQ"],["Provincia","UCdIxbLPWHMKQMwJiLNn
 /* ventana: desde 5 min antes de la primera que arranca hasta que termina la última */
 var W=[["Previa",610,640],["Primera",715,750],["Matutina",895,935],["Vespertina",1075,1115],["Nocturna",1255,1305]];
 var ST={def:[615,720,900,1080,1260],Uruguaya:[900,1260]},DUR=30;
-function liveNow(name){var n=now();if(n.w==="Sun"||FER.indexOf(n.d)>=0)return false;var a=ST[name]||ST.def;if(name==="Santa Fe"&&n.w==="Wed")a=[615,720,900,1080,1320];for(var i=0;i<a.length;i++)if(n.m>=a[i]-2&&n.m<a[i]+DUR)return true;return false;}
+function liveNow(name){var n=now();if(n.w==="Sun"||FER.indexOf(n.d)>=0)return false;var a=ST[name]||ST.def;if(name==="Uruguaya"&&n.w==="Sat")a=[1260];/* Lucas 12/12: sábados Uruguay solo Nocturna */if(name==="Santa Fe"&&n.w==="Wed")a=[615,720,900,1080,1320];for(var i=0;i<a.length;i++)if(n.m>=a[i]-2&&n.m<a[i]+DUR)return true;return false;}
 /* Puntito verde solo si el canal está transmitiendo de verdad (live.json, chequeo cada ~40 s). Lucas 07/12/2026 */
 var LV=null;function fresh(){return LV&&LV.ts&&(Date.now()/1000-LV.ts)<1200;}
 function isOn(name){if(fresh())return !!(LV.live&&LV.live[name]);return liveNow(name);}
@@ -8043,7 +8043,7 @@ tg.classList.toggle("live",!!w&&anyOn());tg.querySelector(".lb").textContent=w?"
 box.querySelector(".x-live__t").textContent=w?"Sorteo "+w[0]:"Transmisiones oficiales";
 box.querySelector(".x-live__pill").style.display=w?"":"none";
 if(w&&!open_&&closedFor!==k)setOpen(true);}
-tick();dots();getLV();setInterval(function(){tick();dots();},30000);setInterval(getLV,15000);
+tick();dots();getLV();setInterval(function(){tick();dots();},30000);setInterval(getLV,7000);
 })();
 </script>
 <!-- x-quinielive: Lucas 08/12 19:12-19:15 (+19:40: tablero vacío con la fecha de hoy a las 10:00). El tablero RESULTADOS toma cabezas y 20 premios del mismo dato y en la misma relectura de 30 s que los botones de Sorteos en vivo (quiniela.json de GitHub Actions + live.json), igual en Venezuela, Colorado y La Fortuna. Solo llena huecos: un número ya cargado no se pisa. -->
@@ -8194,7 +8194,7 @@ tick();dots();getLV();setInterval(function(){tick();dots();},30000);setInterval(
       jj(QP ? "quiniela_prueba.json" : "quiniela.json", "?t=" + Date.now(), { cache: "no-store" })
         .then(function (q) { if (q) window.__qBoard(q); }).catch(function () {});
     };
-    window.__qGet = get; get(); setInterval(get, 15000);
+    window.__qGet = get; get(); setInterval(get, 7000);
   }
   document.addEventListener("visibilitychange", function () { if (!document.hidden && window.__qliveGet) window.__qliveGet(); });
 })();
