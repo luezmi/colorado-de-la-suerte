@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-12 14:52",
+ "actualizado": "2026-12-12 14:53",
  "hipodromos": {
   "San Isidro": {
    "hipodromo": "San Isidro",
@@ -927,9 +927,9 @@
       },
       {
        "puesto": 4,
-       "mandil": "4",
-       "caballo": "Obvio",
-       "jockey": "Aguirre Ramón Ariel"
+       "mandil": "7",
+       "caballo": "Tan Glorioso",
+       "jockey": "Dyke Héctor Ezequiel"
       },
       {
        "puesto": 5,
@@ -942,6 +942,42 @@
        "mandil": "1",
        "caballo": "Amor Propio",
        "jockey": "Lavigna Francisco Jesús"
+      },
+      {
+       "puesto": 7,
+       "mandil": "6",
+       "caballo": "Rojo Argentino",
+       "jockey": "Romay Abel Ignacio"
+      },
+      {
+       "puesto": 8,
+       "mandil": "4",
+       "caballo": "Obvio",
+       "jockey": "Aguirre Ramón Ariel"
+      },
+      {
+       "puesto": 9,
+       "mandil": "12",
+       "caballo": "Que Tangacho",
+       "jockey": "Banegas Kevin"
+      },
+      {
+       "puesto": 10,
+       "mandil": "10",
+       "caballo": "Titano Doc",
+       "jockey": "Montoya Martín"
+      },
+      {
+       "puesto": 11,
+       "mandil": "11",
+       "caballo": "El Español",
+       "jockey": "Coria Facundo Marcelo"
+      },
+      {
+       "puesto": 12,
+       "mandil": "2",
+       "caballo": "Jeff Ruby",
+       "jockey": "Flores Jairo Emanuel"
       }
      ],
      "dividendos": [],
