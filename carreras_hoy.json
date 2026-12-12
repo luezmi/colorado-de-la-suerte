@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-12 16:06",
+ "actualizado": "2026-12-12 16:35",
  "hipodromos": {
   "San Isidro": {
    "hipodromo": "San Isidro",
@@ -1370,6 +1370,24 @@
        "mandil": "3",
        "caballo": "Dobrava",
        "jockey": "Noriega Cobian Lucas Jesús"
+      },
+      {
+       "puesto": 13,
+       "mandil": "15",
+       "caballo": "Soy La Hechicera",
+       "jockey": "Coria Facundo Marcelo"
+      },
+      {
+       "puesto": 14,
+       "mandil": "12",
+       "caballo": "Sangria",
+       "jockey": "Córdoba Luis"
+      },
+      {
+       "puesto": 15,
+       "mandil": "11",
+       "caballo": "Dourada",
+       "jockey": "Weisheim Enrique Carlos Eduardo"
       }
      ],
      "dividendos": [
