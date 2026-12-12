@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-12 12:53",
+ "actualizado": "2026-12-12 12:54",
  "hipodromos": {
   "San Isidro": {
    "hipodromo": "San Isidro",
@@ -210,7 +210,7 @@
       {
        "apuesta": "Ganador",
        "mandil": "9",
-       "dividendo": "7.80"
+       "dividendo": "1.45"
       }
      ],
      "extracto": [
@@ -218,7 +218,7 @@
        "apu": "GAN",
        "hit": "01",
        "combinacion": "09",
-       "dividendo": "$ 7,80"
+       "dividendo": "$ 1,45"
       }
      ],
      "fuente": "turfpremium"
