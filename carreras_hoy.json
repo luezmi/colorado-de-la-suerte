@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-12 12:24",
+ "actualizado": "2026-12-12 12:27",
  "hipodromos": {
   "San Isidro": {
    "hipodromo": "San Isidro",
@@ -78,7 +78,42 @@
       {
        "apuesta": "Ganador",
        "mandil": "4",
-       "dividendo": "3.35"
+       "dividendo": "4.30"
+      },
+      {
+       "apuesta": "Segundo",
+       "mandil": "4",
+       "dividendo": "1.95"
+      },
+      {
+       "apuesta": "Segundo",
+       "mandil": "7",
+       "dividendo": "1.75"
+      },
+      {
+       "apuesta": "Tercero",
+       "mandil": "4",
+       "dividendo": "2.05"
+      },
+      {
+       "apuesta": "Tercero",
+       "mandil": "7",
+       "dividendo": "1.35"
+      },
+      {
+       "apuesta": "Tercero",
+       "mandil": "3",
+       "dividendo": "1.85"
+      },
+      {
+       "apuesta": "Exacta",
+       "mandil": "4/7",
+       "dividendo": "34100.00"
+      },
+      {
+       "apuesta": "Trifecta",
+       "mandil": "4/7/3",
+       "dividendo": "270700.00"
       }
      ],
      "extracto": [
@@ -86,7 +121,49 @@
        "apu": "GAN",
        "hit": "01",
        "combinacion": "04",
-       "dividendo": "$ 3,35"
+       "dividendo": "$ 4,30"
+      },
+      {
+       "apu": "SEG",
+       "hit": "01",
+       "combinacion": "04",
+       "dividendo": "$ 1,95"
+      },
+      {
+       "apu": "",
+       "hit": "01",
+       "combinacion": "07",
+       "dividendo": "$ 1,75"
+      },
+      {
+       "apu": "TER",
+       "hit": "01",
+       "combinacion": "04",
+       "dividendo": "$ 2,05"
+      },
+      {
+       "apu": "",
+       "hit": "01",
+       "combinacion": "07",
+       "dividendo": "$ 1,35"
+      },
+      {
+       "apu": "",
+       "hit": "01",
+       "combinacion": "03",
+       "dividendo": "$ 1,85"
+      },
+      {
+       "apu": "EXA",
+       "hit": "02",
+       "combinacion": "04-07",
+       "dividendo": "$ 34.100,00"
+      },
+      {
+       "apu": "TRI",
+       "hit": "03",
+       "combinacion": "04-07-03",
+       "dividendo": "$ 270.700,00"
       }
      ],
      "fuente": "turfpremium"
