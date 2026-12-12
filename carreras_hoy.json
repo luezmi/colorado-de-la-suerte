@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-11 20:54",
+ "actualizado": "2026-12-11 21:16",
  "hipodromos": {
   "San Isidro": null,
   "Palermo": {
@@ -2463,11 +2463,55 @@
      "nro": 16,
      "hora": "21:00",
      "premio": "Orpen Fain",
-     "estado": "PROGRAMADA",
+     "estado": "RESULTADO_OFICIAL",
      "distancia": 1000,
-     "llegada": [],
+     "llegada": [
+      {
+       "puesto": 1,
+       "mandil": "3",
+       "caballo": "Mesatel",
+       "jockey": "Noriega Cobian Lucas Jesús"
+      },
+      {
+       "puesto": 2,
+       "mandil": "15",
+       "caballo": "Sam Glory",
+       "jockey": "Villaruel Mauricio Emanuel"
+      },
+      {
+       "puesto": 3,
+       "mandil": "10",
+       "caballo": "Big Day",
+       "jockey": "Balmaceda Lautaro Emanuel"
+      },
+      {
+       "puesto": 4,
+       "mandil": "17",
+       "caballo": "El Impulso",
+       "jockey": "Veliz Jeremías Raúl"
+      },
+      {
+       "puesto": 5,
+       "mandil": "8",
+       "caballo": "Feed Erer",
+       "jockey": "Pereyra William"
+      },
+      {
+       "puesto": 6,
+       "mandil": "5",
+       "caballo": "Amiguito Chatero",
+       "jockey": "Coria Facundo Marcelo"
+      },
+      {
+       "puesto": 6,
+       "mandil": "16",
+       "caballo": "Amiguito Maipuense",
+       "jockey": "Carrizo Pablo Damián"
+      }
+     ],
      "dividendos": [],
-     "extracto": []
+     "extracto": [],
+     "fuente": "turfpremium"
     }
    ]
   },
