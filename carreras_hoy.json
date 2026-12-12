@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-12 18:27",
+ "actualizado": "2026-12-12 18:58",
  "hipodromos": {
   "San Isidro": {
    "hipodromo": "San Isidro",
@@ -2252,9 +2252,99 @@
        "jockey": "Valle Martín Javier"
       }
      ],
-     "dividendos": [],
-     "extracto": [],
-     "fuente": "turfpremium"
+     "dividendos": [
+      {
+       "apuesta": "Ganador",
+       "mandil": "18",
+       "dividendo": "15.25"
+      },
+      {
+       "apuesta": "Segundo",
+       "mandil": "3",
+       "dividendo": "13.15"
+      },
+      {
+       "apuesta": "Segundo",
+       "mandil": "18",
+       "dividendo": "5.05"
+      },
+      {
+       "apuesta": "Tercero",
+       "mandil": "3",
+       "dividendo": "10.80"
+      },
+      {
+       "apuesta": "Tercero",
+       "mandil": "12",
+       "dividendo": "5.15"
+      },
+      {
+       "apuesta": "Tercero",
+       "mandil": "18",
+       "dividendo": "4.45"
+      },
+      {
+       "apuesta": "Imperfecta",
+       "mandil": "3/18",
+       "dividendo": "727900.00"
+      },
+      {
+       "apuesta": "Doble",
+       "mandil": "4/18",
+       "dividendo": "83900.00"
+      }
+     ],
+     "extracto": [
+      {
+       "apu": "GAN",
+       "hit": "01",
+       "combinacion": "18",
+       "dividendo": "$ 15,25"
+      },
+      {
+       "apu": "SEG",
+       "hit": "01",
+       "combinacion": "18",
+       "dividendo": "$ 5,05"
+      },
+      {
+       "apu": "",
+       "hit": "01",
+       "combinacion": "03",
+       "dividendo": "$ 13,15"
+      },
+      {
+       "apu": "TER",
+       "hit": "01",
+       "combinacion": "18",
+       "dividendo": "$ 4,45"
+      },
+      {
+       "apu": "",
+       "hit": "01",
+       "combinacion": "03",
+       "dividendo": "$ 10,80"
+      },
+      {
+       "apu": "",
+       "hit": "01",
+       "combinacion": "12",
+       "dividendo": "$ 5,15"
+      },
+      {
+       "apu": "IMP",
+       "hit": "02",
+       "combinacion": "03-18",
+       "dividendo": "$ 727.900,00"
+      },
+      {
+       "apu": "DBL",
+       "hit": "02",
+       "combinacion": "04-18",
+       "dividendo": "$ 83.900,00"
+      }
+     ],
+     "fuente": "oficial"
     },
     {
      "nro": 13,
