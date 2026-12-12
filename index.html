@@ -10457,7 +10457,7 @@ else{window.open("https://www.mercadopago.com.ar/","_blank")}return false}
   f.title="En vivo"; f.style.cssText="position:absolute;inset:0;width:100%;height:100%;border:0;border-radius:inherit";
   var wrap=a.parentNode; if(getComputedStyle(wrap).position==="static") wrap.style.position="relative";
   var NOEMB={};
-  function upd(){var c=id(a.href); if(!c) return; if(NOEMB[c]){f.style.display="none"; f.removeAttribute("src"); a.style.visibility="visible"; return;} f.style.display=""; a.style.visibility="hidden"; var VID={"UCsPzTlRn9qGmD35YgSi87ng":"qZZmRfLxU6c"}; var u=VID[c]?"https://www.youtube.com/embed/"+VID[c]+"?autoplay=0":"https://www.youtube.com/embed/live_stream?channel="+c+"&autoplay=0"; if(f.src!==u) f.src=u;}
+  function upd(){var c=id(a.href); if(!c) return; if(NOEMB[c]){f.style.display="none"; f.removeAttribute("src"); a.style.visibility="visible"; return;} f.style.display=""; a.style.visibility="hidden"; var VID={"UCsPzTlRn9qGmD35YgSi87ng":"qZZmRfLxU6c"}; var u=VID[c]?"https://www.youtube.com/embed/"+VID[c]+"?autoplay=0&enablejsapi=1":"https://www.youtube.com/embed/live_stream?channel="+c+"&autoplay=0&enablejsapi=1"; if(f.src!==u) f.src=u;}
   wrap.appendChild(f); upd();
   new MutationObserver(upd).observe(a,{attributes:true,attributeFilter:["href"]});
 })();
@@ -10901,6 +10901,36 @@ document.addEventListener("DOMContentLoaded",function(){sync();var b=document.qu
   window.addEventListener("focus", check);
   window.addEventListener("pageshow", check);
   setTimeout(check, 3000);
+})();
+</script>
+<!-- x-turfsnd: Lucas 11/12 22:47, parlantito 3D del Turfito, igual al de Sorteos en vivo (mute/unmute por la API de YouTube) -->
+<style>
+#turfito .x-tsnd-row{display:flex;align-items:center;justify-content:space-between;gap:10px}
+#turfito .x-tsnd-row .x-turf__now{margin:0}
+#turfito .x-tsnd{flex:none;width:52px;height:52px;border-radius:50%;line-height:1;cursor:pointer;box-shadow:0 4px 0 #9aa3ad,0 6px 10px rgba(0,0,0,.18);margin:6px 2px 10px;display:flex;align-items:center;justify-content:center;background:linear-gradient(#fff,#e9edf1);border:1.5px solid #cfd6dd;padding:0}
+#turfito .x-tsnd:active{transform:translateY(3px);box-shadow:0 1px 0 #9aa3ad}
+#turfito .x-tsnd .xs-w{display:none}
+#turfito .x-tsnd.on .xs-w{display:inline}
+#turfito .x-tsnd.on .xs-x{display:none}
+#turfito .x-tsnd.on{background:linear-gradient(#f0fff4,#cdeed8)}
+</style>
+<script>
+(function(){
+  var now=document.getElementById("turf-now"), tv=document.getElementById("turf-tv");
+  if(!now||!tv||document.querySelector("#turfito .x-tsnd")) return;
+  var row=document.createElement("div"); row.className="x-tsnd-row";
+  now.parentNode.insertBefore(row,now); row.appendChild(now);
+  var sb=document.createElement("button"); sb.type="button"; sb.className="x-tsnd"; sb.setAttribute("aria-label","Silenciar");
+  sb.innerHTML='<svg viewBox="0 0 48 48" width="34" height="34"><defs><linearGradient id="xtspk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5b6470"/><stop offset="1" stop-color="#1f2630"/></linearGradient></defs><path d="M8 18h8l11-9v30l-11-9H8z" fill="url(#xtspk)" stroke="#11161c" stroke-width="1.5" stroke-linejoin="round"/><path d="M10 19.5h5" stroke="#fff" stroke-opacity=".45" stroke-width="2" stroke-linecap="round"/><g class="xs-x"><path d="M31 17l12 14M43 17L31 31" stroke="#b91c1c" stroke-width="6" stroke-linecap="round"/><path d="M31 17l12 14M43 17L31 31" stroke="#ef4444" stroke-width="3.5" stroke-linecap="round"/></g><g class="xs-w" fill="none" stroke="#1f2630" stroke-width="3.2" stroke-linecap="round"><path d="M32 18a8 8 0 0 1 0 12"/><path d="M37 13a15 15 0 0 1 0 22"/></g></svg>';
+  row.appendChild(sb);
+  if(window.__tsnd===undefined) window.__tsnd=true;
+  function fr(){return tv.querySelector("iframe");}
+  function cmd(f,a){var x=fr(); if(x&&x.contentWindow) x.contentWindow.postMessage(JSON.stringify({event:"command",func:f,args:a||[]}),"*");}
+  function paint(){sb.classList.toggle("on",!!window.__tsnd); sb.setAttribute("aria-label",window.__tsnd?"Silenciar":"Activar sonido");}
+  sb.addEventListener("click",function(){window.__tsnd=!window.__tsnd; if(window.__tsnd){cmd("unMute");cmd("setVolume",[100]);cmd("playVideo");} else cmd("mute"); paint();});
+  function hook(){var x=fr(); if(x&&!x.__ts){x.__ts=1; x.addEventListener("load",function(){setTimeout(function(){ if(window.__tsnd){cmd("unMute");cmd("setVolume",[100]);} else cmd("mute"); },600);});}}
+  hook(); new MutationObserver(hook).observe(tv,{childList:true,subtree:true});
+  paint();
 })();
 </script>
 <!-- x-dormidos: Lucas 08/12 21:23. Personajes del hero DORMIDOS de 22:00 a 06:30 (hora argentina). Prueba: ?qhora=AAAA-MM-DDTHH:MM -->
