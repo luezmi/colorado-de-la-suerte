@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-12 20:11",
+ "actualizado": "2026-12-12 20:38",
  "hipodromos": {
   "San Isidro": {
    "hipodromo": "San Isidro",
@@ -2716,11 +2716,55 @@
      "nro": 15,
      "hora": "20:15",
      "premio": "PREMIO ORGANIZACIÓN SUDAMERICANA DE FOMENTO DEL SANGRE PURA DE CARRERA (OSAF)",
-     "estado": "PROGRAMADA",
+     "estado": "RESULTADO_OFICIAL",
      "distancia": 2000,
-     "llegada": [],
+     "llegada": [
+      {
+       "puesto": 1,
+       "mandil": "3",
+       "caballo": "Es Divina",
+       "jockey": "Banegas Kevin"
+      },
+      {
+       "puesto": 2,
+       "mandil": "1",
+       "caballo": "Agua Estimada",
+       "jockey": "Ortíz Jorge Marcelino"
+      },
+      {
+       "puesto": 3,
+       "mandil": "8",
+       "caballo": "City Tapit",
+       "jockey": "Valle Martín Javier"
+      },
+      {
+       "puesto": 4,
+       "mandil": "4",
+       "caballo": "Val Badia",
+       "jockey": "Calvente Gustavo Emiliano"
+      },
+      {
+       "puesto": 5,
+       "mandil": "7",
+       "caballo": "Wonderland",
+       "jockey": "Fernandes Goncalves Francisco"
+      },
+      {
+       "puesto": 6,
+       "mandil": "6",
+       "caballo": "Will Sound",
+       "jockey": "Menendez Franco Daniel"
+      },
+      {
+       "puesto": 7,
+       "mandil": "5",
+       "caballo": "Edina",
+       "jockey": "Carabajal Lucrecia Mariana"
+      }
+     ],
      "dividendos": [],
-     "extracto": []
+     "extracto": [],
+     "fuente": "turfpremium"
     },
     {
      "nro": 16,
