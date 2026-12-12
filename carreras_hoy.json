@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-12 12:54",
+ "actualizado": "2026-12-12 12:55",
  "hipodromos": {
   "San Isidro": {
    "hipodromo": "San Isidro",
@@ -204,6 +204,30 @@
        "mandil": "5",
        "caballo": "High City",
        "jockey": "Calvente Gustavo Emiliano"
+      },
+      {
+       "puesto": 6,
+       "mandil": "11",
+       "caballo": "Rey Del Pino",
+       "jockey": "Cabrera Aníbal José"
+      },
+      {
+       "puesto": 7,
+       "mandil": "3",
+       "caballo": "Mogul",
+       "jockey": "Velázquez Cristian Ernesto"
+      },
+      {
+       "puesto": 8,
+       "mandil": "2",
+       "caballo": "Tax Free",
+       "jockey": "Fernandes Goncalves Francisco"
+      },
+      {
+       "puesto": 9,
+       "mandil": "1",
+       "caballo": "Diguillin",
+       "jockey": "Banegas Kevin"
       }
      ],
      "dividendos": [
