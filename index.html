@@ -9646,7 +9646,7 @@ var o=app?'app-android':ios?(pwa?'iphone-safari-app':'iphone-safari'):(/Android/
 var ag=(location.pathname.split('/')[1]||'inicio');
 function hit(p,t){var i=new Image();i.src='https://'+CODE+'.goatcounter.com/count?p='+encodeURIComponent(p)+'&t='+encodeURIComponent(t)+'&e=true&rnd='+Math.random();}
 if(!sessionStorage.getItem('x-st')){sessionStorage.setItem('x-st','1');hit('/abre/'+ag,'Abre página: '+ag);hit('/origen/'+o,'Origen: '+o);hit('/total','Total');}
-document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a');if(a&&/\.apk(\?|$)/i.test(a.href||''))hit('/descarga-apk','Descarga APK');},true);
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a');if(a&&/\.apk(\?|$)/i.test(a.href||'')){/* Lucas 12/12: separar actualizaciones (dentro de la app o botón Actualizar) de instalaciones nuevas */if(app||/github\.com\/.*\/raw\//i.test(a.href))hit('/actualiza-apk','Actualiza APK');else hit('/descarga-apk','Descarga APK (instalación nueva)');}},true);
 }catch(e){}})();</script>
 <!-- aviso-actualizar-app -->
 <script>
