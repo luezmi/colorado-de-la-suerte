@@ -150,6 +150,14 @@ def resultados(hip, fecha, meta=None):
                 print(f'warn: race {n}: unmapped bet {name!r} {val}, skipped', file=sys.stderr)
                 continue
             L.append({'apuesta': name, 'mandil': '/'.join(legs), 'dividendo': amount(val)})
+        # Lucas 12/12 12:55: no subir dividendos hasta tener la plantilla completa
+        # (se publico Ganador 7.80 suelto en SI C2, que despues fue 1.45).
+        ap = {x['apuesta'] for x in L}
+        plantilla = 'Ganador' in ap and 'Segundo' in ap and (ap & {'Exacta', 'Imperfecta'}) and \
+            (len(orden) < 5 or ap & {'Trifecta', 'Cuatrifecta'})
+        if not plantilla:
+            print(f'warn: race {n}: plantilla incompleta {sorted(ap)}; dividendos retenidos', file=sys.stderr)
+            L = []
         res[str(n)] = {'llegada': r['llegada'], 'dividendos': L}
         if meta is not None:
             meta[n] = {'hora': r['hora'], 'idcar': r['idcar'], 'url': TP + f"gral/resul/resulresultados.php?idcar={r['idcar']}"}
