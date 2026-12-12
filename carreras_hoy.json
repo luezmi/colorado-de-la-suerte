@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-12 12:35",
+ "actualizado": "2026-12-12 12:53",
  "hipodromos": {
   "San Isidro": {
    "hipodromo": "San Isidro",
@@ -172,11 +172,56 @@
      "nro": 2,
      "hora": "12:45",
      "premio": "PREMIO JOCKEY CLUB DO RIO GRANDE DO SUL",
-     "estado": "PROGRAMADA",
+     "estado": "RESULTADO_OFICIAL",
      "distancia": 1600,
-     "llegada": [],
-     "dividendos": [],
-     "extracto": []
+     "llegada": [
+      {
+       "puesto": 1,
+       "mandil": "9",
+       "caballo": "Royal Straight (Brz)",
+       "jockey": "Giannetti Adrián Maximiliano"
+      },
+      {
+       "puesto": 2,
+       "mandil": "7",
+       "caballo": "Vacation Chuck",
+       "jockey": "La Palma Martín Antonio"
+      },
+      {
+       "puesto": 3,
+       "mandil": "4",
+       "caballo": "Tu Mar",
+       "jockey": "Villagra Juan Cruz"
+      },
+      {
+       "puesto": 4,
+       "mandil": "8",
+       "caballo": "Don Veneno",
+       "jockey": "Enrique Brian Rodrigo"
+      },
+      {
+       "puesto": 5,
+       "mandil": "5",
+       "caballo": "High City",
+       "jockey": "Calvente Gustavo Emiliano"
+      }
+     ],
+     "dividendos": [
+      {
+       "apuesta": "Ganador",
+       "mandil": "9",
+       "dividendo": "7.80"
+      }
+     ],
+     "extracto": [
+      {
+       "apu": "GAN",
+       "hit": "01",
+       "combinacion": "09",
+       "dividendo": "$ 7,80"
+      }
+     ],
+     "fuente": "turfpremium"
     },
     {
      "nro": 3,
