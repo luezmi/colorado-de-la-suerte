@@ -7566,7 +7566,7 @@ tick();dots();getLV();setInterval(function(){tick();dots();},30000);setInterval(
 <!-- x-quinielive: Lucas 08/12 19:12-19:15 (+19:40: tablero vacío con la fecha de hoy a las 10:00). El tablero RESULTADOS toma cabezas y 20 premios del mismo dato y en la misma relectura de 30 s que los botones de Sorteos en vivo (quiniela.json de GitHub Actions + live.json), igual en Venezuela, Colorado y La Fortuna. Solo llena huecos: un número ya cargado no se pisa. -->
 <style>
 .x-qlive{position:absolute;inset:0;pointer-events:none;z-index:3}
-.x-qlive__n{position:absolute;display:flex;align-items:center;justify-content:center;font-family:"Arial Black","Helvetica Neue",Arial,sans-serif;font-weight:900;color:#111;letter-spacing:.01em;line-height:1;text-shadow:0 1px 0 rgba(255,255,255,.6);font-variant-numeric:tabular-nums;animation:xqlpop .6s ease-out}
+.x-qlive__n{position:absolute;display:flex;align-items:center;justify-content:center;font-family:"Nimbus Sans","Helvetica Neue",Helvetica,Roboto,Arial,sans-serif;font-weight:700;color:#16120e;letter-spacing:0;line-height:1;-webkit-text-stroke:.012em #16120e;text-shadow:.03em .03em .05em rgba(0,0,0,.35);font-variant-numeric:tabular-nums;animation:xqlpop .6s ease-out}
 @keyframes xqlpop{0%{transform:scale(1.35);opacity:0}100%{transform:scale(1);opacity:1}}
 </style>
 <script>
@@ -7632,7 +7632,7 @@ tick();dots();getLV();setInterval(function(){tick();dots();},30000);setInterval(
     if (layer || !sign) return layer;
     layer = document.createElement("div"); layer.className = "x-qlive"; layer.setAttribute("aria-hidden", "true");
     sign.appendChild(layer);
-    var fit = function () { if (layer) layer.style.fontSize = (sign.clientWidth * 0.046) + "px"; };
+    var fit = function () { if (layer) layer.style.fontSize = (sign.clientWidth * 56 / 1376) + "px"; };
     fit(); window.addEventListener("resize", fit);
     return layer;
   }
