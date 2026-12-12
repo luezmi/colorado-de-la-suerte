@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-12 13:53",
+ "actualizado": "2026-12-12 13:54",
  "hipodromos": {
   "San Isidro": {
    "hipodromo": "San Isidro",
@@ -550,6 +550,30 @@
        "mandil": "1",
        "caballo": "Cresta Roja Pass",
        "jockey": "Monasterolo Iván Eduardo"
+      },
+      {
+       "puesto": 5,
+       "mandil": "6",
+       "caballo": "Laguna Candy",
+       "jockey": "Ortíz Jorge Marcelino"
+      },
+      {
+       "puesto": 6,
+       "mandil": "3",
+       "caballo": "Grande Armee",
+       "jockey": "Villagra Juan Cruz"
+      },
+      {
+       "puesto": 7,
+       "mandil": "5",
+       "caballo": "Estercita Boone",
+       "jockey": "Carrizo Pablo Damián"
+      },
+      {
+       "puesto": 8,
+       "mandil": "8",
+       "caballo": "Encuesta",
+       "jockey": "Balmaceda Lautaro Emanuel"
       }
      ],
      "dividendos": [],
