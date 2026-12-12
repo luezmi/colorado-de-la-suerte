@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-12 18:26",
+ "actualizado": "2026-12-12 18:27",
  "hipodromos": {
   "San Isidro": {
    "hipodromo": "San Isidro",
@@ -2214,6 +2214,42 @@
        "mandil": "19",
        "caballo": "Palma Del Cielo",
        "jockey": "Rodríguez Terra Pablo"
+      },
+      {
+       "puesto": 11,
+       "mandil": "21",
+       "caballo": "Justa Promesa",
+       "jockey": "Ortega Pavón Eduardo"
+      },
+      {
+       "puesto": 12,
+       "mandil": "20",
+       "caballo": "Pawnee Drive",
+       "jockey": "Giannetti Adrián Maximiliano"
+      },
+      {
+       "puesto": 13,
+       "mandil": "17",
+       "caballo": "Patriotica (Uru)",
+       "jockey": "Da Silva Moura Jose Luiz"
+      },
+      {
+       "puesto": 18,
+       "mandil": "1",
+       "caballo": "Igual No Soy",
+       "jockey": "Carrizo Pablo Damián"
+      },
+      {
+       "puesto": 19,
+       "mandil": "5",
+       "caballo": "La Santa Candida",
+       "jockey": "Monasterolo Iván Eduardo"
+      },
+      {
+       "puesto": 20,
+       "mandil": "10",
+       "caballo": "The Great Funny",
+       "jockey": "Valle Martín Javier"
       }
      ],
      "dividendos": [],
