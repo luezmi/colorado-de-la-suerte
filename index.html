@@ -10906,7 +10906,7 @@ document.addEventListener("DOMContentLoaded",function(){sync();var b=document.qu
 <!-- x-turfsnd: Lucas 11/12 22:47, parlantito 3D del Turfito, igual al de Sorteos en vivo (mute/unmute por la API de YouTube) -->
 <style>
 #turfito .x-tsnd-row{display:flex;align-items:center;justify-content:space-between;gap:10px}
-#turfito .x-tsnd-row .x-turf__now{margin:0}
+#turfito .x-tsnd-row .fineprint{margin:0;flex:1}
 #turfito .x-tsnd{flex:none;width:52px;height:52px;border-radius:50%;line-height:1;cursor:pointer;box-shadow:0 4px 0 #9aa3ad,0 6px 10px rgba(0,0,0,.18);margin:6px 2px 10px;display:flex;align-items:center;justify-content:center;background:linear-gradient(#fff,#e9edf1);border:1.5px solid #cfd6dd;padding:0}
 #turfito .x-tsnd:active{transform:translateY(3px);box-shadow:0 1px 0 #9aa3ad}
 #turfito .x-tsnd .xs-w{display:none}
@@ -10916,8 +10916,11 @@ document.addEventListener("DOMContentLoaded",function(){sync();var b=document.qu
 </style>
 <script>
 (function(){
-  var now=document.getElementById("turf-now"), tv=document.getElementById("turf-tv");
-  if(!now||!tv||document.querySelector("#turfito .x-tsnd")) return;
+  var tv=document.getElementById("turf-tv");
+  if(!tv||document.querySelector("#turfito .x-tsnd")) return;
+  // Lucas 11/12 22:57: el parlantito va a la derecha del texto "Transmisión oficial de cada hipódromo..." debajo del video
+  var box=tv.closest(".x-turftv")||tv, now=box.nextElementSibling;
+  if(!now||now.tagName!=="P") return;
   var row=document.createElement("div"); row.className="x-tsnd-row";
   now.parentNode.insertBefore(row,now); row.appendChild(now);
   var sb=document.createElement("button"); sb.type="button"; sb.className="x-tsnd"; sb.setAttribute("aria-label","Silenciar");
