@@ -1248,7 +1248,7 @@ else{window.open("https://www.mercadopago.com.ar/","_blank")}return false}
             <p class="x-past" id="q-past" hidden><span class="chip chip--solid" id="q-past-label"></span><button type="button" class="x-histback" id="q-today">Volver a hoy</button></p>
             <div class="x-signscroll">
               <div class="x-sign" id="q-sign">
-                <img src="cartel_cabezas_sitio.jpg?v=1797150000" width="1376" height="849" alt="Cartel de la agencia con las cabezas del día del sábado 12/12/2026, sorteos Previa, Primera, Matutina, Vespertina y Nocturna: Ciudad, Provincia, Córdoba, Santa Fe, Entre Ríos, Mendoza y Uruguaya" data-fecha="" />
+                <img src="cartel_cabezas_sitio.jpg?v=1797087772" width="1376" height="849" alt="Cartel de la agencia con las cabezas del día del sábado 12/12/2026, sorteos Previa, Primera, Matutina, Vespertina y Nocturna: Ciudad, Provincia, Córdoba, Santa Fe, Entre Ríos, Mendoza y Uruguaya" data-fecha="" />
                 <img src="cartel_2026-12-11.jpg?v=20261211-2150" width="1376" height="849" alt="Cartel de la agencia con las cabezas del viernes 11/12/2026" data-fecha="2026-12-11" loading="lazy" hidden />
                 <img src="cartel_2026-12-10.jpg?v=20261211-2145" width="1376" height="849" alt="Cartel de la agencia con las cabezas del jueves 10/12/2026" data-fecha="2026-12-10" loading="lazy" hidden />
                 <img src="cartel_2026-12-09.jpg?v=20261211-2145" width="1376" height="849" alt="Cartel de la agencia con las cabezas del miércoles 9/12/2026" data-fecha="2026-12-09" loading="lazy" hidden />
@@ -1261,7 +1261,7 @@ else{window.open("https://www.mercadopago.com.ar/","_blank")}return false}
                 <img src="cartel_2026-11-30.jpg?v=20261211-2145" width="1376" height="849" alt="Cartel de la agencia con las cabezas del lunes 30/11/2026" data-fecha="2026-11-30" loading="lazy" hidden />
               </div>
             </div>
-            <p class="x-wabtn-row"><button type="button" class="x-histbtn" id="h-toggle" aria-expanded="false" aria-controls="h-panel"><span aria-hidden="true">📅</span> Ver resultados de otro día</button><button type="button" class="x-dlbtn" id="q-dl"><span aria-hidden="true">⬇</span> Descargar imagen</button><span aria-hidden="true" style="position:absolute!important;width:1px!important;height:1px!important;overflow:hidden!important;clip:rect(0 0 0 0)!important;clip-path:inset(50%)!important;opacity:0!important;pointer-events:none!important;margin:0!important;padding:0!important;border:0!important"><img id="q-gif" src="cabezas_animada.gif?v=20261212-1034" alt="" aria-hidden="true" width="1" height="1" style="width:1px!important;height:1px!important;max-width:1px!important;display:block!important" /></span></p>
+            <p class="x-wabtn-row"><button type="button" class="x-histbtn" id="h-toggle" aria-expanded="false" aria-controls="h-panel"><span aria-hidden="true">📅</span> Ver resultados de otro día</button><button type="button" class="x-dlbtn" id="q-dl"><span aria-hidden="true">⬇</span> Descargar imagen</button><span aria-hidden="true" style="position:absolute!important;width:1px!important;height:1px!important;overflow:hidden!important;clip:rect(0 0 0 0)!important;clip-path:inset(50%)!important;opacity:0!important;pointer-events:none!important;margin:0!important;padding:0!important;border:0!important"><img id="q-gif" src="cabezas_animada.gif?v=20261212-120252" alt="" aria-hidden="true" width="1" height="1" style="width:1px!important;height:1px!important;max-width:1px!important;display:block!important" /></span></p>
             <div class="x-hist" id="h-panel" hidden>
               <div class="x-hist__top">
                 <p class="x-hist__title">Resultados anteriores · elegí la fecha</p>
@@ -1582,42 +1582,189 @@ else{window.open("https://www.mercadopago.com.ar/","_blank")}return false}
       var LETRAS_IMG = {"Previa": "OMVZ"};
     var RESULTADOS = {
         "Ciudad": {
-          "Previa": ["6731", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", ""],
+          "Previa": [
+            "6731",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
           "Primera": [],
           "Matutina": [],
           "Vespertina": [],
           "Nocturna": []
         },
         "Provincia": {
-          "Previa": ["7961", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", ""],
-          "Primera": [],
+          "Previa": [
+            "7961",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "Primera": [
+            "1677",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
           "Matutina": [],
           "Vespertina": [],
           "Nocturna": []
         },
         "Córdoba": {
-          "Previa": ["2620", "6681", "8695", "7688", "2777", "1423", "4704", "8472", "7487", "1378", "7073", "2774", "", "6284", "", "6104", "7362", "1543", "4134", "5840"],
+          "Previa": [
+            "2620",
+            "6681",
+            "8695",
+            "7688",
+            "2777",
+            "1423",
+            "4704",
+            "8472",
+            "7487",
+            "1378",
+            "7073",
+            "2774",
+            "",
+            "6284",
+            "",
+            "6104",
+            "7362",
+            "1543",
+            "4134",
+            "5840"
+          ],
           "Primera": [],
           "Matutina": [],
           "Vespertina": [],
           "Nocturna": []
         },
         "Santa Fe": {
-          "Previa": ["0831", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", ""],
+          "Previa": [
+            "0831",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
           "Primera": [],
           "Matutina": [],
           "Vespertina": [],
           "Nocturna": []
         },
         "Entre Ríos": {
-          "Previa": ["7040", "6975", "", "2053", "0974", "9175", "", "", "", "", "", "", "8115", "0285", "6105", "8985", "", "3910", "", "3449"],
+          "Previa": [
+            "7040",
+            "6975",
+            "",
+            "2053",
+            "0974",
+            "9175",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "8115",
+            "0285",
+            "6105",
+            "8985",
+            "",
+            "3910",
+            "",
+            "3449"
+          ],
           "Primera": [],
           "Matutina": [],
           "Vespertina": [],
           "Nocturna": []
         },
         "Mendoza": {
-          "Previa": ["6491", "0845", "6334", "4781", "4628", "0282", "3828", "0892", "2740", "8297", "1758", "4513", "4421", "6201", "4280", "9415", "2261", "1568", "1544", "1080"],
+          "Previa": [
+            "6491",
+            "0845",
+            "6334",
+            "4781",
+            "4628",
+            "0282",
+            "3828",
+            "0892",
+            "2740",
+            "8297",
+            "1758",
+            "4513",
+            "4421",
+            "6201",
+            "4280",
+            "9415",
+            "2261",
+            "1568",
+            "1544",
+            "1080"
+          ],
           "Primera": [],
           "Matutina": [],
           "Vespertina": [],
