@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-12 21:47",
+ "actualizado": "2026-12-12 21:53",
  "hipodromos": {
   "San Isidro": {
    "hipodromo": "San Isidro",
@@ -3083,6 +3083,18 @@
        "mandil": "7",
        "caballo": "Star Boy",
        "jockey": "Ortíz Jorge Marcelino"
+      },
+      {
+       "puesto": 10,
+       "mandil": "1",
+       "caballo": "Actius",
+       "jockey": "La Palma Martín Antonio"
+      },
+      {
+       "puesto": 11,
+       "mandil": "12",
+       "caballo": "Persecutor",
+       "jockey": "Veliz Jeremías Raúl"
       }
      ],
      "dividendos": [
