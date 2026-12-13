@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-12 21:15",
+ "actualizado": "2026-12-12 21:19",
  "hipodromos": {
   "San Isidro": {
    "hipodromo": "San Isidro",
@@ -2907,15 +2907,15 @@
       },
       {
        "puesto": 8,
-       "mandil": "9",
-       "caballo": "Roman Wop",
-       "jockey": "Coria Facundo Marcelo"
-      },
-      {
-       "puesto": 9,
        "mandil": "7",
        "caballo": "Vladimir",
        "jockey": "Bascuñan Rodrigo Daniel"
+      },
+      {
+       "puesto": 8,
+       "mandil": "9",
+       "caballo": "Roman Wop",
+       "jockey": "Coria Facundo Marcelo"
       }
      ],
      "dividendos": [
@@ -3021,7 +3021,7 @@
        "dividendo": "$ 46.500,00"
       }
      ],
-     "fuente": "turfpremium"
+     "fuente": "oficial"
     },
     {
      "nro": 17,
