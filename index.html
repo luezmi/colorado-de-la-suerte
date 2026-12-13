@@ -11765,6 +11765,26 @@ function hit(p,t){var i=new Image();i.src='https://'+CODE+'.goatcounter.com/coun
 if(!sessionStorage.getItem('x-st')){sessionStorage.setItem('x-st','1');hit('/abre/'+ag,'Abre página: '+ag);hit('/origen/'+o,'Origen: '+o);hit('/total','Total');}
 document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a');if(a&&/\.apk(\?|$)/i.test(a.href||'')){/* Lucas 12/12: separar actualizaciones (dentro de la app o botón Actualizar) de instalaciones nuevas */if(app||/github\.com\/.*\/raw\//i.test(a.href))hit('/actualiza-apk','Actualiza APK');else hit('/descarga-apk','Descarga APK (instalación nueva)');}},true);
 }catch(e){}})();</script>
+<!-- Lucas 13/12 07:32: link al extracto oficial en cada juego poceado -->
+<style id="x-src-css">.x-src{margin:10px 0 0;font:var(--type-caption,13px/1.4 sans-serif);color:var(--g-sub,#666)}.x-src a{color:inherit;text-decoration:underline;text-underline-offset:2px}</style>
+<script id="x-src">(function(){
+var F={
+ poceada:function(n){return["https://poceada.loteriadelaciudad.gob.ar/","Lotería de la Ciudad"]},
+ lotoplus:function(n){return["https://loto.loteriadelaciudad.gob.ar/export/descargaExtracto.php?sorteo="+n+".pdf","Lotería de la Ciudad"]},
+ loto5:function(n){return["https://loto5.loteriadelaciudad.gob.ar/export/descargaExtracto.php?sorteo="+n+".pdf","Lotería de la Ciudad"]},
+ quini6:function(n){return["https://loteriasantafe.gov.ar/uploads/extractosdigitales/Extracto_Sorteo_Q6_"+n+".pdf","Lotería de Santa Fe"]},
+ brinco:function(n){return["https://loteriasantafe.gov.ar/uploads/extractosdigitales/Extracto_Sorteo_BR_"+n+".pdf","Lotería de Santa Fe"]},
+ telekino:function(n){return["https://www.telekino.com.ar/Resultados","Telekino"]}
+};
+function run(){document.querySelectorAll(".x-g").forEach(function(c){
+ if(c.querySelector(".x-src"))return;
+ var g=(c.className.match(/x-g--(\w+)/)||[])[1];if(!F[g])return;
+ var m=c.querySelector(".x-meta"),n=m&&(m.textContent.match(/Sorteo\s+(\d+)/)||[])[1];if(!n)return;
+ var r=F[g](n),p=document.createElement("p");p.className="x-src";
+ p.innerHTML='Fuente: <a href="'+r[0]+'" target="_blank" rel="noopener">extracto oficial · '+r[1]+'</a>';
+ c.appendChild(p);});}
+if(document.readyState!="loading")run();else document.addEventListener("DOMContentLoaded",run);
+})();</script>
 <!-- aviso-actualizar-app -->
 <script>
 (function(){
