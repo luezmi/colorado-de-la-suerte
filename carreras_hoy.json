@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-12 22:08",
+ "actualizado": "2026-12-12 22:10",
  "hipodromos": {
   "San Isidro": {
    "hipodromo": "San Isidro",
@@ -3206,11 +3206,49 @@
      "nro": 18,
      "hora": "21:45",
      "premio": "PREMIO CRIADORES ARGENTINOS DEL SPC",
-     "estado": "PROGRAMADA",
+     "estado": "RESULTADO_OFICIAL",
      "distancia": 1600,
-     "llegada": [],
+     "llegada": [
+      {
+       "puesto": 1,
+       "mandil": "10",
+       "caballo": "Waterlight",
+       "jockey": "Banegas Kevin"
+      },
+      {
+       "puesto": 2,
+       "mandil": "7",
+       "caballo": "Teen Angel",
+       "jockey": "Ortega Pavón Eduardo"
+      },
+      {
+       "puesto": 3,
+       "mandil": "5",
+       "caballo": "Easy Beach",
+       "jockey": "Monasterolo Iván Eduardo"
+      },
+      {
+       "puesto": 4,
+       "mandil": "12",
+       "caballo": "Pioggia",
+       "jockey": "Lavigna Francisco Jesús"
+      },
+      {
+       "puesto": 5,
+       "mandil": "2",
+       "caballo": "M' Quede Mirandola",
+       "jockey": "Machado Maximiliano Hernán"
+      },
+      {
+       "puesto": 7,
+       "mandil": "11",
+       "caballo": "Estopa Lis",
+       "jockey": "Borda Gonzalo Damián"
+      }
+     ],
      "dividendos": [],
-     "extracto": []
+     "extracto": [],
+     "fuente": "turfpremium"
     }
    ]
   },
