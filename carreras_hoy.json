@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-12 21:41",
+ "actualizado": "2026-12-12 21:44",
  "hipodromos": {
   "San Isidro": {
    "hipodromo": "San Isidro",
@@ -3062,9 +3062,39 @@
       },
       {
        "puesto": 6,
+       "mandil": "8",
+       "caballo": "Big Spirit",
+       "jockey": "Banegas Kevin"
+      },
+      {
+       "puesto": 7,
        "mandil": "11",
        "caballo": "Gouverneur Emerit",
        "jockey": "Calvente Gustavo Emiliano"
+      },
+      {
+       "puesto": 8,
+       "mandil": "2",
+       "caballo": "Mariano Craig",
+       "jockey": "Ortega Pavón Eduardo"
+      },
+      {
+       "puesto": 9,
+       "mandil": "10",
+       "caballo": "Tottenham",
+       "jockey": "Coria Facundo Marcelo"
+      },
+      {
+       "puesto": 10,
+       "mandil": "7",
+       "caballo": "Star Boy",
+       "jockey": "Ortíz Jorge Marcelino"
+      },
+      {
+       "puesto": 11,
+       "mandil": "1",
+       "caballo": "Actius",
+       "jockey": "La Palma Martín Antonio"
       }
      ],
      "dividendos": [],
