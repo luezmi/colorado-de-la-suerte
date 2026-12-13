@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-12 21:19",
+ "actualizado": "2026-12-12 21:40",
  "hipodromos": {
   "San Isidro": {
    "hipodromo": "San Isidro",
@@ -3027,11 +3027,49 @@
      "nro": 17,
      "hora": "21:15",
      "premio": "PREMIO ASOCIACIÓN DE PROPIETARIOS DE CABALLOS DE CARRERAS",
-     "estado": "PROGRAMADA",
+     "estado": "RESULTADO_OFICIAL",
      "distancia": 1600,
-     "llegada": [],
+     "llegada": [
+      {
+       "puesto": 1,
+       "mandil": "3",
+       "caballo": "Don Autentico",
+       "jockey": "Enrique Brian Rodrigo"
+      },
+      {
+       "puesto": 2,
+       "mandil": "5",
+       "caballo": "Casino Jack",
+       "jockey": "Fernandes Goncalves Francisco"
+      },
+      {
+       "puesto": 3,
+       "mandil": "6",
+       "caballo": "Ruidos De Igualdad",
+       "jockey": "Pereyra William"
+      },
+      {
+       "puesto": 4,
+       "mandil": "9",
+       "caballo": "Guardian De La Bahia",
+       "jockey": "Velázquez Cristian Ernesto"
+      },
+      {
+       "puesto": 5,
+       "mandil": "12",
+       "caballo": "Persecutor",
+       "jockey": "Veliz Jeremías Raúl"
+      },
+      {
+       "puesto": 6,
+       "mandil": "11",
+       "caballo": "Gouverneur Emerit",
+       "jockey": "Calvente Gustavo Emiliano"
+      }
+     ],
      "dividendos": [],
-     "extracto": []
+     "extracto": [],
+     "fuente": "turfpremium"
     },
     {
      "nro": 18,
