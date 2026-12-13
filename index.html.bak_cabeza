@@ -1244,27 +1244,27 @@ else{window.open("https://www.mercadopago.com.ar/","_blank")}return false}
           <div class="head">
             
             <h2>Las cabezas del día, en nuestro cartel.</h2>
-            <p class="head__sub x-updated">Actualizado: sábado 12/12/2026, 18:30</p>
+            <p class="head__sub x-updated">Actualizado: Sábado 12/12/2026, 21:25</p>
           </div>
           <div>
             <p class="x-hint">Tocá un número para ver los 20 premios</p>
             <p class="x-past" id="q-past" hidden><span class="chip chip--solid" id="q-past-label"></span><button type="button" class="x-histback" id="q-today">Volver a hoy</button></p>
             <div class="x-signscroll">
               <div class="x-sign" id="q-sign">
-                <img src="cartel_cabezas_sitio.jpg?v=1797121042" width="1376" height="849" alt="Cartel de la agencia con las cabezas del día del sábado 12/12/2026, sorteos Previa, Primera, Matutina, Vespertina y Nocturna: Ciudad, Provincia, Córdoba, Santa Fe, Entre Ríos, Mendoza y Uruguaya" data-fecha="" />
-                <img src="cartel_2026-12-11.jpg?v=20261211-2150" width="1376" height="849" alt="Cartel de la agencia con las cabezas del viernes 11/12/2026" data-fecha="2026-12-11" loading="lazy" hidden />
-                <img src="cartel_2026-12-10.jpg?v=20261211-2145" width="1376" height="849" alt="Cartel de la agencia con las cabezas del jueves 10/12/2026" data-fecha="2026-12-10" loading="lazy" hidden />
-                <img src="cartel_2026-12-09.jpg?v=20261211-2145" width="1376" height="849" alt="Cartel de la agencia con las cabezas del miércoles 9/12/2026" data-fecha="2026-12-09" loading="lazy" hidden />
-                <img src="cartel_2026-12-07.jpg?v=20261211-2145" width="1376" height="849" alt="Cartel de la agencia con las cabezas del lunes 7/12/2026" data-fecha="2026-12-07" loading="lazy" hidden />
-                <img src="cartel_2026-12-05.jpg?v=20261211-2145" width="1376" height="849" alt="Cartel de la agencia con las cabezas del sábado 5/12/2026" data-fecha="2026-12-05" loading="lazy" hidden />
-                <img src="cartel_2026-12-04.jpg?v=20261211-2145" width="1376" height="849" alt="Cartel de la agencia con las cabezas del viernes 4/12/2026" data-fecha="2026-12-04" loading="lazy" hidden />
-                <img src="cartel_2026-12-03.jpg?v=20261211-2145" width="1376" height="849" alt="Cartel de la agencia con las cabezas del jueves 3/12/2026" data-fecha="2026-12-03" loading="lazy" hidden />
-                <img src="cartel_2026-12-02.jpg?v=20261211-2145" width="1376" height="849" alt="Cartel de la agencia con las cabezas del miércoles 2/12/2026" data-fecha="2026-12-02" loading="lazy" hidden />
-                <img src="cartel_2026-12-01.jpg?v=20261211-2145" width="1376" height="849" alt="Cartel de la agencia con las cabezas del martes 1/12/2026" data-fecha="2026-12-01" loading="lazy" hidden />
-                <img src="cartel_2026-11-30.jpg?v=20261211-2145" width="1376" height="849" alt="Cartel de la agencia con las cabezas del lunes 30/11/2026" data-fecha="2026-11-30" loading="lazy" hidden />
+                <img src="cartel_cabezas_sitio.jpg?v=20261212-2125" width="1376" height="849" alt="Cartel de la agencia con las cabezas del día del sábado 12/12/2026, sorteos Previa, Primera, Matutina, Vespertina y Nocturna: Ciudad, Provincia, Córdoba, Santa Fe, Entre Ríos, Mendoza y Uruguaya" data-fecha="" />
+                <img src="cartel_2026-12-12.jpg?v=20261212-2125" width="1376" height="849" alt="Cartel de la agencia con las cabezas del sábado 12/12/2026" data-fecha="2026-12-12" loading="lazy" hidden />
+                <img src="cartel_2026-12-11.jpg?v=20261212-2125" width="1376" height="849" alt="Cartel de la agencia con las cabezas del viernes 11/12/2026" data-fecha="2026-12-11" loading="lazy" hidden />
+                <img src="cartel_2026-12-10.jpg?v=20261212-2125" width="1376" height="849" alt="Cartel de la agencia con las cabezas del jueves 10/12/2026" data-fecha="2026-12-10" loading="lazy" hidden />
+                <img src="cartel_2026-12-09.jpg?v=20261212-2125" width="1376" height="849" alt="Cartel de la agencia con las cabezas del miércoles 9/12/2026" data-fecha="2026-12-09" loading="lazy" hidden />
+                <img src="cartel_2026-12-07.jpg?v=20261212-2125" width="1376" height="849" alt="Cartel de la agencia con las cabezas del lunes 7/12/2026" data-fecha="2026-12-07" loading="lazy" hidden />
+                <img src="cartel_2026-12-05.jpg?v=20261212-2125" width="1376" height="849" alt="Cartel de la agencia con las cabezas del sábado 5/12/2026" data-fecha="2026-12-05" loading="lazy" hidden />
+                <img src="cartel_2026-12-04.jpg?v=20261212-2125" width="1376" height="849" alt="Cartel de la agencia con las cabezas del viernes 4/12/2026" data-fecha="2026-12-04" loading="lazy" hidden />
+                <img src="cartel_2026-12-03.jpg?v=20261212-2125" width="1376" height="849" alt="Cartel de la agencia con las cabezas del jueves 3/12/2026" data-fecha="2026-12-03" loading="lazy" hidden />
+                <img src="cartel_2026-12-02.jpg?v=20261212-2125" width="1376" height="849" alt="Cartel de la agencia con las cabezas del miércoles 2/12/2026" data-fecha="2026-12-02" loading="lazy" hidden />
+                <img src="cartel_2026-12-01.jpg?v=20261212-2125" width="1376" height="849" alt="Cartel de la agencia con las cabezas del martes 1/12/2026" data-fecha="2026-12-01" loading="lazy" hidden />
               </div>
             </div>
-            <p class="x-wabtn-row"><button type="button" class="x-histbtn" id="h-toggle" aria-expanded="false" aria-controls="h-panel"><span aria-hidden="true">📅</span> Ver resultados de otro día</button><button type="button" class="x-dlbtn" id="q-dl"><span aria-hidden="true">⬇</span> Descargar imagen</button><span aria-hidden="true" style="position:absolute!important;width:1px!important;height:1px!important;overflow:hidden!important;clip:rect(0 0 0 0)!important;clip-path:inset(50%)!important;opacity:0!important;pointer-events:none!important;margin:0!important;padding:0!important;border:0!important"><img id="q-gif" src="cabezas_animada.gif?v=20261212-211722" alt="" aria-hidden="true" width="1" height="1" style="width:1px!important;height:1px!important;max-width:1px!important;display:block!important" /></span></p>
+            <p class="x-wabtn-row"><button type="button" class="x-histbtn" id="h-toggle" aria-expanded="false" aria-controls="h-panel"><span aria-hidden="true">📅</span> Ver resultados de otro día</button><button type="button" class="x-dlbtn" id="q-dl"><span aria-hidden="true">⬇</span> Descargar imagen</button><span aria-hidden="true" style="position:absolute!important;width:1px!important;height:1px!important;overflow:hidden!important;clip:rect(0 0 0 0)!important;clip-path:inset(50%)!important;opacity:0!important;pointer-events:none!important;margin:0!important;padding:0!important;border:0!important"><img id="q-gif" src="cabezas_animada.gif?v=20261212-2125" alt="" aria-hidden="true" width="1" height="1" style="width:1px!important;height:1px!important;max-width:1px!important;display:block!important" /></span></p>
             <div class="x-hist" id="h-panel" hidden>
               <div class="x-hist__top">
                 <p class="x-hist__title">Resultados anteriores · elegí la fecha</p>
@@ -1364,7 +1364,7 @@ else{window.open("https://www.mercadopago.com.ar/","_blank")}return false}
             <div class="x-g x-g--poceada">
               <h3 class="x-g__logo"><img src="logo_poceada.png" alt="Quiniela Poceada (Ciudad)" /></h3>
               <p class="x-price">Valor de la jugada <b>$2.000</b></p>
-              <p class="x-meta">Sorteo 9794 · viernes 11/12/2026</p>               <ul class="x-balls" aria-label="Números sorteados"><li>00</li><li>01</li><li>05</li><li>14</li><li>18</li><li>26</li><li>37</li><li>46</li><li>47</li><li>49</li><li>52</li><li>53</li><li>59</li><li>69</li><li>73</li><li>78</li><li>83</li><li>85</li><li>91</li><li>92</li></ul>               <ul><li>8 aciertos: <strong>VACANTE</strong> · $1.161.619.070,51</li><li>7 aciertos: <strong>VACANTE</strong> · $8.379.612,00</li><li>6 aciertos: <strong>20 ganadores</strong> · $127.174,95 c/u</li><li>5 aciertos: <strong>182 ganadores</strong> · recuperan la apuesta</li><li>Letras UBQY: <strong>1 ganador</strong> · $1.000</li></ul>               <div class="x-pot">                 <p class="x-pozo__game">Próximo pozo</p>                 <p class="x-pozo__fig">$1.198.700.000</p>                 <p class="x-pozo__when">Sábado 12/12</p>               </div>
+              <p class="x-meta">Sorteo 9794 · viernes 11/12/2026</p>               <ul class="x-balls" aria-label="Números sorteados"><li>00</li><li>01</li><li>05</li><li>14</li><li>18</li><li>26</li><li>37</li><li>46</li><li>47</li><li>49</li><li>52</li><li>53</li><li>59</li><li>69</li><li>73</li><li>78</li><li>83</li><li>85</li><li>91</li><li>92</li></ul>               <ul><li>8 aciertos: <strong>VACANTE</strong> · $1.161.619.070,51</li><li>7 aciertos: <strong>VACANTE</strong> · $8.379.612,00</li><li>6 aciertos: <strong>20 ganadores</strong> · $127.174,95 c/u</li><li>5 aciertos: <strong>182 ganadores</strong> · recuperan la apuesta</li><li>Letras UBQY: <strong>1 ganador</strong> · $1.000</li></ul>               <div class="x-pot">                 <p class="x-pozo__game">Próximo pozo</p>                 <p class="x-pozo__fig">$1.198.700.000</p>                 <p class="x-pozo__when">Sábado 12/12/2026</p>               </div>
               <a class="x-wabtn" href="https://wa.me/5491163603490?text=Hola!%20Quiero%20jugar%20a%20la%20Quiniela%20Poceada" target="_blank" rel="noopener"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><use href="#x-wa-ico" /></svg>Jugá por WhatsApp</a>
             </div>
             <div class="x-g x-g--lotoplus">
@@ -1375,7 +1375,7 @@ else{window.open("https://www.mercadopago.com.ar/","_blank")}return false}
               <div class="x-pot">
                 <p class="x-pozo__game">Próximo pozo</p>
                 <p class="x-pozo__fig">$24.510.000.000</p>
-                <p class="x-pozo__when">Sábado 12/12</p>
+                <p class="x-pozo__when">Sábado 12/12/2026</p>
               </div>
               <a class="x-wabtn" href="https://wa.me/5491163603490?text=Hola!%20Quiero%20jugar%20al%20Loto%20Plus" target="_blank" rel="noopener"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><use href="#x-wa-ico" /></svg>Jugá por WhatsApp</a>
             </div>
@@ -1387,7 +1387,7 @@ else{window.open("https://www.mercadopago.com.ar/","_blank")}return false}
               <div class="x-pot">
                 <p class="x-pozo__game">Próximo pozo</p>
                 <p class="x-pozo__fig">$6.600.000.000</p>
-                <p class="x-pozo__when">Domingo 13/12</p>
+                <p class="x-pozo__when">Domingo 13/12/2026</p>
                 <p class="x-pot__extra"><strong>Extraordinario de Navidad:</strong> Domingo 20/12, 21:15 · US$3 millones asegurados en Siempre Sale · Jugada completa $8.000</p>
               </div>
               <a class="x-wabtn" href="https://wa.me/5491163603490?text=Hola!%20Quiero%20jugar%20al%20Quini%206" target="_blank" rel="noopener"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><use href="#x-wa-ico" /></svg>Jugá por WhatsApp</a>
@@ -1400,7 +1400,7 @@ else{window.open("https://www.mercadopago.com.ar/","_blank")}return false}
               <div class="x-pot">
                 <p class="x-pozo__game">Próximo pozo</p>
                 <p class="x-pozo__fig">$950.000.000</p>
-                <p class="x-pozo__when">Domingo 13/12</p>
+                <p class="x-pozo__when">Domingo 13/12/2026</p>
               </div>
               <a class="x-wabtn" href="https://wa.me/5491163603490?text=Hola!%20Quiero%20jugar%20al%20Brinco" target="_blank" rel="noopener"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><use href="#x-wa-ico" /></svg>Jugá por WhatsApp</a>
             </div>
@@ -1412,7 +1412,7 @@ else{window.open("https://www.mercadopago.com.ar/","_blank")}return false}
               <div class="x-pot">
                 <p class="x-pozo__game">Próximo pozo</p>
                 <p class="x-pozo__fig">$650.000.000</p>
-                <p class="x-pozo__when">Domingo 13/12</p>
+                <p class="x-pozo__when">Domingo 13/12/2026</p>
               </div>
               <a class="x-wabtn" href="https://wa.me/5491163603490?text=Hola!%20Quiero%20jugar%20al%20Telekino" target="_blank" rel="noopener"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><use href="#x-wa-ico" /></svg>Jugá por WhatsApp</a>
             </div>
@@ -1424,7 +1424,7 @@ else{window.open("https://www.mercadopago.com.ar/","_blank")}return false}
               <div class="x-pot">
                 <p class="x-pozo__game">Próximo pozo</p>
                 <p class="x-pozo__fig">$50.000.000</p>
-                <p class="x-pozo__when">Sábado 12/12</p>
+                <p class="x-pozo__when">Sábado 12/12/2026</p>
               </div>
               <a class="x-wabtn" href="https://wa.me/5491163603490?text=Hola!%20Quiero%20jugar%20al%20Loto%205%20Plus" target="_blank" rel="noopener"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><use href="#x-wa-ico" /></svg>Jugá por WhatsApp</a>
             </div>
@@ -1581,8 +1581,8 @@ else{window.open("https://www.mercadopago.com.ar/","_blank")}return false}
     <script type="application/json" id="x-historial-juegos-data" src="historial_juegos.json"></script>
     <script>
       // Resultados de la quiniela: reemplazá estos números cada día (20 premios por sorteo, en orden).
-      // Sábado 12/12/2026, 15:35: Previa, Primera y Matutina (con premios faltantes); Uruguaya y los demás turnos sin datos. Arrays de 20 premios en orden; "" = premio sin dato (se muestra "—"); [] = sin datos.
-      var LETRAS_IMG = {"Previa": "OMVZ", "Primera": "HQVW", "Matutina": "OUGV", "Vespertina": "JNWZ"};
+      // Sábado 12/12/2026, 21:25: todos los turnos completos; Uruguaya sin datos. Arrays de 20 premios en orden; "" = premio sin dato (se muestra "—"); [] = sin datos.
+      var LETRAS_IMG = {"Previa": "OMVZ", "Primera": "HQVW", "Matutina": "OUGV", "Vespertina": "JNWZ", "Nocturna": "ANRV"};
     var RESULTADOS = {
         "Ciudad": {
           "Previa": [
@@ -1674,26 +1674,8 @@ else{window.open("https://www.mercadopago.com.ar/","_blank")}return false}
             "8965"
           ],
           "Nocturna": [
-            "6513",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            ""
+            "6513", "1313", "2526", "7766", "6623", "9342", "8417", "0757", "5359", "6900",
+            "6216", "5822", "0614", "0149", "2790", "5140", "2393", "3136", "2573", "2164"
           ]
         },
         "Provincia": {
@@ -1764,28 +1746,13 @@ else{window.open("https://www.mercadopago.com.ar/","_blank")}return false}
             "7879"
           ],
           "Vespertina": [
-            "1643",
-            "5687",
-            "",
-            "",
-            "",
-            "",
-            "5613",
-            "5551",
-            "",
-            "8757",
-            "",
-            "0468",
-            "4835",
-            "8710",
-            "2307",
-            "",
-            "8900",
-            "5980",
-            "",
-            "1870"
+            "1643", "5687", "8804", "1470", "1814", "5479", "5613", "5551", "9448", "8757",
+            "7303", "0468", "4835", "8710", "2307", "8695", "8900", "5980", "6975", "1870"
           ],
-          "Nocturna": []
+          "Nocturna": [
+            "8519", "9744", "3602", "5419", "5526", "4109", "6731", "6280", "9392", "9914",
+            "8408", "3326", "9641", "2815", "5310", "6784", "5983", "5804", "8741", "8770"
+          ]
         },
         "Córdoba": {
           "Previa": [
@@ -1877,26 +1844,8 @@ else{window.open("https://www.mercadopago.com.ar/","_blank")}return false}
             "0383"
           ],
           "Nocturna": [
-            "7509",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            ""
+            "7509", "0808", "8045", "4812", "8654", "6793", "5666", "1054", "0383", "8086",
+            "3006", "3371", "4691", "1858", "4419", "9291", "4658", "5057", "3480", "6173"
           ]
         },
         "Santa Fe": {
@@ -1967,48 +1916,12 @@ else{window.open("https://www.mercadopago.com.ar/","_blank")}return false}
             "6540"
           ],
           "Vespertina": [
-            "6788",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            ""
+            "6788", "7600", "3507", "5799", "0568", "7933", "8945", "2441", "9958", "5263",
+            "0893", "3438", "0045", "8665", "6702", "8110", "4674", "0263", "1903", "3791"
           ],
           "Nocturna": [
-            "1267",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            ""
+            "1267", "1577", "5361", "9427", "1389", "5615", "4236", "4120", "2800", "7074",
+            "5882", "4483", "8754", "1799", "5268", "4769", "5569", "6983", "6615", "7633"
           ]
         },
         "Entre Ríos": {
@@ -2101,26 +2014,8 @@ else{window.open("https://www.mercadopago.com.ar/","_blank")}return false}
             "9031"
           ],
           "Nocturna": [
-            "4949",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            ""
+            "4949", "1748", "7052", "7155", "9876", "4100", "7427", "4894", "5764", "7793",
+            "6140", "7129", "4909", "1565", "2345", "9390", "2969", "4455", "4825", "2839"
           ]
         },
         "Mendoza": {
@@ -2213,26 +2108,8 @@ else{window.open("https://www.mercadopago.com.ar/","_blank")}return false}
             "9667"
           ],
           "Nocturna": [
-            "5056",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            ""
+            "5056", "2365", "8344", "2772", "9219", "9709", "2249", "4081", "5280", "1429",
+            "6560", "0737", "1440", "8101", "3353", "5932", "0205", "8228", "3485", "8464"
           ]
         },
         "Uruguaya": {
@@ -3403,7 +3280,7 @@ else{window.open("https://www.mercadopago.com.ar/","_blank")}return false}
       })();
     </script>
     <script type="application/json" id="x-carreras-data">{
- "actualizado": "2026-12-12 21:15",
+ "actualizado": "2026-12-12 21:19",
  "hipodromos": {
   "San Isidro": {
    "hipodromo": "San Isidro",
@@ -6311,15 +6188,15 @@ else{window.open("https://www.mercadopago.com.ar/","_blank")}return false}
       },
       {
        "puesto": 8,
-       "mandil": "9",
-       "caballo": "Roman Wop",
-       "jockey": "Coria Facundo Marcelo"
-      },
-      {
-       "puesto": 9,
        "mandil": "7",
        "caballo": "Vladimir",
        "jockey": "Bascuñan Rodrigo Daniel"
+      },
+      {
+       "puesto": 8,
+       "mandil": "9",
+       "caballo": "Roman Wop",
+       "jockey": "Coria Facundo Marcelo"
       }
      ],
      "dividendos": [
@@ -6425,7 +6302,7 @@ else{window.open("https://www.mercadopago.com.ar/","_blank")}return false}
        "dividendo": "$ 46.500,00"
       }
      ],
-     "fuente": "turfpremium"
+     "fuente": "oficial"
     },
     {
      "nro": 17,
