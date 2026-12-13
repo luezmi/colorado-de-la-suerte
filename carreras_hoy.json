@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-12 21:08",
+ "actualizado": "2026-12-12 21:09",
  "hipodromos": {
   "San Isidro": {
    "hipodromo": "San Isidro",
@@ -2886,6 +2886,36 @@
        "mandil": "1",
        "caballo": "Curioso Honey",
        "jockey": "Escudero Joaquín Alejandro"
+      },
+      {
+       "puesto": 5,
+       "mandil": "6",
+       "caballo": "Tigre De Bengala",
+       "jockey": "Ricardo Jorge Antonio"
+      },
+      {
+       "puesto": 6,
+       "mandil": "4",
+       "caballo": "Tiempo De Estar",
+       "jockey": "Banegas Kevin"
+      },
+      {
+       "puesto": 7,
+       "mandil": "8",
+       "caballo": "Father Wish",
+       "jockey": "Villagra Juan Cruz"
+      },
+      {
+       "puesto": 8,
+       "mandil": "9",
+       "caballo": "Roman Wop",
+       "jockey": "Coria Facundo Marcelo"
+      },
+      {
+       "puesto": 9,
+       "mandil": "7",
+       "caballo": "Vladimir",
+       "jockey": "Bascuñan Rodrigo Daniel"
       }
      ],
      "dividendos": [],
