@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-12 21:45",
+ "actualizado": "2026-12-12 21:46",
  "hipodromos": {
   "San Isidro": {
    "hipodromo": "San Isidro",
@@ -3097,8 +3097,109 @@
        "jockey": "La Palma Martín Antonio"
       }
      ],
-     "dividendos": [],
-     "extracto": [],
+     "dividendos": [
+      {
+       "apuesta": "Ganador",
+       "mandil": "3",
+       "dividendo": "2.70"
+      },
+      {
+       "apuesta": "Segundo",
+       "mandil": "3",
+       "dividendo": "1.10"
+      },
+      {
+       "apuesta": "Segundo",
+       "mandil": "5",
+       "dividendo": "1.10"
+      },
+      {
+       "apuesta": "Tercero",
+       "mandil": "3",
+       "dividendo": "1.10"
+      },
+      {
+       "apuesta": "Tercero",
+       "mandil": "5",
+       "dividendo": "1.10"
+      },
+      {
+       "apuesta": "Tercero",
+       "mandil": "6",
+       "dividendo": "1.70"
+      },
+      {
+       "apuesta": "Imperfecta",
+       "mandil": "3/5",
+       "dividendo": "5500.00"
+      },
+      {
+       "apuesta": "Trifecta",
+       "mandil": "3/5/6",
+       "dividendo": "150750.00"
+      },
+      {
+       "apuesta": "Doble",
+       "mandil": "3/3",
+       "dividendo": "95000.00"
+      }
+     ],
+     "extracto": [
+      {
+       "apu": "GAN",
+       "hit": "01",
+       "combinacion": "03",
+       "dividendo": "$ 2,70"
+      },
+      {
+       "apu": "SEG",
+       "hit": "01",
+       "combinacion": "03",
+       "dividendo": "$ 1,10"
+      },
+      {
+       "apu": "",
+       "hit": "01",
+       "combinacion": "05",
+       "dividendo": "$ 1,10"
+      },
+      {
+       "apu": "TER",
+       "hit": "01",
+       "combinacion": "03",
+       "dividendo": "$ 1,10"
+      },
+      {
+       "apu": "",
+       "hit": "01",
+       "combinacion": "05",
+       "dividendo": "$ 1,10"
+      },
+      {
+       "apu": "",
+       "hit": "01",
+       "combinacion": "06",
+       "dividendo": "$ 1,70"
+      },
+      {
+       "apu": "IMP",
+       "hit": "02",
+       "combinacion": "03-05",
+       "dividendo": "$ 5.500,00"
+      },
+      {
+       "apu": "TRI",
+       "hit": "03",
+       "combinacion": "03-05-06",
+       "dividendo": "$ 150.750,00"
+      },
+      {
+       "apu": "DBL",
+       "hit": "02",
+       "combinacion": "03-03",
+       "dividendo": "$ 95.000,00"
+      }
+     ],
      "fuente": "turfpremium"
     },
     {
