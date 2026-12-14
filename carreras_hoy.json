@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-14 20:31",
+ "actualizado": "2026-12-14 20:39",
  "hipodromos": {
   "San Isidro": null,
   "Palermo": {
@@ -2624,10 +2624,163 @@
        "mandil": "6",
        "caballo": "Miss Roberts Rim",
        "jockey": "Noriega Cobian Lucas Jesús"
+      },
+      {
+       "puesto": 8,
+       "mandil": "8",
+       "caballo": "Camorra",
+       "jockey": "Acuña Leo Nicolás"
+      },
+      {
+       "puesto": 9,
+       "mandil": "4",
+       "caballo": "Imperious Soul",
+       "jockey": "Mansilla Gonzalo Lautaro"
+      },
+      {
+       "puesto": 10,
+       "mandil": "10",
+       "caballo": "Aspira A Ser",
+       "jockey": "Enrique Brian Rodrigo"
+      },
+      {
+       "puesto": 11,
+       "mandil": "1",
+       "caballo": "En Sintonia",
+       "jockey": "Monasterolo Iván Eduardo"
+      },
+      {
+       "puesto": 12,
+       "mandil": "3",
+       "caballo": "Loguacious",
+       "jockey": "Weisheim Enrique Carlos Eduardo"
       }
      ],
-     "dividendos": [],
-     "extracto": [],
+     "dividendos": [
+      {
+       "apuesta": "Ganador",
+       "mandil": "11",
+       "dividendo": "4.75"
+      },
+      {
+       "apuesta": "Segundo",
+       "mandil": "11",
+       "dividendo": "2.30"
+      },
+      {
+       "apuesta": "Segundo",
+       "mandil": "9",
+       "dividendo": "2.65"
+      },
+      {
+       "apuesta": "Tercero",
+       "mandil": "11",
+       "dividendo": "2.30"
+      },
+      {
+       "apuesta": "Tercero",
+       "mandil": "9",
+       "dividendo": "1.50"
+      },
+      {
+       "apuesta": "Tercero",
+       "mandil": "5",
+       "dividendo": "3.60"
+      },
+      {
+       "apuesta": "Imperfecta",
+       "mandil": "9/11",
+       "dividendo": "9150.00"
+      },
+      {
+       "apuesta": "Cuatrifecta",
+       "mandil": "11/9/5/7",
+       "dividendo": "230950.00"
+      },
+      {
+       "apuesta": "Doble",
+       "mandil": "3/11",
+       "dividendo": "22250.00"
+      },
+      {
+       "apuesta": "Doble Place",
+       "mandil": "3/9",
+       "dividendo": "3000.00"
+      },
+      {
+       "apuesta": "5y6",
+       "mandil": "1/2/10/2/3/11",
+       "dividendo": "10700450.00"
+      }
+     ],
+     "extracto": [
+      {
+       "apu": "GAN",
+       "hit": "01",
+       "combinacion": "11",
+       "dividendo": "$ 4,75"
+      },
+      {
+       "apu": "SEG",
+       "hit": "01",
+       "combinacion": "11",
+       "dividendo": "$ 2,30"
+      },
+      {
+       "apu": "",
+       "hit": "01",
+       "combinacion": "09",
+       "dividendo": "$ 2,65"
+      },
+      {
+       "apu": "TER",
+       "hit": "01",
+       "combinacion": "11",
+       "dividendo": "$ 2,30"
+      },
+      {
+       "apu": "",
+       "hit": "01",
+       "combinacion": "09",
+       "dividendo": "$ 1,50"
+      },
+      {
+       "apu": "",
+       "hit": "01",
+       "combinacion": "05",
+       "dividendo": "$ 3,60"
+      },
+      {
+       "apu": "IMP",
+       "hit": "02",
+       "combinacion": "09-11",
+       "dividendo": "$ 9.150,00"
+      },
+      {
+       "apu": "CUA",
+       "hit": "04",
+       "combinacion": "11-09-05-07",
+       "dividendo": "$ 230.950,00"
+      },
+      {
+       "apu": "DBL",
+       "hit": "02",
+       "combinacion": "03-09",
+       "dividendo": "$ 3.000,00"
+      },
+      {
+       "apu": "",
+       "hit": "02",
+       "combinacion": "03-11",
+       "dividendo": "$ 22.250,00"
+      },
+      {
+       "apu": "5Y6",
+       "hit": "06",
+       "combinacion": "01-02-10-02-03-11",
+       "dividendo": "$ 10.700.450,00"
+      }
+     ],
      "fuente": "turfpremium"
     },
     {
