@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-14 16:31",
+ "actualizado": "2026-12-14 17:10",
  "hipodromos": {
   "San Isidro": null,
   "Palermo": {
@@ -1300,11 +1300,162 @@
      "nro": 8,
      "hora": "16:45",
      "premio": "SAETTA",
-     "estado": "PROGRAMADA",
+     "estado": "RESULTADO_OFICIAL",
      "distancia": 1400,
-     "llegada": [],
-     "dividendos": [],
-     "extracto": []
+     "llegada": [
+      {
+       "puesto": 1,
+       "mandil": "7",
+       "caballo": "Piba Del Parque",
+       "jockey": "Calvente Gustavo Emiliano"
+      },
+      {
+       "puesto": 2,
+       "mandil": "5",
+       "caballo": "Amiguita Feliz",
+       "jockey": "Pereyra William"
+      },
+      {
+       "puesto": 3,
+       "mandil": "4",
+       "caballo": "Imperceptible",
+       "jockey": "La Palma Martín Antonio"
+      },
+      {
+       "puesto": 4,
+       "mandil": "2",
+       "caballo": "Bohmer",
+       "jockey": "Bascuñan Rodrigo Daniel"
+      },
+      {
+       "puesto": 5,
+       "mandil": "1",
+       "caballo": "Calma Otoñal",
+       "jockey": "Barrueco Ramiro Rodolfo"
+      },
+      {
+       "puesto": 6,
+       "mandil": "8",
+       "caballo": "Amor Cosmico",
+       "jockey": "Fernandes Goncalves Francisco"
+      },
+      {
+       "puesto": 7,
+       "mandil": "3",
+       "caballo": "Lali Dream",
+       "jockey": "Rivarola Juan Cruz"
+      },
+      {
+       "puesto": 8,
+       "mandil": "6",
+       "caballo": "Marcha Segura",
+       "jockey": "Siniani Emiliano Fabrizio"
+      }
+     ],
+     "dividendos": [
+      {
+       "apuesta": "Ganador",
+       "mandil": "7",
+       "dividendo": "6.20"
+      },
+      {
+       "apuesta": "Segundo",
+       "mandil": "7",
+       "dividendo": "2.60"
+      },
+      {
+       "apuesta": "Segundo",
+       "mandil": "5",
+       "dividendo": "2.00"
+      },
+      {
+       "apuesta": "Imperfecta",
+       "mandil": "5/7",
+       "dividendo": "8200.00"
+      },
+      {
+       "apuesta": "Cuatrifecta",
+       "mandil": "7/5/4/2",
+       "dividendo": "240300.00"
+      },
+      {
+       "apuesta": "Doble",
+       "mandil": "6/7",
+       "dividendo": "26650.00"
+      },
+      {
+       "apuesta": "Doble Place",
+       "mandil": "6/5",
+       "dividendo": "3950.00"
+      },
+      {
+       "apuesta": "Triplo",
+       "mandil": "1/6/7",
+       "dividendo": "1333300.00"
+      },
+      {
+       "apuesta": "Cuaterna",
+       "mandil": "2/1/6/7",
+       "dividendo": "750000.00"
+      }
+     ],
+     "extracto": [
+      {
+       "apu": "GAN",
+       "hit": "01",
+       "combinacion": "07",
+       "dividendo": "$ 6,20"
+      },
+      {
+       "apu": "SEG",
+       "hit": "01",
+       "combinacion": "07",
+       "dividendo": "$ 2,60"
+      },
+      {
+       "apu": "",
+       "hit": "01",
+       "combinacion": "05",
+       "dividendo": "$ 2,00"
+      },
+      {
+       "apu": "IMP",
+       "hit": "02",
+       "combinacion": "05-07",
+       "dividendo": "$ 8.200,00"
+      },
+      {
+       "apu": "CUA",
+       "hit": "04",
+       "combinacion": "07-05-04-02",
+       "dividendo": "$ 240.300,00"
+      },
+      {
+       "apu": "DBL",
+       "hit": "02",
+       "combinacion": "06-05",
+       "dividendo": "$ 3.950,00"
+      },
+      {
+       "apu": "",
+       "hit": "02",
+       "combinacion": "06-07",
+       "dividendo": "$ 26.650,00"
+      },
+      {
+       "apu": "TPL",
+       "hit": "03",
+       "combinacion": "01-06-07",
+       "dividendo": "$ 1.333.300,00"
+      },
+      {
+       "apu": "CTA",
+       "hit": "04",
+       "combinacion": "02-01-06-07",
+       "dividendo": "$ 750.000,00"
+      }
+     ],
+     "fuente": "turfpremium"
     },
     {
      "nro": 9,
