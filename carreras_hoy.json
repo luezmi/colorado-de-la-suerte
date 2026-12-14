@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-14 19:08",
+ "actualizado": "2026-12-14 19:21",
  "hipodromos": {
   "San Isidro": null,
   "Palermo": {
@@ -2242,11 +2242,49 @@
      "nro": 13,
      "hora": "19:15",
      "premio": "SUGAR MISS",
-     "estado": "PROGRAMADA",
+     "estado": "RESULTADO_OFICIAL",
      "distancia": 1400,
-     "llegada": [],
+     "llegada": [
+      {
+       "puesto": 1,
+       "mandil": "2",
+       "caballo": "Don Campione",
+       "jockey": "Monasterolo Iván Eduardo"
+      },
+      {
+       "puesto": 2,
+       "mandil": "5",
+       "caballo": "Cavaradossi",
+       "jockey": "Enrique Brian Rodrigo"
+      },
+      {
+       "puesto": 3,
+       "mandil": "6",
+       "caballo": "Titan Time",
+       "jockey": "Bascuñan Rodrigo Daniel"
+      },
+      {
+       "puesto": 4,
+       "mandil": "1",
+       "caballo": "El Rincon Famoso",
+       "jockey": "Fernandes Goncalves Francisco"
+      },
+      {
+       "puesto": 4,
+       "mandil": "4",
+       "caballo": "Great Fain",
+       "jockey": "Arias Daniel Eduardo"
+      },
+      {
+       "puesto": 5,
+       "mandil": "7",
+       "caballo": "Tributo A Marc",
+       "jockey": "Morantes Vivas José Luis"
+      }
+     ],
      "dividendos": [],
-     "extracto": []
+     "extracto": [],
+     "fuente": "turfpremium"
     },
     {
      "nro": 14,
