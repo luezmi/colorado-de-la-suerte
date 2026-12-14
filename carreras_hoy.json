@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-14 17:42",
+ "actualizado": "2026-12-14 17:52",
  "hipodromos": {
   "San Isidro": null,
   "Palermo": {
@@ -1651,11 +1651,55 @@
      "nro": 10,
      "hora": "17:45",
      "premio": "CLASICO PROVINCIAS UNIDAS",
-     "estado": "PROGRAMADA",
+     "estado": "RESULTADO_OFICIAL",
      "distancia": 1800,
-     "llegada": [],
+     "llegada": [
+      {
+       "puesto": 1,
+       "mandil": "1",
+       "caballo": "Orgullo",
+       "jockey": "Paoloni Juan Pablo"
+      },
+      {
+       "puesto": 2,
+       "mandil": "4",
+       "caballo": "Pasternak",
+       "jockey": "Quinteros Facundo Martín"
+      },
+      {
+       "puesto": 3,
+       "mandil": "5",
+       "caballo": "Ansiado Nik",
+       "jockey": "Villaruel Mauricio Emanuel"
+      },
+      {
+       "puesto": 4,
+       "mandil": "7",
+       "caballo": "Team Beach",
+       "jockey": "Tempesti Villalonga Gerardo Leonel"
+      },
+      {
+       "puesto": 5,
+       "mandil": "3",
+       "caballo": "Sea Ette",
+       "jockey": "Peralta Jorge Luis"
+      },
+      {
+       "puesto": 6,
+       "mandil": "2",
+       "caballo": "Is Fast",
+       "jockey": "Bascuñan Rodrigo Daniel"
+      },
+      {
+       "puesto": 7,
+       "mandil": "8",
+       "caballo": "Chucaro Happy",
+       "jockey": "Quinteros Marcelo Nicolás"
+      }
+     ],
      "dividendos": [],
-     "extracto": []
+     "extracto": [],
+     "fuente": "turfpremium"
     },
     {
      "nro": 11,
