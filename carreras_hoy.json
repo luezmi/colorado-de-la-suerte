@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-14 18:21",
+ "actualizado": "2026-12-14 18:24",
  "hipodromos": {
   "San Isidro": null,
   "Palermo": {
@@ -1851,11 +1851,67 @@
      "nro": 11,
      "hora": "18:15",
      "premio": "EMMA DANCE",
-     "estado": "PROGRAMADA",
+     "estado": "RESULTADO_OFICIAL",
      "distancia": 1400,
-     "llegada": [],
+     "llegada": [
+      {
+       "puesto": 1,
+       "mandil": "1",
+       "caballo": "Hi Koll",
+       "jockey": "Enrique Brian Rodrigo"
+      },
+      {
+       "puesto": 1,
+       "mandil": "2",
+       "caballo": "Gharissa",
+       "jockey": "Arias Daniel Eduardo"
+      },
+      {
+       "puesto": 1,
+       "mandil": "12",
+       "caballo": "Feliz Girl",
+       "jockey": "Monasterolo Iván Eduardo"
+      },
+      {
+       "puesto": 4,
+       "mandil": "11",
+       "caballo": "Tierra Del Olvido",
+       "jockey": "Rey Mariano Gabriel"
+      },
+      {
+       "puesto": 5,
+       "mandil": "3",
+       "caballo": "Pura Alma",
+       "jockey": "Balmaceda Lautaro Emanuel"
+      },
+      {
+       "puesto": 6,
+       "mandil": "9",
+       "caballo": "Vasca Libre",
+       "jockey": "Rivarola Juan Cruz"
+      },
+      {
+       "puesto": 7,
+       "mandil": "7",
+       "caballo": "Ree Libertadora",
+       "jockey": "Pereyra William"
+      },
+      {
+       "puesto": 9,
+       "mandil": "6",
+       "caballo": "Queen Manor Gal",
+       "jockey": "Villaruel Mauricio Emanuel"
+      },
+      {
+       "puesto": 10,
+       "mandil": "5",
+       "caballo": "Brazas",
+       "jockey": "Larrea Frutos Thiago Ever"
+      }
+     ],
      "dividendos": [],
-     "extracto": []
+     "extracto": [],
+     "fuente": "turfpremium"
     },
     {
      "nro": 12,
