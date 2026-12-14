@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-14 16:13",
+ "actualizado": "2026-12-14 16:24",
  "hipodromos": {
   "San Isidro": null,
   "Palermo": {
@@ -1122,11 +1122,67 @@
      "nro": 7,
      "hora": "16:15",
      "premio": "CLASICO ENCUENTRO PROVINCIAL (3ER. TURNO)",
-     "estado": "PROGRAMADA",
+     "estado": "RESULTADO_OFICIAL",
      "distancia": 1000,
-     "llegada": [],
+     "llegada": [
+      {
+       "puesto": 1,
+       "mandil": "6",
+       "caballo": "Relatos Cantor",
+       "jockey": "Vassallo Gastón Antonieta E."
+      },
+      {
+       "puesto": 2,
+       "mandil": "8",
+       "caballo": "Es Blueberry",
+       "jockey": "Villaruel Mauricio Emanuel"
+      },
+      {
+       "puesto": 3,
+       "mandil": "11",
+       "caballo": "The City Key",
+       "jockey": "Rivero Elbio R."
+      },
+      {
+       "puesto": 4,
+       "mandil": "1",
+       "caballo": "Katakali",
+       "jockey": "Tarragona Jonathan A."
+      },
+      {
+       "puesto": 5,
+       "mandil": "5",
+       "caballo": "Bonasolo",
+       "jockey": "Sosa Leonardo Octavio"
+      },
+      {
+       "puesto": 6,
+       "mandil": "9",
+       "caballo": "Yvy Pora",
+       "jockey": "Bascuñan Rodrigo Daniel"
+      },
+      {
+       "puesto": 7,
+       "mandil": "10",
+       "caballo": "Don Huayra",
+       "jockey": "Guajardo Lucas A."
+      },
+      {
+       "puesto": 8,
+       "mandil": "4",
+       "caballo": "Keep Dancing",
+       "jockey": "Paoloni Juan Pablo"
+      },
+      {
+       "puesto": 9,
+       "mandil": "3",
+       "caballo": "Quays",
+       "jockey": "Monte Matías Alexis"
+      }
+     ],
      "dividendos": [],
-     "extracto": []
+     "extracto": [],
+     "fuente": "turfpremium"
     },
     {
      "nro": 8,
