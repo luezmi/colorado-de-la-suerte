@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-14 17:11",
+ "actualizado": "2026-12-14 17:25",
  "hipodromos": {
   "San Isidro": null,
   "Palermo": {
@@ -1461,11 +1461,67 @@
      "nro": 9,
      "hora": "17:15",
      "premio": "REY DE LA CALLE (ALT)",
-     "estado": "PROGRAMADA",
+     "estado": "RESULTADO_OFICIAL",
      "distancia": 1400,
-     "llegada": [],
+     "llegada": [
+      {
+       "puesto": 1,
+       "mandil": "11",
+       "caballo": "Qadar",
+       "jockey": "Velázquez Cristian Ernesto"
+      },
+      {
+       "puesto": 2,
+       "mandil": "5",
+       "caballo": "Abu Dhabi",
+       "jockey": "Villagra Juan Cruz"
+      },
+      {
+       "puesto": 3,
+       "mandil": "10",
+       "caballo": "Aramaki",
+       "jockey": "Weisheim Enrique Carlos Eduardo"
+      },
+      {
+       "puesto": 4,
+       "mandil": "8",
+       "caballo": "Baleryan",
+       "jockey": "Enrique Brian Rodrigo"
+      },
+      {
+       "puesto": 5,
+       "mandil": "3",
+       "caballo": "Genio Genio",
+       "jockey": "Barrueco Ramiro Rodolfo"
+      },
+      {
+       "puesto": 6,
+       "mandil": "4",
+       "caballo": "General Jhony",
+       "jockey": "Baez Tomas Daniel"
+      },
+      {
+       "puesto": 7,
+       "mandil": "7",
+       "caballo": "Ocean Water",
+       "jockey": "Carabajal Lucrecia Mariana"
+      },
+      {
+       "puesto": 8,
+       "mandil": "9",
+       "caballo": "Taxman",
+       "jockey": "Galdeano Leandro Daniel"
+      },
+      {
+       "puesto": 9,
+       "mandil": "1",
+       "caballo": "El Encuentro Soñado",
+       "jockey": "Escudero Joaquín Alejandro"
+      }
+     ],
      "dividendos": [],
-     "extracto": []
+     "extracto": [],
+     "fuente": "turfpremium"
     },
     {
      "nro": 10,
