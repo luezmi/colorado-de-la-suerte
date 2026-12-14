@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-14 14:17",
+ "actualizado": "2026-12-14 14:21",
  "hipodromos": {
   "San Isidro": null,
   "Palermo": {
@@ -312,11 +312,49 @@
      "nro": 3,
      "hora": "14:15",
      "premio": "CLASICO ENCUENTRO PROVINCIAL",
-     "estado": "PROGRAMADA",
+     "estado": "RESULTADO_OFICIAL",
      "distancia": 1000,
-     "llegada": [],
+     "llegada": [
+      {
+       "puesto": 1,
+       "mandil": "7",
+       "caballo": "Vida Suprema",
+       "jockey": "Paoloni Juan Pablo"
+      },
+      {
+       "puesto": 2,
+       "mandil": "6",
+       "caballo": "Venerado",
+       "jockey": "Tempesti Villalonga Gerardo Leonel"
+      },
+      {
+       "puesto": 3,
+       "mandil": "10",
+       "caballo": "Monte Caseros",
+       "jockey": "Alegre Hugo Horacio"
+      },
+      {
+       "puesto": 4,
+       "mandil": "2",
+       "caballo": "Siempre Alegre",
+       "jockey": "Peralta Jorge Luis"
+      },
+      {
+       "puesto": 5,
+       "mandil": "4",
+       "caballo": "Tio Oscar",
+       "jockey": "Chain Luis Oscar"
+      },
+      {
+       "puesto": 6,
+       "mandil": "1",
+       "caballo": "Thesis",
+       "jockey": "Acosta Fernando D."
+      }
+     ],
      "dividendos": [],
-     "extracto": []
+     "extracto": [],
+     "fuente": "turfpremium"
     },
     {
      "nro": 4,
