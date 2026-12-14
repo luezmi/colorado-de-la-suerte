@@ -1,8 +1,174 @@
 {
- "actualizado": "2026-12-13 08:00",
+ "actualizado": "2026-12-14 11:02",
  "hipodromos": {
   "San Isidro": null,
-  "Palermo": null,
+  "Palermo": {
+   "hipodromo": "Palermo",
+   "fecha": "2026-12-14",
+   "fuente": "https://old.palermo.com.ar/es/turf/ver-dia/24949",
+   "carreras": [
+    {
+     "nro": 1,
+     "hora": "13:15",
+     "premio": "GIANT STORMY",
+     "estado": "PROGRAMADA",
+     "distancia": 2000,
+     "llegada": [],
+     "dividendos": [],
+     "extracto": []
+    },
+    {
+     "nro": 2,
+     "hora": "13:45",
+     "premio": "EMELINE",
+     "estado": "PROGRAMADA",
+     "distancia": 1000,
+     "llegada": [],
+     "dividendos": [],
+     "extracto": []
+    },
+    {
+     "nro": 3,
+     "hora": "14:15",
+     "premio": "CLASICO ENCUENTRO PROVINCIAL",
+     "estado": "PROGRAMADA",
+     "distancia": 1000,
+     "llegada": [],
+     "dividendos": [],
+     "extracto": []
+    },
+    {
+     "nro": 4,
+     "hora": "14:45",
+     "premio": "LIMONERO JOY",
+     "estado": "PROGRAMADA",
+     "distancia": 1400,
+     "llegada": [],
+     "dividendos": [],
+     "extracto": []
+    },
+    {
+     "nro": 5,
+     "hora": "15:15",
+     "premio": "CLASICO ENCUENTRO PROVINCIAL (2DO. TURNO)",
+     "estado": "PROGRAMADA",
+     "distancia": 1000,
+     "llegada": [],
+     "dividendos": [],
+     "extracto": []
+    },
+    {
+     "nro": 6,
+     "hora": "15:45",
+     "premio": "DON BILDO (ALT)",
+     "estado": "PROGRAMADA",
+     "distancia": 1200,
+     "llegada": [],
+     "dividendos": [],
+     "extracto": []
+    },
+    {
+     "nro": 7,
+     "hora": "16:15",
+     "premio": "CLASICO ENCUENTRO PROVINCIAL (3ER. TURNO)",
+     "estado": "PROGRAMADA",
+     "distancia": 1000,
+     "llegada": [],
+     "dividendos": [],
+     "extracto": []
+    },
+    {
+     "nro": 8,
+     "hora": "16:45",
+     "premio": "SAETTA",
+     "estado": "PROGRAMADA",
+     "distancia": 1400,
+     "llegada": [],
+     "dividendos": [],
+     "extracto": []
+    },
+    {
+     "nro": 9,
+     "hora": "17:15",
+     "premio": "REY DE LA CALLE (ALT)",
+     "estado": "PROGRAMADA",
+     "distancia": 1400,
+     "llegada": [],
+     "dividendos": [],
+     "extracto": []
+    },
+    {
+     "nro": 10,
+     "hora": "17:45",
+     "premio": "CLASICO PROVINCIAS UNIDAS",
+     "estado": "PROGRAMADA",
+     "distancia": 1800,
+     "llegada": [],
+     "dividendos": [],
+     "extracto": []
+    },
+    {
+     "nro": 11,
+     "hora": "18:15",
+     "premio": "EMMA DANCE",
+     "estado": "PROGRAMADA",
+     "distancia": 1400,
+     "llegada": [],
+     "dividendos": [],
+     "extracto": []
+    },
+    {
+     "nro": 12,
+     "hora": "18:45",
+     "premio": "CLASICO LUIS BONETTO",
+     "estado": "PROGRAMADA",
+     "distancia": 1400,
+     "llegada": [],
+     "dividendos": [],
+     "extracto": []
+    },
+    {
+     "nro": 13,
+     "hora": "19:15",
+     "premio": "SUGAR MISS",
+     "estado": "PROGRAMADA",
+     "distancia": 1400,
+     "llegada": [],
+     "dividendos": [],
+     "extracto": []
+    },
+    {
+     "nro": 14,
+     "hora": "19:45",
+     "premio": "HANDICAP HUNTER'S MOON",
+     "estado": "PROGRAMADA",
+     "distancia": 1000,
+     "llegada": [],
+     "dividendos": [],
+     "extracto": []
+    },
+    {
+     "nro": 15,
+     "hora": "20:15",
+     "premio": "TANGLED PRIZE",
+     "estado": "PROGRAMADA",
+     "distancia": 1200,
+     "llegada": [],
+     "dividendos": [],
+     "extracto": []
+    },
+    {
+     "nro": 16,
+     "hora": "20:45",
+     "premio": "TUSIANO",
+     "estado": "PROGRAMADA",
+     "distancia": 1200,
+     "llegada": [],
+     "dividendos": [],
+     "extracto": []
+    }
+   ]
+  },
   "La Plata": null
  }
 }
