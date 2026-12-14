@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-14 14:35",
+ "actualizado": "2026-12-14 14:52",
  "hipodromos": {
   "San Isidro": null,
   "Palermo": {
@@ -502,11 +502,49 @@
      "nro": 4,
      "hora": "14:45",
      "premio": "LIMONERO JOY",
-     "estado": "PROGRAMADA",
+     "estado": "RESULTADO_OFICIAL",
      "distancia": 1400,
-     "llegada": [],
+     "llegada": [
+      {
+       "puesto": 1,
+       "mandil": "7",
+       "caballo": "Proteus Maro",
+       "jockey": "Guida Joaquín"
+      },
+      {
+       "puesto": 2,
+       "mandil": "12",
+       "caballo": "Fres Unico",
+       "jockey": "Flores Jairo Emanuel"
+      },
+      {
+       "puesto": 3,
+       "mandil": "9",
+       "caballo": "Uncle Money",
+       "jockey": "Pereyra William"
+      },
+      {
+       "puesto": 4,
+       "mandil": "6",
+       "caballo": "Pirata Gentelman",
+       "jockey": "Acuña Leo Nicolás"
+      },
+      {
+       "puesto": 5,
+       "mandil": "2",
+       "caballo": "Humo Blanco",
+       "jockey": "Aserito Rodríguez Maximiliano"
+      },
+      {
+       "puesto": 6,
+       "mandil": "14",
+       "caballo": "Don Niquel",
+       "jockey": "Colasso Laureano Vladimir"
+      }
+     ],
      "dividendos": [],
-     "extracto": []
+     "extracto": [],
+     "fuente": "turfpremium"
     },
     {
      "nro": 5,
