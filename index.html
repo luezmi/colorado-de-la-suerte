@@ -7225,6 +7225,12 @@ else{window.open("https://www.mercadopago.com.ar/","_blank")}return false}
           busy(qdl, true);
           ready(img).then(function () {
             var src = img.currentSrc || img.src;
+            // Lucas 14/12: el tablero vivo es la imagen vacía + números encima; se descarga el cartel ya armado.
+            var mv = /cartel_vacio(?:_(\d{4})-(\d{2})-(\d{2}))?/.exec(src);
+            if (mv) {
+              src = new URL("cartel_cabezas_sitio.jpg?v=" + Date.now(), location.href).href;
+              if (mv[1]) name = "cabezas-" + mv[3] + "-" + mv[2] + "-" + mv[1] + ".jpg";
+            }
             if (window.ElegiApp && ElegiApp.download && /^https:/.test(src)) {
               var ext = (/\.(png|jpe?g|gif|webp)(\?|#|$)/i.exec(src) || [])[1];
               if (ext) name = name.replace(/\.jpg$/, "." + ext.toLowerCase().replace("jpeg", "jpg"));
