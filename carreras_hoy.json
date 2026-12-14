@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-14 15:04",
+ "actualizado": "2026-12-14 15:20",
  "hipodromos": {
   "San Isidro": null,
   "Palermo": {
@@ -709,11 +709,55 @@
      "nro": 5,
      "hora": "15:15",
      "premio": "CLASICO ENCUENTRO PROVINCIAL (2DO. TURNO)",
-     "estado": "PROGRAMADA",
+     "estado": "RESULTADO_OFICIAL",
      "distancia": 1000,
-     "llegada": [],
+     "llegada": [
+      {
+       "puesto": 1,
+       "mandil": "2",
+       "caballo": "Law And Order",
+       "jockey": "Paoloni Juan Pablo"
+      },
+      {
+       "puesto": 2,
+       "mandil": "5",
+       "caballo": "Bambiño",
+       "jockey": "Alegre Hugo Horacio"
+      },
+      {
+       "puesto": 3,
+       "mandil": "4",
+       "caballo": "Malcriado",
+       "jockey": "Wernicke Matías Gabriel"
+      },
+      {
+       "puesto": 4,
+       "mandil": "1",
+       "caballo": "Licorito",
+       "jockey": "Chain Luis Oscar"
+      },
+      {
+       "puesto": 5,
+       "mandil": "3",
+       "caballo": "Maria's Hit",
+       "jockey": "Andrian Rodolfo E."
+      },
+      {
+       "puesto": 6,
+       "mandil": "7",
+       "caballo": "Señorita Vegana",
+       "jockey": "Monte Matías Alexis"
+      },
+      {
+       "puesto": 7,
+       "mandil": "10",
+       "caballo": "Chispita Popular",
+       "jockey": "Bustos Jacinto Matías"
+      }
+     ],
      "dividendos": [],
-     "extracto": []
+     "extracto": [],
+     "fuente": "turfpremium"
     },
     {
      "nro": 6,
