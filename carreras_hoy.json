@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-14 15:54",
+ "actualizado": "2026-12-14 15:58",
  "hipodromos": {
   "San Isidro": null,
   "Palermo": {
@@ -887,11 +887,19 @@
      "nro": 6,
      "hora": "15:45",
      "premio": "DON BILDO (ALT)",
-     "estado": "PROGRAMADA",
+     "estado": "RESULTADO_OFICIAL",
      "distancia": 1200,
-     "llegada": [],
+     "llegada": [
+      {
+       "puesto": 1,
+       "mandil": "1",
+       "caballo": "Niquel Inox",
+       "jockey": "Vilches Fernando Miguel"
+      }
+     ],
      "dividendos": [],
-     "extracto": []
+     "extracto": [],
+     "fuente": "turfpremium"
     },
     {
      "nro": 7,
