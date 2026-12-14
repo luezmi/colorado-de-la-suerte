@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-14 15:20",
+ "actualizado": "2026-12-14 15:40",
  "hipodromos": {
   "San Isidro": null,
   "Palermo": {
@@ -753,10 +753,134 @@
        "mandil": "10",
        "caballo": "Chispita Popular",
        "jockey": "Bustos Jacinto Matías"
+      },
+      {
+       "puesto": 8,
+       "mandil": "9",
+       "caballo": "The Sorcerer",
+       "jockey": "Peralta Jorge Luis"
+      },
+      {
+       "puesto": 9,
+       "mandil": "6",
+       "caballo": "Merendado",
+       "jockey": "Caceres Gabriel A."
       }
      ],
-     "dividendos": [],
-     "extracto": [],
+     "dividendos": [
+      {
+       "apuesta": "Ganador",
+       "mandil": "2",
+       "dividendo": "1.70"
+      },
+      {
+       "apuesta": "Segundo",
+       "mandil": "2",
+       "dividendo": "1.15"
+      },
+      {
+       "apuesta": "Segundo",
+       "mandil": "5",
+       "dividendo": "1.30"
+      },
+      {
+       "apuesta": "Tercero",
+       "mandil": "2",
+       "dividendo": "1.10"
+      },
+      {
+       "apuesta": "Tercero",
+       "mandil": "5",
+       "dividendo": "1.10"
+      },
+      {
+       "apuesta": "Tercero",
+       "mandil": "4",
+       "dividendo": "1.10"
+      },
+      {
+       "apuesta": "Exacta",
+       "mandil": "2/5",
+       "dividendo": "4200.00"
+      },
+      {
+       "apuesta": "Trifecta",
+       "mandil": "2/5/4",
+       "dividendo": "37750.00"
+      },
+      {
+       "apuesta": "Doble",
+       "mandil": "7/2",
+       "dividendo": "21500.00"
+      },
+      {
+       "apuesta": "Doble Place",
+       "mandil": "7/5",
+       "dividendo": "20050.00"
+      }
+     ],
+     "extracto": [
+      {
+       "apu": "GAN",
+       "hit": "01",
+       "combinacion": "02",
+       "dividendo": "$ 1,70"
+      },
+      {
+       "apu": "SEG",
+       "hit": "01",
+       "combinacion": "02",
+       "dividendo": "$ 1,15"
+      },
+      {
+       "apu": "",
+       "hit": "01",
+       "combinacion": "05",
+       "dividendo": "$ 1,30"
+      },
+      {
+       "apu": "TER",
+       "hit": "01",
+       "combinacion": "02",
+       "dividendo": "$ 1,10"
+      },
+      {
+       "apu": "",
+       "hit": "01",
+       "combinacion": "05",
+       "dividendo": "$ 1,10"
+      },
+      {
+       "apu": "",
+       "hit": "01",
+       "combinacion": "04",
+       "dividendo": "$ 1,10"
+      },
+      {
+       "apu": "EXA",
+       "hit": "02",
+       "combinacion": "02-05",
+       "dividendo": "$ 4.200,00"
+      },
+      {
+       "apu": "TRI",
+       "hit": "03",
+       "combinacion": "02-05-04",
+       "dividendo": "$ 37.750,00"
+      },
+      {
+       "apu": "DBL",
+       "hit": "02",
+       "combinacion": "07-05",
+       "dividendo": "$ 20.050,00"
+      },
+      {
+       "apu": "",
+       "hit": "02",
+       "combinacion": "07-02",
+       "dividendo": "$ 21.500,00"
+      }
+     ],
      "fuente": "turfpremium"
     },
     {
