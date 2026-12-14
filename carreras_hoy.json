@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-14 15:40",
+ "actualizado": "2026-12-14 15:54",
  "hipodromos": {
   "San Isidro": null,
   "Palermo": {
@@ -809,14 +809,14 @@
        "dividendo": "37750.00"
       },
       {
-       "apuesta": "Doble",
-       "mandil": "7/2",
-       "dividendo": "21500.00"
-      },
-      {
        "apuesta": "Doble Place",
        "mandil": "7/5",
        "dividendo": "20050.00"
+      },
+      {
+       "apuesta": "Doble",
+       "mandil": "7/2",
+       "dividendo": "21500.00"
       }
      ],
      "extracto": [
@@ -881,7 +881,7 @@
        "dividendo": "$ 21.500,00"
       }
      ],
-     "fuente": "turfpremium"
+     "fuente": "oficial"
     },
     {
      "nro": 6,
