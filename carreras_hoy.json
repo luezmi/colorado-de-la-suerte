@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-15 20:40",
+ "actualizado": "2026-12-15 20:47",
  "hipodromos": {
   "San Isidro": null,
   "Palermo": null,
@@ -2194,8 +2194,120 @@
        "jockey": "Salazar Ramiro Exequiel"
       }
      ],
-     "dividendos": [],
-     "extracto": [],
+     "dividendos": [
+      {
+       "apuesta": "Ganador",
+       "mandil": "15",
+       "dividendo": "3.00"
+      },
+      {
+       "apuesta": "Segundo",
+       "mandil": "15",
+       "dividendo": "1.45"
+      },
+      {
+       "apuesta": "Segundo",
+       "mandil": "12",
+       "dividendo": "2.90"
+      },
+      {
+       "apuesta": "Tercero",
+       "mandil": "15",
+       "dividendo": "1.25"
+      },
+      {
+       "apuesta": "Tercero",
+       "mandil": "12",
+       "dividendo": "2.30"
+      },
+      {
+       "apuesta": "Tercero",
+       "mandil": "1",
+       "dividendo": "14.65"
+      },
+      {
+       "apuesta": "Imperfecta",
+       "mandil": "12/15",
+       "dividendo": "20450.00"
+      },
+      {
+       "apuesta": "Cuatrifecta",
+       "mandil": "15/12/1/6",
+       "dividendo": "1155350.00"
+      },
+      {
+       "apuesta": "Doble",
+       "mandil": "4/15",
+       "dividendo": "108800.00"
+      },
+      {
+       "apuesta": "Triplo",
+       "mandil": "10/4/15",
+       "dividendo": "1725000.00"
+      }
+     ],
+     "extracto": [
+      {
+       "apu": "GAN",
+       "hit": "01",
+       "combinacion": "15",
+       "dividendo": "$ 3,00"
+      },
+      {
+       "apu": "SEG",
+       "hit": "01",
+       "combinacion": "15",
+       "dividendo": "$ 1,45"
+      },
+      {
+       "apu": "",
+       "hit": "01",
+       "combinacion": "12",
+       "dividendo": "$ 2,90"
+      },
+      {
+       "apu": "TER",
+       "hit": "01",
+       "combinacion": "15",
+       "dividendo": "$ 1,25"
+      },
+      {
+       "apu": "",
+       "hit": "01",
+       "combinacion": "12",
+       "dividendo": "$ 2,30"
+      },
+      {
+       "apu": "",
+       "hit": "01",
+       "combinacion": "01",
+       "dividendo": "$ 14,65"
+      },
+      {
+       "apu": "IMP",
+       "hit": "02",
+       "combinacion": "12-15",
+       "dividendo": "$ 20.450,00"
+      },
+      {
+       "apu": "CUA",
+       "hit": "04",
+       "combinacion": "15-12-01-06",
+       "dividendo": "$ 1.155.350,00"
+      },
+      {
+       "apu": "DBL",
+       "hit": "02",
+       "combinacion": "04-15",
+       "dividendo": "$ 108.800,00"
+      },
+      {
+       "apu": "TPL",
+       "hit": "03",
+       "combinacion": "10-04-15",
+       "dividendo": "$ 1.725.000,00"
+      }
+     ],
      "fuente": "turfpremium"
     }
    ]
