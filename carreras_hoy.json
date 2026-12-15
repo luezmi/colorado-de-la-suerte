@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-15 18:34",
+ "actualizado": "2026-12-15 18:41",
  "hipodromos": {
   "San Isidro": null,
   "Palermo": null,
@@ -1364,18 +1364,18 @@
       },
       {
        "puesto": 10,
-       "mandil": "1",
-       "caballo": "Caipi Win",
-       "jockey": "Sosa Miguel Ángel Omar"
-      },
-      {
-       "puesto": 10,
        "mandil": "3",
        "caballo": "Bimoneda",
        "jockey": "Lencinas Darío Ezequiel"
       },
       {
        "puesto": 11,
+       "mandil": "1",
+       "caballo": "Caipi Win",
+       "jockey": "Sosa Miguel Ángel Omar"
+      },
+      {
+       "puesto": 12,
        "mandil": "8",
        "caballo": "Tarde De Flores",
        "jockey": "Menendez Franco Daniel"
