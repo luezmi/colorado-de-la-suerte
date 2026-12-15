@@ -4158,7 +4158,7 @@ Promise.all([jj("live.json",t,o),jj(QP?"quiniela_prueba.json":"quiniela.json",t,
 if(L)LV=L;else if(!LV)LV={live:{},cab:{}};var cab={},f=Q&&Q.fecha;if(QP&&Q){LV.fecha=Q.fecha;}
 if(Q&&Q.cab&&(QP||f===now().d))for(var l in Q.cab)for(var tu in Q.cab[l]){cab[l]=cab[l]||{};cab[l][tu]=Q.cab[l][tu];}
 if(L&&L.cab&&L.fecha===(f||L.fecha)&&(QP||L.fecha===now().d))for(var l2 in L.cab)for(var tu2 in L.cab[l2]){if(L.cab[l2][tu2]){cab[l2]=cab[l2]||{};cab[l2][tu2]=L.cab[l2][tu2];}}
-LV.cab=cab;if(QP)LV.fecha=f;else if(!L)LV.fecha=f;window.__QL={fecha:QP?f:(LV.fecha||f),cab:cab,res:(Q&&Q.fecha===(QP?f:now().d)&&Q.res)||{},letras:(function(){var o={},a=(Q&&Q.fecha===(QP?f:now().d)&&Q.letras)||{},b=(L&&L.letras&&L.fecha===now().d)?L.letras:{};for(var k in a)o[k]=a[k];for(var k2 in b)if(b[k2])o[k2]=b[k2];return o;})(),prueba:QP};
+LV.cab=cab;if(QP)LV.fecha=f;else if(!L||(f===now().d&&L.fecha!==f))LV.fecha=f;window.__QL={fecha:QP?f:(LV.fecha||f),cab:cab,res:(Q&&Q.fecha===(QP?f:now().d)&&Q.res)||{},letras:(function(){var o={},a=(Q&&Q.fecha===(QP?f:now().d)&&Q.letras)||{},b=(L&&L.letras&&L.fecha===now().d)?L.letras:{};for(var k in a)o[k]=a[k];for(var k2 in b)if(b[k2])o[k2]=b[k2];return o;})(),prueba:QP};
 dots();if(typeof window.__qBoard==="function")try{window.__qBoard(window.__QL);}catch(e){}
 if(open_&&(fresh()&&LV.live&&LV.live[CH[sel][0]])!==prev)load();});}catch(e){}}
 window.__qliveGet=function(){getLV();};
