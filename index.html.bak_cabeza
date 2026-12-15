@@ -872,6 +872,7 @@
         cursor: pointer;
       }
       .x-histback:hover { box-shadow: inset 0 0 0 100px var(--hover-wash); }
+      .x-hist .x-histback { background-color: #ffffff; color: #0b3a57; border-color: color-mix(in srgb, #1C5F8A 45%, transparent); }
       .x-dates { display: grid; grid-template-columns: repeat(2, 1fr); grid-template-rows: repeat(var(--x-rows, 5), auto); grid-auto-flow: column; gap: 10px; max-width: 440px; }
       .x-date { min-height: 52px; padding: 0 12px; font-variant-numeric: tabular-nums; }
       .x-date[aria-pressed="true"] { background: linear-gradient(180deg, rgba(255, 255, 255, 0.18) 0, rgba(0, 0, 0, 0) 55%, rgba(0, 0, 0, 0.1) 100%), #1F78AE; color: #fff; border-bottom-color: #0E3E5E; }
@@ -1245,14 +1246,14 @@ else{window.open("https://www.mercadopago.com.ar/","_blank")}return false}
           <div class="head">
             
             <h2>Las cabezas del día, en nuestro cartel.</h2>
-            <p class="head__sub x-updated">Actualizado: martes 15/12/2026, 12:55</p>
+            <p class="head__sub x-updated">Actualizado: martes 15/12/2026, 15:20</p>
           </div>
           <div>
             <p class="x-hint">Tocá un número para ver los 20 premios</p>
             <p class="x-past" id="q-past" hidden><span class="chip chip--solid" id="q-past-label"></span><button type="button" class="x-histback" id="q-today">Volver a hoy</button></p>
             <div class="x-signscroll">
               <div class="x-sign" id="q-sign">
-                <img src="cartel_cabezas_sitio.jpg?v=1797358392" width="1376" height="849" alt="Cartel de la agencia con las cabezas del día del martes 15/12/2026, sorteos Previa, Primera, Matutina, Vespertina y Nocturna: Ciudad, Provincia, Córdoba, Santa Fe, Entre Ríos, Mendoza y Uruguaya" data-fecha="" />
+                <img src="cartel_cabezas_sitio.jpg?v=1512m" width="1376" height="849" alt="Cartel de la agencia con las cabezas del día del martes 15/12/2026, sorteos Previa, Primera, Matutina, Vespertina y Nocturna: Ciudad, Provincia, Córdoba, Santa Fe, Entre Ríos, Mendoza y Uruguaya" data-fecha="" />
                 <img src="cartel_2026-12-14.jpg?v=20261214-2135" width="1376" height="849" alt="Cartel de la agencia con las cabezas del lunes 14/12/2026" data-fecha="2026-12-14" loading="lazy" hidden />
                 <img src="cartel_2026-12-12.jpg?v=20261214-2135" width="1376" height="849" alt="Cartel de la agencia con las cabezas del sábado 12/12/2026" data-fecha="2026-12-12" loading="lazy" hidden />
                 <img src="cartel_2026-12-11.jpg?v=20261214-2135" width="1376" height="849" alt="Cartel de la agencia con las cabezas del viernes 11/12/2026" data-fecha="2026-12-11" loading="lazy" hidden />
@@ -1269,7 +1270,7 @@ else{window.open("https://www.mercadopago.com.ar/","_blank")}return false}
             <div class="x-hist" id="h-panel" hidden>
               <div class="x-hist__top">
                 <p class="x-hist__title">Resultados anteriores · elegí la fecha</p>
-                <button type="button" class="x-histback" id="h-close">Volver</button>
+                <button type="button" class="x-histback" id="h-close" style="background:#ffffff !important;color:#0b3a57 !important;-webkit-text-fill-color:#0b3a57 !important;opacity:1 !important">Volver</button>
               </div>
               <div class="x-dates" id="h-dates" role="group" aria-label="Fechas de los últimos 10 días de sorteo"></div>
             </div>
@@ -1553,7 +1554,7 @@ else{window.open("https://www.mercadopago.com.ar/","_blank")}return false}
     <script type="application/json" id="x-historial-juegos-data" src="historial_juegos.json"></script>
     <script>
       // Resultados de la quiniela: reemplazá estos números cada día (20 premios por sorteo, en orden).
-      // Martes 15/12/2026, 12:55: Previa y Primera cargadas; el resto de los turnos y Uruguaya sin datos. Arrays de 20 premios en orden; "" = premio sin dato (se muestra "—"); [] = sin datos.
+      // Martes 15/12/2026, 15:20: Previa y Primera cargadas; Matutina completa en Córdoba y Mendoza, solo cabeza en Ciudad, Provincia y Entre Ríos; Santa Fe sin Matutina; Vespertina, Nocturna y Uruguaya sin datos. Arrays de 20 premios en orden; "" = premio sin dato (se muestra "—"); [] = sin datos.
       var LETRAS_IMG = {"Previa": "IFLM", "Primera": "ANPR"};
     var RESULTADOS = {
         "Ciudad": {
@@ -1601,7 +1602,28 @@ else{window.open("https://www.mercadopago.com.ar/","_blank")}return false}
             "1617",
             "5060"
           ],
-          "Matutina": [],
+          "Matutina": [
+            "8024",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
           "Vespertina": [],
           "Nocturna": []
         },
@@ -1722,25 +1744,25 @@ else{window.open("https://www.mercadopago.com.ar/","_blank")}return false}
           ],
           "Matutina": [
             "6527",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            ""
+            "0420",
+            "0148",
+            "0403",
+            "8794",
+            "6938",
+            "8851",
+            "9507",
+            "5634",
+            "0442",
+            "8310",
+            "0628",
+            "9715",
+            "1356",
+            "1602",
+            "1117",
+            "9009",
+            "6460",
+            "1669",
+            "2077"
           ],
           "Vespertina": [],
           "Nocturna": []
@@ -1911,32 +1933,30 @@ else{window.open("https://www.mercadopago.com.ar/","_blank")}return false}
           ],
           "Matutina": [
             "1013",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            ""
+            "8444",
+            "5332",
+            "5210",
+            "4187",
+            "5019",
+            "4678",
+            "9647",
+            "5403",
+            "3035",
+            "3812",
+            "8184",
+            "1109",
+            "3669",
+            "7602",
+            "1316",
+            "2834",
+            "9478",
+            "8836",
+            "4165"
           ],
           "Vespertina": [],
           "Nocturna": []
         },
         "Uruguaya": {
-          "Previa": [],
-          "Primera": [],
           "Matutina": [],
           "Vespertina": [],
           "Nocturna": []
