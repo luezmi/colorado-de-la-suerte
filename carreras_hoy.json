@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-15 19:34",
+ "actualizado": "2026-12-15 19:40",
  "hipodromos": {
   "San Isidro": null,
   "Palermo": null,
@@ -1612,6 +1612,24 @@
        "mandil": "2",
        "caballo": "Carlo's Beach",
        "jockey": "Fernández Mario Enrique"
+      },
+      {
+       "puesto": 8,
+       "mandil": "13",
+       "caballo": "Don Yaco Sar",
+       "jockey": "Delli Quadri Matías Humberto"
+      },
+      {
+       "puesto": 10,
+       "mandil": "3",
+       "caballo": "Chamuel",
+       "jockey": "Mendez Kevin Emmanuel"
+      },
+      {
+       "puesto": 11,
+       "mandil": "6",
+       "caballo": "Love Island",
+       "jockey": "Aguirre Walter Ariel"
       }
      ],
      "dividendos": [],
