@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-15 17:42",
+ "actualizado": "2026-12-15 18:04",
  "hipodromos": {
   "San Isidro": null,
   "Palermo": null,
@@ -1177,11 +1177,25 @@
      "nro": 9,
      "hora": "18:00",
      "premio": "CLÁSICO UBERTO F. VIGNART (G3)",
-     "estado": "PROGRAMADA",
+     "estado": "RESULTADO_OFICIAL",
      "distancia": 1200,
-     "llegada": [],
+     "llegada": [
+      {
+       "puesto": 1,
+       "mandil": "4",
+       "caballo": "Shiawase",
+       "jockey": "Peralta Jorge Luis"
+      },
+      {
+       "puesto": 2,
+       "mandil": "7",
+       "caballo": "Sunny Thunder",
+       "jockey": "Martínez Elías Daniel"
+      }
+     ],
      "dividendos": [],
-     "extracto": []
+     "extracto": [],
+     "fuente": "turfpremium"
     },
     {
      "nro": 10,
