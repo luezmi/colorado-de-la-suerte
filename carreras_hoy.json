@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-15 14:33",
+ "actualizado": "2026-12-15 14:40",
  "hipodromos": {
   "San Isidro": null,
   "Palermo": null,
@@ -184,6 +184,12 @@
      "distancia": 1300,
      "llegada": [
       {
+       "puesto": 1,
+       "mandil": "10",
+       "caballo": "Wake Up Warrior",
+       "jockey": "Rivarola Juan Cruz"
+      },
+      {
        "puesto": 2,
        "mandil": "11",
        "caballo": "Tejano Time",
@@ -214,10 +220,34 @@
        "jockey": "Fernández Mario Enrique"
       },
       {
+       "puesto": 7,
+       "mandil": "6",
+       "caballo": "Sauco De Monte",
+       "jockey": "Guida Lucas"
+      },
+      {
+       "puesto": 8,
+       "mandil": "7",
+       "caballo": "King And Prince",
+       "jockey": "Chaves Urbano José"
+      },
+      {
+       "puesto": 9,
+       "mandil": "1",
+       "caballo": "Contrabando",
+       "jockey": "Villegas Romina Del Valle"
+      },
+      {
        "puesto": 10,
-       "mandil": "10",
-       "caballo": "Wake Up Warrior",
-       "jockey": "Rivarola Juan Cruz"
+       "mandil": "5",
+       "caballo": "Incurable Shot",
+       "jockey": "Aguirre Walter Ariel"
+      },
+      {
+       "puesto": 11,
+       "mandil": "12",
+       "caballo": "Freccia D'oro",
+       "jockey": "Acuña Leo Nicolás"
       }
      ],
      "dividendos": [],
