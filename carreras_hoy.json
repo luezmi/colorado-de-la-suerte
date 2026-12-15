@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-15 18:11",
+ "actualizado": "2026-12-15 18:19",
  "hipodromos": {
   "San Isidro": null,
   "Palermo": null,
@@ -1229,8 +1229,76 @@
        "jockey": "Villagra Raúl Eduardo"
       }
      ],
-     "dividendos": [],
-     "extracto": [],
+     "dividendos": [
+      {
+       "apuesta": "Ganador",
+       "mandil": "4",
+       "dividendo": "1.35"
+      },
+      {
+       "apuesta": "Segundo",
+       "mandil": "4",
+       "dividendo": "1.10"
+      },
+      {
+       "apuesta": "Segundo",
+       "mandil": "7",
+       "dividendo": "1.35"
+      },
+      {
+       "apuesta": "Exacta",
+       "mandil": "4/7",
+       "dividendo": "3800.00"
+      },
+      {
+       "apuesta": "Trifecta",
+       "mandil": "4/7/1",
+       "dividendo": "7750.00"
+      },
+      {
+       "apuesta": "Doble",
+       "mandil": "1/4",
+       "dividendo": "6100.00"
+      }
+     ],
+     "extracto": [
+      {
+       "apu": "GAN",
+       "hit": "01",
+       "combinacion": "04",
+       "dividendo": "$ 1,35"
+      },
+      {
+       "apu": "SEG",
+       "hit": "01",
+       "combinacion": "04",
+       "dividendo": "$ 1,10"
+      },
+      {
+       "apu": "",
+       "hit": "01",
+       "combinacion": "07",
+       "dividendo": "$ 1,35"
+      },
+      {
+       "apu": "EXA",
+       "hit": "02",
+       "combinacion": "04-07",
+       "dividendo": "$ 3.800,00"
+      },
+      {
+       "apu": "TRI",
+       "hit": "03",
+       "combinacion": "04-07-01",
+       "dividendo": "$ 7.750,00"
+      },
+      {
+       "apu": "DBL",
+       "hit": "02",
+       "combinacion": "01-04",
+       "dividendo": "$ 6.100,00"
+      }
+     ],
      "fuente": "turfpremium"
     },
     {
