@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-15 08:05",
+ "actualizado": "2026-12-15 14:05",
  "hipodromos": {
   "San Isidro": null,
   "Palermo": null,
@@ -12,11 +12,31 @@
      "nro": 1,
      "hora": "14:00",
      "premio": "COLOUR VISION (2025)",
-     "estado": "PROGRAMADA",
+     "estado": "RESULTADO_OFICIAL",
      "distancia": 1200,
-     "llegada": [],
+     "llegada": [
+      {
+       "puesto": 1,
+       "mandil": "7",
+       "caballo": "Heavenly Holiday",
+       "jockey": "Machado Maximiliano Hernán"
+      },
+      {
+       "puesto": 2,
+       "mandil": "9",
+       "caballo": "Miguelito Vic",
+       "jockey": "Balmaceda Lautaro Emanuel"
+      },
+      {
+       "puesto": 3,
+       "mandil": "3",
+       "caballo": "Brigadista",
+       "jockey": "Menendez Franco Daniel"
+      }
+     ],
      "dividendos": [],
-     "extracto": []
+     "extracto": [],
+     "fuente": "turfpremium"
     },
     {
      "nro": 2,
