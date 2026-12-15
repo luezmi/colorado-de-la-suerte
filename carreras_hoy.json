@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-15 17:04",
+ "actualizado": "2026-12-15 17:10",
  "hipodromos": {
   "San Isidro": null,
   "Palermo": null,
@@ -871,15 +871,15 @@
       },
       {
        "puesto": 4,
-       "mandil": "4",
-       "caballo": "Hamsar",
-       "jockey": "Menendez Franco Daniel"
-      },
-      {
-       "puesto": 4,
        "mandil": "10",
        "caballo": "Telegram",
        "jockey": "Guida Lucas"
+      },
+      {
+       "puesto": 5,
+       "mandil": "4",
+       "caballo": "Hamsar",
+       "jockey": "Menendez Franco Daniel"
       },
       {
        "puesto": 6,
