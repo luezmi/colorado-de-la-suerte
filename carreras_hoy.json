@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-15 16:19",
+ "actualizado": "2026-12-15 16:22",
  "hipodromos": {
   "San Isidro": null,
   "Palermo": null,
@@ -666,6 +666,12 @@
        "mandil": "3",
        "caballo": "Africa Inc",
        "jockey": "Martínez Elías Daniel"
+      },
+      {
+       "puesto": 11,
+       "mandil": "10",
+       "caballo": "Texana Lep",
+       "jockey": "Fernández Luis Miguel"
       }
      ],
      "dividendos": [
