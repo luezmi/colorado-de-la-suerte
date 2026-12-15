@@ -1252,7 +1252,7 @@ else{window.open("https://www.mercadopago.com.ar/","_blank")}return false}
             <p class="x-past" id="q-past" hidden><span class="chip chip--solid" id="q-past-label"></span><button type="button" class="x-histback" id="q-today">Volver a hoy</button></p>
             <div class="x-signscroll">
               <div class="x-sign" id="q-sign">
-                <img src="cartel_cabezas_sitio.jpg?v=1797292990" width="1376" height="849" alt="Cartel de la agencia con las cabezas del día del lunes 14/12/2026, sorteos Previa, Primera, Matutina, Vespertina y Nocturna: Ciudad, Provincia, Córdoba, Santa Fe, Entre Ríos, Mendoza y Uruguaya" data-fecha="" />
+                <img src="cartel_cabezas_sitio.jpg?v=1797293592" width="1376" height="849" alt="Cartel de la agencia con las cabezas del día del lunes 14/12/2026, sorteos Previa, Primera, Matutina, Vespertina y Nocturna: Ciudad, Provincia, Córdoba, Santa Fe, Entre Ríos, Mendoza y Uruguaya" data-fecha="" />
                 <img src="cartel_2026-12-12.jpg?v=20261214a1230" width="1376" height="849" alt="Cartel de la agencia con las cabezas del sábado 12/12/2026" data-fecha="2026-12-12" loading="lazy" hidden />
                 <img src="cartel_2026-12-11.jpg?v=20261214a1230" width="1376" height="849" alt="Cartel de la agencia con las cabezas del viernes 11/12/2026" data-fecha="2026-12-11" loading="lazy" hidden />
                 <img src="cartel_2026-12-10.jpg?v=20261214a1230" width="1376" height="849" alt="Cartel de la agencia con las cabezas del jueves 10/12/2026" data-fecha="2026-12-10" loading="lazy" hidden />
@@ -1939,7 +1939,28 @@ else{window.open("https://www.mercadopago.com.ar/","_blank")}return false}
             "8111",
             "0021"
           ],
-          "Nocturna": []
+          "Nocturna": [
+            "0682",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ]
         },
         "Entre Ríos": {
           "Previa": [
@@ -3318,7 +3339,7 @@ else{window.open("https://www.mercadopago.com.ar/","_blank")}return false}
       })();
     </script>
     <script type="application/json" id="x-carreras-data">{
- "actualizado": "2026-12-14 21:01",
+ "actualizado": "2026-12-14 21:11",
  "hipodromos": {
   "San Isidro": null,
   "Palermo": {
@@ -6144,11 +6165,181 @@ else{window.open("https://www.mercadopago.com.ar/","_blank")}return false}
        "mandil": "14",
        "caballo": "El Intimidador",
        "jockey": "Enrique Brian Rodrigo"
+      },
+      {
+       "puesto": 7,
+       "mandil": "8",
+       "caballo": "Gokstad Ddim",
+       "jockey": "Gil Santino"
+      },
+      {
+       "puesto": 8,
+       "mandil": "7",
+       "caballo": "Tu Pleito",
+       "jockey": "Menendez Franco Daniel"
+      },
+      {
+       "puesto": 9,
+       "mandil": "6",
+       "caballo": "Señor Cervantes",
+       "jockey": "Flores Jairo Emanuel"
+      },
+      {
+       "puesto": 10,
+       "mandil": "9",
+       "caballo": "White Coats",
+       "jockey": "Villaruel Mauricio Emanuel"
+      },
+      {
+       "puesto": 11,
+       "mandil": "4",
+       "caballo": "Romulo First",
+       "jockey": "Bascuñan Rodrigo Daniel"
+      },
+      {
+       "puesto": 12,
+       "mandil": "1",
+       "caballo": "Noche De Poker",
+       "jockey": "Moreyra Wilson Rosario"
       }
      ],
-     "dividendos": [],
-     "extracto": [],
-     "fuente": "turfpremium"
+     "dividendos": [
+      {
+       "apuesta": "Ganador",
+       "mandil": "10",
+       "dividendo": "4.90"
+      },
+      {
+       "apuesta": "Segundo",
+       "mandil": "10",
+       "dividendo": "2.35"
+      },
+      {
+       "apuesta": "Segundo",
+       "mandil": "12",
+       "dividendo": "2.85"
+      },
+      {
+       "apuesta": "Tercero",
+       "mandil": "10",
+       "dividendo": "1.70"
+      },
+      {
+       "apuesta": "Tercero",
+       "mandil": "12",
+       "dividendo": "1.70"
+      },
+      {
+       "apuesta": "Tercero",
+       "mandil": "5",
+       "dividendo": "2.10"
+      },
+      {
+       "apuesta": "Imperfecta",
+       "mandil": "10/12",
+       "dividendo": "40800.00"
+      },
+      {
+       "apuesta": "Cuatrifecta",
+       "mandil": "10/12/5/13",
+       "dividendo": "2370000.00"
+      },
+      {
+       "apuesta": "Doble Place",
+       "mandil": "11/12",
+       "dividendo": "14500.00"
+      },
+      {
+       "apuesta": "Doble",
+       "mandil": "11/10",
+       "dividendo": "54000.00"
+      },
+      {
+       "apuesta": "Triplo",
+       "mandil": "3/11/10",
+       "dividendo": "416000.00"
+      },
+      {
+       "apuesta": "Cuaterna",
+       "mandil": "2/3/11/10",
+       "dividendo": "3047500.00"
+      }
+     ],
+     "extracto": [
+      {
+       "apu": "GAN",
+       "hit": "01",
+       "combinacion": "10",
+       "dividendo": "$ 4,90"
+      },
+      {
+       "apu": "SEG",
+       "hit": "01",
+       "combinacion": "10",
+       "dividendo": "$ 2,35"
+      },
+      {
+       "apu": "",
+       "hit": "01",
+       "combinacion": "12",
+       "dividendo": "$ 2,85"
+      },
+      {
+       "apu": "TER",
+       "hit": "01",
+       "combinacion": "10",
+       "dividendo": "$ 1,70"
+      },
+      {
+       "apu": "",
+       "hit": "01",
+       "combinacion": "12",
+       "dividendo": "$ 1,70"
+      },
+      {
+       "apu": "",
+       "hit": "01",
+       "combinacion": "05",
+       "dividendo": "$ 2,10"
+      },
+      {
+       "apu": "IMP",
+       "hit": "02",
+       "combinacion": "10-12",
+       "dividendo": "$ 40.800,00"
+      },
+      {
+       "apu": "CUA",
+       "hit": "04",
+       "combinacion": "10-12-05-13",
+       "dividendo": "$ 2.370.000,00"
+      },
+      {
+       "apu": "DBL",
+       "hit": "02",
+       "combinacion": "11-12",
+       "dividendo": "$ 14.500,00"
+      },
+      {
+       "apu": "",
+       "hit": "02",
+       "combinacion": "11-10",
+       "dividendo": "$ 54.000,00"
+      },
+      {
+       "apu": "TPL",
+       "hit": "03",
+       "combinacion": "03-11-10",
+       "dividendo": "$ 416.000,00"
+      },
+      {
+       "apu": "CTA",
+       "hit": "04",
+       "combinacion": "02-03-11-10",
+       "dividendo": "$ 3.047.500,00"
+      }
+     ],
+     "fuente": "oficial"
     }
    ]
   },
