@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-15 20:11",
+ "actualizado": "2026-12-15 20:21",
  "hipodromos": {
   "San Isidro": null,
   "Palermo": null,
@@ -2001,6 +2001,18 @@
        "mandil": "10",
        "caballo": "Tormenta Emperor",
        "jockey": "Villegas Romina Del Valle"
+      },
+      {
+       "puesto": 11,
+       "mandil": "6",
+       "caballo": "Santa Dubai",
+       "jockey": "Yalet Ángel Irineo"
+      },
+      {
+       "puesto": 12,
+       "mandil": "11",
+       "caballo": "Soy Shatra",
+       "jockey": "Diestra Ballarre Juan Bautista"
       }
      ],
      "dividendos": [
