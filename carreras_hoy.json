@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-15 18:04",
+ "actualizado": "2026-12-15 18:11",
  "hipodromos": {
   "San Isidro": null,
   "Palermo": null,
@@ -1191,6 +1191,42 @@
        "mandil": "7",
        "caballo": "Sunny Thunder",
        "jockey": "Martínez Elías Daniel"
+      },
+      {
+       "puesto": 3,
+       "mandil": "1",
+       "caballo": "Hit It A Bou",
+       "jockey": "Aguirre Walter Ariel"
+      },
+      {
+       "puesto": 4,
+       "mandil": "2",
+       "caballo": "Buen Curuzucuateño",
+       "jockey": "Arreguy Francisco Agustín"
+      },
+      {
+       "puesto": 5,
+       "mandil": "8",
+       "caballo": "Mercato Sea",
+       "jockey": "Arias Daniel Eduardo"
+      },
+      {
+       "puesto": 6,
+       "mandil": "3",
+       "caballo": "Golden Incurable",
+       "jockey": "Rivarola Juan Cruz"
+      },
+      {
+       "puesto": 7,
+       "mandil": "5",
+       "caballo": "Preludio Lento",
+       "jockey": "Cabrera Aníbal José"
+      },
+      {
+       "puesto": 8,
+       "mandil": "6",
+       "caballo": "Rodo",
+       "jockey": "Villagra Raúl Eduardo"
       }
      ],
      "dividendos": [],
