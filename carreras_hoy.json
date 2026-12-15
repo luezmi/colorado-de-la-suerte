@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-15 14:40",
+ "actualizado": "2026-12-15 14:41",
  "hipodromos": {
   "San Isidro": null,
   "Palermo": null,
@@ -250,8 +250,109 @@
        "jockey": "Acuña Leo Nicolás"
       }
      ],
-     "dividendos": [],
-     "extracto": [],
+     "dividendos": [
+      {
+       "apuesta": "Ganador",
+       "mandil": "10",
+       "dividendo": "12.75"
+      },
+      {
+       "apuesta": "Segundo",
+       "mandil": "10",
+       "dividendo": "7.20"
+      },
+      {
+       "apuesta": "Segundo",
+       "mandil": "11",
+       "dividendo": "4.35"
+      },
+      {
+       "apuesta": "Tercero",
+       "mandil": "10",
+       "dividendo": "3.30"
+      },
+      {
+       "apuesta": "Tercero",
+       "mandil": "11",
+       "dividendo": "2.10"
+      },
+      {
+       "apuesta": "Tercero",
+       "mandil": "9",
+       "dividendo": "1.45"
+      },
+      {
+       "apuesta": "Exacta",
+       "mandil": "10/11",
+       "dividendo": "50550.00"
+      },
+      {
+       "apuesta": "Trifecta",
+       "mandil": "10/11/9",
+       "dividendo": "114750.00"
+      },
+      {
+       "apuesta": "Doble",
+       "mandil": "7/10",
+       "dividendo": "86050.00"
+      }
+     ],
+     "extracto": [
+      {
+       "apu": "GAN",
+       "hit": "01",
+       "combinacion": "10",
+       "dividendo": "$ 12,75"
+      },
+      {
+       "apu": "SEG",
+       "hit": "01",
+       "combinacion": "10",
+       "dividendo": "$ 7,20"
+      },
+      {
+       "apu": "",
+       "hit": "01",
+       "combinacion": "11",
+       "dividendo": "$ 4,35"
+      },
+      {
+       "apu": "TER",
+       "hit": "01",
+       "combinacion": "10",
+       "dividendo": "$ 3,30"
+      },
+      {
+       "apu": "",
+       "hit": "01",
+       "combinacion": "11",
+       "dividendo": "$ 2,10"
+      },
+      {
+       "apu": "",
+       "hit": "01",
+       "combinacion": "09",
+       "dividendo": "$ 1,45"
+      },
+      {
+       "apu": "EXA",
+       "hit": "02",
+       "combinacion": "10-11",
+       "dividendo": "$ 50.550,00"
+      },
+      {
+       "apu": "TRI",
+       "hit": "03",
+       "combinacion": "10-11-09",
+       "dividendo": "$ 114.750,00"
+      },
+      {
+       "apu": "DBL",
+       "hit": "02",
+       "combinacion": "07-10",
+       "dividendo": "$ 86.050,00"
+      }
+     ],
      "fuente": "turfpremium"
     },
     {
