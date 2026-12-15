@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-14 20:54",
+ "actualizado": "2026-12-14 21:01",
  "hipodromos": {
   "San Isidro": null,
   "Palermo": {
@@ -2787,11 +2787,49 @@
      "nro": 16,
      "hora": "20:45",
      "premio": "TUSIANO",
-     "estado": "PROGRAMADA",
+     "estado": "RESULTADO_OFICIAL",
      "distancia": 1200,
-     "llegada": [],
+     "llegada": [
+      {
+       "puesto": 1,
+       "mandil": "10",
+       "caballo": "Azzurro Key",
+       "jockey": "Coria Facundo Marcelo"
+      },
+      {
+       "puesto": 2,
+       "mandil": "12",
+       "caballo": "Escrachado",
+       "jockey": "Larrea Frutos Thiago Ever"
+      },
+      {
+       "puesto": 3,
+       "mandil": "5",
+       "caballo": "Again Again",
+       "jockey": "Montoya Martín"
+      },
+      {
+       "puesto": 4,
+       "mandil": "13",
+       "caballo": "Bendito Ali",
+       "jockey": "Aguirre Ramón Ariel"
+      },
+      {
+       "puesto": 5,
+       "mandil": "11",
+       "caballo": "Turbo Azteca",
+       "jockey": "Aserito Rodríguez Maximiliano"
+      },
+      {
+       "puesto": 6,
+       "mandil": "14",
+       "caballo": "El Intimidador",
+       "jockey": "Enrique Brian Rodrigo"
+      }
+     ],
      "dividendos": [],
-     "extracto": []
+     "extracto": [],
+     "fuente": "turfpremium"
     }
    ]
   },
