@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-15 20:33",
+ "actualizado": "2026-12-15 20:40",
  "hipodromos": {
   "San Isidro": null,
   "Palermo": null,
@@ -2129,15 +2129,15 @@
      "llegada": [
       {
        "puesto": 1,
-       "mandil": "12",
-       "caballo": "Peten",
-       "jockey": "Muñiz Matías Jesús"
-      },
-      {
-       "puesto": 2,
        "mandil": "15",
        "caballo": "Reggaetonero",
        "jockey": "Rivarola Juan Cruz"
+      },
+      {
+       "puesto": 2,
+       "mandil": "12",
+       "caballo": "Peten",
+       "jockey": "Muñiz Matías Jesús"
       },
       {
        "puesto": 3,
@@ -2162,6 +2162,36 @@
        "mandil": "3",
        "caballo": "Bonito Flesh",
        "jockey": "Weisheim Enrique Carlos Eduardo"
+      },
+      {
+       "puesto": 7,
+       "mandil": "16",
+       "caballo": "Capanga Chuck",
+       "jockey": "Martínez Elías Daniel"
+      },
+      {
+       "puesto": 8,
+       "mandil": "2",
+       "caballo": "Amiguito Felix",
+       "jockey": "García Rolando Luján"
+      },
+      {
+       "puesto": 9,
+       "mandil": "11",
+       "caballo": "Rio Manso",
+       "jockey": "Villagra Raúl Eduardo"
+      },
+      {
+       "puesto": 10,
+       "mandil": "4",
+       "caballo": "Tu Presente",
+       "jockey": "Díaz Isaias Andrés"
+      },
+      {
+       "puesto": 11,
+       "mandil": "10",
+       "caballo": "Soy Cuervo",
+       "jockey": "Salazar Ramiro Exequiel"
       }
      ],
      "dividendos": [],
