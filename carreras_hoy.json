@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-15 17:15",
+ "actualizado": "2026-12-15 17:41",
  "hipodromos": {
   "San Isidro": null,
   "Palermo": null,
@@ -998,11 +998,79 @@
      "nro": 8,
      "hora": "17:30",
      "premio": "RISKY MISSION (2º TURNO)",
-     "estado": "PROGRAMADA",
+     "estado": "RESULTADO_OFICIAL",
      "distancia": 1200,
-     "llegada": [],
+     "llegada": [
+      {
+       "puesto": 1,
+       "mandil": "1",
+       "caballo": "Emotion Check",
+       "jockey": "Salazar Ramiro Exequiel"
+      },
+      {
+       "puesto": 2,
+       "mandil": "3",
+       "caballo": "Dama Simpatica",
+       "jockey": "Aguirre Walter Ariel"
+      },
+      {
+       "puesto": 3,
+       "mandil": "2",
+       "caballo": "Ascertain",
+       "jockey": "Bascuñan Rodrigo Daniel"
+      },
+      {
+       "puesto": 4,
+       "mandil": "10",
+       "caballo": "Wild Buisness",
+       "jockey": "Arias Daniel Eduardo"
+      },
+      {
+       "puesto": 5,
+       "mandil": "8",
+       "caballo": "Turca Esperada",
+       "jockey": "Arreguy Francisco Agustín"
+      },
+      {
+       "puesto": 6,
+       "mandil": "12",
+       "caballo": "Yaya Sara",
+       "jockey": "Balmaceda Lautaro Emanuel"
+      },
+      {
+       "puesto": 7,
+       "mandil": "7",
+       "caballo": "Inner Light",
+       "jockey": "Gallego Ariel Arnaldo"
+      },
+      {
+       "puesto": 8,
+       "mandil": "13",
+       "caballo": "Es Noche Cerrada",
+       "jockey": "Marinhas Andrea Soledad"
+      },
+      {
+       "puesto": 9,
+       "mandil": "5",
+       "caballo": "Humor Song",
+       "jockey": "Guida Joaquín"
+      },
+      {
+       "puesto": 10,
+       "mandil": "6",
+       "caballo": "Sexy Hunky",
+       "jockey": "Paiz Leandro Javier"
+      },
+      {
+       "puesto": 11,
+       "mandil": "9",
+       "caballo": "Raisa Island",
+       "jockey": "Arias Santiago Nicolás"
+      }
+     ],
      "dividendos": [],
-     "extracto": []
+     "extracto": [],
+     "fuente": "turfpremium"
     },
     {
      "nro": 9,
