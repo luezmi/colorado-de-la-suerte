@@ -2958,6 +2958,10 @@ else{window.open("https://www.mercadopago.com.ar/","_blank")}return false}
             if (mv) {
               src = new URL("cartel_cabezas_sitio.jpg?v=" + Date.now(), location.href).href;
               if (mv[1]) name = "cabezas-" + mv[3] + "-" + mv[2] + "-" + mv[1] + ".jpg";
+            } else if (!img.dataset.fecha && /cartel_cabezas_sitio\.jpg/.test(src)) {
+              // Lucas 15/12: con el vivo abierto la página no se recarga y la imagen visible queda con el ?v= viejo
+              // (p. ej. solo Previa) mientras la capa pinta la Primera; se baja siempre el cartel recién publicado.
+              src = new URL("cartel_cabezas_sitio.jpg?v=" + Date.now(), location.href).href;
             }
             if (window.ElegiApp && ElegiApp.download && /^https:/.test(src)) {
               var ext = (/\.(png|jpe?g|gif|webp)(\?|#|$)/i.exec(src) || [])[1];
@@ -2966,7 +2970,7 @@ else{window.open("https://www.mercadopago.com.ar/","_blank")}return false}
               return null;
             }
             if (/^data:/.test(src)) return dataBlob(src);
-            if (window.fetch) return fetch(src).then(function (r) { if (!r.ok) throw 0; return r.blob(); }).catch(function () { return canvasBlob(img); });
+            if (window.fetch) return fetch(src, { cache: "no-store" }).then(function (r) { if (!r.ok) throw 0; return r.blob(); }).catch(function () { return canvasBlob(img); });
             return canvasBlob(img);
           }).then(function (blob) { if (blob) return save(blob, name); })
             .catch(function () { alert("No se pudo descargar la imagen."); })
