@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-15 19:12",
+ "actualizado": "2026-12-15 19:34",
  "hipodromos": {
   "San Isidro": null,
   "Palermo": null,
@@ -1568,11 +1568,55 @@
      "nro": 12,
      "hora": "19:30",
      "premio": "ANTILLION (2016)",
-     "estado": "PROGRAMADA",
+     "estado": "RESULTADO_OFICIAL",
      "distancia": 1200,
-     "llegada": [],
+     "llegada": [
+      {
+       "puesto": 1,
+       "mandil": "10",
+       "caballo": "Soy El Cacho",
+       "jockey": "Gómez Dario Ramón"
+      },
+      {
+       "puesto": 2,
+       "mandil": "4",
+       "caballo": "I Can War",
+       "jockey": "Cabrera Aníbal José"
+      },
+      {
+       "puesto": 3,
+       "mandil": "12",
+       "caballo": "Talento Mayor",
+       "jockey": "Guida Lucas"
+      },
+      {
+       "puesto": 4,
+       "mandil": "8",
+       "caballo": "Puro Picador",
+       "jockey": "Weisheim Enrique Carlos Eduardo"
+      },
+      {
+       "puesto": 5,
+       "mandil": "7",
+       "caballo": "Grand Curioso",
+       "jockey": "Menendez Mauricio Daniel"
+      },
+      {
+       "puesto": 6,
+       "mandil": "11",
+       "caballo": "Miraitowa",
+       "jockey": "Arias Santiago Nicolás"
+      },
+      {
+       "puesto": 7,
+       "mandil": "2",
+       "caballo": "Carlo's Beach",
+       "jockey": "Fernández Mario Enrique"
+      }
+     ],
      "dividendos": [],
-     "extracto": []
+     "extracto": [],
+     "fuente": "turfpremium"
     },
     {
      "nro": 13,
