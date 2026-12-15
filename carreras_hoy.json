@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-15 14:12",
+ "actualizado": "2026-12-15 14:33",
  "hipodromos": {
   "San Isidro": null,
   "Palermo": null,
@@ -180,11 +180,49 @@
      "nro": 2,
      "hora": "14:30",
      "premio": "MISSISSIPI (2021)",
-     "estado": "PROGRAMADA",
+     "estado": "RESULTADO_OFICIAL",
      "distancia": 1300,
-     "llegada": [],
+     "llegada": [
+      {
+       "puesto": 2,
+       "mandil": "11",
+       "caballo": "Tejano Time",
+       "jockey": "Gil Santino"
+      },
+      {
+       "puesto": 3,
+       "mandil": "9",
+       "caballo": "Rombo White",
+       "jockey": "Arias Daniel Eduardo"
+      },
+      {
+       "puesto": 4,
+       "mandil": "8",
+       "caballo": "Unbroken",
+       "jockey": "Martínez Elías Daniel"
+      },
+      {
+       "puesto": 5,
+       "mandil": "3",
+       "caballo": "Amor De Cometa",
+       "jockey": "Arreguy Francisco Agustín"
+      },
+      {
+       "puesto": 6,
+       "mandil": "4",
+       "caballo": "Que Mercato",
+       "jockey": "Fernández Mario Enrique"
+      },
+      {
+       "puesto": 10,
+       "mandil": "10",
+       "caballo": "Wake Up Warrior",
+       "jockey": "Rivarola Juan Cruz"
+      }
+     ],
      "dividendos": [],
-     "extracto": []
+     "extracto": [],
+     "fuente": "turfpremium"
     },
     {
      "nro": 3,
