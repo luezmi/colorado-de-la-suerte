@@ -3468,8 +3468,8 @@ setTimeout(chk,1500);setInterval(chk,20000);document.addEventListener("visibilit
 (function(){
 /* Lucas 15/12: en cada sorteo la página prueba insertar la transmisión; si YouTube responde que la lotería no lo
    permite (error 101/150), pasa sola a la tarjeta que abre YouTube. Lo detectado se recuerda solo por ese día. */
-var NOEMB=(function(){try{var o=JSON.parse(localStorage.getItem("xnoemb2")||"{}");var d=new Date(Date.now()-3*3600e3).toISOString().slice(0,10);return o.d===d&&Array.isArray(o.l)?o.l.filter(function(x){return x!=="Ciudad";}):[];}catch(e){return [];}})();
-var SIEMPRE_EMB=["Ciudad"]; /* Lucas 15/12: Ciudad siempre deja insertar; nunca se marca */
+var NOEMB=(function(){try{var o=JSON.parse(localStorage.getItem("xnoemb2")||"{}");var d=new Date(Date.now()-3*3600e3).toISOString().slice(0,10);return o.d===d&&Array.isArray(o.l)?o.l.filter(function(x){return x!=="Ciudad"&&x!=="Córdoba";}):[];}catch(e){return [];}})();
+var SIEMPRE_EMB=["Ciudad","Córdoba"]; /* Lucas 15/12: Ciudad y Córdoba siempre dejan insertar; nunca se marcan */
 function noembAdd(n){if(SIEMPRE_EMB.indexOf(n)>=0||NOEMB.indexOf(n)>=0)return;NOEMB.push(n);try{localStorage.setItem("xnoemb2",JSON.stringify({d:new Date(Date.now()-3*3600e3).toISOString().slice(0,10),l:NOEMB}));}catch(e){}}
 window.addEventListener("message",function(e){if(!/youtube(-nocookie)?\.com$/.test((e.origin||"").replace(/^https?:\/\//,"").replace(/^www\./,"")))return;var d=e.data;try{if(typeof d==="string")d=JSON.parse(d);}catch(x){return;}
 if(!d||d.event!=="onError")return;var c=+d.info;if(c!==101&&c!==150&&c!==152)return;var f=document.querySelector(".x-live__vid iframe");if(!f||f.contentWindow!==e.source)return;var n=f.getAttribute("data-lot");if(n){noembAdd(n);if(typeof window.__xLiveLoad==="function")window.__xLiveLoad();}});
