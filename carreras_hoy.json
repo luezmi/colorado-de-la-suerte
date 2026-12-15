@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-15 20:54",
+ "actualizado": "2026-12-15 20:55",
  "hipodromos": {
   "San Isidro": null,
   "Palermo": null,
@@ -2192,6 +2192,18 @@
        "mandil": "10",
        "caballo": "Soy Cuervo",
        "jockey": "Salazar Ramiro Exequiel"
+      },
+      {
+       "puesto": 12,
+       "mandil": "9",
+       "caballo": "Quevuelen Losangeles",
+       "jockey": "Diestra Ballarre Juan Bautista"
+      },
+      {
+       "puesto": 13,
+       "mandil": "5",
+       "caballo": "Larga Vida Al Rey",
+       "jockey": "Arias Daniel Eduardo"
       }
      ],
      "dividendos": [
