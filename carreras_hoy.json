@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-15 19:43",
+ "actualizado": "2026-12-15 19:44",
  "hipodromos": {
   "San Isidro": null,
   "Palermo": null,
@@ -840,9 +840,55 @@
        "jockey": "Pereyra William"
       }
      ],
-     "dividendos": [],
-     "extracto": [],
-     "fuente": "turfpremium"
+     "dividendos": [
+      {
+       "apuesta": "Ganador",
+       "mandil": "8",
+       "dividendo": "8.50"
+      },
+      {
+       "apuesta": "Exacta",
+       "mandil": "8/5",
+       "dividendo": "52525.00"
+      },
+      {
+       "apuesta": "Trifecta",
+       "mandil": "8/5/7",
+       "dividendo": "160225.00"
+      },
+      {
+       "apuesta": "Doble",
+       "mandil": "8/8",
+       "dividendo": "18550.00"
+      }
+     ],
+     "extracto": [
+      {
+       "apu": "GAN",
+       "hit": "01",
+       "combinacion": "08",
+       "dividendo": "$ 8,50"
+      },
+      {
+       "apu": "EXA",
+       "hit": "02",
+       "combinacion": "08-05",
+       "dividendo": "$ 52.525,00"
+      },
+      {
+       "apu": "TRI",
+       "hit": "03",
+       "combinacion": "08-05-07",
+       "dividendo": "$ 160.225,00"
+      },
+      {
+       "apu": "DBL",
+       "hit": "02",
+       "combinacion": "08-08",
+       "dividendo": "$ 18.550,00"
+      }
+     ],
+     "fuente": "oficial"
     },
     {
      "nro": 7,
@@ -1381,9 +1427,132 @@
        "jockey": "Menendez Franco Daniel"
       }
      ],
-     "dividendos": [],
-     "extracto": [],
-     "fuente": "turfpremium"
+     "dividendos": [
+      {
+       "apuesta": "Ganador",
+       "mandil": "2",
+       "dividendo": "25.05"
+      },
+      {
+       "apuesta": "Segundo",
+       "mandil": "2",
+       "dividendo": "3.60"
+      },
+      {
+       "apuesta": "Tercero",
+       "mandil": "2",
+       "dividendo": "2.20"
+      },
+      {
+       "apuesta": "Segundo",
+       "mandil": "10",
+       "dividendo": "2.75"
+      },
+      {
+       "apuesta": "Tercero",
+       "mandil": "10",
+       "dividendo": "2.65"
+      },
+      {
+       "apuesta": "Tercero",
+       "mandil": "13",
+       "dividendo": "3.50"
+      },
+      {
+       "apuesta": "Imperfecta",
+       "mandil": "2/10",
+       "dividendo": "33175.00"
+      },
+      {
+       "apuesta": "Doble",
+       "mandil": "4/2",
+       "dividendo": "22200.00"
+      },
+      {
+       "apuesta": "Triplo",
+       "mandil": "1/4/2",
+       "dividendo": "96550.00"
+      },
+      {
+       "apuesta": "Cuaterna",
+       "mandil": "8/1/4/2",
+       "dividendo": "2026250.00"
+      },
+      {
+       "apuesta": "Quintuplo",
+       "mandil": "8/8/1/4/2",
+       "dividendo": "21400.00"
+      }
+     ],
+     "extracto": [
+      {
+       "apu": "GAN",
+       "hit": "01",
+       "combinacion": "02",
+       "dividendo": "$ 25,05"
+      },
+      {
+       "apu": "SEG",
+       "hit": "01",
+       "combinacion": "02",
+       "dividendo": "$ 3,60"
+      },
+      {
+       "apu": "",
+       "hit": "01",
+       "combinacion": "10",
+       "dividendo": "$ 2,75"
+      },
+      {
+       "apu": "TER",
+       "hit": "01",
+       "combinacion": "02",
+       "dividendo": "$ 2,20"
+      },
+      {
+       "apu": "",
+       "hit": "01",
+       "combinacion": "10",
+       "dividendo": "$ 2,65"
+      },
+      {
+       "apu": "",
+       "hit": "01",
+       "combinacion": "13",
+       "dividendo": "$ 3,50"
+      },
+      {
+       "apu": "IMP",
+       "hit": "02",
+       "combinacion": "02-10",
+       "dividendo": "$ 33.175,00"
+      },
+      {
+       "apu": "DBL",
+       "hit": "02",
+       "combinacion": "04-02",
+       "dividendo": "$ 22.200,00"
+      },
+      {
+       "apu": "TPL",
+       "hit": "03",
+       "combinacion": "01-04-02",
+       "dividendo": "$ 96.550,00"
+      },
+      {
+       "apu": "CTA",
+       "hit": "04",
+       "combinacion": "08-01-04-02",
+       "dividendo": "$ 2.026.250,00"
+      },
+      {
+       "apu": "QTP",
+       "hit": "05",
+       "combinacion": "08-08-01-04-02",
+       "dividendo": "$ 21.400,00"
+      }
+     ],
+     "fuente": "oficial"
     },
     {
      "nro": 11,
