@@ -2905,14 +2905,14 @@
        "dividendo": "2370000.00"
       },
       {
-       "apuesta": "Doble",
-       "mandil": "11/10",
-       "dividendo": "54000.00"
-      },
-      {
        "apuesta": "Doble Place",
        "mandil": "11/12",
        "dividendo": "14500.00"
+      },
+      {
+       "apuesta": "Doble",
+       "mandil": "11/10",
+       "dividendo": "54000.00"
       },
       {
        "apuesta": "Triplo",
@@ -2999,7 +2999,7 @@
        "dividendo": "$ 3.047.500,00"
       }
      ],
-     "fuente": "turfpremium"
+     "fuente": "oficial"
     }
    ]
   },
