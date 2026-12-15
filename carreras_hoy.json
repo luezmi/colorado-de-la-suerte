@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-15 15:47",
+ "actualizado": "2026-12-15 15:48",
  "hipodromos": {
   "San Isidro": null,
   "Palermo": null,
@@ -445,6 +445,30 @@
        "mandil": "10",
        "caballo": "Vasca Bailarina",
        "jockey": "Rivarola Juan Cruz"
+      },
+      {
+       "puesto": 7,
+       "mandil": "2",
+       "caballo": "Apasionada Joy",
+       "jockey": "Arias Daniel Eduardo"
+      },
+      {
+       "puesto": 8,
+       "mandil": "7",
+       "caballo": "La Costa Oeste",
+       "jockey": "Marinhas Andrea Soledad"
+      },
+      {
+       "puesto": 9,
+       "mandil": "1",
+       "caballo": "Cuando Me Miras",
+       "jockey": "Lencinas Darío Ezequiel"
+      },
+      {
+       "puesto": 10,
+       "mandil": "3",
+       "caballo": "Chateau La Coste",
+       "jockey": "Sosa Miguel Ángel Omar"
       }
      ],
      "dividendos": [],
