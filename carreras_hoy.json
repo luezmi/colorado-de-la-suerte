@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-15 20:21",
+ "actualizado": "2026-12-15 20:33",
  "hipodromos": {
   "San Isidro": null,
   "Palermo": null,
@@ -2124,11 +2124,49 @@
      "nro": 14,
      "hora": "20:30",
      "premio": "ROBERT EMPEROR (2011)",
-     "estado": "PROGRAMADA",
+     "estado": "RESULTADO_OFICIAL",
      "distancia": 1200,
-     "llegada": [],
+     "llegada": [
+      {
+       "puesto": 1,
+       "mandil": "12",
+       "caballo": "Peten",
+       "jockey": "Muñiz Matías Jesús"
+      },
+      {
+       "puesto": 2,
+       "mandil": "15",
+       "caballo": "Reggaetonero",
+       "jockey": "Rivarola Juan Cruz"
+      },
+      {
+       "puesto": 3,
+       "mandil": "1",
+       "caballo": "Buscador De Perlas",
+       "jockey": "Aguirre Walter Ariel"
+      },
+      {
+       "puesto": 4,
+       "mandil": "6",
+       "caballo": "Don Ignacio",
+       "jockey": "Cabrera Aníbal José"
+      },
+      {
+       "puesto": 5,
+       "mandil": "17",
+       "caballo": "Xeneize Warrior",
+       "jockey": "García Walter Lautaro"
+      },
+      {
+       "puesto": 6,
+       "mandil": "3",
+       "caballo": "Bonito Flesh",
+       "jockey": "Weisheim Enrique Carlos Eduardo"
+      }
+     ],
      "dividendos": [],
-     "extracto": []
+     "extracto": [],
+     "fuente": "turfpremium"
     }
    ]
   }
