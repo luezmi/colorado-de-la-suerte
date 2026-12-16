@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-16 15:51",
+ "actualizado": "2026-12-16 16:00",
  "hipodromos": {
   "San Isidro": {
    "hipodromo": "San Isidro",
@@ -566,15 +566,15 @@
       },
       {
        "puesto": 3,
-       "mandil": "1",
-       "caballo": "Antolina",
-       "jockey": "Fernandes Goncalves Francisco"
-      },
-      {
-       "puesto": 3,
        "mandil": "5",
        "caballo": "Divina Tentacion",
        "jockey": "Paoloni Juan Pablo"
+      },
+      {
+       "puesto": 4,
+       "mandil": "1",
+       "caballo": "Antolina",
+       "jockey": "Fernandes Goncalves Francisco"
       },
       {
        "puesto": 5,
@@ -595,8 +595,120 @@
        "jockey": "Guida Joaquín"
       }
      ],
-     "dividendos": [],
-     "extracto": [],
+     "dividendos": [
+      {
+       "apuesta": "Ganador",
+       "mandil": "9",
+       "dividendo": "3.55"
+      },
+      {
+       "apuesta": "Segundo",
+       "mandil": "9",
+       "dividendo": "1.35"
+      },
+      {
+       "apuesta": "Segundo",
+       "mandil": "2",
+       "dividendo": "1.20"
+      },
+      {
+       "apuesta": "Tercero",
+       "mandil": "9",
+       "dividendo": "1.50"
+      },
+      {
+       "apuesta": "Tercero",
+       "mandil": "2",
+       "dividendo": "1.20"
+      },
+      {
+       "apuesta": "Tercero",
+       "mandil": "5",
+       "dividendo": "3.00"
+      },
+      {
+       "apuesta": "Exacta",
+       "mandil": "9/2",
+       "dividendo": "21000.00"
+      },
+      {
+       "apuesta": "Cuatrifecta",
+       "mandil": "9/2/5/1",
+       "dividendo": "142800.00"
+      },
+      {
+       "apuesta": "Doble",
+       "mandil": "1/9",
+       "dividendo": "112400.00"
+      },
+      {
+       "apuesta": "Cuaterna",
+       "mandil": "2/6/1/9",
+       "dividendo": "20000000.00"
+      }
+     ],
+     "extracto": [
+      {
+       "apu": "GAN",
+       "hit": "01",
+       "combinacion": "09",
+       "dividendo": "$ 3,55"
+      },
+      {
+       "apu": "SEG",
+       "hit": "01",
+       "combinacion": "09",
+       "dividendo": "$ 1,35"
+      },
+      {
+       "apu": "",
+       "hit": "01",
+       "combinacion": "02",
+       "dividendo": "$ 1,20"
+      },
+      {
+       "apu": "TER",
+       "hit": "01",
+       "combinacion": "09",
+       "dividendo": "$ 1,50"
+      },
+      {
+       "apu": "",
+       "hit": "01",
+       "combinacion": "02",
+       "dividendo": "$ 1,20"
+      },
+      {
+       "apu": "",
+       "hit": "01",
+       "combinacion": "05",
+       "dividendo": "$ 3,00"
+      },
+      {
+       "apu": "EXA",
+       "hit": "02",
+       "combinacion": "09-02",
+       "dividendo": "$ 21.000,00"
+      },
+      {
+       "apu": "CUA",
+       "hit": "04",
+       "combinacion": "09-02-05-01",
+       "dividendo": "$ 142.800,00"
+      },
+      {
+       "apu": "DBL",
+       "hit": "02",
+       "combinacion": "01-09",
+       "dividendo": "$ 112.400,00"
+      },
+      {
+       "apu": "CTA",
+       "hit": "04",
+       "combinacion": "02-06-01-09",
+       "dividendo": "$ 20.000.000,00"
+      }
+     ],
      "fuente": "turfpremium"
     },
     {
