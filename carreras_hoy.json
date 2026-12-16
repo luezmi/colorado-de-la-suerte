@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-16 17:57",
+ "actualizado": "2026-12-16 17:59",
  "hipodromos": {
   "San Isidro": {
    "hipodromo": "San Isidro",
@@ -1205,9 +1205,77 @@
        "jockey": "Montoya Martín"
       }
      ],
-     "dividendos": [],
-     "extracto": [],
-     "fuente": "turfpremium"
+     "dividendos": [
+      {
+       "apuesta": "Ganador",
+       "mandil": "3",
+       "dividendo": "7.10"
+      },
+      {
+       "apuesta": "Segundo",
+       "mandil": "3",
+       "dividendo": "2.95"
+      },
+      {
+       "apuesta": "Segundo",
+       "mandil": "7",
+       "dividendo": "1.45"
+      },
+      {
+       "apuesta": "Exacta",
+       "mandil": "3/7",
+       "dividendo": "64400.00"
+      },
+      {
+       "apuesta": "Trifecta",
+       "mandil": "3/7/5",
+       "dividendo": "229100.00"
+      },
+      {
+       "apuesta": "Doble",
+       "mandil": "3/3",
+       "dividendo": "193200.00"
+      }
+     ],
+     "extracto": [
+      {
+       "apu": "GAN",
+       "hit": "01",
+       "combinacion": "03",
+       "dividendo": "$ 7,10"
+      },
+      {
+       "apu": "SEG",
+       "hit": "01",
+       "combinacion": "03",
+       "dividendo": "$ 2,95"
+      },
+      {
+       "apu": "",
+       "hit": "01",
+       "combinacion": "07",
+       "dividendo": "$ 1,45"
+      },
+      {
+       "apu": "EXA",
+       "hit": "02",
+       "combinacion": "03-07",
+       "dividendo": "$ 64.400,00"
+      },
+      {
+       "apu": "TRI",
+       "hit": "03",
+       "combinacion": "03-07-05",
+       "dividendo": "$ 229.100,00"
+      },
+      {
+       "apu": "DBL",
+       "hit": "02",
+       "combinacion": "03-03",
+       "dividendo": "$ 193.200,00"
+      }
+     ],
+     "fuente": "oficial"
     },
     {
      "nro": 9,
