@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-16 16:59",
+ "actualizado": "2026-12-16 17:23",
  "hipodromos": {
   "San Isidro": {
    "hipodromo": "San Isidro",
@@ -976,11 +976,55 @@
      "nro": 7,
      "hora": "17:15",
      "premio": "PREMIO FORTIN CHACO 2022",
-     "estado": "PROGRAMADA",
+     "estado": "RESULTADO_OFICIAL",
      "distancia": 2000,
-     "llegada": [],
+     "llegada": [
+      {
+       "puesto": 1,
+       "mandil": "3",
+       "caballo": "Fox Funny",
+       "jockey": "Fernandes Goncalves Francisco"
+      },
+      {
+       "puesto": 2,
+       "mandil": "7",
+       "caballo": "Shumpeter",
+       "jockey": "Peralta Jorge Luis"
+      },
+      {
+       "puesto": 3,
+       "mandil": "2",
+       "caballo": "Giallo Nero",
+       "jockey": "Barrionuevo Sergio Ramón Eduardo"
+      },
+      {
+       "puesto": 4,
+       "mandil": "4",
+       "caballo": "Potri Si",
+       "jockey": "Carabajal Lucrecia Mariana"
+      },
+      {
+       "puesto": 5,
+       "mandil": "5",
+       "caballo": "Don Nasareno",
+       "jockey": "Carrizo Pablo Damián"
+      },
+      {
+       "puesto": 5,
+       "mandil": "6",
+       "caballo": "Security Rye",
+       "jockey": "Enrique Brian Rodrigo"
+      },
+      {
+       "puesto": 6,
+       "mandil": "8",
+       "caballo": "Atomic John",
+       "jockey": "Larrea Frutos Thiago Ever"
+      }
+     ],
      "dividendos": [],
-     "extracto": []
+     "extracto": [],
+     "fuente": "turfpremium"
     },
     {
      "nro": 8,
