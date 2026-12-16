@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-16 18:59",
+ "actualizado": "2026-12-16 19:22",
  "hipodromos": {
   "San Isidro": {
    "hipodromo": "San Isidro",
@@ -1575,11 +1575,55 @@
      "nro": 11,
      "hora": "19:15",
      "premio": "PREMIO ALMA DE ACERO 2014",
-     "estado": "PROGRAMADA",
+     "estado": "RESULTADO_OFICIAL",
      "distancia": 1600,
-     "llegada": [],
+     "llegada": [
+      {
+       "puesto": 1,
+       "mandil": "1",
+       "caballo": "Bien Pura",
+       "jockey": "Fernandes Goncalves Francisco"
+      },
+      {
+       "puesto": 2,
+       "mandil": "4",
+       "caballo": "Señorita De Gala",
+       "jockey": "Valle Martín Javier"
+      },
+      {
+       "puesto": 3,
+       "mandil": "7",
+       "caballo": "Tu Belleza",
+       "jockey": "Gil Santino"
+      },
+      {
+       "puesto": 4,
+       "mandil": "2",
+       "caballo": "Gema Solar",
+       "jockey": "Peralta Jorge Luis"
+      },
+      {
+       "puesto": 5,
+       "mandil": "5",
+       "caballo": "Blondie Hat",
+       "jockey": "Acuña Leo Nicolás"
+      },
+      {
+       "puesto": 6,
+       "mandil": "3",
+       "caballo": "Distraccion Fatal",
+       "jockey": "Fleitas María Inés"
+      },
+      {
+       "puesto": 7,
+       "mandil": "6",
+       "caballo": "She's A Lady Pat",
+       "jockey": "Arce Darío"
+      }
+     ],
      "dividendos": [],
-     "extracto": []
+     "extracto": [],
+     "fuente": "turfpremium"
     },
     {
      "nro": 12,
