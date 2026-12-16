@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-16 18:34",
+ "actualizado": "2026-12-16 18:50",
  "hipodromos": {
   "San Isidro": {
    "hipodromo": "San Isidro",
@@ -1459,11 +1459,49 @@
      "nro": 10,
      "hora": "18:45",
      "premio": "PREMIO ORDAK DAN 2016",
-     "estado": "PROGRAMADA",
+     "estado": "RESULTADO_OFICIAL",
      "distancia": 1200,
-     "llegada": [],
+     "llegada": [
+      {
+       "puesto": 1,
+       "mandil": "4",
+       "caballo": "Fiestecha",
+       "jockey": "Fernandes Goncalves Francisco"
+      },
+      {
+       "puesto": 2,
+       "mandil": "1",
+       "caballo": "Acuarela Vil",
+       "jockey": "Armoha Leopoldo Mateo"
+      },
+      {
+       "puesto": 3,
+       "mandil": "2",
+       "caballo": "Edilly",
+       "jockey": "Cardozo Diego Nicolás"
+      },
+      {
+       "puesto": 4,
+       "mandil": "5",
+       "caballo": "Coni Ballade",
+       "jockey": "Ortíz Jorge Marcelino"
+      },
+      {
+       "puesto": 5,
+       "mandil": "3",
+       "caballo": "Daylight Daytime",
+       "jockey": "Vai Luis Fernando"
+      },
+      {
+       "puesto": 6,
+       "mandil": "7",
+       "caballo": "Soul Lady",
+       "jockey": "Toñanez Rafael Facundo"
+      }
+     ],
      "dividendos": [],
-     "extracto": []
+     "extracto": [],
+     "fuente": "turfpremium"
     },
     {
      "nro": 11,
