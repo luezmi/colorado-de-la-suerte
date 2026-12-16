@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-16 16:52",
+ "actualizado": "2026-12-16 16:59",
  "hipodromos": {
   "San Isidro": {
    "hipodromo": "San Isidro",
@@ -875,10 +875,101 @@
        "mandil": "5",
        "caballo": "Almyrus",
        "jockey": "Gil Santino"
+      },
+      {
+       "puesto": 6,
+       "mandil": "6",
+       "caballo": "Que Linda Nina",
+       "jockey": "Aserito Rodríguez Maximiliano"
+      },
+      {
+       "puesto": 7,
+       "mandil": "1",
+       "caballo": "Al Atardecer",
+       "jockey": "Monasterolo Iván Eduardo"
       }
      ],
-     "dividendos": [],
-     "extracto": [],
+     "dividendos": [
+      {
+       "apuesta": "Ganador",
+       "mandil": "3",
+       "dividendo": "9.20"
+      },
+      {
+       "apuesta": "Segundo",
+       "mandil": "3",
+       "dividendo": "3.75"
+      },
+      {
+       "apuesta": "Segundo",
+       "mandil": "7",
+       "dividendo": "1.80"
+      },
+      {
+       "apuesta": "Exacta",
+       "mandil": "3/7",
+       "dividendo": "91000.00"
+      },
+      {
+       "apuesta": "Trifecta",
+       "mandil": "3/7/2",
+       "dividendo": "188100.00"
+      },
+      {
+       "apuesta": "Doble",
+       "mandil": "2/3",
+       "dividendo": "71800.00"
+      },
+      {
+       "apuesta": "Cuaterna",
+       "mandil": "1/9/2/3",
+       "dividendo": "739875.00"
+      }
+     ],
+     "extracto": [
+      {
+       "apu": "GAN",
+       "hit": "01",
+       "combinacion": "03",
+       "dividendo": "$ 9,20"
+      },
+      {
+       "apu": "SEG",
+       "hit": "01",
+       "combinacion": "03",
+       "dividendo": "$ 3,75"
+      },
+      {
+       "apu": "",
+       "hit": "01",
+       "combinacion": "07",
+       "dividendo": "$ 1,80"
+      },
+      {
+       "apu": "EXA",
+       "hit": "02",
+       "combinacion": "03-07",
+       "dividendo": "$ 91.000,00"
+      },
+      {
+       "apu": "TRI",
+       "hit": "03",
+       "combinacion": "03-07-02",
+       "dividendo": "$ 188.100,00"
+      },
+      {
+       "apu": "DBL",
+       "hit": "02",
+       "combinacion": "02-03",
+       "dividendo": "$ 71.800,00"
+      },
+      {
+       "apu": "CTA",
+       "hit": "04",
+       "combinacion": "01-09-02-03",
+       "dividendo": "$ 739.875,00"
+      }
+     ],
      "fuente": "turfpremium"
     },
     {
