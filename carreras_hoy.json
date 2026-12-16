@@ -1319,6 +1319,24 @@
        "mandil": "11",
        "caballo": "Joy Musica",
        "jockey": "Pereyra William"
+      },
+      {
+       "puesto": 7,
+       "mandil": "9",
+       "caballo": "Necochea",
+       "jockey": "Enrique Brian Rodrigo"
+      },
+      {
+       "puesto": 8,
+       "mandil": "10",
+       "caballo": "Zamba Perdida",
+       "jockey": "Fernandes Goncalves Francisco"
+      },
+      {
+       "puesto": 9,
+       "mandil": "4",
+       "caballo": "Sagrada Familia",
+       "jockey": "Ortega Pavón Eduardo"
       }
      ],
      "dividendos": [],
