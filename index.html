@@ -4749,9 +4749,132 @@ else{window.open("https://www.mercadopago.com.ar/","_blank")}return false}
        "jockey": "Enrique Brian Rodrigo"
       }
      ],
-     "dividendos": [],
-     "extracto": [],
-     "fuente": "turfpremium"
+     "dividendos": [
+      {
+       "apuesta": "Ganador",
+       "mandil": "3",
+       "dividendo": "7.50"
+      },
+      {
+       "apuesta": "Segundo",
+       "mandil": "3",
+       "dividendo": "7.50"
+      },
+      {
+       "apuesta": "Segundo",
+       "mandil": "7",
+       "dividendo": "2.50"
+      },
+      {
+       "apuesta": "Tercero",
+       "mandil": "3",
+       "dividendo": "2.25"
+      },
+      {
+       "apuesta": "Tercero",
+       "mandil": "7",
+       "dividendo": "1.80"
+      },
+      {
+       "apuesta": "Tercero",
+       "mandil": "2",
+       "dividendo": "2.80"
+      },
+      {
+       "apuesta": "Exacta",
+       "mandil": "3/7",
+       "dividendo": "117600.00"
+      },
+      {
+       "apuesta": "Doble",
+       "mandil": "3/3",
+       "dividendo": "268700.00"
+      },
+      {
+       "apuesta": "Triplo",
+       "mandil": "2/3/3",
+       "dividendo": "830800.00"
+      },
+      {
+       "apuesta": "Cuaterna",
+       "mandil": "9/2/3/3",
+       "dividendo": "6510750.00"
+      },
+      {
+       "apuesta": "5y6",
+       "mandil": "6/1/9/2/3/3",
+       "dividendo": "875000.00"
+      }
+     ],
+     "extracto": [
+      {
+       "apu": "GAN",
+       "hit": "01",
+       "combinacion": "03",
+       "dividendo": "$ 7,50"
+      },
+      {
+       "apu": "SEG",
+       "hit": "01",
+       "combinacion": "03",
+       "dividendo": "$ 7,50"
+      },
+      {
+       "apu": "",
+       "hit": "01",
+       "combinacion": "07",
+       "dividendo": "$ 2,50"
+      },
+      {
+       "apu": "TER",
+       "hit": "01",
+       "combinacion": "03",
+       "dividendo": "$ 2,25"
+      },
+      {
+       "apu": "",
+       "hit": "01",
+       "combinacion": "07",
+       "dividendo": "$ 1,80"
+      },
+      {
+       "apu": "",
+       "hit": "01",
+       "combinacion": "02",
+       "dividendo": "$ 2,80"
+      },
+      {
+       "apu": "EXA",
+       "hit": "02",
+       "combinacion": "03-07",
+       "dividendo": "$ 117.600,00"
+      },
+      {
+       "apu": "DBL",
+       "hit": "02",
+       "combinacion": "03-03",
+       "dividendo": "$ 268.700,00"
+      },
+      {
+       "apu": "TPL",
+       "hit": "03",
+       "combinacion": "02-03-03",
+       "dividendo": "$ 830.800,00"
+      },
+      {
+       "apu": "CTA",
+       "hit": "04",
+       "combinacion": "09-02-03-03",
+       "dividendo": "$ 6.510.750,00"
+      },
+      {
+       "apu": "5Y6",
+       "hit": "06",
+       "combinacion": "06-01-09-02-03-03",
+       "dividendo": "$ 875.000,00"
+      }
+     ],
+     "fuente": "oficial"
     },
     {
      "nro": 8,
@@ -5673,7 +5796,7 @@ var q=location.search;if(/[?&]nocontar=1/.test(q))localStorage.setItem("x-nocont
 var UA=navigator.userAgent,ios=/iPhone|iPad|iPod/.test(UA)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1);
 var app=!!window.ElegiApp,pwa=(window.navigator.standalone===true)||(window.matchMedia&&matchMedia('(display-mode: standalone)').matches);
 var o=app?'app-android':ios?(pwa?'iphone-safari-app':'iphone-safari'):(/Android/i.test(UA)?'android-navegador':'computadora');
-var ag=(location.pathname.split('/')[1]||'inicio');
+var ag=(location.pathname.split('/')[1]||'inicio');/* Lucas 16/12 17:42: sumar los dominios .com.ar */if(/(^|\.)elegitu?agencia\.com\.ar$/i.test(location.hostname)){ag=/[?&]via=elegituagencia/i.test(q)||/elegituagencia/i.test(location.hostname)?'elegituagencia.com.ar':'elegitagencia.com.ar';}
 function hit(p,t){var i=new Image();i.src='https://'+CODE+'.goatcounter.com/count?p='+encodeURIComponent(p)+'&t='+encodeURIComponent(t)+'&e=true&rnd='+Math.random();}
 /* Lucas 12/12 16:17: aparatos distintos. Marca anonima por dispositivo (localStorage); app y Chrome del mismo celular cuentan aparte */try{var did=localStorage.getItem('x-did');if(!did){did=Math.random().toString(36).slice(2)+Date.now().toString(36);localStorage.setItem('x-did',did);hit('/dispositivo-nuevo/'+o,'Dispositivo nuevo: '+o);}var dd=new Date().toLocaleDateString('en-CA',{timeZone:'America/Argentina/Buenos_Aires'});if(localStorage.getItem('x-dday')!==dd){localStorage.setItem('x-dday',dd);hit('/dispositivo-hoy/'+o,'Dispositivo del dia: '+o);}}catch(e2){}
 if(!sessionStorage.getItem('x-st')){sessionStorage.setItem('x-st','1');hit('/abre/'+ag,'Abre página: '+ag);hit('/origen/'+o,'Origen: '+o);hit('/total','Total');}
