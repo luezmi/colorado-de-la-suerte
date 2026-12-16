@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-16 17:23",
+ "actualizado": "2026-12-16 17:40",
  "hipodromos": {
   "San Isidro": {
    "hipodromo": "San Isidro",
@@ -1010,16 +1010,22 @@
        "jockey": "Carrizo Pablo Damián"
       },
       {
-       "puesto": 5,
-       "mandil": "6",
-       "caballo": "Security Rye",
-       "jockey": "Enrique Brian Rodrigo"
-      },
-      {
        "puesto": 6,
        "mandil": "8",
        "caballo": "Atomic John",
        "jockey": "Larrea Frutos Thiago Ever"
+      },
+      {
+       "puesto": 7,
+       "mandil": "1",
+       "caballo": "Amigo Caio",
+       "jockey": "Weisheim Enrique Carlos Eduardo"
+      },
+      {
+       "puesto": 8,
+       "mandil": "6",
+       "caballo": "Security Rye",
+       "jockey": "Enrique Brian Rodrigo"
       }
      ],
      "dividendos": [],
