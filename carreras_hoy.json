@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-16 17:59",
+ "actualizado": "2026-12-16 18:22",
  "hipodromos": {
   "San Isidro": {
    "hipodromo": "San Isidro",
@@ -1281,11 +1281,49 @@
      "nro": 9,
      "hora": "18:15",
      "premio": "PREMIO HOLE IN ONE 2018",
-     "estado": "PROGRAMADA",
+     "estado": "RESULTADO_OFICIAL",
      "distancia": 1400,
-     "llegada": [],
+     "llegada": [
+      {
+       "puesto": 1,
+       "mandil": "1",
+       "caballo": "Crotera Infernal",
+       "jockey": "Gil Santino"
+      },
+      {
+       "puesto": 2,
+       "mandil": "3",
+       "caballo": "Joy Kanda",
+       "jockey": "Calvente Gustavo Emiliano"
+      },
+      {
+       "puesto": 3,
+       "mandil": "8",
+       "caballo": "Graciosa Song",
+       "jockey": "La Palma Martín Antonio"
+      },
+      {
+       "puesto": 4,
+       "mandil": "2",
+       "caballo": "Queen Alhena",
+       "jockey": "González Lucas Francisco"
+      },
+      {
+       "puesto": 5,
+       "mandil": "5",
+       "caballo": "Infinita Ilusion",
+       "jockey": "Monasterolo Iván Eduardo"
+      },
+      {
+       "puesto": 6,
+       "mandil": "11",
+       "caballo": "Joy Musica",
+       "jockey": "Pereyra William"
+      }
+     ],
      "dividendos": [],
-     "extracto": []
+     "extracto": [],
+     "fuente": "turfpremium"
     },
     {
      "nro": 10,
