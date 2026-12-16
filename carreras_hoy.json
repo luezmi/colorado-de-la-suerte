@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-16 14:34",
+ "actualizado": "2026-12-16 14:51",
  "hipodromos": {
   "San Isidro": {
    "hipodromo": "San Isidro",
@@ -178,11 +178,61 @@
      "nro": 2,
      "hora": "14:45",
      "premio": "PREMIO MILIONE 2020",
-     "estado": "PROGRAMADA",
+     "estado": "RESULTADO_OFICIAL",
      "distancia": 1400,
-     "llegada": [],
+     "llegada": [
+      {
+       "puesto": 1,
+       "mandil": "6",
+       "caballo": "The Best Rock",
+       "jockey": "Bascuñan Rodrigo Daniel"
+      },
+      {
+       "puesto": 2,
+       "mandil": "1",
+       "caballo": "El Despertar",
+       "jockey": "Fernandes Goncalves Francisco"
+      },
+      {
+       "puesto": 3,
+       "mandil": "2",
+       "caballo": "Stock Market",
+       "jockey": "Valle Martín Javier"
+      },
+      {
+       "puesto": 4,
+       "mandil": "4",
+       "caballo": "Tall John",
+       "jockey": "Balmaceda Lautaro Emanuel"
+      },
+      {
+       "puesto": 5,
+       "mandil": "5",
+       "caballo": "Sicario",
+       "jockey": "Carabajal Lucrecia Mariana"
+      },
+      {
+       "puesto": 6,
+       "mandil": "8",
+       "caballo": "Parana Mini",
+       "jockey": "Martínez Elías Daniel"
+      },
+      {
+       "puesto": 7,
+       "mandil": "3",
+       "caballo": "Speed Catcher",
+       "jockey": "Sosa Miguel Ángel Omar"
+      },
+      {
+       "puesto": 8,
+       "mandil": "7",
+       "caballo": "Tremendo Rayo",
+       "jockey": "Machado Maximiliano Hernán"
+      }
+     ],
      "dividendos": [],
-     "extracto": []
+     "extracto": [],
+     "fuente": "turfpremium"
     },
     {
      "nro": 3,
