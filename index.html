@@ -3405,19 +3405,21 @@ else{window.open("https://www.mercadopago.com.ar/","_blank")}return false}
           if (gifMode) {
             var gname = "cabezas_" + String(FECHA).replace(/\//g, "-") + ".gif";
             var gsrc = gif.getAttribute("src");
+            // Lucas 16/12 17:21: la página no cambia, pero se descarga el cartel con la franja elegitagencia.com.ar
+            var gdl = new URL("cabezas_descarga.gif?v=" + Date.now(), location.href).href;
             if ((window.ElegiApp || /; wv\)/.test(navigator.userAgent)) && !/^data:/.test(gsrc)) {
               // App 1.3+: guarda el archivo directo en Descargas del teléfono.
-              if (window.ElegiApp && ElegiApp.download) { ElegiApp.download(gif.src, gname); return; }
+              if (window.ElegiApp && ElegiApp.download) { ElegiApp.download(gdl, gname); return; }
               // App (WebView): blob downloads don't work; hand the real https file to the phone's browser.
               var ga = document.createElement("a");
-              ga.href = gif.src; ga.download = gname; ga.style.display = "none";
+              ga.href = gdl; ga.download = gname; ga.style.display = "none";
               document.body.appendChild(ga); ga.click(); ga.remove();
               return;
             }
             busy(qdl, true);
             Promise.resolve().then(function () {
               if (/^data:/.test(gsrc)) return dataBlob(gsrc);
-              return fetch(gif.src).then(function (r) { if (!r.ok) throw 0; return r.blob(); });
+              return fetch(gdl, { cache: "no-store" }).then(function (r) { if (!r.ok) throw 0; return r.blob(); }).catch(function () { return fetch(gif.src).then(function (r) { if (!r.ok) throw 0; return r.blob(); }); });
             }).then(function (blob) {
               if (blob.type !== "image/gif") blob = new Blob([blob], { type: "image/gif" });
               return save(blob, gname);
@@ -3436,16 +3438,18 @@ else{window.open("https://www.mercadopago.com.ar/","_blank")}return false}
           }
           busy(qdl, true);
           ready(img).then(function () {
-            var src = img.currentSrc || img.src;
+            var src = img.currentSrc || img.src, src2 = null;
             // Lucas 14/12: el tablero vivo es la imagen vacía + números encima; se descarga el cartel ya armado.
             var mv = /cartel_vacio(?:_(\d{4})-(\d{2})-(\d{2}))?/.exec(src);
             if (mv) {
-              src = new URL("cartel_cabezas_sitio.jpg?v=" + Date.now(), location.href).href;
+              src = new URL("cartel_descarga.jpg?v=" + Date.now(), location.href).href; // Lucas 16/12: cartel con franja del link
+              src2 = new URL("cartel_cabezas_sitio.jpg?v=" + Date.now(), location.href).href;
               if (mv[1]) name = "cabezas-" + mv[3] + "-" + mv[2] + "-" + mv[1] + ".jpg";
             } else if (!img.dataset.fecha && /cartel_cabezas_sitio\.jpg/.test(src)) {
               // Lucas 15/12: con el vivo abierto la página no se recarga y la imagen visible queda con el ?v= viejo
               // (p. ej. solo Previa) mientras la capa pinta la Primera; se baja siempre el cartel recién publicado.
-              src = new URL("cartel_cabezas_sitio.jpg?v=" + Date.now(), location.href).href;
+              src = new URL("cartel_descarga.jpg?v=" + Date.now(), location.href).href; // Lucas 16/12: cartel con franja del link
+              src2 = new URL("cartel_cabezas_sitio.jpg?v=" + Date.now(), location.href).href;
             }
             if (window.ElegiApp && ElegiApp.download && /^https:/.test(src)) {
               var ext = (/\.(png|jpe?g|gif|webp)(\?|#|$)/i.exec(src) || [])[1];
@@ -3454,7 +3458,7 @@ else{window.open("https://www.mercadopago.com.ar/","_blank")}return false}
               return null;
             }
             if (/^data:/.test(src)) return dataBlob(src);
-            if (window.fetch) return fetch(src, { cache: "no-store" }).then(function (r) { if (!r.ok) throw 0; return r.blob(); }).catch(function () { return canvasBlob(img); });
+            if (window.fetch) return fetch(src, { cache: "no-store" }).then(function (r) { if (!r.ok) throw 0; return r.blob(); }).catch(function () { if (!src2) throw 0; return fetch(src2, { cache: "no-store" }).then(function (r) { if (!r.ok) throw 0; return r.blob(); }); }).catch(function () { return canvasBlob(img); });
             return canvasBlob(img);
           }).then(function (blob) { if (blob) return save(blob, name); })
             .catch(function () { alert("No se pudo descargar la imagen."); })
@@ -3716,7 +3720,7 @@ else{window.open("https://www.mercadopago.com.ar/","_blank")}return false}
       })();
     </script>
     <script type="application/json" id="x-carreras-data">{
- "actualizado": "2026-12-16 16:59",
+ "actualizado": "2026-12-16 17:23",
  "hipodromos": {
   "San Isidro": {
    "hipodromo": "San Isidro",
@@ -4693,11 +4697,55 @@ else{window.open("https://www.mercadopago.com.ar/","_blank")}return false}
      "nro": 7,
      "hora": "17:15",
      "premio": "PREMIO FORTIN CHACO 2022",
-     "estado": "PROGRAMADA",
+     "estado": "RESULTADO_OFICIAL",
      "distancia": 2000,
-     "llegada": [],
+     "llegada": [
+      {
+       "puesto": 1,
+       "mandil": "3",
+       "caballo": "Fox Funny",
+       "jockey": "Fernandes Goncalves Francisco"
+      },
+      {
+       "puesto": 2,
+       "mandil": "7",
+       "caballo": "Shumpeter",
+       "jockey": "Peralta Jorge Luis"
+      },
+      {
+       "puesto": 3,
+       "mandil": "2",
+       "caballo": "Giallo Nero",
+       "jockey": "Barrionuevo Sergio Ramón Eduardo"
+      },
+      {
+       "puesto": 4,
+       "mandil": "4",
+       "caballo": "Potri Si",
+       "jockey": "Carabajal Lucrecia Mariana"
+      },
+      {
+       "puesto": 5,
+       "mandil": "5",
+       "caballo": "Don Nasareno",
+       "jockey": "Carrizo Pablo Damián"
+      },
+      {
+       "puesto": 5,
+       "mandil": "6",
+       "caballo": "Security Rye",
+       "jockey": "Enrique Brian Rodrigo"
+      },
+      {
+       "puesto": 6,
+       "mandil": "8",
+       "caballo": "Atomic John",
+       "jockey": "Larrea Frutos Thiago Ever"
+      }
+     ],
      "dividendos": [],
-     "extracto": []
+     "extracto": [],
+     "fuente": "turfpremium"
     },
     {
      "nro": 8,
