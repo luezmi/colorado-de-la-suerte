@@ -2007,7 +2007,7 @@
       {
        "apuesta": "Imperfecta",
        "mandil": "8/11",
-       "dividendo": "58750.00"
+       "dividendo": "59750.00"
       },
       {
        "apuesta": "Cuatrifecta",
@@ -2023,6 +2023,11 @@
        "apuesta": "Triplo",
        "mandil": "1/1/8",
        "dividendo": "94500.00"
+      },
+      {
+       "apuesta": "Cuaterna",
+       "mandil": "4,6/1/1/8",
+       "dividendo": "129000.00"
       }
      ],
      "extracto": [
@@ -2066,7 +2071,7 @@
        "apu": "IMP",
        "hit": "02",
        "combinacion": "08-11",
-       "dividendo": "$ 58.750,00"
+       "dividendo": "$ 59.750,00"
       },
       {
        "apu": "CUA",
@@ -2085,9 +2090,15 @@
        "hit": "03",
        "combinacion": "01-01-08",
        "dividendo": "$ 94.500,00"
+      },
+      {
+       "apu": "CTA",
+       "hit": "04",
+       "combinacion": "04,06-01-01-08",
+       "dividendo": "$ 129.000,00"
       }
      ],
-     "fuente": "turfpremium"
+     "fuente": "oficial"
     }
    ]
   },
