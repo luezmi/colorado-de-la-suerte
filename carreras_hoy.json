@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-16 19:22",
+ "actualizado": "2026-12-16 19:29",
  "hipodromos": {
   "San Isidro": {
    "hipodromo": "San Isidro",
@@ -1621,8 +1621,109 @@
        "jockey": "Arce Darío"
       }
      ],
-     "dividendos": [],
-     "extracto": [],
+     "dividendos": [
+      {
+       "apuesta": "Ganador",
+       "mandil": "1",
+       "dividendo": "2.60"
+      },
+      {
+       "apuesta": "Segundo",
+       "mandil": "1",
+       "dividendo": "1.35"
+      },
+      {
+       "apuesta": "Segundo",
+       "mandil": "4",
+       "dividendo": "1.90"
+      },
+      {
+       "apuesta": "Exacta",
+       "mandil": "1/4",
+       "dividendo": "9700.00"
+      },
+      {
+       "apuesta": "Trifecta",
+       "mandil": "1/4/7",
+       "dividendo": "16700.00"
+      },
+      {
+       "apuesta": "Doble",
+       "mandil": "4/1",
+       "dividendo": "7100.00"
+      },
+      {
+       "apuesta": "Triplo",
+       "mandil": "1/4/1",
+       "dividendo": "74250.00"
+      },
+      {
+       "apuesta": "Cuaterna",
+       "mandil": "3/1/4/1",
+       "dividendo": "666600.00"
+      },
+      {
+       "apuesta": "Quintuplo",
+       "mandil": "3/3/1/4/1",
+       "dividendo": "3678350.00"
+      }
+     ],
+     "extracto": [
+      {
+       "apu": "GAN",
+       "hit": "01",
+       "combinacion": "01",
+       "dividendo": "$ 2,60"
+      },
+      {
+       "apu": "SEG",
+       "hit": "01",
+       "combinacion": "01",
+       "dividendo": "$ 1,35"
+      },
+      {
+       "apu": "",
+       "hit": "01",
+       "combinacion": "04",
+       "dividendo": "$ 1,90"
+      },
+      {
+       "apu": "EXA",
+       "hit": "02",
+       "combinacion": "01-04",
+       "dividendo": "$ 9.700,00"
+      },
+      {
+       "apu": "TRI",
+       "hit": "03",
+       "combinacion": "01-04-07",
+       "dividendo": "$ 16.700,00"
+      },
+      {
+       "apu": "DBL",
+       "hit": "02",
+       "combinacion": "04-01",
+       "dividendo": "$ 7.100,00"
+      },
+      {
+       "apu": "TPL",
+       "hit": "03",
+       "combinacion": "01-04-01",
+       "dividendo": "$ 74.250,00"
+      },
+      {
+       "apu": "CTA",
+       "hit": "04",
+       "combinacion": "03-01-04-01",
+       "dividendo": "$ 666.600,00"
+      },
+      {
+       "apu": "QTP",
+       "hit": "05",
+       "combinacion": "03-03-01-04-01",
+       "dividendo": "$ 3.678.350,00"
+      }
+     ],
      "fuente": "turfpremium"
     },
     {
