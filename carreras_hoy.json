@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-16 19:56",
+ "actualizado": "2026-12-16 19:59",
  "hipodromos": {
   "San Isidro": {
    "hipodromo": "San Isidro",
@@ -1774,6 +1774,24 @@
        "mandil": "3",
        "caballo": "Don Encanto",
        "jockey": "Enrique Brian Rodrigo"
+      },
+      {
+       "puesto": 8,
+       "mandil": "8",
+       "caballo": "Diego Imperatore",
+       "jockey": "Paoloni Juan Pablo"
+      },
+      {
+       "puesto": 9,
+       "mandil": "9",
+       "caballo": "Gran Tetaze",
+       "jockey": "Alderete Osvaldo Adrian"
+      },
+      {
+       "puesto": 10,
+       "mandil": "5",
+       "caballo": "Don Charly",
+       "jockey": "Ortega Pavon Eduardo"
       }
      ],
      "dividendos": [
@@ -1879,7 +1897,7 @@
        "dividendo": "$ 8.000,00"
       }
      ],
-     "fuente": "turfpremium"
+     "fuente": "oficial"
     },
     {
      "nro": 13,
