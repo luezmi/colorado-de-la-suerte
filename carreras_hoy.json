@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-16 16:30",
+ "actualizado": "2026-12-16 16:52",
  "hipodromos": {
   "San Isidro": {
    "hipodromo": "San Isidro",
@@ -843,11 +843,43 @@
      "nro": 6,
      "hora": "16:45",
      "premio": "PREMIO FULL SERRANO 2023  (ALTERNATIVA) (OPCIONAL)",
-     "estado": "PROGRAMADA",
+     "estado": "RESULTADO_OFICIAL",
      "distancia": 1200,
-     "llegada": [],
+     "llegada": [
+      {
+       "puesto": 1,
+       "mandil": "3",
+       "caballo": "Amaia Mask",
+       "jockey": "Enrique Brian Rodrigo"
+      },
+      {
+       "puesto": 2,
+       "mandil": "7",
+       "caballo": "Rubia Compadrona",
+       "jockey": "Fernandes Goncalves Francisco"
+      },
+      {
+       "puesto": 3,
+       "mandil": "2",
+       "caballo": "Dos Risas",
+       "jockey": "Carrizo Pablo Damián"
+      },
+      {
+       "puesto": 4,
+       "mandil": "4",
+       "caballo": "Mask Secret",
+       "jockey": "Acuña Leo Nicolás"
+      },
+      {
+       "puesto": 5,
+       "mandil": "5",
+       "caballo": "Almyrus",
+       "jockey": "Gil Santino"
+      }
+     ],
      "dividendos": [],
-     "extracto": []
+     "extracto": [],
+     "fuente": "turfpremium"
     },
     {
      "nro": 7,
