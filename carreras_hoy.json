@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-17 14:38",
+ "actualizado": "2026-12-17 14:40",
  "hipodromos": {
   "San Isidro": null,
   "Palermo": null,
@@ -38,6 +38,42 @@
        "mandil": "10",
        "caballo": "Fiskata",
        "jockey": "Yalet Ángel Irineo"
+      },
+      {
+       "puesto": 5,
+       "mandil": "7",
+       "caballo": "Muy Liberada",
+       "jockey": "García Walter Lautaro"
+      },
+      {
+       "puesto": 6,
+       "mandil": "3",
+       "caballo": "Amanthea Ros",
+       "jockey": "Gómez Dario Ramón"
+      },
+      {
+       "puesto": 7,
+       "mandil": "1",
+       "caballo": "Dahua",
+       "jockey": "Weisheim Enrique Carlos Eduardo"
+      },
+      {
+       "puesto": 8,
+       "mandil": "9",
+       "caballo": "Tira Para Arriba",
+       "jockey": "Fernández Luis Miguel"
+      },
+      {
+       "puesto": 9,
+       "mandil": "8",
+       "caballo": "Rumba Risk",
+       "jockey": "Díaz Isaias Andrés"
+      },
+      {
+       "puesto": 10,
+       "mandil": "4",
+       "caballo": "Norma Lu",
+       "jockey": "Sotelo Pablo Camacho"
       }
      ],
      "dividendos": [],
