@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-17 15:15",
+ "actualizado": "2026-12-17 15:16",
  "hipodromos": {
   "San Isidro": null,
   "Palermo": null,
@@ -113,12 +113,18 @@
       },
       {
        "puesto": 5,
+       "mandil": "11",
+       "caballo": "Gran Raul",
+       "jockey": "Peralta Jorge Luis"
+      },
+      {
+       "puesto": 6,
        "mandil": "2",
        "caballo": "Amiguito Santo",
        "jockey": "Sosa Miguel Ángel Omar"
       },
       {
-       "puesto": 6,
+       "puesto": 7,
        "mandil": "4",
        "caballo": "Me Mentiste",
        "jockey": "Albornoz Marcos Nicolás"
