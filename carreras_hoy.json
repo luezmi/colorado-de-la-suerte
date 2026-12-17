@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-17 19:33",
+ "actualizado": "2026-12-17 19:40",
  "hipodromos": {
   "San Isidro": null,
   "Palermo": null,
@@ -1468,6 +1468,42 @@
        "mandil": "13",
        "caballo": "Milonguera Nik",
        "jockey": "Arias Santiago Nicolás"
+      },
+      {
+       "puesto": 8,
+       "mandil": "8",
+       "caballo": "Perugia Rim",
+       "jockey": "Benítez Vera Jorge Ramón"
+      },
+      {
+       "puesto": 9,
+       "mandil": "7",
+       "caballo": "Fence Hooper",
+       "jockey": "Mansilla Gonzalo Lautaro"
+      },
+      {
+       "puesto": 10,
+       "mandil": "11",
+       "caballo": "Hit Filileo",
+       "jockey": "Weisheim Enrique Carlos Eduardo"
+      },
+      {
+       "puesto": 11,
+       "mandil": "1",
+       "caballo": "California Rain",
+       "jockey": "Marinhas Andrea Soledad"
+      },
+      {
+       "puesto": 12,
+       "mandil": "3",
+       "caballo": "Bamba Fitz Hit",
+       "jockey": "Sotelo Pablo Camacho"
+      },
+      {
+       "puesto": 13,
+       "mandil": "6",
+       "caballo": "Malibu Force",
+       "jockey": "Balmaceda Lautaro Emanuel"
       }
      ],
      "dividendos": [],
