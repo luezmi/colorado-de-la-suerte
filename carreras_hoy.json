@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-17 20:06",
+ "actualizado": "2026-12-17 20:11",
  "hipodromos": {
   "San Isidro": null,
   "Palermo": null,
@@ -1648,21 +1648,21 @@
       },
       {
        "puesto": 2,
-       "mandil": "7",
-       "caballo": "Lifestyler",
-       "jockey": "Salazar Ramiro Exequiel"
-      },
-      {
-       "puesto": 3,
        "mandil": "8",
        "caballo": "Thiago Plus",
        "jockey": "Villegas Romina Del Valle"
       },
       {
-       "puesto": 4,
+       "puesto": 3,
        "mandil": "4",
        "caballo": "No Tiene Contras",
        "jockey": "Delli Quadri Matías Humberto"
+      },
+      {
+       "puesto": 4,
+       "mandil": "7",
+       "caballo": "Lifestyler",
+       "jockey": "Salazar Ramiro Exequiel"
       },
       {
        "puesto": 5,
