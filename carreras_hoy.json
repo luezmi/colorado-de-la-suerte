@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-17 16:06",
+ "actualizado": "2026-12-17 16:10",
  "hipodromos": {
   "San Isidro": null,
   "Palermo": null,
@@ -334,21 +334,15 @@
      "llegada": [
       {
        "puesto": 1,
-       "mandil": "3",
-       "caballo": "Asperisima Queen",
-       "jockey": "Villegas Romina Del Valle"
-      },
-      {
-       "puesto": 1,
-       "mandil": "5",
-       "caballo": "Mariana Dancer",
-       "jockey": "Delli Quadri Ignacio Daniel"
-      },
-      {
-       "puesto": 1,
        "mandil": "10",
        "caballo": "Brisca",
        "jockey": "Guida Lucas"
+      },
+      {
+       "puesto": 2,
+       "mandil": "5",
+       "caballo": "Mariana Dancer",
+       "jockey": "Delli Quadri Ignacio Daniel"
       },
       {
        "puesto": 3,
@@ -375,7 +369,19 @@
        "jockey": "Gil Santino"
       },
       {
+       "puesto": 7,
+       "mandil": "3",
+       "caballo": "Asperisima Queen",
+       "jockey": "Villegas Romina Del Valle"
+      },
+      {
        "puesto": 8,
+       "mandil": "4",
+       "caballo": "Real Moon Kiss",
+       "jockey": "Leguiza Sergio Alejandro"
+      },
+      {
+       "puesto": 9,
        "mandil": "9",
        "caballo": "Woman Edition",
        "jockey": "Yalet Ángel Irineo"
