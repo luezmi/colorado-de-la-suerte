@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-17 15:41",
+ "actualizado": "2026-12-17 16:06",
  "hipodromos": {
   "San Isidro": null,
   "Palermo": null,
@@ -329,11 +329,61 @@
      "nro": 4,
      "hora": "16:00",
      "premio": "UBICA",
-     "estado": "PROGRAMADA",
+     "estado": "RESULTADO_OFICIAL",
      "distancia": 1100,
-     "llegada": [],
+     "llegada": [
+      {
+       "puesto": 1,
+       "mandil": "3",
+       "caballo": "Asperisima Queen",
+       "jockey": "Villegas Romina Del Valle"
+      },
+      {
+       "puesto": 1,
+       "mandil": "5",
+       "caballo": "Mariana Dancer",
+       "jockey": "Delli Quadri Ignacio Daniel"
+      },
+      {
+       "puesto": 1,
+       "mandil": "10",
+       "caballo": "Brisca",
+       "jockey": "Guida Lucas"
+      },
+      {
+       "puesto": 3,
+       "mandil": "1",
+       "caballo": "Austen",
+       "jockey": "Peralta Jorge Luis"
+      },
+      {
+       "puesto": 4,
+       "mandil": "6",
+       "caballo": "Una Provocona",
+       "jockey": "Weisheim Enrique Carlos Eduardo"
+      },
+      {
+       "puesto": 5,
+       "mandil": "7",
+       "caballo": "My Long Legs",
+       "jockey": "Lencinas Darío Ezequiel"
+      },
+      {
+       "puesto": 6,
+       "mandil": "2",
+       "caballo": "Amiguita Engreida",
+       "jockey": "Gil Santino"
+      },
+      {
+       "puesto": 8,
+       "mandil": "9",
+       "caballo": "Woman Edition",
+       "jockey": "Yalet Ángel Irineo"
+      }
+     ],
      "dividendos": [],
-     "extracto": []
+     "extracto": [],
+     "fuente": "turfpremium"
     },
     {
      "nro": 5,
