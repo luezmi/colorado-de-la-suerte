@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-17 18:13",
+ "actualizado": "2026-12-17 18:33",
  "hipodromos": {
   "San Isidro": null,
   "Palermo": null,
@@ -1060,11 +1060,31 @@
      "nro": 9,
      "hora": "18:30",
      "premio": "RESILENCIA",
-     "estado": "PROGRAMADA",
+     "estado": "RESULTADO_OFICIAL",
      "distancia": 1200,
-     "llegada": [],
+     "llegada": [
+      {
+       "puesto": 1,
+       "mandil": "3",
+       "caballo": "Capitana Lider",
+       "jockey": "Gil Santino"
+      },
+      {
+       "puesto": 2,
+       "mandil": "4",
+       "caballo": "Jump Sar",
+       "jockey": "Delli Quadri Matías Humberto"
+      },
+      {
+       "puesto": 3,
+       "mandil": "7",
+       "caballo": "Hechicera Lu",
+       "jockey": "Chaves Urbano José"
+      }
+     ],
      "dividendos": [],
-     "extracto": []
+     "extracto": [],
+     "fuente": "turfpremium"
     },
     {
      "nro": 10,
