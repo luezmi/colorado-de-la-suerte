@@ -76,8 +76,65 @@
        "jockey": "Sotelo Pablo Camacho"
       }
      ],
-     "dividendos": [],
-     "extracto": [],
+     "dividendos": [
+      {
+       "apuesta": "Ganador",
+       "mandil": "6",
+       "dividendo": "3.30"
+      },
+      {
+       "apuesta": "Segundo",
+       "mandil": "6",
+       "dividendo": "1.85"
+      },
+      {
+       "apuesta": "Segundo",
+       "mandil": "5",
+       "dividendo": "1.50"
+      },
+      {
+       "apuesta": "Exacta",
+       "mandil": "6/5",
+       "dividendo": "4175.00"
+      },
+      {
+       "apuesta": "Trifecta",
+       "mandil": "6/5/2",
+       "dividendo": "11975.00"
+      }
+     ],
+     "extracto": [
+      {
+       "apu": "GAN",
+       "hit": "01",
+       "combinacion": "06",
+       "dividendo": "$ 3,30"
+      },
+      {
+       "apu": "SEG",
+       "hit": "01",
+       "combinacion": "06",
+       "dividendo": "$ 1,85"
+      },
+      {
+       "apu": "",
+       "hit": "01",
+       "combinacion": "05",
+       "dividendo": "$ 1,50"
+      },
+      {
+       "apu": "EXA",
+       "hit": "02",
+       "combinacion": "06-05",
+       "dividendo": "$ 4.175,00"
+      },
+      {
+       "apu": "TRI",
+       "hit": "03",
+       "combinacion": "06-05-02",
+       "dividendo": "$ 11.975,00"
+      }
+     ],
      "fuente": "turfpremium"
     },
     {
