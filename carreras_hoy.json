@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-17 15:17",
+ "actualizado": "2026-12-17 15:26",
  "hipodromos": {
   "San Isidro": null,
   "Palermo": null,
@@ -142,8 +142,76 @@
        "jockey": "Torres Roberto Manuel"
       }
      ],
-     "dividendos": [],
-     "extracto": [],
+     "dividendos": [
+      {
+       "apuesta": "Ganador",
+       "mandil": "10",
+       "dividendo": "2.10"
+      },
+      {
+       "apuesta": "Segundo",
+       "mandil": "10",
+       "dividendo": "1.65"
+      },
+      {
+       "apuesta": "Segundo",
+       "mandil": "9",
+       "dividendo": "1.60"
+      },
+      {
+       "apuesta": "Exacta",
+       "mandil": "10/9",
+       "dividendo": "4150.00"
+      },
+      {
+       "apuesta": "Trifecta",
+       "mandil": "10/9/3",
+       "dividendo": "7625.00"
+      },
+      {
+       "apuesta": "Doble",
+       "mandil": "6/10",
+       "dividendo": "7800.00"
+      }
+     ],
+     "extracto": [
+      {
+       "apu": "GAN",
+       "hit": "01",
+       "combinacion": "10",
+       "dividendo": "$ 2,10"
+      },
+      {
+       "apu": "SEG",
+       "hit": "01",
+       "combinacion": "10",
+       "dividendo": "$ 1,65"
+      },
+      {
+       "apu": "",
+       "hit": "01",
+       "combinacion": "09",
+       "dividendo": "$ 1,60"
+      },
+      {
+       "apu": "EXA",
+       "hit": "02",
+       "combinacion": "10-09",
+       "dividendo": "$ 4.150,00"
+      },
+      {
+       "apu": "TRI",
+       "hit": "03",
+       "combinacion": "10-09-03",
+       "dividendo": "$ 7.625,00"
+      },
+      {
+       "apu": "DBL",
+       "hit": "02",
+       "combinacion": "06-10",
+       "dividendo": "$ 7.800,00"
+      }
+     ],
      "fuente": "turfpremium"
     },
     {
