@@ -1167,7 +1167,7 @@
       .x-dl-img { display: block; width: 100%; height: auto; max-height: 62vh; object-fit: contain; border-radius: var(--r-s); -webkit-touch-callout: default; }
       .x-dl-acts { display: flex; flex-wrap: wrap; gap: 10px; }
     </style>
-  <style id="x-prem-css">.x-prem{list-style:none;margin:6px 0 10px;padding:0;font-size:.92em}.x-prem li{padding:3px 0;border-bottom:1px dashed var(--g-rule,rgba(0,0,0,.12))}</style><style id="x-revista-green">html,body{background:var(--fill-primary-on)}body>.page{background-color:var(--fill-primary-on);color:var(--text-primary)}.page>.main,.page>.foot{background-color:var(--fill-primary-on)}.x-ticker{background:#BFE8FB}.x-ticker__track span{color:#0B2F4A!important}#turf-revista .x-histbtn{background:#17803a!important;background-image:none!important;color:#fff!important;border-color:#178a3a!important;box-shadow:0 3px 10px rgba(31,157,69,.35)!important;font-weight:700}#turf-revista .x-histbtn:hover,#turf-revista .x-histbtn:active{background:#178a3a!important}#turf-revista .x-histbtn *{color:#fff!important}</style><style id="x-dark-bg">:root[data-theme="dark"],:root[data-theme="dark"] body,:root[data-theme="dark"] body>.page,:root[data-theme="dark"] .page>.main,:root[data-theme="dark"] .page>.foot{background:#1d1d1f!important}@media (prefers-color-scheme:dark){:root:not([data-theme="light"]),:root:not([data-theme="light"]) body,:root:not([data-theme="light"]) body>.page,:root:not([data-theme="light"]) .page>.main,:root:not([data-theme="light"]) .page>.foot{background:#1d1d1f!important}}</style><style id="x-live-wide">@media (max-width:640px){.callout .x-live__vid{width:auto;margin-left:calc(-1 * var(--xl,0px));margin-right:calc(-1 * var(--xr,0px));border-radius:14px}}</style><script id="x-live-wide-js">(function(){function f(){var w=document.documentElement.clientWidth;[].forEach.call(document.querySelectorAll(".callout .x-live"),function(b){if(w>640){b.style.removeProperty("--xl");b.style.removeProperty("--xr");return;}var r=b.getBoundingClientRect();if(!r.width)return;b.style.setProperty("--xl",Math.max(0,r.left-6)+"px");b.style.setProperty("--xr",Math.max(0,w-r.right-6)+"px");});}window.addEventListener("resize",f);document.addEventListener("click",function(){setTimeout(f,50)});setInterval(f,1000);f();})();</script><style id="x-contrast-live">.callout .x-live .x-live__btns>button:not(.on){background-color:#f5f5f7;color:#1d1d1f}.callout .x-live .x-live__btns>button.on{background-color:#1d1d1f;color:#f5f5f7}:root[data-theme="dark"] .callout .x-live .x-live__btns>button:not(.on){background-color:#1d1d1f;color:#f5f5f7}:root[data-theme="dark"] .callout .x-live .x-live__btns>button.on{background-color:#f5f5f7;color:#1d1d1f}@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .callout .x-live .x-live__btns>button:not(.on){background-color:#1d1d1f;color:#f5f5f7}:root:not([data-theme="light"]) .callout .x-live .x-live__btns>button.on{background-color:#f5f5f7;color:#1d1d1f}}</style><style id="x-contrast-fix">.page .seg a[aria-current="true"],.x-solidlinks a.btn{background-color:#f5f5f7!important;color:#1d1d1f!important}.x-modal{background-color:#f5f5f7;color:#1d1d1f}.x-modal .x-modal__title{color:#1d1d1f}.x-premios li.is-cabeza{background-color:#d3d9e4}.x-premios .is-cabeza .x-premios__pos,.x-premios .is-cabeza .x-premios__num{color:#1d1d1f}:root[data-theme="dark"] .page .seg a[aria-current="true"],:root[data-theme="dark"] .x-solidlinks a.btn{background-color:#1d1d1f!important;color:#f5f5f7!important}:root[data-theme="dark"] .x-modal{background-color:#1d1d1f;color:#f5f5f7}:root[data-theme="dark"] .x-modal .x-modal__title{color:#f5f5f7}:root[data-theme="dark"] .x-premios li.is-cabeza{background-color:#3b4150}:root[data-theme="dark"] .x-premios .is-cabeza .x-premios__pos,:root[data-theme="dark"] .x-premios .is-cabeza .x-premios__num{color:#f5f5f7}@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .page .seg a[aria-current="true"],:root:not([data-theme="light"]) .x-solidlinks a.btn{background-color:#1d1d1f!important;color:#f5f5f7!important}:root:not([data-theme="light"]) .x-modal{background-color:#1d1d1f;color:#f5f5f7}:root:not([data-theme="light"]) .x-modal .x-modal__title{color:#f5f5f7}:root:not([data-theme="light"]) .x-premios li.is-cabeza{background-color:#3b4150}:root:not([data-theme="light"]) .x-premios .is-cabeza .x-premios__pos,:root:not([data-theme="light"]) .x-premios .is-cabeza .x-premios__num{color:#f5f5f7}}</style><style id="x-turftv-wide">@media (max-width:640px){#turfito .x-turftv__frame{width:calc(100vw - 12px);margin-left:calc(50% - 50vw + 6px);border-radius:14px}}</style><style id="x-solid-bg">#quiniela>.head,#quiniela .x-hint,#quiniela .x-wabtn-row,#juegos>.head,.foot .x-footinfo{background-color:var(--fill-primary-on)}#aviso-sincarreras .x-sinc{background-color:#8cd2f5!important}#quiniela>.head,#quiniela>.head>h2,#quiniela>.head>p,#quiniela .x-hint,#quiniela .x-wabtn-row,#quiniela .x-dlbtn:not(:hover),#juegos>.head,#juegos>.head>h2,#juegos>.head>p,#contacto>.head,#contacto>.head>h2,#contacto>.head>p,.foot .x-footinfo,.foot .x-footinfo p,.foot .x-footinfo strong{background-color:var(--fill-primary-on)}#quiniela>.head h2,#quiniela .x-dlbtn,#quiniela .x-dlbtn *,#juegos>.head h2,#contacto>.head h2,.foot .x-footinfo strong{color:var(--text-primary)}#quiniela>.head>p,#quiniela .x-hint,#juegos>.head>p,#contacto>.head>p,.foot .x-footinfo p{color:var(--text-secondary)}</style><style id="x-solid-bg-explicit">#quiniela>.head,#quiniela>.head>h2,#quiniela>.head>p,#quiniela .x-hint,#quiniela .x-wabtn-row,#quiniela .x-dlbtn:not(:hover),#juegos>.head,#juegos>.head>h2,#juegos>.head>p,#contacto>.head,#contacto>.head>h2,#contacto>.head>p,.foot .x-footinfo,.foot .x-footinfo p,.foot .x-footinfo strong{background-color:#f5f5f7}#quiniela>.head h2,#quiniela .x-dlbtn,#quiniela .x-dlbtn *,#juegos>.head h2,#contacto>.head h2,.foot .x-footinfo strong{color:#1d1d1f}#quiniela>.head>p,#quiniela .x-hint,#juegos>.head>p,#contacto>.head>p,.foot .x-footinfo p{color:#636366}:root[data-theme="dark"] :is(#quiniela>.head,#quiniela>.head>h2,#quiniela>.head>p,#quiniela .x-hint,#quiniela .x-wabtn-row,#quiniela .x-dlbtn:not(:hover),#juegos>.head,#juegos>.head>h2,#juegos>.head>p,#contacto>.head,#contacto>.head>h2,#contacto>.head>p,.foot .x-footinfo,.foot .x-footinfo p,.foot .x-footinfo strong){background-color:#1d1d1f}:root[data-theme="dark"] :is(#quiniela>.head h2,#quiniela .x-dlbtn,#quiniela .x-dlbtn *,#juegos>.head h2,#contacto>.head h2,.foot .x-footinfo strong){color:#f5f5f7}:root[data-theme="dark"] :is(#quiniela>.head>p,#quiniela .x-hint,#juegos>.head>p,#contacto>.head>p,.foot .x-footinfo p){color:#a1a1a6}@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) :is(#quiniela>.head,#quiniela>.head>h2,#quiniela>.head>p,#quiniela .x-hint,#quiniela .x-wabtn-row,#quiniela .x-dlbtn:not(:hover),#juegos>.head,#juegos>.head>h2,#juegos>.head>p,#contacto>.head,#contacto>.head>h2,#contacto>.head>p,.foot .x-footinfo,.foot .x-footinfo p,.foot .x-footinfo strong){background-color:#1d1d1f}:root:not([data-theme="light"]) :is(#quiniela>.head h2,#quiniela .x-dlbtn,#quiniela .x-dlbtn *,#juegos>.head h2,#contacto>.head h2,.foot .x-footinfo strong){color:#f5f5f7}:root:not([data-theme="light"]) :is(#quiniela>.head>p,#quiniela .x-hint,#juegos>.head>p,#contacto>.head>p,.foot .x-footinfo p){color:#a1a1a6}}.x-g .x-src a,p.x-src>a{display:inline-flex!important;align-items:center!important;min-height:48px!important;min-width:48px!important;box-sizing:border-box}</style></head>
+  <style id="x-prem-css">.x-prem{list-style:none;margin:6px 0 10px;padding:0;font-size:.92em}.x-prem li{padding:3px 0;border-bottom:1px dashed var(--g-rule,rgba(0,0,0,.12))}</style><style id="x-revista-green">html,body{background:var(--fill-primary-on)}body>.page{background-color:var(--fill-primary-on);color:var(--text-primary)}.page>.main,.page>.foot{background-color:var(--fill-primary-on)}.x-ticker{background:#BFE8FB}.x-ticker__track span{color:#0B2F4A!important}#turf-revista .x-histbtn{background:#17803a!important;background-image:none!important;color:#fff!important;border-color:#178a3a!important;box-shadow:0 3px 10px rgba(31,157,69,.35)!important;font-weight:700}#turf-revista .x-histbtn:hover,#turf-revista .x-histbtn:active{background:#178a3a!important}#turf-revista .x-histbtn *{color:#fff!important}</style><style id="x-dark-bg">:root[data-theme="dark"],:root[data-theme="dark"] body,:root[data-theme="dark"] body>.page,:root[data-theme="dark"] .page>.main,:root[data-theme="dark"] .page>.foot{background:#1d1d1f!important}@media (prefers-color-scheme:dark){:root:not([data-theme="light"]),:root:not([data-theme="light"]) body,:root:not([data-theme="light"]) body>.page,:root:not([data-theme="light"]) .page>.main,:root:not([data-theme="light"]) .page>.foot{background:#1d1d1f!important}}</style><style id="x-live-wide">@media (max-width:640px){.callout .x-live__vid{width:auto;margin-left:calc(-1 * var(--xl,0px));margin-right:calc(-1 * var(--xr,0px));border-radius:14px}}</style><script id="x-live-wide-js">(function(){function f(){var w=document.documentElement.clientWidth;[].forEach.call(document.querySelectorAll(".callout .x-live"),function(b){if(w>640){b.style.removeProperty("--xl");b.style.removeProperty("--xr");return;}var r=b.getBoundingClientRect();if(!r.width)return;b.style.setProperty("--xl",Math.max(0,r.left-6)+"px");b.style.setProperty("--xr",Math.max(0,w-r.right-6)+"px");});}window.addEventListener("resize",f);document.addEventListener("click",function(){setTimeout(f,50)});setInterval(f,1000);f();})();</script><style id="x-contrast-live">.callout .x-live .x-live__btns>button:not(.on){background-color:#f5f5f7;color:#1d1d1f}.callout .x-live .x-live__btns>button.on{background-color:#1d1d1f;color:#f5f5f7}:root[data-theme="dark"] .callout .x-live .x-live__btns>button:not(.on){background-color:#1d1d1f;color:#f5f5f7}:root[data-theme="dark"] .callout .x-live .x-live__btns>button.on{background-color:#f5f5f7;color:#1d1d1f}@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .callout .x-live .x-live__btns>button:not(.on){background-color:#1d1d1f;color:#f5f5f7}:root:not([data-theme="light"]) .callout .x-live .x-live__btns>button.on{background-color:#f5f5f7;color:#1d1d1f}}</style><style id="x-contrast-fix">.page .seg a[aria-current="true"],.x-solidlinks a.btn{background-color:#f5f5f7!important;color:#1d1d1f!important}.x-modal{background-color:#f5f5f7;color:#1d1d1f}.x-modal .x-modal__title{color:#1d1d1f}.x-premios li.is-cabeza{background-color:#d3d9e4}.x-premios .is-cabeza .x-premios__pos,.x-premios .is-cabeza .x-premios__num{color:#1d1d1f}:root[data-theme="dark"] .page .seg a[aria-current="true"],:root[data-theme="dark"] .x-solidlinks a.btn{background-color:#1d1d1f!important;color:#f5f5f7!important}:root[data-theme="dark"] .x-modal{background-color:#1d1d1f;color:#f5f5f7}:root[data-theme="dark"] .x-modal .x-modal__title{color:#f5f5f7}:root[data-theme="dark"] .x-premios li.is-cabeza{background-color:#3b4150}:root[data-theme="dark"] .x-premios .is-cabeza .x-premios__pos,:root[data-theme="dark"] .x-premios .is-cabeza .x-premios__num{color:#f5f5f7}@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .page .seg a[aria-current="true"],:root:not([data-theme="light"]) .x-solidlinks a.btn{background-color:#1d1d1f!important;color:#f5f5f7!important}:root:not([data-theme="light"]) .x-modal{background-color:#1d1d1f;color:#f5f5f7}:root:not([data-theme="light"]) .x-modal .x-modal__title{color:#f5f5f7}:root:not([data-theme="light"]) .x-premios li.is-cabeza{background-color:#3b4150}:root:not([data-theme="light"]) .x-premios .is-cabeza .x-premios__pos,:root:not([data-theme="light"]) .x-premios .is-cabeza .x-premios__num{color:#f5f5f7}}</style><style id="x-xq-contrast">[id^="xq-"],[id^="xq-"] *{color:var(--text-primary)!important}</style><style id="x-turftv-wide">@media (max-width:640px){#turfito .x-turftv__frame{width:calc(100vw - 12px);margin-left:calc(50% - 50vw + 6px);border-radius:14px}}</style><style id="x-solid-bg">#quiniela>.head,#quiniela .x-hint,#quiniela .x-wabtn-row,#juegos>.head,.foot .x-footinfo{background-color:var(--fill-primary-on)}#aviso-sincarreras .x-sinc{background-color:#8cd2f5!important}#quiniela>.head,#quiniela>.head>h2,#quiniela>.head>p,#quiniela .x-hint,#quiniela .x-wabtn-row,#quiniela .x-dlbtn:not(:hover),#juegos>.head,#juegos>.head>h2,#juegos>.head>p,#contacto>.head,#contacto>.head>h2,#contacto>.head>p,.foot .x-footinfo,.foot .x-footinfo p,.foot .x-footinfo strong{background-color:var(--fill-primary-on)}#quiniela>.head h2,#quiniela .x-dlbtn,#quiniela .x-dlbtn *,#juegos>.head h2,#contacto>.head h2,.foot .x-footinfo strong{color:var(--text-primary)}#quiniela>.head>p,#quiniela .x-hint,#juegos>.head>p,#contacto>.head>p,.foot .x-footinfo p{color:var(--text-secondary)}</style><style id="x-solid-bg-explicit">#quiniela>.head,#quiniela>.head>h2,#quiniela>.head>p,#quiniela .x-hint,#quiniela .x-wabtn-row,#quiniela .x-dlbtn:not(:hover),#juegos>.head,#juegos>.head>h2,#juegos>.head>p,#contacto>.head,#contacto>.head>h2,#contacto>.head>p,.foot .x-footinfo,.foot .x-footinfo p,.foot .x-footinfo strong{background-color:#f5f5f7}#quiniela>.head h2,#quiniela .x-dlbtn,#quiniela .x-dlbtn *,#juegos>.head h2,#contacto>.head h2,.foot .x-footinfo strong{color:#1d1d1f}#quiniela>.head>p,#quiniela .x-hint,#juegos>.head>p,#contacto>.head>p,.foot .x-footinfo p{color:#636366}:root[data-theme="dark"] :is(#quiniela>.head,#quiniela>.head>h2,#quiniela>.head>p,#quiniela .x-hint,#quiniela .x-wabtn-row,#quiniela .x-dlbtn:not(:hover),#juegos>.head,#juegos>.head>h2,#juegos>.head>p,#contacto>.head,#contacto>.head>h2,#contacto>.head>p,.foot .x-footinfo,.foot .x-footinfo p,.foot .x-footinfo strong){background-color:#1d1d1f}:root[data-theme="dark"] :is(#quiniela>.head h2,#quiniela .x-dlbtn,#quiniela .x-dlbtn *,#juegos>.head h2,#contacto>.head h2,.foot .x-footinfo strong){color:#f5f5f7}:root[data-theme="dark"] :is(#quiniela>.head>p,#quiniela .x-hint,#juegos>.head>p,#contacto>.head>p,.foot .x-footinfo p){color:#a1a1a6}@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) :is(#quiniela>.head,#quiniela>.head>h2,#quiniela>.head>p,#quiniela .x-hint,#quiniela .x-wabtn-row,#quiniela .x-dlbtn:not(:hover),#juegos>.head,#juegos>.head>h2,#juegos>.head>p,#contacto>.head,#contacto>.head>h2,#contacto>.head>p,.foot .x-footinfo,.foot .x-footinfo p,.foot .x-footinfo strong){background-color:#1d1d1f}:root:not([data-theme="light"]) :is(#quiniela>.head h2,#quiniela .x-dlbtn,#quiniela .x-dlbtn *,#juegos>.head h2,#contacto>.head h2,.foot .x-footinfo strong){color:#f5f5f7}:root:not([data-theme="light"]) :is(#quiniela>.head>p,#quiniela .x-hint,#juegos>.head>p,#contacto>.head>p,.foot .x-footinfo p){color:#a1a1a6}}.x-g .x-src a,p.x-src>a{display:inline-flex!important;align-items:center!important;min-height:48px!important;min-width:48px!important;box-sizing:border-box}</style></head>
   <body>
     <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
       <symbol id="x-wa-ico" viewBox="0 0 24 24"><path fill="currentColor" d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.480-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.03-.52-.07-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.21 3.08c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35M12.05 21.5h-.01a9.4 9.4 0 0 1-4.8-1.31l-.34-.2-3.57.93.95-3.48-.22-.36a9.4 9.4 0 0 1-1.44-5.01c0-5.2 4.23-9.43 9.44-9.43a9.4 9.4 0 0 1 9.43 9.44c0 5.2-4.24 9.43-9.44 9.43m8.03-17.46A11.3 11.3 0 0 0 12.05.7C5.79.7.7 5.79.7 12.05c0 2 .52 3.95 1.52 5.67L.6 23.6l6.02-1.58a11.3 11.3 0 0 0 5.42 1.38h.01c6.26 0 11.35-5.090 11.35-11.35 0-3.03-1.18-5.88-3.32-8.02"/></symbol>
@@ -1246,14 +1246,14 @@ else{window.open("https://www.mercadopago.com.ar/","_blank")}return false}
           <div class="head">
             
             <h2>Las cabezas del día, en nuestro cartel.</h2>
-            <p class="head__sub x-updated">Actualizado: jueves 17/12/2026, 12:30</p>
+            <p class="head__sub x-updated">Actualizado: jueves 17/12/2026, 15:32</p>
           </div>
           <div>
             <p class="x-hint">Tocá un número para ver los 20 premios</p>
             <p class="x-past" id="q-past" hidden><span class="chip chip--solid" id="q-past-label"></span><button type="button" class="x-histback" id="q-today">Volver a hoy</button></p>
             <div class="x-signscroll">
               <div class="x-sign" id="q-sign">
-                <img src="cartel_cabezas_sitio.jpg?v=1797531443" width="1376" height="849" alt="Cartel de la agencia con las cabezas del día del jueves 17/12/2026, sorteos Previa, Primera, Matutina, Vespertina y Nocturna: Ciudad, Provincia, Córdoba, Santa Fe, Entre Ríos, Mendoza y Uruguaya" data-fecha="" />
+                <img src="cartel_cabezas_sitio.jpg?v=1797532263" width="1376" height="849" alt="Cartel de la agencia con las cabezas del día del jueves 17/12/2026, sorteos Previa, Primera, Matutina, Vespertina y Nocturna: Ciudad, Provincia, Córdoba, Santa Fe, Entre Ríos, Mendoza y Uruguaya" data-fecha="" />
                 <img src="cartel_2026-12-15.jpg?v=20261215-2130" width="1376" height="849" alt="Cartel de la agencia con las cabezas del martes 15/12/2026" data-fecha="2026-12-15" loading="lazy" hidden />
                 <img src="cartel_2026-12-14.jpg?v=20261215-2130" width="1376" height="849" alt="Cartel de la agencia con las cabezas del lunes 14/12/2026" data-fecha="2026-12-14" loading="lazy" hidden />
                 <img src="cartel_2026-12-12.jpg?v=20261215-2130" width="1376" height="849" alt="Cartel de la agencia con las cabezas del sábado 12/12/2026" data-fecha="2026-12-12" loading="lazy" hidden />
@@ -1554,7 +1554,7 @@ else{window.open("https://www.mercadopago.com.ar/","_blank")}return false}
     <script type="application/json" id="x-historial-juegos-data" src="historial_juegos.json"></script>
     <script>
       // Resultados de la quiniela: reemplazá estos números cada día (20 premios por sorteo, en orden).
-      // Jueves 17/12/2026, 12:30: Previa completa en las seis loterías; Primera completa salvo Santa Fe (solo la cabeza); Uruguaya sin datos. Arrays de 20 premios en orden; "" = premio sin dato (se muestra "—"); [] = sin datos.
+      // Jueves 17/12/2026, 15:32: Previa y Primera completas en las seis loterías; Matutina completa salvo Santa Fe (solo la cabeza); Uruguaya Matutina completa. Arrays de 20 premios en orden; "" = premio sin dato (se muestra "—"); [] = sin datos.
       var LETRAS_IMG = {"Previa": "KSXX", "Primera": "FYYZ", "Matutina": "EIIX"};
     var RESULTADOS = {
         "Ciudad": {
@@ -1604,25 +1604,25 @@ else{window.open("https://www.mercadopago.com.ar/","_blank")}return false}
           ],
           "Matutina": [
             "3187",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            ""
+            "2708",
+            "2537",
+            "3316",
+            "7627",
+            "9363",
+            "4415",
+            "4369",
+            "4276",
+            "8535",
+            "9913",
+            "0299",
+            "7700",
+            "7015",
+            "7868",
+            "3590",
+            "3424",
+            "7135",
+            "3803",
+            "5986"
           ]
         },
         "Provincia": {
@@ -1672,25 +1672,25 @@ else{window.open("https://www.mercadopago.com.ar/","_blank")}return false}
           ],
           "Matutina": [
             "6370",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            ""
+            "3631",
+            "4488",
+            "5319",
+            "8803",
+            "5435",
+            "2550",
+            "2431",
+            "8986",
+            "2621",
+            "5445",
+            "9924",
+            "8309",
+            "3976",
+            "5917",
+            "9644",
+            "2670",
+            "8276",
+            "6470",
+            "4782"
           ]
         },
         "Córdoba": {
@@ -1740,25 +1740,25 @@ else{window.open("https://www.mercadopago.com.ar/","_blank")}return false}
           ],
           "Matutina": [
             "3474",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            ""
+            "1667",
+            "4637",
+            "8198",
+            "7369",
+            "7929",
+            "2969",
+            "1236",
+            "3520",
+            "2807",
+            "5940",
+            "3290",
+            "7455",
+            "3831",
+            "0938",
+            "8713",
+            "2475",
+            "0725",
+            "1779",
+            "5330"
           ]
         },
         "Santa Fe": {
@@ -1786,6 +1786,28 @@ else{window.open("https://www.mercadopago.com.ar/","_blank")}return false}
           ],
           "Primera": [
             "5216",
+            "7232",
+            "9863",
+            "8370",
+            "6780",
+            "8645",
+            "9389",
+            "6923",
+            "0436",
+            "8229",
+            "4282",
+            "0055",
+            "9471",
+            "8141",
+            "2495",
+            "6383",
+            "5956",
+            "0079",
+            "1105",
+            "8745"
+          ],
+          "Matutina": [
+            "4231",
             "",
             "",
             "",
@@ -1854,25 +1876,25 @@ else{window.open("https://www.mercadopago.com.ar/","_blank")}return false}
           ],
           "Matutina": [
             "7953",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            ""
+            "6305",
+            "6740",
+            "0674",
+            "4769",
+            "0758",
+            "1104",
+            "6832",
+            "6252",
+            "3744",
+            "8182",
+            "0302",
+            "9518",
+            "0393",
+            "5998",
+            "2089",
+            "3604",
+            "5769",
+            "6422",
+            "9170"
           ]
         },
         "Mendoza": {
@@ -1922,28 +1944,51 @@ else{window.open("https://www.mercadopago.com.ar/","_blank")}return false}
           ],
           "Matutina": [
             "4433",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            ""
+            "8681",
+            "9361",
+            "4242",
+            "6477",
+            "9244",
+            "3756",
+            "5873",
+            "8015",
+            "3017",
+            "0938",
+            "4468",
+            "9651",
+            "9778",
+            "6184",
+            "3109",
+            "3218",
+            "9704",
+            "7913",
+            "7503"
           ]
         },
-        "Uruguaya": {}
+        "Uruguaya": {
+          "Matutina": [
+            "3915",
+            "3723",
+            "3142",
+            "3168",
+            "3142",
+            "3585",
+            "3808",
+            "3398",
+            "3969",
+            "3927",
+            "3004",
+            "3881",
+            "3332",
+            "3439",
+            "3021",
+            "3690",
+            "3724",
+            "3690",
+            "3749",
+            "3718"
+          ]
+        }
       };
       var SORTEOS = ["Previa", "Primera", "Matutina", "Vespertina", "Nocturna"];
 
@@ -3119,7 +3164,7 @@ else{window.open("https://www.mercadopago.com.ar/","_blank")}return false}
       })();
     </script>
     <script type="application/json" id="x-carreras-data">{
- "actualizado": "2026-12-17 15:17",
+ "actualizado": "2026-12-17 17:40",
  "hipodromos": {
   "San Isidro": null,
   "Palermo": null,
@@ -3196,8 +3241,65 @@ else{window.open("https://www.mercadopago.com.ar/","_blank")}return false}
        "jockey": "Sotelo Pablo Camacho"
       }
      ],
-     "dividendos": [],
-     "extracto": [],
+     "dividendos": [
+      {
+       "apuesta": "Ganador",
+       "mandil": "6",
+       "dividendo": "3.30"
+      },
+      {
+       "apuesta": "Segundo",
+       "mandil": "6",
+       "dividendo": "1.85"
+      },
+      {
+       "apuesta": "Segundo",
+       "mandil": "5",
+       "dividendo": "1.50"
+      },
+      {
+       "apuesta": "Exacta",
+       "mandil": "6/5",
+       "dividendo": "4175.00"
+      },
+      {
+       "apuesta": "Trifecta",
+       "mandil": "6/5/2",
+       "dividendo": "11975.00"
+      }
+     ],
+     "extracto": [
+      {
+       "apu": "GAN",
+       "hit": "01",
+       "combinacion": "06",
+       "dividendo": "$ 3,30"
+      },
+      {
+       "apu": "SEG",
+       "hit": "01",
+       "combinacion": "06",
+       "dividendo": "$ 1,85"
+      },
+      {
+       "apu": "",
+       "hit": "01",
+       "combinacion": "05",
+       "dividendo": "$ 1,50"
+      },
+      {
+       "apu": "EXA",
+       "hit": "02",
+       "combinacion": "06-05",
+       "dividendo": "$ 4.175,00"
+      },
+      {
+       "apu": "TRI",
+       "hit": "03",
+       "combinacion": "06-05-02",
+       "dividendo": "$ 11.975,00"
+      }
+     ],
      "fuente": "turfpremium"
     },
     {
@@ -3262,59 +3364,722 @@ else{window.open("https://www.mercadopago.com.ar/","_blank")}return false}
        "jockey": "Torres Roberto Manuel"
       }
      ],
-     "dividendos": [],
-     "extracto": [],
+     "dividendos": [
+      {
+       "apuesta": "Ganador",
+       "mandil": "10",
+       "dividendo": "2.10"
+      },
+      {
+       "apuesta": "Segundo",
+       "mandil": "10",
+       "dividendo": "1.65"
+      },
+      {
+       "apuesta": "Segundo",
+       "mandil": "9",
+       "dividendo": "1.60"
+      },
+      {
+       "apuesta": "Exacta",
+       "mandil": "10/9",
+       "dividendo": "4150.00"
+      },
+      {
+       "apuesta": "Trifecta",
+       "mandil": "10/9/3",
+       "dividendo": "7625.00"
+      },
+      {
+       "apuesta": "Doble",
+       "mandil": "6/10",
+       "dividendo": "7800.00"
+      }
+     ],
+     "extracto": [
+      {
+       "apu": "GAN",
+       "hit": "01",
+       "combinacion": "10",
+       "dividendo": "$ 2,10"
+      },
+      {
+       "apu": "SEG",
+       "hit": "01",
+       "combinacion": "10",
+       "dividendo": "$ 1,65"
+      },
+      {
+       "apu": "",
+       "hit": "01",
+       "combinacion": "09",
+       "dividendo": "$ 1,60"
+      },
+      {
+       "apu": "EXA",
+       "hit": "02",
+       "combinacion": "10-09",
+       "dividendo": "$ 4.150,00"
+      },
+      {
+       "apu": "TRI",
+       "hit": "03",
+       "combinacion": "10-09-03",
+       "dividendo": "$ 7.625,00"
+      },
+      {
+       "apu": "DBL",
+       "hit": "02",
+       "combinacion": "06-10",
+       "dividendo": "$ 7.800,00"
+      }
+     ],
      "fuente": "turfpremium"
     },
     {
      "nro": 3,
      "hora": "15:30",
      "premio": "COSMIC BALL",
-     "estado": "PROGRAMADA",
+     "estado": "RESULTADO_OFICIAL",
      "distancia": 2000,
-     "llegada": [],
-     "dividendos": [],
-     "extracto": []
+     "llegada": [
+      {
+       "puesto": 1,
+       "mandil": "4",
+       "caballo": "Puma Glorioso",
+       "jockey": "González Lucas Francisco"
+      },
+      {
+       "puesto": 2,
+       "mandil": "2",
+       "caballo": "Black Chuck",
+       "jockey": "Villagra Juan Cruz"
+      },
+      {
+       "puesto": 3,
+       "mandil": "3",
+       "caballo": "Iaosveran",
+       "jockey": "Peralta Jorge Luis"
+      },
+      {
+       "puesto": 4,
+       "mandil": "5",
+       "caballo": "Milagroso Most",
+       "jockey": "Weisheim Enrique Carlos Eduardo"
+      },
+      {
+       "puesto": 5,
+       "mandil": "6",
+       "caballo": "Nashville Song",
+       "jockey": "Fernández Luis Miguel"
+      },
+      {
+       "puesto": 6,
+       "mandil": "7",
+       "caballo": "Kalero Hit",
+       "jockey": "Mansilla Gonzalo Lautaro"
+      },
+      {
+       "puesto": 7,
+       "mandil": "1",
+       "caballo": "In The Port",
+       "jockey": "Paoloni Juan Pablo"
+      }
+     ],
+     "dividendos": [
+      {
+       "apuesta": "Ganador",
+       "mandil": "4",
+       "dividendo": "8.60"
+      },
+      {
+       "apuesta": "Exacta",
+       "mandil": "4/2",
+       "dividendo": "23875.00"
+      },
+      {
+       "apuesta": "Trifecta",
+       "mandil": "4/2/3",
+       "dividendo": "94600.00"
+      },
+      {
+       "apuesta": "Doble",
+       "mandil": "10/4",
+       "dividendo": "26800.00"
+      }
+     ],
+     "fuente": "oficial",
+     "extracto": [
+      {
+       "apu": "GAN",
+       "hit": "01",
+       "combinacion": "04",
+       "dividendo": "$ 8,60"
+      },
+      {
+       "apu": "EXA",
+       "hit": "02",
+       "combinacion": "04-02",
+       "dividendo": "$ 23.875,00"
+      },
+      {
+       "apu": "TRI",
+       "hit": "03",
+       "combinacion": "04-02-03",
+       "dividendo": "$ 94.600,00"
+      },
+      {
+       "apu": "DBL",
+       "hit": "02",
+       "combinacion": "10-04",
+       "dividendo": "$ 26.800,00"
+      }
+     ]
     },
     {
      "nro": 4,
      "hora": "16:00",
      "premio": "UBICA",
-     "estado": "PROGRAMADA",
+     "estado": "RESULTADO_OFICIAL",
      "distancia": 1100,
-     "llegada": [],
-     "dividendos": [],
-     "extracto": []
+     "llegada": [
+      {
+       "puesto": 1,
+       "mandil": "10",
+       "caballo": "Brisca",
+       "jockey": "Guida Lucas"
+      },
+      {
+       "puesto": 2,
+       "mandil": "5",
+       "caballo": "Mariana Dancer",
+       "jockey": "Delli Quadri Ignacio Daniel"
+      },
+      {
+       "puesto": 3,
+       "mandil": "1",
+       "caballo": "Austen",
+       "jockey": "Peralta Jorge Luis"
+      },
+      {
+       "puesto": 4,
+       "mandil": "6",
+       "caballo": "Una Provocona",
+       "jockey": "Weisheim Enrique Carlos Eduardo"
+      },
+      {
+       "puesto": 5,
+       "mandil": "7",
+       "caballo": "My Long Legs",
+       "jockey": "Lencinas Darío Ezequiel"
+      },
+      {
+       "puesto": 6,
+       "mandil": "2",
+       "caballo": "Amiguita Engreida",
+       "jockey": "Gil Santino"
+      },
+      {
+       "puesto": 7,
+       "mandil": "3",
+       "caballo": "Asperisima Queen",
+       "jockey": "Villegas Romina Del Valle"
+      },
+      {
+       "puesto": 8,
+       "mandil": "4",
+       "caballo": "Real Moon Kiss",
+       "jockey": "Leguiza Sergio Alejandro"
+      },
+      {
+       "puesto": 9,
+       "mandil": "9",
+       "caballo": "Woman Edition",
+       "jockey": "Yalet Ángel Irineo"
+      }
+     ],
+     "dividendos": [
+      {
+       "apuesta": "Ganador",
+       "mandil": "10",
+       "dividendo": "4.30"
+      },
+      {
+       "apuesta": "Segundo",
+       "mandil": "10",
+       "dividendo": "2.55"
+      },
+      {
+       "apuesta": "Segundo",
+       "mandil": "5",
+       "dividendo": "2.25"
+      },
+      {
+       "apuesta": "Exacta",
+       "mandil": "10/5",
+       "dividendo": "20525.00"
+      },
+      {
+       "apuesta": "Trifecta",
+       "mandil": "10/5/1",
+       "dividendo": "48375.00"
+      },
+      {
+       "apuesta": "Doble",
+       "mandil": "4/10",
+       "dividendo": "52800.00"
+      },
+      {
+       "apuesta": "Cuaterna",
+       "mandil": "6/10/4/10",
+       "dividendo": "234200.00"
+      }
+     ],
+     "extracto": [
+      {
+       "apu": "GAN",
+       "hit": "01",
+       "combinacion": "10",
+       "dividendo": "$ 4,30"
+      },
+      {
+       "apu": "SEG",
+       "hit": "01",
+       "combinacion": "10",
+       "dividendo": "$ 2,55"
+      },
+      {
+       "apu": "",
+       "hit": "01",
+       "combinacion": "05",
+       "dividendo": "$ 2,25"
+      },
+      {
+       "apu": "EXA",
+       "hit": "02",
+       "combinacion": "10-05",
+       "dividendo": "$ 20.525,00"
+      },
+      {
+       "apu": "TRI",
+       "hit": "03",
+       "combinacion": "10-05-01",
+       "dividendo": "$ 48.375,00"
+      },
+      {
+       "apu": "DBL",
+       "hit": "02",
+       "combinacion": "04-10",
+       "dividendo": "$ 52.800,00"
+      },
+      {
+       "apu": "CTA",
+       "hit": "04",
+       "combinacion": "06-10-04-10",
+       "dividendo": "$ 234.200,00"
+      }
+     ],
+     "fuente": "turfpremium"
     },
     {
      "nro": 5,
      "hora": "16:30",
      "premio": "BAHAMA",
-     "estado": "PROGRAMADA",
+     "estado": "RESULTADO_OFICIAL",
      "distancia": 1600,
-     "llegada": [],
-     "dividendos": [],
-     "extracto": []
+     "llegada": [
+      {
+       "puesto": 1,
+       "mandil": "5",
+       "caballo": "El Rojo Punzo",
+       "jockey": "Aguirre Walter Ariel"
+      },
+      {
+       "puesto": 2,
+       "mandil": "4",
+       "caballo": "Leon Win",
+       "jockey": "Torres Maldonado Wilfrido Andrés"
+      },
+      {
+       "puesto": 3,
+       "mandil": "7",
+       "caballo": "Murmullo",
+       "jockey": "Sosa Miguel Ángel Omar"
+      },
+      {
+       "puesto": 4,
+       "mandil": "6",
+       "caballo": "Emerit Hit",
+       "jockey": "Peralta Jorge Luis"
+      },
+      {
+       "puesto": 5,
+       "mandil": "3",
+       "caballo": "Better Now",
+       "jockey": "Arias Daniel Eduardo"
+      },
+      {
+       "puesto": 6,
+       "mandil": "8",
+       "caballo": "El Mercho",
+       "jockey": "Rivarola Juan Cruz"
+      }
+     ],
+     "dividendos": [
+      {
+       "apuesta": "Ganador",
+       "mandil": "5",
+       "dividendo": "9.85"
+      },
+      {
+       "apuesta": "Segundo",
+       "mandil": "5",
+       "dividendo": "2.75"
+      },
+      {
+       "apuesta": "Segundo",
+       "mandil": "4",
+       "dividendo": "1.15"
+      },
+      {
+       "apuesta": "Exacta",
+       "mandil": "5/4",
+       "dividendo": "15225.00"
+      },
+      {
+       "apuesta": "Trifecta",
+       "mandil": "5/4/7",
+       "dividendo": "91575.00"
+      },
+      {
+       "apuesta": "Doble",
+       "mandil": "10/5",
+       "dividendo": "66800.00"
+      },
+      {
+       "apuesta": "Cuaterna",
+       "mandil": "10/4/10/5",
+       "dividendo": "2747000.00"
+      }
+     ],
+     "extracto": [
+      {
+       "apu": "GAN",
+       "hit": "01",
+       "combinacion": "05",
+       "dividendo": "$ 9,85"
+      },
+      {
+       "apu": "SEG",
+       "hit": "01",
+       "combinacion": "05",
+       "dividendo": "$ 2,75"
+      },
+      {
+       "apu": "",
+       "hit": "01",
+       "combinacion": "04",
+       "dividendo": "$ 1,15"
+      },
+      {
+       "apu": "EXA",
+       "hit": "02",
+       "combinacion": "05-04",
+       "dividendo": "$ 15.225,00"
+      },
+      {
+       "apu": "TRI",
+       "hit": "03",
+       "combinacion": "05-04-07",
+       "dividendo": "$ 91.575,00"
+      },
+      {
+       "apu": "DBL",
+       "hit": "02",
+       "combinacion": "10-05",
+       "dividendo": "$ 66.800,00"
+      },
+      {
+       "apu": "CTA",
+       "hit": "04",
+       "combinacion": "10-04-10-05",
+       "dividendo": "$ 2.747.000,00"
+      }
+     ],
+     "fuente": "turfpremium"
     },
     {
      "nro": 6,
      "hora": "17:00",
      "premio": "BAMBELLO",
-     "estado": "PROGRAMADA",
+     "estado": "RESULTADO_OFICIAL",
      "distancia": 1700,
-     "llegada": [],
-     "dividendos": [],
-     "extracto": []
+     "llegada": [
+      {
+       "puesto": 1,
+       "mandil": "3",
+       "caballo": "Gene Takavic",
+       "jockey": "Peralta Jorge Luis"
+      },
+      {
+       "puesto": 2,
+       "mandil": "10",
+       "caballo": "Southampton",
+       "jockey": "Cabrera Aníbal José"
+      },
+      {
+       "puesto": 3,
+       "mandil": "11",
+       "caballo": "Kripto Star",
+       "jockey": "Yalet Ángel Irineo"
+      },
+      {
+       "puesto": 4,
+       "mandil": "1",
+       "caballo": "Kico De Triomphe",
+       "jockey": "Weisheim Enrique Carlos Eduardo"
+      },
+      {
+       "puesto": 5,
+       "mandil": "8",
+       "caballo": "Wind Rocket",
+       "jockey": "Villagra Raúl Eduardo"
+      },
+      {
+       "puesto": 6,
+       "mandil": "6",
+       "caballo": "Solo Estoy Jugando",
+       "jockey": "Rivarola Juan Cruz"
+      },
+      {
+       "puesto": 7,
+       "mandil": "7",
+       "caballo": "Miro Dubai",
+       "jockey": "Arias Daniel Eduardo"
+      },
+      {
+       "puesto": 8,
+       "mandil": "9",
+       "caballo": "Mundo Libre",
+       "jockey": "Gallego Ariel Arnaldo"
+      },
+      {
+       "puesto": 9,
+       "mandil": "5",
+       "caballo": "Major Mancake",
+       "jockey": "Mansilla Gonzalo Lautaro"
+      }
+     ],
+     "dividendos": [
+      {
+       "apuesta": "Ganador",
+       "mandil": "3",
+       "dividendo": "5.25"
+      },
+      {
+       "apuesta": "Segundo",
+       "mandil": "3",
+       "dividendo": "2.85"
+      },
+      {
+       "apuesta": "Segundo",
+       "mandil": "10",
+       "dividendo": "2.45"
+      },
+      {
+       "apuesta": "Exacta",
+       "mandil": "3/10",
+       "dividendo": "19275.00"
+      },
+      {
+       "apuesta": "Trifecta",
+       "mandil": "3/10/11",
+       "dividendo": "114325.00"
+      },
+      {
+       "apuesta": "Doble",
+       "mandil": "5/3",
+       "dividendo": "66650.00"
+      }
+     ],
+     "extracto": [
+      {
+       "apu": "GAN",
+       "hit": "01",
+       "combinacion": "03",
+       "dividendo": "$ 5,25"
+      },
+      {
+       "apu": "SEG",
+       "hit": "01",
+       "combinacion": "03",
+       "dividendo": "$ 2,85"
+      },
+      {
+       "apu": "",
+       "hit": "01",
+       "combinacion": "10",
+       "dividendo": "$ 2,45"
+      },
+      {
+       "apu": "EXA",
+       "hit": "02",
+       "combinacion": "03-10",
+       "dividendo": "$ 19.275,00"
+      },
+      {
+       "apu": "TRI",
+       "hit": "03",
+       "combinacion": "03-10-11",
+       "dividendo": "$ 114.325,00"
+      },
+      {
+       "apu": "DBL",
+       "hit": "02",
+       "combinacion": "05-03",
+       "dividendo": "$ 66.650,00"
+      }
+     ],
+     "fuente": "turfpremium"
     },
     {
      "nro": 7,
      "hora": "17:30",
      "premio": "THOM",
-     "estado": "PROGRAMADA",
+     "estado": "RESULTADO_OFICIAL",
      "distancia": 1000,
-     "llegada": [],
-     "dividendos": [],
-     "extracto": []
+     "llegada": [
+      {
+       "puesto": 1,
+       "mandil": "2",
+       "caballo": "Cantori",
+       "jockey": "Delli Quadri Matías Humberto"
+      },
+      {
+       "puesto": 2,
+       "mandil": "4",
+       "caballo": "Tarsico Runner",
+       "jockey": "Arreguy Francisco Agustín"
+      },
+      {
+       "puesto": 3,
+       "mandil": "10",
+       "caballo": "Gian Edition",
+       "jockey": "Guida Joaquín"
+      },
+      {
+       "puesto": 4,
+       "mandil": "9",
+       "caballo": "Ultimo Beso",
+       "jockey": "Peralta Jorge Luis"
+      },
+      {
+       "puesto": 5,
+       "mandil": "7",
+       "caballo": "Last Word",
+       "jockey": "Jeréz Raúl Alberto"
+      },
+      {
+       "puesto": 6,
+       "mandil": "8",
+       "caballo": "Thorin",
+       "jockey": "Lencinas Darío Ezequiel"
+      },
+      {
+       "puesto": 7,
+       "mandil": "6",
+       "caballo": "Torrente",
+       "jockey": "Weisheim Enrique Carlos Eduardo"
+      },
+      {
+       "puesto": 8,
+       "mandil": "1",
+       "caballo": "Empiric Boy",
+       "jockey": "Mansilla Gonzalo Lautaro"
+      }
+     ],
+     "dividendos": [
+      {
+       "apuesta": "Ganador",
+       "mandil": "2",
+       "dividendo": "2.40"
+      },
+      {
+       "apuesta": "Segundo",
+       "mandil": "2",
+       "dividendo": "2.25"
+      },
+      {
+       "apuesta": "Segundo",
+       "mandil": "4",
+       "dividendo": "1.70"
+      },
+      {
+       "apuesta": "Exacta",
+       "mandil": "2/4",
+       "dividendo": "4825.00"
+      },
+      {
+       "apuesta": "Trifecta",
+       "mandil": "2/4/10",
+       "dividendo": "13675.00"
+      },
+      {
+       "apuesta": "Doble",
+       "mandil": "3/2",
+       "dividendo": "11100.00"
+      },
+      {
+       "apuesta": "Cuaterna",
+       "mandil": "10/5/3/2",
+       "dividendo": "1250550.00"
+      }
+     ],
+     "extracto": [
+      {
+       "apu": "GAN",
+       "hit": "01",
+       "combinacion": "02",
+       "dividendo": "$ 2,40"
+      },
+      {
+       "apu": "SEG",
+       "hit": "01",
+       "combinacion": "02",
+       "dividendo": "$ 2,25"
+      },
+      {
+       "apu": "",
+       "hit": "01",
+       "combinacion": "04",
+       "dividendo": "$ 1,70"
+      },
+      {
+       "apu": "EXA",
+       "hit": "02",
+       "combinacion": "02-04",
+       "dividendo": "$ 4.825,00"
+      },
+      {
+       "apu": "TRI",
+       "hit": "03",
+       "combinacion": "02-04-10",
+       "dividendo": "$ 13.675,00"
+      },
+      {
+       "apu": "DBL",
+       "hit": "02",
+       "combinacion": "03-02",
+       "dividendo": "$ 11.100,00"
+      },
+      {
+       "apu": "CTA",
+       "hit": "04",
+       "combinacion": "10-05-03-02",
+       "dividendo": "$ 1.250.550,00"
+      }
+     ],
+     "fuente": "turfpremium"
     },
     {
      "nro": 8,
