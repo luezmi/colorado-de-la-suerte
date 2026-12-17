@@ -1246,14 +1246,14 @@ else{window.open("https://www.mercadopago.com.ar/","_blank")}return false}
           <div class="head">
             
             <h2>Las cabezas del día, en nuestro cartel.</h2>
-            <p class="head__sub x-updated">Actualizado: jueves 17/12/2026, 15:32</p>
+            <p class="head__sub x-updated">Actualizado: jueves 17/12/2026, 18:40</p>
           </div>
           <div>
             <p class="x-hint">Tocá un número para ver los 20 premios</p>
             <p class="x-past" id="q-past" hidden><span class="chip chip--solid" id="q-past-label"></span><button type="button" class="x-histback" id="q-today">Volver a hoy</button></p>
             <div class="x-signscroll">
               <div class="x-sign" id="q-sign">
-                <img src="cartel_cabezas_sitio.jpg?v=1797542027" width="1376" height="849" alt="Cartel de la agencia con las cabezas del día del jueves 17/12/2026, sorteos Previa, Primera, Matutina, Vespertina y Nocturna: Ciudad, Provincia, Córdoba, Santa Fe, Entre Ríos, Mendoza y Uruguaya" data-fecha="" />
+                <img src="cartel_cabezas_sitio.jpg?v=20261217-1825" width="1376" height="849" alt="Cartel de la agencia con las cabezas del día del jueves 17/12/2026, sorteos Previa, Primera, Matutina, Vespertina y Nocturna: Ciudad, Provincia, Córdoba, Santa Fe, Entre Ríos, Mendoza y Uruguaya" data-fecha="" />
                 <img src="cartel_2026-12-15.jpg?v=20261215-2130" width="1376" height="849" alt="Cartel de la agencia con las cabezas del martes 15/12/2026" data-fecha="2026-12-15" loading="lazy" hidden />
                 <img src="cartel_2026-12-14.jpg?v=20261215-2130" width="1376" height="849" alt="Cartel de la agencia con las cabezas del lunes 14/12/2026" data-fecha="2026-12-14" loading="lazy" hidden />
                 <img src="cartel_2026-12-12.jpg?v=20261215-2130" width="1376" height="849" alt="Cartel de la agencia con las cabezas del sábado 12/12/2026" data-fecha="2026-12-12" loading="lazy" hidden />
@@ -1554,7 +1554,7 @@ else{window.open("https://www.mercadopago.com.ar/","_blank")}return false}
     <script type="application/json" id="x-historial-juegos-data" src="historial_juegos.json"></script>
     <script>
       // Resultados de la quiniela: reemplazá estos números cada día (20 premios por sorteo, en orden).
-      // Jueves 17/12/2026, 15:32: Previa y Primera completas en las seis loterías; Matutina completa salvo Santa Fe (solo la cabeza); Uruguaya Matutina completa. Arrays de 20 premios en orden; "" = premio sin dato (se muestra "—"); [] = sin datos.
+      // Jueves 17/12/2026, 18:40: Previa, Primera y Matutina completas (Uruguaya Matutina incluida); Vespertina completa salvo Provincia (sin datos). Arrays de 20 premios en orden; "" = premio sin dato (se muestra "—"); [] = sin datos.
       var LETRAS_IMG = {"Previa": "KSXX", "Primera": "FYYZ", "Matutina": "EIIX", "Vespertina": "EEHH"};
     var RESULTADOS = {
         "Ciudad": {
@@ -1626,25 +1626,25 @@ else{window.open("https://www.mercadopago.com.ar/","_blank")}return false}
           ],
           "Vespertina": [
             "8403",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            ""
+            "7991",
+            "7718",
+            "6310",
+            "2816",
+            "5853",
+            "9360",
+            "1210",
+            "3810",
+            "6490",
+            "8409",
+            "4218",
+            "6141",
+            "7764",
+            "4218",
+            "0408",
+            "2796",
+            "7910",
+            "2464",
+            "7878"
           ]
         },
         "Provincia": {
@@ -1714,28 +1714,7 @@ else{window.open("https://www.mercadopago.com.ar/","_blank")}return false}
             "6470",
             "4782"
           ],
-          "Vespertina": [
-            "1120",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            ""
-          ]
+          "Vespertina": []
         },
         "Córdoba": {
           "Previa": [
@@ -1806,25 +1785,25 @@ else{window.open("https://www.mercadopago.com.ar/","_blank")}return false}
           ],
           "Vespertina": [
             "6030",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            ""
+            "0339",
+            "8808",
+            "6788",
+            "9062",
+            "9960",
+            "8344",
+            "9490",
+            "3293",
+            "5365",
+            "8984",
+            "2813",
+            "0596",
+            "1911",
+            "7803",
+            "6578",
+            "9159",
+            "3174",
+            "1977",
+            "2993"
           ]
         },
         "Santa Fe": {
@@ -1874,47 +1853,47 @@ else{window.open("https://www.mercadopago.com.ar/","_blank")}return false}
           ],
           "Matutina": [
             "4231",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            ""
+            "8683",
+            "5591",
+            "2918",
+            "4799",
+            "0084",
+            "0419",
+            "7746",
+            "0411",
+            "5429",
+            "4439",
+            "7185",
+            "7906",
+            "4130",
+            "9090",
+            "0204",
+            "3694",
+            "7252",
+            "9074",
+            "0835"
           ],
           "Vespertina": [
             "7588",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            ""
+            "5832",
+            "5877",
+            "5273",
+            "4729",
+            "2191",
+            "1685",
+            "3332",
+            "8189",
+            "8885",
+            "9121",
+            "7820",
+            "0542",
+            "1300",
+            "7306",
+            "7265",
+            "8238",
+            "9263",
+            "2695",
+            "0677"
           ]
         },
         "Entre Ríos": {
@@ -1986,25 +1965,25 @@ else{window.open("https://www.mercadopago.com.ar/","_blank")}return false}
           ],
           "Vespertina": [
             "2408",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            ""
+            "7314",
+            "6869",
+            "0226",
+            "2716",
+            "6315",
+            "5573",
+            "4612",
+            "8188",
+            "7152",
+            "7083",
+            "0687",
+            "5803",
+            "3654",
+            "7291",
+            "7865",
+            "0080",
+            "2277",
+            "5110",
+            "5826"
           ]
         },
         "Mendoza": {
@@ -2073,6 +2052,28 @@ else{window.open("https://www.mercadopago.com.ar/","_blank")}return false}
             "9704",
             "7913",
             "7503"
+          ],
+          "Vespertina": [
+            "9533",
+            "2392",
+            "8056",
+            "7380",
+            "9773",
+            "6014",
+            "9306",
+            "4297",
+            "1008",
+            "5981",
+            "5901",
+            "5522",
+            "8934",
+            "5007",
+            "7900",
+            "6205",
+            "1528",
+            "4304",
+            "0632",
+            "8904"
           ]
         },
         "Uruguaya": {
@@ -3274,7 +3275,7 @@ else{window.open("https://www.mercadopago.com.ar/","_blank")}return false}
       })();
     </script>
     <script type="application/json" id="x-carreras-data">{
- "actualizado": "2026-12-17 18:13",
+ "actualizado": "2026-12-17 18:33",
  "hipodromos": {
   "San Isidro": null,
   "Palermo": null,
@@ -4335,11 +4336,31 @@ else{window.open("https://www.mercadopago.com.ar/","_blank")}return false}
      "nro": 9,
      "hora": "18:30",
      "premio": "RESILENCIA",
-     "estado": "PROGRAMADA",
+     "estado": "RESULTADO_OFICIAL",
      "distancia": 1200,
-     "llegada": [],
+     "llegada": [
+      {
+       "puesto": 1,
+       "mandil": "3",
+       "caballo": "Capitana Lider",
+       "jockey": "Gil Santino"
+      },
+      {
+       "puesto": 2,
+       "mandil": "4",
+       "caballo": "Jump Sar",
+       "jockey": "Delli Quadri Matías Humberto"
+      },
+      {
+       "puesto": 3,
+       "mandil": "7",
+       "caballo": "Hechicera Lu",
+       "jockey": "Chaves Urbano José"
+      }
+     ],
      "dividendos": [],
-     "extracto": []
+     "extracto": [],
+     "fuente": "turfpremium"
     },
     {
      "nro": 10,
