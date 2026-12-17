@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-17 17:40",
+ "actualizado": "2026-12-17 18:03",
  "hipodromos": {
   "San Isidro": null,
   "Palermo": null,
@@ -920,11 +920,67 @@
      "nro": 8,
      "hora": "18:00",
      "premio": "CONSTA",
-     "estado": "PROGRAMADA",
+     "estado": "RESULTADO_OFICIAL",
      "distancia": 1400,
-     "llegada": [],
+     "llegada": [
+      {
+       "puesto": 1,
+       "mandil": "9",
+       "caballo": "Li Fabin",
+       "jockey": "Muñiz Maximo J."
+      },
+      {
+       "puesto": 2,
+       "mandil": "10",
+       "caballo": "Stella Prize",
+       "jockey": "Paredes Luciano Alberto"
+      },
+      {
+       "puesto": 3,
+       "mandil": "1",
+       "caballo": "Diamondtte",
+       "jockey": "Díaz Isaias Andrés"
+      },
+      {
+       "puesto": 4,
+       "mandil": "8",
+       "caballo": "Teresa Aurora",
+       "jockey": "Yalet Ángel Irineo"
+      },
+      {
+       "puesto": 5,
+       "mandil": "4",
+       "caballo": "La Invidiada",
+       "jockey": "Muñiz Matías Jesús"
+      },
+      {
+       "puesto": 6,
+       "mandil": "5",
+       "caballo": "Irenia",
+       "jockey": "Sosa Miguel Ángel Omar"
+      },
+      {
+       "puesto": 7,
+       "mandil": "3",
+       "caballo": "Cara Ciao",
+       "jockey": "Paiz Leandro Javier"
+      },
+      {
+       "puesto": 8,
+       "mandil": "7",
+       "caballo": "La De Nora",
+       "jockey": "Martínez Elías Daniel"
+      },
+      {
+       "puesto": 9,
+       "mandil": "6",
+       "caballo": "Santa Titina",
+       "jockey": "Arias Daniel Eduardo"
+      }
+     ],
      "dividendos": [],
-     "extracto": []
+     "extracto": [],
+     "fuente": "turfpremium"
     },
     {
      "nro": 9,
