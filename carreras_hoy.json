@@ -321,9 +321,55 @@
        "jockey": "Paoloni Juan Pablo"
       }
      ],
-     "dividendos": [],
-     "extracto": [],
-     "fuente": "turfpremium"
+     "dividendos": [
+      {
+       "apuesta": "Ganador",
+       "mandil": "4",
+       "dividendo": "8.60"
+      },
+      {
+       "apuesta": "Exacta",
+       "mandil": "4/2",
+       "dividendo": "23875.00"
+      },
+      {
+       "apuesta": "Trifecta",
+       "mandil": "4/2/3",
+       "dividendo": "94600.00"
+      },
+      {
+       "apuesta": "Doble",
+       "mandil": "10/4",
+       "dividendo": "26800.00"
+      }
+     ],
+     "fuente": "oficial",
+     "extracto": [
+      {
+       "apu": "GAN",
+       "hit": "01",
+       "combinacion": "04",
+       "dividendo": "$ 8,60"
+      },
+      {
+       "apu": "EXA",
+       "hit": "02",
+       "combinacion": "04-02",
+       "dividendo": "$ 23.875,00"
+      },
+      {
+       "apu": "TRI",
+       "hit": "03",
+       "combinacion": "04-02-03",
+       "dividendo": "$ 94.600,00"
+      },
+      {
+       "apu": "DBL",
+       "hit": "02",
+       "combinacion": "10-04",
+       "dividendo": "$ 26.800,00"
+      }
+     ]
     },
     {
      "nro": 4,
