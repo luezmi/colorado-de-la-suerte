@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-17 16:41",
+ "actualizado": "2026-12-17 17:03",
  "hipodromos": {
   "San Isidro": null,
   "Palermo": null,
@@ -601,11 +601,67 @@
      "nro": 6,
      "hora": "17:00",
      "premio": "BAMBELLO",
-     "estado": "PROGRAMADA",
+     "estado": "RESULTADO_OFICIAL",
      "distancia": 1700,
-     "llegada": [],
+     "llegada": [
+      {
+       "puesto": 1,
+       "mandil": "3",
+       "caballo": "Gene Takavic",
+       "jockey": "Peralta Jorge Luis"
+      },
+      {
+       "puesto": 2,
+       "mandil": "10",
+       "caballo": "Southampton",
+       "jockey": "Cabrera Aníbal José"
+      },
+      {
+       "puesto": 3,
+       "mandil": "11",
+       "caballo": "Kripto Star",
+       "jockey": "Yalet Ángel Irineo"
+      },
+      {
+       "puesto": 4,
+       "mandil": "1",
+       "caballo": "Kico De Triomphe",
+       "jockey": "Weisheim Enrique Carlos Eduardo"
+      },
+      {
+       "puesto": 5,
+       "mandil": "8",
+       "caballo": "Wind Rocket",
+       "jockey": "Villagra Raúl Eduardo"
+      },
+      {
+       "puesto": 6,
+       "mandil": "6",
+       "caballo": "Solo Estoy Jugando",
+       "jockey": "Rivarola Juan Cruz"
+      },
+      {
+       "puesto": 7,
+       "mandil": "7",
+       "caballo": "Miro Dubai",
+       "jockey": "Arias Daniel Eduardo"
+      },
+      {
+       "puesto": 8,
+       "mandil": "9",
+       "caballo": "Mundo Libre",
+       "jockey": "Gallego Ariel Arnaldo"
+      },
+      {
+       "puesto": 9,
+       "mandil": "5",
+       "caballo": "Major Mancake",
+       "jockey": "Mansilla Gonzalo Lautaro"
+      }
+     ],
      "dividendos": [],
-     "extracto": []
+     "extracto": [],
+     "fuente": "turfpremium"
     },
     {
      "nro": 7,
