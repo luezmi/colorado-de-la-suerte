@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-17 16:33",
+ "actualizado": "2026-12-17 16:40",
  "hipodromos": {
   "San Isidro": null,
   "Palermo": null,
@@ -479,15 +479,15 @@
      "llegada": [
       {
        "puesto": 1,
-       "mandil": "4",
-       "caballo": "Leon Win",
-       "jockey": "Torres Maldonado Wilfrido Andrés"
-      },
-      {
-       "puesto": 1,
        "mandil": "5",
        "caballo": "El Rojo Punzo",
        "jockey": "Aguirre Walter Ariel"
+      },
+      {
+       "puesto": 2,
+       "mandil": "4",
+       "caballo": "Leon Win",
+       "jockey": "Torres Maldonado Wilfrido Andrés"
       },
       {
        "puesto": 3,
@@ -506,6 +506,12 @@
        "mandil": "3",
        "caballo": "Better Now",
        "jockey": "Arias Daniel Eduardo"
+      },
+      {
+       "puesto": 6,
+       "mandil": "8",
+       "caballo": "El Mercho",
+       "jockey": "Rivarola Juan Cruz"
       }
      ],
      "dividendos": [],
