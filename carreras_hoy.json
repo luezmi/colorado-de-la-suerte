@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-17 20:19",
+ "actualizado": "2026-12-17 20:21",
  "hipodromos": {
   "San Isidro": null,
   "Palermo": null,
@@ -1705,6 +1705,18 @@
        "mandil": "3",
        "caballo": "Candy Rea",
        "jockey": "Paredes Luciano Alberto"
+      },
+      {
+       "puesto": 12,
+       "mandil": "2",
+       "caballo": "Candy Kid",
+       "jockey": "Sotelo Pablo Camacho"
+      },
+      {
+       "puesto": 13,
+       "mandil": "10",
+       "caballo": "Tipico Chico",
+       "jockey": "Cavallaro Jorge Emiliano"
       }
      ],
      "dividendos": [
