@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-17 20:21",
+ "actualizado": "2026-12-17 20:35",
  "hipodromos": {
   "San Isidro": null,
   "Palermo": null,
@@ -1828,11 +1828,25 @@
      "nro": 13,
      "hora": "20:30",
      "premio": "COCOA CREAM",
-     "estado": "PROGRAMADA",
+     "estado": "RESULTADO_OFICIAL",
      "distancia": 1200,
-     "llegada": [],
+     "llegada": [
+      {
+       "puesto": 1,
+       "mandil": "10",
+       "caballo": "Soñadora Ride",
+       "jockey": "Gil Santino"
+      },
+      {
+       "puesto": 2,
+       "mandil": "11",
+       "caballo": "Primera Eva",
+       "jockey": "Villegas Romina Del Valle"
+      }
+     ],
      "dividendos": [],
-     "extracto": []
+     "extracto": [],
+     "fuente": "turfpremium"
     }
    ]
   }
