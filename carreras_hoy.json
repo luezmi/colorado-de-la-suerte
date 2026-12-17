@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-17 15:16",
+ "actualizado": "2026-12-17 15:17",
  "hipodromos": {
   "San Isidro": null,
   "Palermo": null,
@@ -128,6 +128,18 @@
        "mandil": "4",
        "caballo": "Me Mentiste",
        "jockey": "Albornoz Marcos Nicolás"
+      },
+      {
+       "puesto": 8,
+       "mandil": "1",
+       "caballo": "El Zapatero Key",
+       "jockey": "Diestra Ballarre Juan Bautista"
+      },
+      {
+       "puesto": 9,
+       "mandil": "7",
+       "caballo": "Magic Vision",
+       "jockey": "Torres Roberto Manuel"
       }
      ],
      "dividendos": [],
