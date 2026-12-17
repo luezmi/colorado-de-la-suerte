@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-17 20:35",
+ "actualizado": "2026-12-17 20:41",
  "hipodromos": {
   "San Isidro": null,
   "Palermo": null,
@@ -1842,6 +1842,66 @@
        "mandil": "11",
        "caballo": "Primera Eva",
        "jockey": "Villegas Romina Del Valle"
+      },
+      {
+       "puesto": 3,
+       "mandil": "15",
+       "caballo": "Pelusa Feroz",
+       "jockey": "Benítez Vera Jorge Ramón"
+      },
+      {
+       "puesto": 4,
+       "mandil": "16",
+       "caballo": "Bonpensiera",
+       "jockey": "Guida Lucas"
+      },
+      {
+       "puesto": 5,
+       "mandil": "4",
+       "caballo": "Tiffany Breakfast",
+       "jockey": "Cabrera Aníbal José"
+      },
+      {
+       "puesto": 5,
+       "mandil": "13",
+       "caballo": "Miss Sixties",
+       "jockey": "Díaz Isaias Andrés"
+      },
+      {
+       "puesto": 7,
+       "mandil": "5",
+       "caballo": "Costa Fortuna",
+       "jockey": "Fernández Mario Enrique"
+      },
+      {
+       "puesto": 8,
+       "mandil": "14",
+       "caballo": "Irish Flag",
+       "jockey": "Rivarola Juan Cruz"
+      },
+      {
+       "puesto": 9,
+       "mandil": "19",
+       "caballo": "Volkania",
+       "jockey": "Jeréz Raúl Alberto"
+      },
+      {
+       "puesto": 10,
+       "mandil": "12",
+       "caballo": "Fuera Del Aire",
+       "jockey": "Mendez Kevin Emmanuel"
+      },
+      {
+       "puesto": 11,
+       "mandil": "17",
+       "caballo": "Tu Gracia Gitana",
+       "jockey": "Weisheim Enrique Carlos Eduardo"
+      },
+      {
+       "puesto": 12,
+       "mandil": "3",
+       "caballo": "Bay View",
+       "jockey": "Bascuñan Rodrigo Daniel"
       }
      ],
      "dividendos": [],
