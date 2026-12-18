@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-18 19:26",
+ "actualizado": "2026-12-18 19:27",
  "hipodromos": {
   "San Isidro": {
    "hipodromo": "San Isidro",
@@ -1817,6 +1817,42 @@
        "mandil": "8",
        "caballo": "Glorioso Luhuk",
        "jockey": "Espinoza José Del Jesús"
+      },
+      {
+       "puesto": 4,
+       "mandil": "11",
+       "caballo": "Ad Maiora",
+       "jockey": "Peralta Jorge Luis"
+      },
+      {
+       "puesto": 5,
+       "mandil": "7",
+       "caballo": "Harte Bret",
+       "jockey": "Maidana Thomas"
+      },
+      {
+       "puesto": 6,
+       "mandil": "9",
+       "caballo": "Pride And Love",
+       "jockey": "Veliz Jeremías Raúl"
+      },
+      {
+       "puesto": 8,
+       "mandil": "1",
+       "caballo": "My Wrecker",
+       "jockey": "Yalet Ángel Irineo"
+      },
+      {
+       "puesto": 9,
+       "mandil": "2",
+       "caballo": "Grand Cat",
+       "jockey": "Fernandes Goncalves Francisco"
+      },
+      {
+       "puesto": 10,
+       "mandil": "12",
+       "caballo": "Tio Sha",
+       "jockey": "Bascuñan Rodrigo Daniel"
       }
      ],
      "dividendos": [],
