@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-18 17:16",
+ "actualizado": "2026-12-18 17:23",
  "hipodromos": {
   "San Isidro": {
    "hipodromo": "San Isidro",
@@ -1119,8 +1119,87 @@
        "jockey": "Monasterolo Iván Eduardo"
       }
      ],
-     "dividendos": [],
-     "extracto": [],
+     "dividendos": [
+      {
+       "apuesta": "Ganador",
+       "mandil": "2",
+       "dividendo": "1.40"
+      },
+      {
+       "apuesta": "Segundo",
+       "mandil": "2",
+       "dividendo": "1.10"
+      },
+      {
+       "apuesta": "Segundo",
+       "mandil": "3",
+       "dividendo": "1.10"
+      },
+      {
+       "apuesta": "Exacta",
+       "mandil": "2/3",
+       "dividendo": "6100.00"
+      },
+      {
+       "apuesta": "Trifecta",
+       "mandil": "2/3/4",
+       "dividendo": "11400.00"
+      },
+      {
+       "apuesta": "Doble",
+       "mandil": "12/2",
+       "dividendo": "21600.00"
+      },
+      {
+       "apuesta": "5y6",
+       "mandil": "8/4/6/1/12/2",
+       "dividendo": "1236750.00"
+      }
+     ],
+     "extracto": [
+      {
+       "apu": "GAN",
+       "hit": "01",
+       "combinacion": "02",
+       "dividendo": "$ 1,40"
+      },
+      {
+       "apu": "SEG",
+       "hit": "01",
+       "combinacion": "02",
+       "dividendo": "$ 1,10"
+      },
+      {
+       "apu": "",
+       "hit": "01",
+       "combinacion": "03",
+       "dividendo": "$ 1,10"
+      },
+      {
+       "apu": "EXA",
+       "hit": "02",
+       "combinacion": "02-03",
+       "dividendo": "$ 6.100,00"
+      },
+      {
+       "apu": "TRI",
+       "hit": "03",
+       "combinacion": "02-03-04",
+       "dividendo": "$ 11.400,00"
+      },
+      {
+       "apu": "DBL",
+       "hit": "02",
+       "combinacion": "12-02",
+       "dividendo": "$ 21.600,00"
+      },
+      {
+       "apu": "5Y6",
+       "hit": "06",
+       "combinacion": "08-04-06-01-12-02",
+       "dividendo": "$ 1.236.750,00"
+      }
+     ],
      "fuente": "turfpremium"
     },
     {
