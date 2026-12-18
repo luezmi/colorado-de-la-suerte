@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-18 18:03",
+ "actualizado": "2026-12-18 18:05",
  "hipodromos": {
   "San Isidro": {
    "hipodromo": "San Isidro",
@@ -1271,21 +1271,21 @@
       },
       {
        "puesto": 11,
-       "mandil": "14",
-       "caballo": "Don Nelson Rock",
-       "jockey": "Valle Martín Javier"
-      },
-      {
-       "puesto": 12,
        "mandil": "10",
        "caballo": "The Great Ful",
        "jockey": "Cabrera Aníbal José"
       },
       {
-       "puesto": 13,
+       "puesto": 12,
        "mandil": "9",
        "caballo": "Temido Pais",
        "jockey": "Aserito Rodríguez Maximiliano"
+      },
+      {
+       "puesto": 13,
+       "mandil": "14",
+       "caballo": "Don Nelson Rock",
+       "jockey": "Valle Martín Javier"
       }
      ],
      "dividendos": [
@@ -1424,7 +1424,7 @@
        "dividendo": "$ 3.000.000,00"
       }
      ],
-     "fuente": "turfpremium"
+     "fuente": "oficial"
     },
     {
      "nro": 9,
