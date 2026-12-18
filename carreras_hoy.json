@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-18 14:18",
+ "actualizado": "2026-12-18 14:38",
  "hipodromos": {
   "San Isidro": {
    "hipodromo": "San Isidro",
@@ -172,11 +172,49 @@
      "nro": 2,
      "hora": "14:30",
      "premio": "PREMIO TRY TWICE 2015  (ALTERNATIVA) (OPCIONAL)",
-     "estado": "PROGRAMADA",
+     "estado": "RESULTADO_OFICIAL",
      "distancia": 1200,
-     "llegada": [],
+     "llegada": [
+      {
+       "puesto": 1,
+       "mandil": "8",
+       "caballo": "La Dada",
+       "jockey": "Miranda Thomas Emanuel"
+      },
+      {
+       "puesto": 2,
+       "mandil": "3",
+       "caballo": "Fire Essence",
+       "jockey": "Villagra Juan Cruz"
+      },
+      {
+       "puesto": 3,
+       "mandil": "6",
+       "caballo": "Wi Cristalina",
+       "jockey": "Schneider María Eugenia"
+      },
+      {
+       "puesto": 4,
+       "mandil": "5",
+       "caballo": "India Pacifica",
+       "jockey": "Montoya Martín"
+      },
+      {
+       "puesto": 5,
+       "mandil": "2",
+       "caballo": "Maytal",
+       "jockey": "Barrueco Ramiro Rodolfo"
+      },
+      {
+       "puesto": 6,
+       "mandil": "9",
+       "caballo": "Silent Union",
+       "jockey": "Aserito Rodríguez Maximiliano"
+      }
+     ],
      "dividendos": [],
-     "extracto": []
+     "extracto": [],
+     "fuente": "turfpremium"
     },
     {
      "nro": 3,
