@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-18 15:18",
+ "actualizado": "2026-12-18 15:43",
  "hipodromos": {
   "San Isidro": {
    "hipodromo": "San Isidro",
@@ -518,11 +518,19 @@
      "nro": 4,
      "hora": "15:30",
      "premio": "PREMIO DANCING AGAIN 2018  (ALTERNATIVA)",
-     "estado": "PROGRAMADA",
+     "estado": "RESULTADO_OFICIAL",
      "distancia": 1600,
-     "llegada": [],
+     "llegada": [
+      {
+       "puesto": 1,
+       "mandil": "6",
+       "caballo": "Un Sentimiento",
+       "jockey": "Fernandes Goncalves Francisco"
+      }
+     ],
      "dividendos": [],
-     "extracto": []
+     "extracto": [],
+     "fuente": "turfpremium"
     },
     {
      "nro": 5,
