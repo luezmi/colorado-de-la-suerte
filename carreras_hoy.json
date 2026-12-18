@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-18 15:44",
+ "actualizado": "2026-12-18 15:46",
  "hipodromos": {
   "San Isidro": {
    "hipodromo": "San Isidro",
@@ -556,6 +556,36 @@
        "mandil": "4",
        "caballo": "Grandioso Rye",
        "jockey": "Gil Santino"
+      },
+      {
+       "puesto": 7,
+       "mandil": "5",
+       "caballo": "El Cireneo",
+       "jockey": "Carabajal Lucrecia Mariana"
+      },
+      {
+       "puesto": 8,
+       "mandil": "9",
+       "caballo": "Punta Cayasta",
+       "jockey": "Dyke Héctor Ezequiel"
+      },
+      {
+       "puesto": 9,
+       "mandil": "7",
+       "caballo": "Mendigo Y Rey",
+       "jockey": "Cardozo Diego Nicolás"
+      },
+      {
+       "puesto": 10,
+       "mandil": "13",
+       "caballo": "Dejenme Vivir",
+       "jockey": "Miranda Thomas Emanuel"
+      },
+      {
+       "puesto": 11,
+       "mandil": "11",
+       "caballo": "Brenno",
+       "jockey": "Acuña Leo Nicolás"
       }
      ],
      "dividendos": [],
