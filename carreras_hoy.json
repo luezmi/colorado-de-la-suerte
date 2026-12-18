@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-18 18:33",
+ "actualizado": "2026-12-18 18:35",
  "hipodromos": {
   "San Isidro": {
    "hipodromo": "San Isidro",
@@ -1480,19 +1480,13 @@
        "mandil": "6",
        "caballo": "Wild The Grate",
        "jockey": "Lavigna Francisco Jesús"
-      },
-      {
-       "puesto": 9,
-       "mandil": "5",
-       "caballo": "Dickens",
-       "jockey": "Barrueco Ramiro Rodolfo"
       }
      ],
      "dividendos": [
       {
        "apuesta": "Ganador",
        "mandil": "8",
-       "dividendo": "5.75"
+       "dividendo": "4.10"
       },
       {
        "apuesta": "Segundo",
@@ -1531,6 +1525,11 @@
       },
       {
        "apuesta": "Doble",
+       "mandil": "2/5",
+       "dividendo": "13100.00"
+      },
+      {
+       "apuesta": "Doble",
        "mandil": "2/8",
        "dividendo": "292600.00"
       },
@@ -1545,7 +1544,7 @@
        "apu": "GAN",
        "hit": "01",
        "combinacion": "08",
-       "dividendo": "$ 5,75"
+       "dividendo": "$ 4,10"
       },
       {
        "apu": "SEG",
@@ -1598,11 +1597,17 @@
       {
        "apu": "",
        "hit": "02",
+       "combinacion": "02-05",
+       "dividendo": "$ 13.100,00"
+      },
+      {
+       "apu": "",
+       "hit": "02",
        "combinacion": "02-08",
        "dividendo": "$ 292.600,00"
       }
      ],
-     "fuente": "turfpremium"
+     "fuente": "oficial"
     },
     {
      "nro": 10,
