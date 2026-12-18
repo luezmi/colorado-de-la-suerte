@@ -3764,7 +3764,7 @@ tick();dots();getLV();setInterval(function(){tick();dots();},30000);setInterval(
       var id4 = "xq-letras-" + t4, e4 = document.getElementById(id4);
       if (!e4) { e4 = document.createElement("div"); e4.id = id4; e4.className = "x-qlive__n";
         e4.style.left = ((CX[t4] - CW / 2) / W * 100) + "%"; e4.style.width = (CW / W * 100) + "%";
-        e4.style.top = (752 / H * 100) + "%"; e4.style.height = (68 / H * 100) + "%"; e4.style.fontSize = "1em"; e4.style.color = "#b3121b"; e4.style.webkitTextStroke = ".012em #b3121b"; Lr.appendChild(e4); }
+        e4.style.top = (752 / H * 100) + "%"; e4.style.height = (68 / H * 100) + "%"; e4.style.fontSize = "1em"; e4.style.setProperty("color", "#b3121b", "important"); e4.style.setProperty("-webkit-text-stroke", ".012em #b3121b", "important"); Lr.appendChild(e4); }  // Lucas 18/12: rojo con important (Colorado tiene x-xq-contrast que las pintaba negras)
       if (e4.textContent !== LET[t4]) e4.textContent = LET[t4];
     }
     var past = document.getElementById("q-past");
