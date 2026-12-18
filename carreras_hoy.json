@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-18 18:26",
+ "actualizado": "2026-12-18 18:33",
  "hipodromos": {
   "San Isidro": {
    "hipodromo": "San Isidro",
@@ -1488,8 +1488,120 @@
        "jockey": "Barrueco Ramiro Rodolfo"
       }
      ],
-     "dividendos": [],
-     "extracto": [],
+     "dividendos": [
+      {
+       "apuesta": "Ganador",
+       "mandil": "8",
+       "dividendo": "5.75"
+      },
+      {
+       "apuesta": "Segundo",
+       "mandil": "8",
+       "dividendo": "2.50"
+      },
+      {
+       "apuesta": "Segundo",
+       "mandil": "4",
+       "dividendo": "3.75"
+      },
+      {
+       "apuesta": "Tercero",
+       "mandil": "8",
+       "dividendo": "2.45"
+      },
+      {
+       "apuesta": "Tercero",
+       "mandil": "4",
+       "dividendo": "2.55"
+      },
+      {
+       "apuesta": "Tercero",
+       "mandil": "9",
+       "dividendo": "2.85"
+      },
+      {
+       "apuesta": "Exacta",
+       "mandil": "8/4",
+       "dividendo": "104300.00"
+      },
+      {
+       "apuesta": "Trifecta",
+       "mandil": "8/4/9",
+       "dividendo": "547600.00"
+      },
+      {
+       "apuesta": "Doble",
+       "mandil": "2/8",
+       "dividendo": "292600.00"
+      },
+      {
+       "apuesta": "Doble Place",
+       "mandil": "2/4",
+       "dividendo": "13100.00"
+      }
+     ],
+     "extracto": [
+      {
+       "apu": "GAN",
+       "hit": "01",
+       "combinacion": "08",
+       "dividendo": "$ 5,75"
+      },
+      {
+       "apu": "SEG",
+       "hit": "01",
+       "combinacion": "08",
+       "dividendo": "$ 2,50"
+      },
+      {
+       "apu": "",
+       "hit": "01",
+       "combinacion": "04",
+       "dividendo": "$ 3,75"
+      },
+      {
+       "apu": "TER",
+       "hit": "01",
+       "combinacion": "08",
+       "dividendo": "$ 2,45"
+      },
+      {
+       "apu": "",
+       "hit": "01",
+       "combinacion": "04",
+       "dividendo": "$ 2,55"
+      },
+      {
+       "apu": "",
+       "hit": "01",
+       "combinacion": "09",
+       "dividendo": "$ 2,85"
+      },
+      {
+       "apu": "EXA",
+       "hit": "02",
+       "combinacion": "08-04",
+       "dividendo": "$ 104.300,00"
+      },
+      {
+       "apu": "TRI",
+       "hit": "03",
+       "combinacion": "08-04-09",
+       "dividendo": "$ 547.600,00"
+      },
+      {
+       "apu": "DBL",
+       "hit": "02",
+       "combinacion": "02-04",
+       "dividendo": "$ 13.100,00"
+      },
+      {
+       "apu": "",
+       "hit": "02",
+       "combinacion": "02-08",
+       "dividendo": "$ 292.600,00"
+      }
+     ],
      "fuente": "turfpremium"
     },
     {
