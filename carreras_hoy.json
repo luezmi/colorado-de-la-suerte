@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-18 15:43",
+ "actualizado": "2026-12-18 15:44",
  "hipodromos": {
   "San Isidro": {
    "hipodromo": "San Isidro",
@@ -526,6 +526,36 @@
        "mandil": "6",
        "caballo": "Un Sentimiento",
        "jockey": "Fernandes Goncalves Francisco"
+      },
+      {
+       "puesto": 2,
+       "mandil": "12",
+       "caballo": "Tiz Top",
+       "jockey": "Cabrera Aníbal José"
+      },
+      {
+       "puesto": 3,
+       "mandil": "10",
+       "caballo": "Sebi Nik",
+       "jockey": "Ortega Pavón Eduardo"
+      },
+      {
+       "puesto": 4,
+       "mandil": "8",
+       "caballo": "Harry",
+       "jockey": "Velázquez Cristian Ernesto"
+      },
+      {
+       "puesto": 5,
+       "mandil": "3",
+       "caballo": "Dreamway",
+       "jockey": "Alderete Osvaldo Adrián"
+      },
+      {
+       "puesto": 6,
+       "mandil": "4",
+       "caballo": "Grandioso Rye",
+       "jockey": "Gil Santino"
       }
      ],
      "dividendos": [],
