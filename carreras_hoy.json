@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-18 15:47",
+ "actualizado": "2026-12-18 15:54",
  "hipodromos": {
   "San Isidro": {
    "hipodromo": "San Isidro",
@@ -535,15 +535,15 @@
       },
       {
        "puesto": 3,
-       "mandil": "10",
-       "caballo": "Sebi Nik",
-       "jockey": "Ortega Pavón Eduardo"
-      },
-      {
-       "puesto": 4,
        "mandil": "8",
        "caballo": "Harry",
        "jockey": "Velázquez Cristian Ernesto"
+      },
+      {
+       "puesto": 3,
+       "mandil": "10",
+       "caballo": "Sebi Nik",
+       "jockey": "Ortega Pavón Eduardo"
       },
       {
        "puesto": 5,
@@ -600,9 +600,110 @@
        "jockey": "Valle Martín Javier"
       }
      ],
-     "dividendos": [],
-     "extracto": [],
-     "fuente": "turfpremium"
+     "dividendos": [
+      {
+       "apuesta": "Ganador",
+       "mandil": "6",
+       "dividendo": "2.90"
+      },
+      {
+       "apuesta": "Segundo",
+       "mandil": "6",
+       "dividendo": "1.90"
+      },
+      {
+       "apuesta": "Segundo",
+       "mandil": "12",
+       "dividendo": "1.95"
+      },
+      {
+       "apuesta": "Tercero",
+       "mandil": "6",
+       "dividendo": "1.45"
+      },
+      {
+       "apuesta": "Tercero",
+       "mandil": "12",
+       "dividendo": "2.00"
+      },
+      {
+       "apuesta": "Tercero",
+       "mandil": "10",
+       "dividendo": "4.25"
+      },
+      {
+       "apuesta": "Imperfecta",
+       "mandil": "6/12",
+       "dividendo": "16600.00"
+      },
+      {
+       "apuesta": "Doble",
+       "mandil": "4/6",
+       "dividendo": "20000.00"
+      },
+      {
+       "apuesta": "Cuaterna",
+       "mandil": "9/8/4/6",
+       "dividendo": "1176400.00"
+      }
+     ],
+     "extracto": [
+      {
+       "apu": "GAN",
+       "hit": "01",
+       "combinacion": "06",
+       "dividendo": "$ 2,90"
+      },
+      {
+       "apu": "SEG",
+       "hit": "01",
+       "combinacion": "06",
+       "dividendo": "$ 1,90"
+      },
+      {
+       "apu": "",
+       "hit": "01",
+       "combinacion": "12",
+       "dividendo": "$ 1,95"
+      },
+      {
+       "apu": "TER",
+       "hit": "01",
+       "combinacion": "06",
+       "dividendo": "$ 1,45"
+      },
+      {
+       "apu": "",
+       "hit": "01",
+       "combinacion": "12",
+       "dividendo": "$ 2,00"
+      },
+      {
+       "apu": "",
+       "hit": "01",
+       "combinacion": "10",
+       "dividendo": "$ 4,25"
+      },
+      {
+       "apu": "IMP",
+       "hit": "02",
+       "combinacion": "06-12",
+       "dividendo": "$ 16.600,00"
+      },
+      {
+       "apu": "DBL",
+       "hit": "02",
+       "combinacion": "04-06",
+       "dividendo": "$ 20.000,00"
+      },
+      {
+       "apu": "CTA",
+       "hit": "04",
+       "combinacion": "09-08-04-06",
+       "dividendo": "$ 1.176.400,00"
+      }
+     ],
+     "fuente": "oficial"
     },
     {
      "nro": 5,
