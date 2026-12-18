@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-18 15:46",
+ "actualizado": "2026-12-18 15:47",
  "hipodromos": {
   "San Isidro": {
    "hipodromo": "San Isidro",
@@ -586,6 +586,18 @@
        "mandil": "11",
        "caballo": "Brenno",
        "jockey": "Acuña Leo Nicolás"
+      },
+      {
+       "puesto": 12,
+       "mandil": "1",
+       "caballo": "Orpen Warrior",
+       "jockey": "Balmaceda Lautaro Emanuel"
+      },
+      {
+       "puesto": 13,
+       "mandil": "2",
+       "caballo": "Jazz Funk",
+       "jockey": "Valle Martín Javier"
       }
      ],
      "dividendos": [],
