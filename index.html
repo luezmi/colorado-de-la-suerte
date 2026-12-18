@@ -1457,7 +1457,7 @@ else{window.open("https://www.mercadopago.com.ar/","_blank")}return false}
             <p class="x-past" id="q-past" hidden><span class="chip chip--solid" id="q-past-label"></span><button type="button" class="x-histback" id="q-today">Volver a hoy</button></p>
             <div class="x-signscroll">
               <div class="x-sign" id="q-sign">
-                <img src="cartel_cabezas_sitio.jpg?v=1797603266" width="1376" height="849" alt="Cartel de la agencia con las cabezas del día del viernes 18/12/2026, sorteo Previa: Ciudad y Provincia" data-fecha="" />
+                <img src="cartel_cabezas_sitio.jpg?v=1797600720" width="1376" height="849" alt="Cartel de la agencia con las cabezas del día del viernes 18/12/2026, sorteo Previa: Ciudad y Provincia" data-fecha="" />
                 <img src="cartel_2026-12-17.jpg?v=20261217-2150" width="1376" height="849" alt="Cartel de la agencia con las cabezas del jueves 17/12/2026" data-fecha="2026-12-17" loading="lazy" hidden />
                 <img src="cartel_2026-12-16.jpg?v=20261217-2150" width="1376" height="849" alt="Cartel de la agencia con las cabezas del miércoles 16/12/2026" data-fecha="2026-12-16" loading="lazy" hidden />
                 <img src="cartel_2026-12-15.jpg?v=20261215-2130" width="1376" height="849" alt="Cartel de la agencia con las cabezas del martes 15/12/2026" data-fecha="2026-12-15" loading="lazy" hidden />
@@ -1759,7 +1759,7 @@ else{window.open("https://www.mercadopago.com.ar/","_blank")}return false}
     <script>
       // Resultados de la quiniela: reemplazá estos números cada día (20 premios por sorteo, en orden).
       // Viernes 18/12/2026, 10:32: contenido de sitio_quiniela_2026-12-18.json (solo Previa de Ciudad y Provincia). Arrays de 20 premios en orden; "" = premio sin dato (se muestra "—"); [] = sin datos.
-      var LETRAS_IMG = {"Previa": "IRVX"};
+      var LETRAS_IMG = {};
     var RESULTADOS = {
         "Ciudad": {
           "Previa": [
@@ -1818,28 +1818,7 @@ else{window.open("https://www.mercadopago.com.ar/","_blank")}return false}
           "Nocturna": []
         },
         "Córdoba": {
-          "Previa": [
-            "9286",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            ""
-          ],
+          "Previa": [],
           "Primera": [],
           "Matutina": [],
           "Vespertina": [],
@@ -3610,11 +3589,11 @@ var QP=(function(){var q=(location.search.match(/[?&]qprueba=(\w*)/)||[])[1];try
 function jj(n,t,o){var C="https://quiniela.elegitagencia.workers.dev/",G="https://luezmi.github.io/sorteos-envivo/";function j(u){return fetch(u,o).then(function(r){return r.ok?r.json():null;}).catch(function(){return null;});}
 return Promise.all([j(C+n+t),j(G+n+t)]).then(function(a){var c=a[0],g=a[1];if(!c)return g;if(!g)return c;var k=function(x){return (x.fecha||"")+"|"+String(x.ts||0).padStart(12,"0");};return k(g)>k(c)?g:c;});}
 function getLV(){try{var t="?t="+Date.now(),o={cache:"no-store"};
-Promise.all([jj("live.json",t,o),jj(QP?"quiniela_prueba.json":"quiniela.json",t,o)]).then(function(a){var L=a[0],Q=a[1];if(!L&&!Q)return;var prev=fresh()&&LV.live&&LV.live[CH[sel][0]],pn=srvNo(CH[sel][0]);
+Promise.all([jj("live.json",t,o),jj(QP?"quiniela_prueba.json":"quiniela.json",t,o)]).then(function(a){var L=a[0],Q=a[1];if(!L&&!Q)return;var Lf0=L&&L.fecha;/* Lucas 18/12 candado letras: fecha REAL de live.json (LV=L es el mismo objeto y LV.fecha se pisa con la de hoy) */var prev=fresh()&&LV.live&&LV.live[CH[sel][0]],pn=srvNo(CH[sel][0]);
 if(L)LV=L;else if(!LV)LV={live:{},cab:{}};var cab={},f=Q&&Q.fecha;if(QP&&Q){LV.fecha=Q.fecha;}
 if(Q&&Q.cab&&(QP||f===now().d))for(var l in Q.cab)for(var tu in Q.cab[l]){cab[l]=cab[l]||{};cab[l][tu]=Q.cab[l][tu];}
 if(L&&L.cab&&L.fecha===(f||L.fecha)&&(QP||L.fecha===now().d))for(var l2 in L.cab)for(var tu2 in L.cab[l2]){if(L.cab[l2][tu2]){cab[l2]=cab[l2]||{};cab[l2][tu2]=L.cab[l2][tu2];}}
-LV.cab=cab;if(QP)LV.fecha=f;else if(!L||(f===now().d&&L.fecha!==f))LV.fecha=f;window.__QL={fecha:QP?f:(LV.fecha||f),cab:cab,res:(Q&&Q.fecha===(QP?f:now().d)&&Q.res)||{},letras:(function(){var o={},a=(Q&&Q.fecha===(QP?f:now().d)&&Q.letras)||{},b=(L&&L.letras&&L.fecha===now().d)?L.letras:{};for(var k in a)o[k]=a[k];for(var k2 in b)if(b[k2])o[k2]=b[k2];return o;})(),prueba:QP};
+LV.cab=cab;if(QP)LV.fecha=f;else if(!L||(f===now().d&&L.fecha!==f))LV.fecha=f;window.__QL={fecha:QP?f:(LV.fecha||f),cab:cab,res:(Q&&Q.fecha===(QP?f:now().d)&&Q.res)||{},letras:(function(){var o={},a=(Q&&Q.fecha===(QP?f:now().d)&&Q.letras)||{},b=(L&&L.letras&&Lf0===now().d)?L.letras:{};for(var k in a)o[k]=a[k];for(var k2 in b)if(b[k2])o[k2]=b[k2];return o;})(),prueba:QP};
 dots();if(typeof window.__qBoard==="function")try{window.__qBoard(window.__QL);}catch(e){}
 if(open_&&((fresh()&&LV.live&&LV.live[CH[sel][0]])!==prev||srvNo(CH[sel][0])!==pn))load();});}catch(e){}}
 window.__qliveGet=function(){getLV();};
@@ -3772,13 +3751,20 @@ tick();dots();getLV();setInterval(function(){tick();dots();},30000);setInterval(
       if (!ok0) e0.parentNode.removeChild(e0);
     });
     // Lucas 10/12: letras de Ciudad en la fila Letras cuando el cartel es el vacío de hoy
-    var LET = Q.letras || {};
+    // Lucas 18/12: CANDADO de letras = el mismo de las cabezas. Solo letras de la fecha de la página (hoyPagina arriba) y de turnos
+    // que ya se sortearon hoy (aTiempo); una letra que ya no corresponde (de ayer, de un turno futuro) se BORRA de la capa.
+    var LET0 = Q.letras || {}, LET = {};
+    for (var t5 in LET0) if (LET0[t5] && CX[t5] && aTiempo(t5)) LET[t5] = LET0[t5];
+    if (layer) Array.prototype.slice.call(layer.children).forEach(function (e5) {
+      var m5 = e5.id.match(/^xq-letras-(Previa|Primera|Matutina|Vespertina|Nocturna)$/);
+      if (m5 && (!LET[m5[1]] || (!VACIO && typeof LETRAS_IMG !== "undefined" && LETRAS_IMG[m5[1]]))) e5.parentNode.removeChild(e5);
+    });
     for (var t4 in LET) if (LET[t4] && CX[t4] && (VACIO || (typeof LETRAS_IMG !== "undefined" && !LETRAS_IMG[t4]))) {  // Lucas 11/12 18:15: letras al instante como una cabeza, sin esperar la imagen
       var Lr = ensureLayer(); if (!Lr) break;
       var id4 = "xq-letras-" + t4, e4 = document.getElementById(id4);
       if (!e4) { e4 = document.createElement("div"); e4.id = id4; e4.className = "x-qlive__n";
         e4.style.left = ((CX[t4] - CW / 2) / W * 100) + "%"; e4.style.width = (CW / W * 100) + "%";
-        e4.style.top = (752 / H * 100) + "%"; e4.style.height = (68 / H * 100) + "%"; e4.style.fontSize = "1em"; e4.style.color = "#b3121b"; Lr.appendChild(e4); }
+        e4.style.top = (752 / H * 100) + "%"; e4.style.height = (68 / H * 100) + "%"; e4.style.fontSize = "1em"; e4.style.color = "#b3121b"; e4.style.webkitTextStroke = ".012em #b3121b"; Lr.appendChild(e4); }
       if (e4.textContent !== LET[t4]) e4.textContent = LET[t4];
     }
     var past = document.getElementById("q-past");
