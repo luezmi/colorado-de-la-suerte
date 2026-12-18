@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-18 18:40",
+ "actualizado": "2026-12-18 18:58",
  "hipodromos": {
   "San Isidro": {
    "hipodromo": "San Isidro",
@@ -1613,11 +1613,73 @@
      "nro": 10,
      "hora": "18:30",
      "premio": "PREMIO REGALO DEL CIELO 2020",
-     "estado": "PROGRAMADA",
+     "estado": "RESULTADO_OFICIAL",
      "distancia": 1400,
-     "llegada": [],
+     "llegada": [
+      {
+       "puesto": 1,
+       "mandil": "3",
+       "caballo": "Doña Picho",
+       "jockey": "Flores Jairo Emanuel"
+      },
+      {
+       "puesto": 2,
+       "mandil": "1",
+       "caballo": "Masiera Time",
+       "jockey": "Bascuñan Rodrigo Daniel"
+      },
+      {
+       "puesto": 3,
+       "mandil": "4",
+       "caballo": "Galana In Dubai",
+       "jockey": "Gil Santino"
+      },
+      {
+       "puesto": 4,
+       "mandil": "6",
+       "caballo": "Quinta Potencia",
+       "jockey": "Alderete Osvaldo Adrián"
+      },
+      {
+       "puesto": 5,
+       "mandil": "10",
+       "caballo": "Oro Preciosa",
+       "jockey": "Larrea Frutos Thiago Ever"
+      },
+      {
+       "puesto": 6,
+       "mandil": "7",
+       "caballo": "Mary Stripes",
+       "jockey": "Enrique Brian Rodrigo"
+      },
+      {
+       "puesto": 7,
+       "mandil": "5",
+       "caballo": "Escandell",
+       "jockey": "Mansilla Gonzalo Lautaro"
+      },
+      {
+       "puesto": 8,
+       "mandil": "9",
+       "caballo": "Niña Jofi",
+       "jockey": "Barrueco Ramiro Rodolfo"
+      },
+      {
+       "puesto": 9,
+       "mandil": "8",
+       "caballo": "Intra Sound",
+       "jockey": "Cardozo Diego Nicolás"
+      },
+      {
+       "puesto": 10,
+       "mandil": "2",
+       "caballo": "La Oda",
+       "jockey": "Marinhas Andrea Soledad"
+      }
+     ],
      "dividendos": [],
-     "extracto": []
+     "extracto": [],
+     "fuente": "turfpremium"
     },
     {
      "nro": 11,
