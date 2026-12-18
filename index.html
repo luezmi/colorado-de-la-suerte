@@ -1450,14 +1450,14 @@ else{window.open("https://www.mercadopago.com.ar/","_blank")}return false}
           <div class="head">
             
             <h2>Las cabezas del día, en nuestro cartel.</h2>
-            <p class="head__sub x-updated">Actualizado: viernes 18/12/2026, 12:30</p>
+            <p class="head__sub x-updated">Actualizado: viernes 18/12/2026, 13:44</p>
           </div>
           <div>
             <p class="x-hint">Tocá un número para ver los 20 premios</p>
             <p class="x-past" id="q-past" hidden><span class="chip chip--solid" id="q-past-label"></span><button type="button" class="x-histback" id="q-today">Volver a hoy</button></p>
             <div class="x-signscroll">
               <div class="x-sign" id="q-sign">
-                <img src="cartel_cabezas_sitio.jpg?v=181227" width="1376" height="849" alt="Cartel de la agencia con las cabezas del día del viernes 18/12/2026, sorteos Previa y Primera" data-fecha="" />
+                <img src="cartel_cabezas_sitio.jpg?v=1797612172" width="1376" height="849" alt="Cartel de la agencia con las cabezas del día del viernes 18/12/2026, sorteos Previa y Primera" data-fecha="" />
                 <img src="cartel_2026-12-17.jpg?v=20261217-2150" width="1376" height="849" alt="Cartel de la agencia con las cabezas del jueves 17/12/2026" data-fecha="2026-12-17" loading="lazy" hidden />
                 <img src="cartel_2026-12-16.jpg?v=20261217-2150" width="1376" height="849" alt="Cartel de la agencia con las cabezas del miércoles 16/12/2026" data-fecha="2026-12-16" loading="lazy" hidden />
                 <img src="cartel_2026-12-15.jpg?v=20261215-2130" width="1376" height="849" alt="Cartel de la agencia con las cabezas del martes 15/12/2026" data-fecha="2026-12-15" loading="lazy" hidden />
@@ -1882,7 +1882,28 @@ else{window.open("https://www.mercadopago.com.ar/","_blank")}return false}
             "6916",
             "9917"
           ],
-          "Primera": [],
+          "Primera": [
+            "1897",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
           "Matutina": [],
           "Vespertina": [],
           "Nocturna": []
@@ -3650,10 +3671,12 @@ addEventListener("blur",function(){setTimeout(function(){var e=document.activeEl
 function soft(t){/* viendo el vivo del hipódromo: actualizar solo los resultados de carreras, sin recargar */var m=t.match(/id="x-carreras-data"[^>]*>([\s\S]*?)<\/script>/);var el=document.getElementById("x-carreras-data");if(!m||!el||!window.__turfRefresh)return false;el.textContent=m[1].replace(/<\\\//g,"</");window.__turfRefresh();return true;}
 function go(){try{sessionStorage.setItem("fr_y",String(scrollY));}catch(e){}location.replace(location.pathname+"?t="+Date.now()+location.hash);}
 var pend=false;function ban(){if(document.getElementById("xNuevo"))return;var b=document.createElement("button");b.id="xNuevo";b.type="button";b.textContent="🔄 Hay resultados nuevos · tocá para ver";b.style.cssText="position:fixed;left:50%;top:10px;transform:translateX(-50%);z-index:99999;background:#e8262b;color:#fff;font:800 15px system-ui,sans-serif;border:0;border-radius:22px;padding:11px 18px;box-shadow:0 4px 14px rgba(0,0,0,.35)";b.onclick=go;document.body.appendChild(b);}
-function chk(){if(pend){if(!window.__envivoOn)go();return;}if(busy||document.hidden)return;busy=true;
+/* Lucas 18/12 (cartel con letras de ayer a las 13:35): "Sorteos en vivo" se abre solo en cada sorteo y nunca se cierra solo, así la página quedaba días sin recargar. Ahora cuenta como vivo solo si el cuadro está abierto Y hay un sorteo en curso (__envivoAhora); tope 90 min. */
+var pendT=0;function vivo(){return !!window.__envivoOn&&(typeof window.__envivoAhora!=="function"||window.__envivoAhora());}
+function chk(){if(pend){if(!vivo()||Date.now()-pendT>90*60e3)go();return;}if(busy||document.hidden)return;busy=true;
 fetch(location.pathname+"?fresh="+Date.now(),{cache:"no-store"}).then(function(r){return r.text();}).then(function(t){busy=false;
 var d=document.createElement("div");d.innerHTML=t.replace(/<script[\s\S]*?<\/script>/gi,"");var nv=act(d.textContent||"");
-var k=h(t);var ch=(nv&&base&&nv!==base)||(first!==null&&k!==first);if(first===null)first=k;if(!ch)return;if(tvOn&&soft(t)){base=nv||base;first=k;return;}if(window.__envivoOn){pend=true;return;}/* Lucas 10/12: sin cartel; se recarga solo cuando termina el vivo */go();}).catch(function(){busy=false;});}
+var k=h(t);var ch=(nv&&base&&nv!==base)||(first!==null&&k!==first);if(first===null)first=k;if(!ch)return;if(tvOn&&soft(t)){base=nv||base;first=k;return;}if(vivo()){pend=true;pendT=Date.now();return;}/* Lucas 10/12: sin cartel; se recarga solo cuando termina el vivo */go();}).catch(function(){busy=false;});}
 setTimeout(chk,1500);setInterval(chk,20000);document.addEventListener("visibilitychange",function(){if(!document.hidden)chk();});})();
 </script>
 <style>
@@ -3730,6 +3753,7 @@ function dots(){[].forEach.call(bt.children,function(b,i){b.classList.toggle("on
 var FER=["2026-12-08","2026-12-25","2027-01-01"];
 function now(){var p=new Intl.DateTimeFormat("en-CA",{timeZone:"America/Argentina/Buenos_Aires",year:"numeric",month:"2-digit",day:"2-digit",hour:"2-digit",minute:"2-digit",hourCycle:"h23",weekday:"short"}).formatToParts(new Date()),o={};p.forEach(function(x){o[x.type]=x.value;});return {d:o.year+"-"+o.month+"-"+o.day,m:(+o.hour)*60+(+o.minute),w:o.weekday};}
 function cur(){if(/[?&]envivo=1/.test(location.search))return W[1];if(QP){for(var q=0;q<W.length;q++)if(W[q][0]===QP)return W[q];}var n=now();if(n.w==="Sun"||FER.indexOf(n.d)>=0)return null;for(var i=0;i<W.length;i++){var e=W[i][2];if(n.w==="Wed"&&W[i][0]==="Nocturna")e=1355;if(n.m>=W[i][1]&&n.m<e)return W[i];}return null;}
+/* Lucas 18/12: para auto-actualizar, el vivo cuenta solo mientras hay un sorteo en curso */window.__envivoAhora=function(){try{return !!cur();}catch(e){return false;}};
 var co=document.querySelector(".callout");if(!co)return;var head=co.querySelector(".callout__head");
 var box=document.createElement("div");box.className="x-live";
 var sel=0;try{sel=+(sessionStorage.getItem("xlive_ch")||0)||0;}catch(e){}
@@ -3891,7 +3915,9 @@ tick();dots();getLV();setInterval(function(){tick();dots();},30000);setInterval(
       if (!e4) { e4 = document.createElement("div"); e4.id = id4; e4.className = "x-qlive__n";
         e4.style.left = ((CX[t4] - CW / 2) / W * 100) + "%"; e4.style.width = (CW / W * 100) + "%";
         e4.style.top = (752 / H * 100) + "%"; e4.style.height = (68 / H * 100) + "%"; e4.style.fontSize = "1em"; e4.style.setProperty("color", "#b3121b", "important"); e4.style.setProperty("-webkit-text-stroke", ".012em #b3121b", "important"); Lr.appendChild(e4); }  // Lucas 18/12: rojo con important (Colorado tiene x-xq-contrast que las pintaba negras)
-      if (e4.textContent !== LET[t4]) e4.textContent = LET[t4];
+      if (e4.textContent !== LET[t4]) { var sp4 = document.createElement("span"); sp4.style.whiteSpace = "nowrap"; sp4.textContent = LET[t4]; e4.textContent = ""; e4.appendChild(sp4); }
+      // Lucas 18/12: cada juego de letras entra centrado en su columna (letras anchas como WWMM se achican, igual que en la imagen: tope 168/196)
+      try { var sp5 = e4.firstChild; e4.style.fontSize = "1em"; var w5 = sp5 && sp5.offsetWidth, mx5 = e4.clientWidth * 168 / CW; if (w5 && mx5 && w5 > mx5) e4.style.fontSize = (mx5 / w5).toFixed(3) + "em"; } catch (eF) {}
     }
     var past = document.getElementById("q-past");
     if (layer) layer.hidden = !!(past && !past.hidden);
