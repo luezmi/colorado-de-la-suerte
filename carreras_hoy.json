@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-18 17:24",
+ "actualizado": "2026-12-18 17:53",
  "hipodromos": {
   "San Isidro": {
    "hipodromo": "San Isidro",
@@ -1206,11 +1206,49 @@
      "nro": 8,
      "hora": "17:30",
      "premio": "PREMIO HURACAN RISK 2025",
-     "estado": "PROGRAMADA",
+     "estado": "RESULTADO_OFICIAL",
      "distancia": 1200,
-     "llegada": [],
+     "llegada": [
+      {
+       "puesto": 1,
+       "mandil": "2",
+       "caballo": "Pasos Al Costado",
+       "jockey": "Villagra Juan Cruz"
+      },
+      {
+       "puesto": 2,
+       "mandil": "4",
+       "caballo": "Huracan De Areco",
+       "jockey": "Torres Maldonado Wilfrido Andrés"
+      },
+      {
+       "puesto": 3,
+       "mandil": "8",
+       "caballo": "Lago Mascardi",
+       "jockey": "Carrizo Pablo Damián"
+      },
+      {
+       "puesto": 4,
+       "mandil": "11",
+       "caballo": "Cautivador",
+       "jockey": "Fernandes Goncalves Francisco"
+      },
+      {
+       "puesto": 5,
+       "mandil": "1",
+       "caballo": "Romeo",
+       "jockey": "Peralta Jorge Luis"
+      },
+      {
+       "puesto": 6,
+       "mandil": "12",
+       "caballo": "Treasureando",
+       "jockey": "Paoloni Juan Pablo"
+      }
+     ],
      "dividendos": [],
-     "extracto": []
+     "extracto": [],
+     "fuente": "turfpremium"
     },
     {
      "nro": 9,
