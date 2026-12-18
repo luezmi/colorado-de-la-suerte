@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-18 16:19",
+ "actualizado": "2026-12-18 16:49",
  "hipodromos": {
   "San Isidro": {
    "hipodromo": "San Isidro",
@@ -894,11 +894,37 @@
      "nro": 6,
      "hora": "16:30",
      "premio": "PREMIO EARTH AND FIRE 2024",
-     "estado": "PROGRAMADA",
+     "estado": "RESULTADO_OFICIAL",
      "distancia": 1200,
-     "llegada": [],
+     "llegada": [
+      {
+       "puesto": 1,
+       "mandil": "12",
+       "caballo": "Seras Vos",
+       "jockey": "Torres Maldonado Wilfrido Andrés"
+      },
+      {
+       "puesto": 2,
+       "mandil": "5",
+       "caballo": "Clear Conscience",
+       "jockey": "Monasterolo Iván Eduardo"
+      },
+      {
+       "puesto": 3,
+       "mandil": "8",
+       "caballo": "Eterna Enamorada",
+       "jockey": "Enrique Brian Rodrigo"
+      },
+      {
+       "puesto": 4,
+       "mandil": "4",
+       "caballo": "Elegant Lady",
+       "jockey": "Ortega Pavón Eduardo"
+      }
+     ],
      "dividendos": [],
-     "extracto": []
+     "extracto": [],
+     "fuente": "turfpremium"
     },
     {
      "nro": 7,
