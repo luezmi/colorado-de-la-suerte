@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-18 16:51",
+ "actualizado": "2026-12-18 17:00",
  "hipodromos": {
   "San Isidro": {
    "hipodromo": "San Isidro",
@@ -976,9 +976,110 @@
        "jockey": "Sosa Miguel Ángel Omar"
       }
      ],
-     "dividendos": [],
-     "extracto": [],
-     "fuente": "turfpremium"
+     "dividendos": [
+      {
+       "apuesta": "Ganador",
+       "mandil": "12",
+       "dividendo": "13.95"
+      },
+      {
+       "apuesta": "Segundo",
+       "mandil": "12",
+       "dividendo": "6.70"
+      },
+      {
+       "apuesta": "Segundo",
+       "mandil": "5",
+       "dividendo": "4.45"
+      },
+      {
+       "apuesta": "Tercero",
+       "mandil": "12",
+       "dividendo": "3.25"
+      },
+      {
+       "apuesta": "Tercero",
+       "mandil": "5",
+       "dividendo": "2.45"
+      },
+      {
+       "apuesta": "Tercero",
+       "mandil": "8",
+       "dividendo": "1.65"
+      },
+      {
+       "apuesta": "Imperfecta",
+       "mandil": "5/12",
+       "dividendo": "104400.00"
+      },
+      {
+       "apuesta": "Doble",
+       "mandil": "1/12",
+       "dividendo": "184300.00"
+      },
+      {
+       "apuesta": "Cuaterna",
+       "mandil": "4/6/1/12",
+       "dividendo": "769225.00"
+      }
+     ],
+     "extracto": [
+      {
+       "apu": "GAN",
+       "hit": "01",
+       "combinacion": "12",
+       "dividendo": "$ 13,95"
+      },
+      {
+       "apu": "SEG",
+       "hit": "01",
+       "combinacion": "12",
+       "dividendo": "$ 6,70"
+      },
+      {
+       "apu": "",
+       "hit": "01",
+       "combinacion": "05",
+       "dividendo": "$ 4,45"
+      },
+      {
+       "apu": "TER",
+       "hit": "01",
+       "combinacion": "12",
+       "dividendo": "$ 3,25"
+      },
+      {
+       "apu": "",
+       "hit": "01",
+       "combinacion": "05",
+       "dividendo": "$ 2,45"
+      },
+      {
+       "apu": "",
+       "hit": "01",
+       "combinacion": "08",
+       "dividendo": "$ 1,65"
+      },
+      {
+       "apu": "IMP",
+       "hit": "02",
+       "combinacion": "05-12",
+       "dividendo": "$ 104.400,00"
+      },
+      {
+       "apu": "DBL",
+       "hit": "02",
+       "combinacion": "01-12",
+       "dividendo": "$ 184.300,00"
+      },
+      {
+       "apu": "CTA",
+       "hit": "04",
+       "combinacion": "04-06-01-12",
+       "dividendo": "$ 769.225,00"
+      }
+     ],
+     "fuente": "oficial"
     },
     {
      "nro": 7,
