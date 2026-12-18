@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-18 19:57",
+ "actualizado": "2026-12-18 19:58",
  "hipodromos": {
   "San Isidro": {
    "hipodromo": "San Isidro",
@@ -1990,6 +1990,36 @@
        "mandil": "12",
        "caballo": "Surge Money",
        "jockey": "Torres Esteban Emanuel"
+      },
+      {
+       "puesto": 2,
+       "mandil": "9",
+       "caballo": "Oh Steps",
+       "jockey": "Fernandes Goncalves Francisco"
+      },
+      {
+       "puesto": 3,
+       "mandil": "7",
+       "caballo": "Laoise Kir",
+       "jockey": "Acuña Leo Nicolás"
+      },
+      {
+       "puesto": 4,
+       "mandil": "13",
+       "caballo": "Cambilia",
+       "jockey": "Schneider María Eugenia"
+      },
+      {
+       "puesto": 5,
+       "mandil": "10",
+       "caballo": "Plena Confianza",
+       "jockey": "Lavigna Francisco Jesús"
+      },
+      {
+       "puesto": 6,
+       "mandil": "2",
+       "caballo": "La Lioncha",
+       "jockey": "Bascuñan Rodrigo Daniel"
       }
      ],
      "dividendos": [],
