@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-18 16:10",
+ "actualizado": "2026-12-18 16:11",
  "hipodromos": {
   "San Isidro": {
    "hipodromo": "San Isidro",
@@ -719,7 +719,7 @@
        "jockey": "Enrique Brian Rodrigo"
       },
       {
-       "puesto": 1,
+       "puesto": 2,
        "mandil": "7",
        "caballo": "Puro Transito",
        "jockey": "Flores Jairo Emanuel"
@@ -771,6 +771,18 @@
        "mandil": "4",
        "caballo": "El Opulento",
        "jockey": "Sediari Gabriel Alejandro"
+      },
+      {
+       "puesto": 11,
+       "mandil": "10",
+       "caballo": "Thorin Boy",
+       "jockey": "Paoloni Juan Pablo"
+      },
+      {
+       "puesto": 12,
+       "mandil": "9",
+       "caballo": "Silver Stack",
+       "jockey": "Armoha Leopoldo Mateo"
       }
      ],
      "dividendos": [],
