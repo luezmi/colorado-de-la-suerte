@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-18 15:08",
+ "actualizado": "2026-12-18 15:11",
  "hipodromos": {
   "San Isidro": {
    "hipodromo": "San Isidro",
@@ -350,15 +350,63 @@
      "llegada": [
       {
        "puesto": 1,
-       "mandil": "10",
-       "caballo": "Romana Tea",
-       "jockey": "Yalet Ángel Irineo"
+       "mandil": "4",
+       "caballo": "Global Pancha",
+       "jockey": "Fernandes Goncalves Francisco"
       },
       {
        "puesto": 2,
        "mandil": "3",
        "caballo": "Citrus Girl",
        "jockey": "Torres Maldonado Wilfrido Andrés"
+      },
+      {
+       "puesto": 3,
+       "mandil": "1",
+       "caballo": "Nohemi",
+       "jockey": "Baez Tomas Daniel"
+      },
+      {
+       "puesto": 4,
+       "mandil": "7",
+       "caballo": "Lauri Bes",
+       "jockey": "Bascuñan Rodrigo Daniel"
+      },
+      {
+       "puesto": 5,
+       "mandil": "6",
+       "caballo": "That's Life",
+       "jockey": "Fleitas María Inés"
+      },
+      {
+       "puesto": 6,
+       "mandil": "2",
+       "caballo": "Kunai",
+       "jockey": "Enrique Brian Rodrigo"
+      },
+      {
+       "puesto": 7,
+       "mandil": "9",
+       "caballo": "Pretty Rimout",
+       "jockey": "Cardozo Diego Nicolás"
+      },
+      {
+       "puesto": 8,
+       "mandil": "11",
+       "caballo": "Che Ride",
+       "jockey": "Weisheim Enrique Carlos Eduardo"
+      },
+      {
+       "puesto": 9,
+       "mandil": "10",
+       "caballo": "Romana Tea",
+       "jockey": "Yalet Ángel Irineo"
+      },
+      {
+       "puesto": 10,
+       "mandil": "5",
+       "caballo": "For True Sale",
+       "jockey": "Barrueco Ramiro Rodolfo"
       }
      ],
      "dividendos": [],
