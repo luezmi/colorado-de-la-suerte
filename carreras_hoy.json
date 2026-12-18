@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-18 18:25",
+ "actualizado": "2026-12-18 18:26",
  "hipodromos": {
   "San Isidro": {
    "hipodromo": "San Isidro",
@@ -1456,6 +1456,36 @@
        "mandil": "2",
        "caballo": "Halotano",
        "jockey": "Carrizo Pablo Damián"
+      },
+      {
+       "puesto": 5,
+       "mandil": "1",
+       "caballo": "Santo Bueno",
+       "jockey": "Paoloni Juan Pablo"
+      },
+      {
+       "puesto": 6,
+       "mandil": "7",
+       "caballo": "Marroco Moi",
+       "jockey": "Bascuñan Rodrigo Daniel"
+      },
+      {
+       "puesto": 7,
+       "mandil": "3",
+       "caballo": "Angustiado Pass",
+       "jockey": "Moreyra Wilson Rosario"
+      },
+      {
+       "puesto": 8,
+       "mandil": "6",
+       "caballo": "Wild The Grate",
+       "jockey": "Lavigna Francisco Jesús"
+      },
+      {
+       "puesto": 9,
+       "mandil": "5",
+       "caballo": "Dickens",
+       "jockey": "Barrueco Ramiro Rodolfo"
       }
      ],
      "dividendos": [],
