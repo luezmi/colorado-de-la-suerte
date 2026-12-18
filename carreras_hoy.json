@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-18 14:38",
+ "actualizado": "2026-12-18 14:40",
  "hipodromos": {
   "San Isidro": {
    "hipodromo": "San Isidro",
@@ -210,6 +210,30 @@
        "mandil": "9",
        "caballo": "Silent Union",
        "jockey": "Aserito Rodríguez Maximiliano"
+      },
+      {
+       "puesto": 7,
+       "mandil": "7",
+       "caballo": "Petrin Tower",
+       "jockey": "Alderete Osvaldo Adrián"
+      },
+      {
+       "puesto": 8,
+       "mandil": "4",
+       "caballo": "Jorobeta",
+       "jockey": "Yalet Ángel Irineo"
+      },
+      {
+       "puesto": 9,
+       "mandil": "10",
+       "caballo": "Timbera In You",
+       "jockey": "Bascuñan Rodrigo Daniel"
+      },
+      {
+       "puesto": 10,
+       "mandil": "1",
+       "caballo": "Rosenda",
+       "jockey": "Gil Santino"
       }
      ],
      "dividendos": [],
