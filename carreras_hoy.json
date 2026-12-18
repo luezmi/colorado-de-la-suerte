@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-18 14:48",
+ "actualizado": "2026-12-18 15:08",
  "hipodromos": {
   "San Isidro": {
    "hipodromo": "San Isidro",
@@ -345,11 +345,25 @@
      "nro": 3,
      "hora": "15:00",
      "premio": "PREMIO STORM DYNAMICO 2019",
-     "estado": "PROGRAMADA",
+     "estado": "RESULTADO_OFICIAL",
      "distancia": 1400,
-     "llegada": [],
+     "llegada": [
+      {
+       "puesto": 1,
+       "mandil": "10",
+       "caballo": "Romana Tea",
+       "jockey": "Yalet Ángel Irineo"
+      },
+      {
+       "puesto": 2,
+       "mandil": "3",
+       "caballo": "Citrus Girl",
+       "jockey": "Torres Maldonado Wilfrido Andrés"
+      }
+     ],
      "dividendos": [],
-     "extracto": []
+     "extracto": [],
+     "fuente": "turfpremium"
     },
     {
      "nro": 4,
