@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-18 19:31",
+ "actualizado": "2026-12-18 19:35",
  "hipodromos": {
   "San Isidro": {
    "hipodromo": "San Isidro",
@@ -1855,8 +1855,98 @@
        "jockey": "Bascuñan Rodrigo Daniel"
       }
      ],
-     "dividendos": [],
-     "extracto": [],
+     "dividendos": [
+      {
+       "apuesta": "Ganador",
+       "mandil": "6",
+       "dividendo": "8.90"
+      },
+      {
+       "apuesta": "Segundo",
+       "mandil": "6",
+       "dividendo": "2.70"
+      },
+      {
+       "apuesta": "Segundo",
+       "mandil": "10",
+       "dividendo": "2.85"
+      },
+      {
+       "apuesta": "Tercero",
+       "mandil": "6",
+       "dividendo": "1.90"
+      },
+      {
+       "apuesta": "Tercero",
+       "mandil": "10",
+       "dividendo": "1.70"
+      },
+      {
+       "apuesta": "Imperfecta",
+       "mandil": "6/10",
+       "dividendo": "67300.00"
+      },
+      {
+       "apuesta": "Trifecta",
+       "mandil": "6/10/11",
+       "dividendo": "977800.00"
+      },
+      {
+       "apuesta": "Doble",
+       "mandil": "3/6",
+       "dividendo": "184900.00"
+      }
+     ],
+     "extracto": [
+      {
+       "apu": "GAN",
+       "hit": "01",
+       "combinacion": "06",
+       "dividendo": "$ 8,90"
+      },
+      {
+       "apu": "SEG",
+       "hit": "01",
+       "combinacion": "06",
+       "dividendo": "$ 2,70"
+      },
+      {
+       "apu": "",
+       "hit": "01",
+       "combinacion": "10",
+       "dividendo": "$ 2,85"
+      },
+      {
+       "apu": "TER",
+       "hit": "01",
+       "combinacion": "06",
+       "dividendo": "$ 1,90"
+      },
+      {
+       "apu": "",
+       "hit": "01",
+       "combinacion": "10",
+       "dividendo": "$ 1,70"
+      },
+      {
+       "apu": "IMP",
+       "hit": "02",
+       "combinacion": "06-10",
+       "dividendo": "$ 67.300,00"
+      },
+      {
+       "apu": "TRI",
+       "hit": "03",
+       "combinacion": "06-10-11",
+       "dividendo": "$ 977.800,00"
+      },
+      {
+       "apu": "DBL",
+       "hit": "02",
+       "combinacion": "03-06",
+       "dividendo": "$ 184.900,00"
+      }
+     ],
      "fuente": "turfpremium"
     },
     {
