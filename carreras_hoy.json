@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-18 14:06",
+ "actualizado": "2026-12-18 14:12",
  "hipodromos": {
   "San Isidro": {
    "hipodromo": "San Isidro",
@@ -36,10 +36,136 @@
        "mandil": "4",
        "caballo": "Lovely Sea",
        "jockey": "Miranda Thomas Emanuel"
+      },
+      {
+       "puesto": 5,
+       "mandil": "10",
+       "caballo": "Salooma",
+       "jockey": "Coria Facundo Marcelo"
+      },
+      {
+       "puesto": 6,
+       "mandil": "5",
+       "caballo": "Campai",
+       "jockey": "Bascuñan Rodrigo Daniel"
+      },
+      {
+       "puesto": 7,
+       "mandil": "1",
+       "caballo": "Perugia Zenda",
+       "jockey": "Valle Martín Javier"
+      },
+      {
+       "puesto": 8,
+       "mandil": "7",
+       "caballo": "Pamplonne",
+       "jockey": "Villagra Juan Cruz"
+      },
+      {
+       "puesto": 9,
+       "mandil": "6",
+       "caballo": "Señora Zulu",
+       "jockey": "Montoya Martín"
+      },
+      {
+       "puesto": 10,
+       "mandil": "3",
+       "caballo": "Ballad",
+       "jockey": "Velázquez Cristian Ernesto"
       }
      ],
-     "dividendos": [],
-     "extracto": [],
+     "dividendos": [
+      {
+       "apuesta": "Ganador",
+       "mandil": "9",
+       "dividendo": "14.30"
+      },
+      {
+       "apuesta": "Segundo",
+       "mandil": "9",
+       "dividendo": "2.70"
+      },
+      {
+       "apuesta": "Segundo",
+       "mandil": "11",
+       "dividendo": "1.85"
+      },
+      {
+       "apuesta": "Tercero",
+       "mandil": "9",
+       "dividendo": "2.60"
+      },
+      {
+       "apuesta": "Tercero",
+       "mandil": "11",
+       "dividendo": "2.05"
+      },
+      {
+       "apuesta": "Tercero",
+       "mandil": "8",
+       "dividendo": "5.20"
+      },
+      {
+       "apuesta": "Exacta",
+       "mandil": "9/11",
+       "dividendo": "79800.00"
+      },
+      {
+       "apuesta": "Trifecta",
+       "mandil": "9/11/8",
+       "dividendo": "413900.00"
+      }
+     ],
+     "extracto": [
+      {
+       "apu": "GAN",
+       "hit": "01",
+       "combinacion": "09",
+       "dividendo": "$ 14,30"
+      },
+      {
+       "apu": "SEG",
+       "hit": "01",
+       "combinacion": "09",
+       "dividendo": "$ 2,70"
+      },
+      {
+       "apu": "",
+       "hit": "01",
+       "combinacion": "11",
+       "dividendo": "$ 1,85"
+      },
+      {
+       "apu": "TER",
+       "hit": "01",
+       "combinacion": "09",
+       "dividendo": "$ 2,60"
+      },
+      {
+       "apu": "",
+       "hit": "01",
+       "combinacion": "11",
+       "dividendo": "$ 2,05"
+      },
+      {
+       "apu": "",
+       "hit": "01",
+       "combinacion": "08",
+       "dividendo": "$ 5,20"
+      },
+      {
+       "apu": "EXA",
+       "hit": "02",
+       "combinacion": "09-11",
+       "dividendo": "$ 79.800,00"
+      },
+      {
+       "apu": "TRI",
+       "hit": "03",
+       "combinacion": "09-11-08",
+       "dividendo": "$ 413.900,00"
+      }
+     ],
      "fuente": "turfpremium"
     },
     {
