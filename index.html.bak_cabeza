@@ -1253,7 +1253,7 @@ else{window.open("https://www.mercadopago.com.ar/","_blank")}return false}
             <p class="x-past" id="q-past" hidden><span class="chip chip--solid" id="q-past-label"></span><button type="button" class="x-histback" id="q-today">Volver a hoy</button></p>
             <div class="x-signscroll">
               <div class="x-sign" id="q-sign">
-                <img src="cartel_cabezas_sitio.jpg?v=1797714362" width="1376" height="849" alt="Cartel de la agencia con las cabezas del día del sábado 19/12/2026" data-fecha="" />
+                <img src="cartel_cabezas_sitio.jpg?v=1797714604" width="1376" height="849" alt="Cartel de la agencia con las cabezas del día del sábado 19/12/2026" data-fecha="" />
                 <img src="cartel_2026-12-18.jpg?v=20261218-2145" width="1376" height="849" alt="Cartel de la agencia con las cabezas del viernes 18/12/2026" data-fecha="2026-12-18" loading="lazy" hidden />
                 <img src="cartel_2026-12-17.jpg?v=20261218-2130" width="1376" height="849" alt="Cartel de la agencia con las cabezas del jueves 17/12/2026" data-fecha="2026-12-17" loading="lazy" hidden />
                 <img src="cartel_2026-12-16.jpg?v=20261218-2130" width="1376" height="849" alt="Cartel de la agencia con las cabezas del miércoles 16/12/2026" data-fecha="2026-12-16" loading="lazy" hidden />
@@ -1966,7 +1966,7 @@ else{window.open("https://www.mercadopago.com.ar/","_blank")}return false}
             "4943"
           ],
           "Vespertina": [
-            "",
+            "6764",
             "",
             "",
             "",
@@ -3521,7 +3521,7 @@ else{window.open("https://www.mercadopago.com.ar/","_blank")}return false}
       })();
     </script>
     <script type="application/json" id="x-carreras-data">{
- "actualizado": "2026-12-19 18:10",
+ "actualizado": "2026-12-19 18:15",
  "hipodromos": {
   "San Isidro": null,
   "Palermo": {
@@ -5229,11 +5229,169 @@ else{window.open("https://www.mercadopago.com.ar/","_blank")}return false}
        "mandil": "5",
        "caballo": "Spinning Top",
        "jockey": "Ortíz Jorge Marcelino"
+      },
+      {
+       "puesto": 7,
+       "mandil": "6",
+       "caballo": "Atlantic Hit",
+       "jockey": "Sander Roberto E"
+      },
+      {
+       "puesto": 8,
+       "mandil": "7",
+       "caballo": "Donaciano",
+       "jockey": "Muñoz Maria Cristina"
+      },
+      {
+       "puesto": 9,
+       "mandil": "4",
+       "caballo": "El Boss",
+       "jockey": "Ramallo Jonatan"
+      },
+      {
+       "puesto": 10,
+       "mandil": "8",
+       "caballo": "Redford Hit",
+       "jockey": "Labanca Omar F"
       }
      ],
-     "dividendos": [],
-     "extracto": [],
-     "fuente": "turfpremium"
+     "dividendos": [
+      {
+       "apuesta": "Ganador",
+       "mandil": "10",
+       "dividendo": "6.60"
+      },
+      {
+       "apuesta": "Segundo",
+       "mandil": "10",
+       "dividendo": "1.50"
+      },
+      {
+       "apuesta": "Segundo",
+       "mandil": "1",
+       "dividendo": "1.10"
+      },
+      {
+       "apuesta": "Tercero",
+       "mandil": "10",
+       "dividendo": "1.10"
+      },
+      {
+       "apuesta": "Tercero",
+       "mandil": "1",
+       "dividendo": "1.10"
+      },
+      {
+       "apuesta": "Tercero",
+       "mandil": "2",
+       "dividendo": "1.10"
+      },
+      {
+       "apuesta": "Imperfecta",
+       "mandil": "1/10",
+       "dividendo": "3650.00"
+      },
+      {
+       "apuesta": "Cuatrifecta",
+       "mandil": "10/1/2/3",
+       "dividendo": "152875.00"
+      },
+      {
+       "apuesta": "Doble Place",
+       "mandil": "4/1",
+       "dividendo": "1100.00"
+      },
+      {
+       "apuesta": "Doble",
+       "mandil": "4/10",
+       "dividendo": "11450.00"
+      },
+      {
+       "apuesta": "Triplo",
+       "mandil": "1/4/10",
+       "dividendo": "117600.00"
+      },
+      {
+       "apuesta": "Cuaterna",
+       "mandil": "4/1/4/10",
+       "dividendo": "1000000.00"
+      }
+     ],
+     "extracto": [
+      {
+       "apu": "GAN",
+       "hit": "01",
+       "combinacion": "10",
+       "dividendo": "$ 6,60"
+      },
+      {
+       "apu": "SEG",
+       "hit": "01",
+       "combinacion": "10",
+       "dividendo": "$ 1,50"
+      },
+      {
+       "apu": "",
+       "hit": "01",
+       "combinacion": "01",
+       "dividendo": "$ 1,10"
+      },
+      {
+       "apu": "TER",
+       "hit": "01",
+       "combinacion": "10",
+       "dividendo": "$ 1,10"
+      },
+      {
+       "apu": "",
+       "hit": "01",
+       "combinacion": "01",
+       "dividendo": "$ 1,10"
+      },
+      {
+       "apu": "",
+       "hit": "01",
+       "combinacion": "02",
+       "dividendo": "$ 1,10"
+      },
+      {
+       "apu": "IMP",
+       "hit": "02",
+       "combinacion": "01-10",
+       "dividendo": "$ 3.650,00"
+      },
+      {
+       "apu": "CUA",
+       "hit": "04",
+       "combinacion": "10-01-02-03",
+       "dividendo": "$ 152.875,00"
+      },
+      {
+       "apu": "DBL",
+       "hit": "02",
+       "combinacion": "04-01",
+       "dividendo": "$ 1.100,00"
+      },
+      {
+       "apu": "",
+       "hit": "02",
+       "combinacion": "04-10",
+       "dividendo": "$ 11.450,00"
+      },
+      {
+       "apu": "TPL",
+       "hit": "03",
+       "combinacion": "01-04-10",
+       "dividendo": "$ 117.600,00"
+      },
+      {
+       "apu": "CTA",
+       "hit": "04",
+       "combinacion": "04-01-04-10",
+       "dividendo": "$ 1.000.000,00"
+      }
+     ],
+     "fuente": "oficial"
     },
     {
      "nro": 11,
