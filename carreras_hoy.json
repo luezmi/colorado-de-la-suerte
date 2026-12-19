@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-19 16:20",
+ "actualizado": "2026-12-19 16:31",
  "hipodromos": {
   "San Isidro": null,
   "Palermo": {
@@ -940,15 +940,15 @@
       },
       {
        "puesto": 2,
-       "mandil": "4",
-       "caballo": "El Gazpacho",
-       "jockey": "Calvente Gustavo Emiliano"
-      },
-      {
-       "puesto": 3,
        "mandil": "1",
        "caballo": "Boyero Spring",
        "jockey": "Weisheim Enrique Carlos Eduardo"
+      },
+      {
+       "puesto": 3,
+       "mandil": "4",
+       "caballo": "El Gazpacho",
+       "jockey": "Calvente Gustavo Emiliano"
       },
       {
        "puesto": 4,
@@ -967,6 +967,42 @@
        "mandil": "2",
        "caballo": "Huayno",
        "jockey": "González Lucas Francisco"
+      },
+      {
+       "puesto": 7,
+       "mandil": "8",
+       "caballo": "Poema Lirico",
+       "jockey": "Monasterolo Ivan E"
+      },
+      {
+       "puesto": 8,
+       "mandil": "12",
+       "caballo": "El Gran Star",
+       "jockey": "Rivarola Juan C"
+      },
+      {
+       "puesto": 9,
+       "mandil": "11",
+       "caballo": "Tryman",
+       "jockey": "Giannetti Adrian M"
+      },
+      {
+       "puesto": 10,
+       "mandil": "3",
+       "caballo": "Mio Fratello",
+       "jockey": "Bascuñan Rodrigo D"
+      },
+      {
+       "puesto": 11,
+       "mandil": "7",
+       "caballo": "Charir",
+       "jockey": "Barrueco Ramiro R"
+      },
+      {
+       "puesto": 12,
+       "mandil": "9",
+       "caballo": "Excellent Artist",
+       "jockey": "Larrea Frutos Thiago E"
       }
      ],
      "dividendos": [
@@ -981,24 +1017,19 @@
        "dividendo": "1.35"
       },
       {
-       "apuesta": "Segundo",
-       "mandil": "4",
-       "dividendo": "2.05"
-      },
-      {
        "apuesta": "Tercero",
        "mandil": "10",
        "dividendo": "1.35"
       },
       {
        "apuesta": "Tercero",
-       "mandil": "4",
-       "dividendo": "2.15"
+       "mandil": "1",
+       "dividendo": "8.15"
       },
       {
        "apuesta": "Tercero",
-       "mandil": "1",
-       "dividendo": "8.15"
+       "mandil": "4",
+       "dividendo": "2.15"
       },
       {
        "apuesta": "Imperfecta",
@@ -1016,19 +1047,29 @@
        "dividendo": "9100.00"
       },
       {
-       "apuesta": "Doble Place",
+       "apuesta": "Doble",
+       "mandil": "1/4",
+       "dividendo": "2600.00"
+      },
+      {
+       "apuesta": "Doble",
        "mandil": "7/4",
        "dividendo": "2600.00"
       },
       {
        "apuesta": "Triplo",
-       "mandil": "11/7/10",
+       "mandil": "11/1,7/10",
        "dividendo": "43350.00"
       },
       {
        "apuesta": "Cuaterna",
-       "mandil": "5/11/7/10",
+       "mandil": "5/11/1,7/10",
        "dividendo": "416650.00"
+      },
+      {
+       "apuesta": "Doble Place",
+       "mandil": "7/4",
+       "dividendo": "2600.00"
       }
      ],
      "extracto": [
@@ -1045,12 +1086,6 @@
        "dividendo": "$ 1,35"
       },
       {
-       "apu": "",
-       "hit": "01",
-       "combinacion": "04",
-       "dividendo": "$ 2,05"
-      },
-      {
        "apu": "TER",
        "hit": "01",
        "combinacion": "10",
@@ -1059,14 +1094,14 @@
       {
        "apu": "",
        "hit": "01",
-       "combinacion": "04",
-       "dividendo": "$ 2,15"
+       "combinacion": "01",
+       "dividendo": "$ 8,15"
       },
       {
        "apu": "",
        "hit": "01",
-       "combinacion": "01",
-       "dividendo": "$ 8,15"
+       "combinacion": "04",
+       "dividendo": "$ 2,15"
       },
       {
        "apu": "IMP",
@@ -1089,23 +1124,35 @@
       {
        "apu": "",
        "hit": "02",
+       "combinacion": "01-04",
+       "dividendo": "$ 2.600,00"
+      },
+      {
+       "apu": "",
+       "hit": "02",
        "combinacion": "07-10",
        "dividendo": "$ 9.100,00"
       },
       {
+       "apu": "",
+       "hit": "02",
+       "combinacion": "07-04",
+       "dividendo": "$ 2.600,00"
+      },
+      {
        "apu": "TPL",
        "hit": "03",
-       "combinacion": "11-07-10",
+       "combinacion": "11-01,07-10",
        "dividendo": "$ 43.350,00"
       },
       {
        "apu": "CTA",
        "hit": "04",
-       "combinacion": "05-11-07-10",
+       "combinacion": "05-11-01,07-10",
        "dividendo": "$ 416.650,00"
       }
      ],
-     "fuente": "turfpremium"
+     "fuente": "oficial"
     },
     {
      "nro": 7,
