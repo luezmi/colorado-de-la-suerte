@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-19 17:19",
+ "actualizado": "2026-12-19 17:23",
  "hipodromos": {
   "San Isidro": null,
   "Palermo": {
@@ -940,15 +940,15 @@
       },
       {
        "puesto": 2,
-       "mandil": "1",
-       "caballo": "Boyero Spring",
-       "jockey": "Weisheim Enrique Carlos Eduardo"
-      },
-      {
-       "puesto": 3,
        "mandil": "4",
        "caballo": "El Gazpacho",
        "jockey": "Calvente Gustavo Emiliano"
+      },
+      {
+       "puesto": 3,
+       "mandil": "1",
+       "caballo": "Boyero Spring",
+       "jockey": "Weisheim Enrique Carlos Eduardo"
       },
       {
        "puesto": 4,
@@ -1017,19 +1017,24 @@
        "dividendo": "1.35"
       },
       {
+       "apuesta": "Segundo",
+       "mandil": "4",
+       "dividendo": "2.05"
+      },
+      {
        "apuesta": "Tercero",
        "mandil": "10",
        "dividendo": "1.35"
       },
       {
        "apuesta": "Tercero",
-       "mandil": "1",
-       "dividendo": "8.15"
+       "mandil": "4",
+       "dividendo": "2.15"
       },
       {
        "apuesta": "Tercero",
-       "mandil": "4",
-       "dividendo": "2.15"
+       "mandil": "1",
+       "dividendo": "8.15"
       },
       {
        "apuesta": "Imperfecta",
@@ -1042,19 +1047,19 @@
        "dividendo": "896550.00"
       },
       {
-       "apuesta": "Doble",
-       "mandil": "7/10",
-       "dividendo": "9100.00"
-      },
-      {
-       "apuesta": "Doble",
+       "apuesta": "Doble Place",
        "mandil": "1/4",
        "dividendo": "2600.00"
       },
       {
-       "apuesta": "Doble",
+       "apuesta": "Doble Place",
        "mandil": "7/4",
        "dividendo": "2600.00"
+      },
+      {
+       "apuesta": "Doble",
+       "mandil": "7/10",
+       "dividendo": "9100.00"
       },
       {
        "apuesta": "Triplo",
@@ -1065,11 +1070,6 @@
        "apuesta": "Cuaterna",
        "mandil": "5/11/1,7/10",
        "dividendo": "416650.00"
-      },
-      {
-       "apuesta": "Doble Place",
-       "mandil": "7/4",
-       "dividendo": "2600.00"
       }
      ],
      "extracto": [
@@ -1086,6 +1086,12 @@
        "dividendo": "$ 1,35"
       },
       {
+       "apu": "",
+       "hit": "01",
+       "combinacion": "04",
+       "dividendo": "$ 2,05"
+      },
+      {
        "apu": "TER",
        "hit": "01",
        "combinacion": "10",
@@ -1094,14 +1100,14 @@
       {
        "apu": "",
        "hit": "01",
-       "combinacion": "01",
-       "dividendo": "$ 8,15"
+       "combinacion": "04",
+       "dividendo": "$ 2,15"
       },
       {
        "apu": "",
        "hit": "01",
-       "combinacion": "04",
-       "dividendo": "$ 2,15"
+       "combinacion": "01",
+       "dividendo": "$ 8,15"
       },
       {
        "apu": "IMP",
@@ -1118,13 +1124,13 @@
       {
        "apu": "DBL",
        "hit": "02",
-       "combinacion": "07-04",
+       "combinacion": "01-04",
        "dividendo": "$ 2.600,00"
       },
       {
        "apu": "",
        "hit": "02",
-       "combinacion": "01-04",
+       "combinacion": "07-04",
        "dividendo": "$ 2.600,00"
       },
       {
@@ -1132,12 +1138,6 @@
        "hit": "02",
        "combinacion": "07-10",
        "dividendo": "$ 9.100,00"
-      },
-      {
-       "apu": "",
-       "hit": "02",
-       "combinacion": "07-04",
-       "dividendo": "$ 2.600,00"
       },
       {
        "apu": "TPL",
