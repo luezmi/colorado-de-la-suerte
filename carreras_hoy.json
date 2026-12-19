@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-19 19:47",
+ "actualizado": "2026-12-19 20:10",
  "hipodromos": {
   "San Isidro": null,
   "Palermo": {
@@ -2399,10 +2399,54 @@
      "hora": "20:00",
      "premio": "FUEGO E HIERRO",
      "distancia": 1400,
-     "estado": "PROGRAMADA",
-     "llegada": [],
+     "estado": "RESULTADO_OFICIAL",
+     "llegada": [
+      {
+       "puesto": 1,
+       "mandil": "2",
+       "caballo": "Horarios",
+       "jockey": "Villaruel Mauricio Emanuel"
+      },
+      {
+       "puesto": 2,
+       "mandil": "6",
+       "caballo": "Awesome Boy",
+       "jockey": "Fernandes Goncalves Francisco"
+      },
+      {
+       "puesto": 3,
+       "mandil": "7",
+       "caballo": "Fernetcito",
+       "jockey": "Valle Martín Javier"
+      },
+      {
+       "puesto": 4,
+       "mandil": "5",
+       "caballo": "You With Me",
+       "jockey": "Monasterolo Iván Eduardo"
+      },
+      {
+       "puesto": 5,
+       "mandil": "8",
+       "caballo": "Soneto Negro",
+       "jockey": "Pereyra William"
+      },
+      {
+       "puesto": 6,
+       "mandil": "3",
+       "caballo": "Perro De La Noche",
+       "jockey": "Enrique Brian Rodrigo"
+      },
+      {
+       "puesto": 7,
+       "mandil": "4",
+       "caballo": "Gallito Santo",
+       "jockey": "Gil Santino"
+      }
+     ],
      "dividendos": [],
-     "extracto": []
+     "extracto": [],
+     "fuente": "turfpremium"
     },
     {
      "nro": 15,
