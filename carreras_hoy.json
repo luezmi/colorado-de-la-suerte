@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-19 14:45",
+ "actualizado": "2026-12-19 14:46",
  "hipodromos": {
   "San Isidro": null,
   "Palermo": {
@@ -398,21 +398,21 @@
       },
       {
        "puesto": 2,
+       "mandil": "7",
+       "caballo": "El Infinito",
+       "jockey": "Cuellar César Leonor"
+      },
+      {
+       "puesto": 3,
        "mandil": "1",
        "caballo": "El Elche",
        "jockey": "Pereyra William"
       },
       {
-       "puesto": 2,
+       "puesto": 4,
        "mandil": "2",
        "caballo": "Great And Splendid",
        "jockey": "Villagra Juan Cruz"
-      },
-      {
-       "puesto": 4,
-       "mandil": "7",
-       "caballo": "El Infinito",
-       "jockey": "Cuellar César Leonor"
       },
       {
        "puesto": 5,
