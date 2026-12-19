@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-19 18:15",
+ "actualizado": "2026-12-19 18:39",
  "hipodromos": {
   "San Isidro": null,
   "Palermo": {
@@ -1876,10 +1876,54 @@
      "hora": "18:30",
      "premio": "BLUE PRIZE",
      "distancia": 1200,
-     "estado": "PROGRAMADA",
-     "llegada": [],
+     "estado": "RESULTADO_OFICIAL",
+     "llegada": [
+      {
+       "puesto": 1,
+       "mandil": "4",
+       "caballo": "La Entusiasmada",
+       "jockey": "Siniani Emiliano Fabrizio"
+      },
+      {
+       "puesto": 2,
+       "mandil": "7",
+       "caballo": "La Cattiva",
+       "jockey": "Coria Facundo Marcelo"
+      },
+      {
+       "puesto": 3,
+       "mandil": "6",
+       "caballo": "Gringa Bomb",
+       "jockey": "Valle Martín Javier"
+      },
+      {
+       "puesto": 4,
+       "mandil": "10",
+       "caballo": "Emma",
+       "jockey": "Larrea Frutos Thiago Ever"
+      },
+      {
+       "puesto": 5,
+       "mandil": "11",
+       "caballo": "Tierra Del Olvido",
+       "jockey": "Rey Mariano Gabriel"
+      },
+      {
+       "puesto": 6,
+       "mandil": "2",
+       "caballo": "Logan",
+       "jockey": "Machado Maximiliano Hernán"
+      },
+      {
+       "puesto": 8,
+       "mandil": "8",
+       "caballo": "Overland",
+       "jockey": "Barrueco Ramiro Rodolfo"
+      }
+     ],
      "dividendos": [],
-     "extracto": []
+     "extracto": [],
+     "fuente": "turfpremium"
     },
     {
      "nro": 12,
