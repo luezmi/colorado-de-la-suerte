@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-19 17:23",
+ "actualizado": "2026-12-19 17:27",
  "hipodromos": {
   "San Isidro": null,
   "Palermo": {
@@ -1357,6 +1357,12 @@
        "jockey": "Fernandes Goncalves Francisco"
       },
       {
+       "puesto": 2,
+       "mandil": "5",
+       "caballo": "Vagando Por El Mundo",
+       "jockey": "Vallina Miguel Angel"
+      },
+      {
        "puesto": 3,
        "mandil": "7",
        "caballo": "Jazz Hit",
@@ -1379,11 +1385,158 @@
        "mandil": "2",
        "caballo": "Shiner Rim",
        "jockey": "Enrique Brian Rodrigo"
+      },
+      {
+       "puesto": 7,
+       "mandil": "9",
+       "caballo": "Mr Concord",
+       "jockey": "Muñoz Maria Cristina"
+      },
+      {
+       "puesto": 8,
+       "mandil": "6",
+       "caballo": "Apriliano",
+       "jockey": "Bonetto Angel N"
+      },
+      {
+       "puesto": 9,
+       "mandil": "3",
+       "caballo": "Siete De Oros",
+       "jockey": "Batruni Jose L"
+      },
+      {
+       "puesto": 10,
+       "mandil": "8",
+       "caballo": "Tatto Black",
+       "jockey": "Nistal Jorge Esteban"
       }
      ],
-     "dividendos": [],
-     "extracto": [],
-     "fuente": "turfpremium"
+     "dividendos": [
+      {
+       "apuesta": "Ganador",
+       "mandil": "1",
+       "dividendo": "4.20"
+      },
+      {
+       "apuesta": "Segundo",
+       "mandil": "1",
+       "dividendo": "2.55"
+      },
+      {
+       "apuesta": "Segundo",
+       "mandil": "5",
+       "dividendo": "4.10"
+      },
+      {
+       "apuesta": "Tercero",
+       "mandil": "1",
+       "dividendo": "5.15"
+      },
+      {
+       "apuesta": "Tercero",
+       "mandil": "5",
+       "dividendo": "6.00"
+      },
+      {
+       "apuesta": "Tercero",
+       "mandil": "7",
+       "dividendo": "5.60"
+      },
+      {
+       "apuesta": "Imperfecta",
+       "mandil": "1/5",
+       "dividendo": "35050.00"
+      },
+      {
+       "apuesta": "Doble Place",
+       "mandil": "4/5",
+       "dividendo": "9800.00"
+      },
+      {
+       "apuesta": "Doble",
+       "mandil": "4/1",
+       "dividendo": "19850.00"
+      },
+      {
+       "apuesta": "Triplo",
+       "mandil": "10/4/1",
+       "dividendo": "195100.00"
+      },
+      {
+       "apuesta": "Cuaterna",
+       "mandil": "1,7/10/4/1",
+       "dividendo": "400000.00"
+      }
+     ],
+     "extracto": [
+      {
+       "apu": "GAN",
+       "hit": "01",
+       "combinacion": "01",
+       "dividendo": "$ 4,20"
+      },
+      {
+       "apu": "SEG",
+       "hit": "01",
+       "combinacion": "01",
+       "dividendo": "$ 2,55"
+      },
+      {
+       "apu": "",
+       "hit": "01",
+       "combinacion": "05",
+       "dividendo": "$ 4,10"
+      },
+      {
+       "apu": "TER",
+       "hit": "01",
+       "combinacion": "01",
+       "dividendo": "$ 5,15"
+      },
+      {
+       "apu": "",
+       "hit": "01",
+       "combinacion": "05",
+       "dividendo": "$ 6,00"
+      },
+      {
+       "apu": "",
+       "hit": "01",
+       "combinacion": "07",
+       "dividendo": "$ 5,60"
+      },
+      {
+       "apu": "IMP",
+       "hit": "02",
+       "combinacion": "01-05",
+       "dividendo": "$ 35.050,00"
+      },
+      {
+       "apu": "DBL",
+       "hit": "02",
+       "combinacion": "04-05",
+       "dividendo": "$ 9.800,00"
+      },
+      {
+       "apu": "",
+       "hit": "02",
+       "combinacion": "04-01",
+       "dividendo": "$ 19.850,00"
+      },
+      {
+       "apu": "TPL",
+       "hit": "03",
+       "combinacion": "10-04-01",
+       "dividendo": "$ 195.100,00"
+      },
+      {
+       "apu": "CTA",
+       "hit": "04",
+       "combinacion": "01,07-10-04-01",
+       "dividendo": "$ 400.000,00"
+      }
+     ],
+     "fuente": "oficial"
     },
     {
      "nro": 9,
