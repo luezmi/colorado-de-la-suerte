@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-19 16:31",
+ "actualizado": "2026-12-19 16:43",
  "hipodromos": {
   "San Isidro": null,
   "Palermo": {
@@ -1159,10 +1159,48 @@
      "hora": "16:30",
      "premio": "WOODEN GIRL (2DO. TURNO)",
      "distancia": 1200,
-     "estado": "PROGRAMADA",
-     "llegada": [],
+     "estado": "RESULTADO_OFICIAL",
+     "llegada": [
+      {
+       "puesto": 1,
+       "mandil": "3",
+       "caballo": "Maica",
+       "jockey": "Moreyra Wilson Rosario"
+      },
+      {
+       "puesto": 2,
+       "mandil": "4",
+       "caballo": "Coordenada Griega",
+       "jockey": "Fernandes Goncalves Francisco"
+      },
+      {
+       "puesto": 3,
+       "mandil": "7",
+       "caballo": "Bandera Blanca",
+       "jockey": "Enrique Brian Rodrigo"
+      },
+      {
+       "puesto": 4,
+       "mandil": "9",
+       "caballo": "La Emiliana",
+       "jockey": "Cabrera Aníbal José"
+      },
+      {
+       "puesto": 5,
+       "mandil": "8",
+       "caballo": "Rhaenyra",
+       "jockey": "Montoya Martín"
+      },
+      {
+       "puesto": 6,
+       "mandil": "5",
+       "caballo": "Sineag",
+       "jockey": "Villaruel Mauricio Emanuel"
+      }
+     ],
      "dividendos": [],
-     "extracto": []
+     "extracto": [],
+     "fuente": "turfpremium"
     },
     {
      "nro": 8,
