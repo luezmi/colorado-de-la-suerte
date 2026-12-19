@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-19 18:13",
+ "actualizado": "2026-12-19 18:15",
  "hipodromos": {
   "San Isidro": null,
   "Palermo": {
@@ -1707,6 +1707,30 @@
        "mandil": "5",
        "caballo": "Spinning Top",
        "jockey": "Ortíz Jorge Marcelino"
+      },
+      {
+       "puesto": 7,
+       "mandil": "6",
+       "caballo": "Atlantic Hit",
+       "jockey": "Sander Roberto E"
+      },
+      {
+       "puesto": 8,
+       "mandil": "7",
+       "caballo": "Donaciano",
+       "jockey": "Muñoz Maria Cristina"
+      },
+      {
+       "puesto": 9,
+       "mandil": "4",
+       "caballo": "El Boss",
+       "jockey": "Ramallo Jonatan"
+      },
+      {
+       "puesto": 10,
+       "mandil": "8",
+       "caballo": "Redford Hit",
+       "jockey": "Labanca Omar F"
       }
      ],
      "dividendos": [
@@ -1751,14 +1775,14 @@
        "dividendo": "152875.00"
       },
       {
-       "apuesta": "Doble",
-       "mandil": "4/10",
-       "dividendo": "11450.00"
-      },
-      {
        "apuesta": "Doble Place",
        "mandil": "4/1",
        "dividendo": "1100.00"
+      },
+      {
+       "apuesta": "Doble",
+       "mandil": "4/10",
+       "dividendo": "11450.00"
       },
       {
        "apuesta": "Triplo",
@@ -1845,7 +1869,7 @@
        "dividendo": "$ 1.000.000,00"
       }
      ],
-     "fuente": "turfpremium"
+     "fuente": "oficial"
     },
     {
      "nro": 11,
