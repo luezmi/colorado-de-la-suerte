@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-19 18:47",
+ "actualizado": "2026-12-19 18:54",
  "hipodromos": {
   "San Isidro": null,
   "Palermo": {
@@ -1915,10 +1915,34 @@
        "jockey": "Machado Maximiliano Hernán"
       },
       {
-       "puesto": 8,
+       "puesto": 7,
        "mandil": "8",
        "caballo": "Overland",
        "jockey": "Barrueco Ramiro Rodolfo"
+      },
+      {
+       "puesto": 8,
+       "mandil": "5",
+       "caballo": "Pura Mistica",
+       "jockey": "Rivarola Juan C"
+      },
+      {
+       "puesto": 9,
+       "mandil": "3",
+       "caballo": "Misil Unica",
+       "jockey": "Mendez Kevin E"
+      },
+      {
+       "puesto": 10,
+       "mandil": "1",
+       "caballo": "Kaneyeva",
+       "jockey": "Salazar Ramiro E"
+      },
+      {
+       "puesto": 11,
+       "mandil": "9",
+       "caballo": "Late Joy",
+       "jockey": "Aserito Maximiliano"
       }
      ],
      "dividendos": [
@@ -1963,14 +1987,14 @@
        "dividendo": "204750.00"
       },
       {
-       "apuesta": "Doble",
-       "mandil": "10/4",
-       "dividendo": "35200.00"
-      },
-      {
        "apuesta": "Doble Place",
        "mandil": "10/7",
        "dividendo": "10450.00"
+      },
+      {
+       "apuesta": "Doble",
+       "mandil": "10/4",
+       "dividendo": "35200.00"
       }
      ],
      "extracto": [
@@ -2035,7 +2059,7 @@
        "dividendo": "$ 35.200,00"
       }
      ],
-     "fuente": "turfpremium"
+     "fuente": "oficial"
     },
     {
      "nro": 12,
