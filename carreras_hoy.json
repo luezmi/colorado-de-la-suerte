@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-19 20:15",
+ "actualizado": "2026-12-19 20:36",
  "hipodromos": {
   "San Isidro": null,
   "Palermo": {
@@ -2554,10 +2554,60 @@
      "hora": "20:30",
      "premio": "GUANAHANI",
      "distancia": 1200,
-     "estado": "PROGRAMADA",
-     "llegada": [],
+     "estado": "RESULTADO_OFICIAL",
+     "llegada": [
+      {
+       "puesto": 1,
+       "mandil": "3",
+       "caballo": "Mr Drake",
+       "jockey": "Villagra Juan Cruz"
+      },
+      {
+       "puesto": 2,
+       "mandil": "9",
+       "caballo": "Le Bang",
+       "jockey": "Enrique Brian Rodrigo"
+      },
+      {
+       "puesto": 3,
+       "mandil": "2",
+       "caballo": "Love Touareg",
+       "jockey": "Villaruel Mauricio Emanuel"
+      },
+      {
+       "puesto": 4,
+       "mandil": "1",
+       "caballo": "Ever Beach",
+       "jockey": "Moreyra Wilson Rosario"
+      },
+      {
+       "puesto": 5,
+       "mandil": "4",
+       "caballo": "In Forge",
+       "jockey": "Damelia Adan"
+      },
+      {
+       "puesto": 6,
+       "mandil": "5",
+       "caballo": "Quiet Dino",
+       "jockey": "Aserito Rodríguez Maximiliano"
+      },
+      {
+       "puesto": 7,
+       "mandil": "11",
+       "caballo": "Soñar Despierto",
+       "jockey": "Arias Daniel Eduardo"
+      },
+      {
+       "puesto": 8,
+       "mandil": "8",
+       "caballo": "Pernicioso",
+       "jockey": "Siniani Emiliano Fabrizio"
+      }
+     ],
      "dividendos": [],
-     "extracto": []
+     "extracto": [],
+     "fuente": "turfpremium"
     },
     {
      "nro": 16,
