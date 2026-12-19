@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-19 14:56",
+ "actualizado": "2026-12-19 15:12",
  "hipodromos": {
   "San Isidro": null,
   "Palermo": {
@@ -578,10 +578,90 @@
      "hora": "15:00",
      "premio": "HISPANIDAD",
      "distancia": 1600,
-     "estado": "PROGRAMADA",
-     "llegada": [],
+     "estado": "RESULTADO_OFICIAL",
+     "llegada": [
+      {
+       "puesto": 1,
+       "mandil": "11",
+       "caballo": "Vouznika",
+       "jockey": "Cabrera Aníbal José"
+      },
+      {
+       "puesto": 2,
+       "mandil": "13",
+       "caballo": "Yeimy Montoya",
+       "jockey": "Ortíz Jorge Marcelino"
+      },
+      {
+       "puesto": 3,
+       "mandil": "10",
+       "caballo": "Adonata",
+       "jockey": "Fernandes Goncalves Francisco"
+      },
+      {
+       "puesto": 4,
+       "mandil": "9",
+       "caballo": "Piu Rimout",
+       "jockey": "Larrea Frutos Thiago Ever"
+      },
+      {
+       "puesto": 5,
+       "mandil": "6",
+       "caballo": "Chamullame",
+       "jockey": "Miranda Thomas Emanuel"
+      },
+      {
+       "puesto": 6,
+       "mandil": "2",
+       "caballo": "Sassy Queen",
+       "jockey": "Fernández Mario Enrique"
+      },
+      {
+       "puesto": 7,
+       "mandil": "8",
+       "caballo": "Strike Cat",
+       "jockey": "Fuentes Ariel Carlos"
+      },
+      {
+       "puesto": 8,
+       "mandil": "1",
+       "caballo": "Dark Barbie",
+       "jockey": "Baez Tomas Daniel"
+      },
+      {
+       "puesto": 9,
+       "mandil": "5",
+       "caballo": "Tanguera Moi",
+       "jockey": "Arias Daniel Eduardo"
+      },
+      {
+       "puesto": 10,
+       "mandil": "3",
+       "caballo": "Sebi Luna",
+       "jockey": "Giannetti Adrián Maximiliano"
+      },
+      {
+       "puesto": 11,
+       "mandil": "4",
+       "caballo": "La Pirata Del Nilo",
+       "jockey": "Schneider María Eugenia"
+      },
+      {
+       "puesto": 12,
+       "mandil": "7",
+       "caballo": "Grand Silvi",
+       "jockey": "Aserito Rodríguez Maximiliano"
+      },
+      {
+       "puesto": 13,
+       "mandil": "12",
+       "caballo": "Malizia",
+       "jockey": "Barrueco Ramiro Rodolfo"
+      }
+     ],
      "dividendos": [],
-     "extracto": []
+     "extracto": [],
+     "fuente": "turfpremium"
     },
     {
      "nro": 5,
