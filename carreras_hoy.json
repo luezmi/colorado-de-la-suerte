@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-19 13:15",
+ "actualizado": "2026-12-19 13:36",
  "hipodromos": {
   "San Isidro": null,
   "Palermo": {
@@ -12,10 +12,66 @@
      "hora": "13:30",
      "premio": "SINIGUAL",
      "distancia": 1600,
-     "estado": "PROGRAMADA",
-     "llegada": [],
+     "estado": "RESULTADO_OFICIAL",
+     "llegada": [
+      {
+       "puesto": 1,
+       "mandil": "5",
+       "caballo": "Soy Del Parque",
+       "jockey": "Calvente Gustavo Emiliano"
+      },
+      {
+       "puesto": 2,
+       "mandil": "8",
+       "caballo": "Simt",
+       "jockey": "Giannetti Adrián Maximiliano"
+      },
+      {
+       "puesto": 3,
+       "mandil": "1",
+       "caballo": "Boleroglam",
+       "jockey": "González Lucas Francisco"
+      },
+      {
+       "puesto": 4,
+       "mandil": "7",
+       "caballo": "Don Masterson",
+       "jockey": "Damelia Adan"
+      },
+      {
+       "puesto": 5,
+       "mandil": "6",
+       "caballo": "Antitrust",
+       "jockey": "Colasso Laureano Vladimir"
+      },
+      {
+       "puesto": 6,
+       "mandil": "2",
+       "caballo": "Los Trenes",
+       "jockey": "Baez Tomas Daniel"
+      },
+      {
+       "puesto": 6,
+       "mandil": "9",
+       "caballo": "John Black",
+       "jockey": "Balmaceda Lautaro Emanuel"
+      },
+      {
+       "puesto": 8,
+       "mandil": "4",
+       "caballo": "Incaico Dad",
+       "jockey": "Villaruel Mauricio Emanuel"
+      },
+      {
+       "puesto": 9,
+       "mandil": "3",
+       "caballo": "Que Charlatan",
+       "jockey": "Chaves Urbano José"
+      }
+     ],
      "dividendos": [],
-     "extracto": []
+     "extracto": [],
+     "fuente": "turfpremium"
     },
     {
      "nro": 2,
