@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-19 14:43",
+ "actualizado": "2026-12-19 14:45",
  "hipodromos": {
   "San Isidro": null,
   "Palermo": {
@@ -449,6 +449,12 @@
        "mandil": "8",
        "caballo": "Memento Mori",
        "jockey": "Torres Esteban Emanuel"
+      },
+      {
+       "puesto": 11,
+       "mandil": "9",
+       "caballo": "Gran Tannat",
+       "jockey": "Villaruel Mauricio Emanuel"
       }
      ],
      "dividendos": [],
