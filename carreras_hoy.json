@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-19 15:48",
+ "actualizado": "2026-12-19 15:53",
  "hipodromos": {
   "San Isidro": null,
   "Palermo": {
@@ -828,6 +828,18 @@
        "mandil": "2",
        "caballo": "Dourada",
        "jockey": "Lavigna Francisco Jesús"
+      },
+      {
+       "puesto": 7,
+       "mandil": "6",
+       "caballo": "Another Woman",
+       "jockey": "Labanca Omar F"
+      },
+      {
+       "puesto": 8,
+       "mandil": "3",
+       "caballo": "High And Pretty",
+       "jockey": "Urruti Alberto F"
       }
      ],
      "dividendos": [
@@ -857,14 +869,14 @@
        "dividendo": "34800.00"
       },
       {
-       "apuesta": "Doble",
-       "mandil": "11/7",
-       "dividendo": "10000.00"
-      },
-      {
        "apuesta": "Doble Place",
        "mandil": "11/4",
        "dividendo": "4950.00"
+      },
+      {
+       "apuesta": "Doble",
+       "mandil": "11/7",
+       "dividendo": "10000.00"
       }
      ],
      "extracto": [
@@ -911,7 +923,7 @@
        "dividendo": "$ 10.000,00"
       }
      ],
-     "fuente": "turfpremium"
+     "fuente": "oficial"
     },
     {
      "nro": 6,
