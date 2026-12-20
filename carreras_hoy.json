@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-20 20:33",
+ "actualizado": "2026-12-20 20:55",
  "hipodromos": {
   "San Isidro": {
    "hipodromo": "San Isidro",
@@ -2052,11 +2052,49 @@
      "nro": 13,
      "hora": "20:30",
      "premio": "PREMIO CARO (IRE) (2° TURNO)",
-     "estado": "PROGRAMADA",
+     "estado": "RESULTADO_OFICIAL",
      "distancia": 1000,
-     "llegada": [],
+     "llegada": [
+      {
+       "puesto": 1,
+       "mandil": "3",
+       "caballo": "Beso En La Nariz",
+       "jockey": "Villegas Romina Del Valle"
+      },
+      {
+       "puesto": 2,
+       "mandil": "8",
+       "caballo": "Mariposa Tecknicolor",
+       "jockey": "Lavigna Francisco Jesús"
+      },
+      {
+       "puesto": 3,
+       "mandil": "7",
+       "caballo": "Rubia Ruler",
+       "jockey": "Silva Juan Pablo"
+      },
+      {
+       "puesto": 4,
+       "mandil": "4",
+       "caballo": "Linda Tucumana",
+       "jockey": "Ortega Pavón Eduardo"
+      },
+      {
+       "puesto": 5,
+       "mandil": "2",
+       "caballo": "Muy Despacito",
+       "jockey": "Larrea Frutos Thiago Ever"
+      },
+      {
+       "puesto": 6,
+       "mandil": "1",
+       "caballo": "Señorita Dai",
+       "jockey": "Enrique Brian Rodrigo"
+      }
+     ],
      "dividendos": [],
-     "extracto": []
+     "extracto": [],
+     "fuente": "turfpremium"
     }
    ]
   },
