@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-20 17:50",
+ "actualizado": "2026-12-20 18:08",
  "hipodromos": {
   "San Isidro": {
    "hipodromo": "San Isidro",
@@ -1184,11 +1184,49 @@
      "nro": 8,
      "hora": "18:00",
      "premio": "CLÁSICO BLUE PRIZE",
-     "estado": "PROGRAMADA",
+     "estado": "RESULTADO_OFICIAL",
      "distancia": 2000,
-     "llegada": [],
+     "llegada": [
+      {
+       "puesto": 1,
+       "mandil": "1",
+       "caballo": "Resilincia Holiday",
+       "jockey": "Fernandes Goncalves Francisco"
+      },
+      {
+       "puesto": 2,
+       "mandil": "4",
+       "caballo": "Dona Zoe",
+       "jockey": "Pereyra William"
+      },
+      {
+       "puesto": 3,
+       "mandil": "7",
+       "caballo": "Lisanza",
+       "jockey": "Lavigna Francisco Jesús"
+      },
+      {
+       "puesto": 4,
+       "mandil": "6",
+       "caballo": "Valley Farm",
+       "jockey": "Valle Martín Javier"
+      },
+      {
+       "puesto": 5,
+       "mandil": "3",
+       "caballo": "Classy Woman",
+       "jockey": "Monasterolo Iván Eduardo"
+      },
+      {
+       "puesto": 6,
+       "mandil": "8",
+       "caballo": "Elvi Grace",
+       "jockey": "González Lucas Francisco"
+      }
+     ],
      "dividendos": [],
-     "extracto": []
+     "extracto": [],
+     "fuente": "turfpremium"
     },
     {
      "nro": 9,
