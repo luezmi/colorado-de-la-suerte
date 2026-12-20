@@ -1734,6 +1734,18 @@
        "mandil": "1",
        "caballo": "Sylvania",
        "jockey": "Peralta Jorge Luis"
+      },
+      {
+       "puesto": 7,
+       "mandil": "6",
+       "caballo": "The Cat Is Back",
+       "jockey": "Gil Santino"
+      },
+      {
+       "puesto": 8,
+       "mandil": "2",
+       "caballo": "Portuaria Lure",
+       "jockey": "Pereyra William"
       }
      ],
      "dividendos": [
@@ -1781,6 +1793,16 @@
        "apuesta": "Doble",
        "mandil": "2/5",
        "dividendo": "138300.00"
+      },
+      {
+       "apuesta": "Triplo",
+       "mandil": "11/2/5",
+       "dividendo": "4000000.00"
+      },
+      {
+       "apuesta": "Cuaterna",
+       "mandil": "1/11/2/5",
+       "dividendo": "5072400.00"
       }
      ],
      "extracto": [
@@ -1837,9 +1859,21 @@
        "hit": "02",
        "combinacion": "02-05",
        "dividendo": "$ 138.300,00"
+      },
+      {
+       "apu": "TPL",
+       "hit": "03",
+       "combinacion": "11-02-05",
+       "dividendo": "$ 4.000.000,00"
+      },
+      {
+       "apu": "CTA",
+       "hit": "04",
+       "combinacion": "01-11-02-05",
+       "dividendo": "$ 5.072.400,00"
       }
      ],
-     "fuente": "turfpremium"
+     "fuente": "oficial"
     },
     {
      "nro": 12,
