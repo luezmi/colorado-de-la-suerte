@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-20 15:35",
+ "actualizado": "2026-12-20 15:58",
  "hipodromos": {
   "San Isidro": {
    "hipodromo": "San Isidro",
@@ -437,11 +437,49 @@
      "nro": 4,
      "hora": "15:50",
      "premio": "PREMIO CURE THE BLUES (USA) (2°TURNO)",
-     "estado": "PROGRAMADA",
+     "estado": "RESULTADO_OFICIAL",
      "distancia": 1400,
-     "llegada": [],
+     "llegada": [
+      {
+       "puesto": 1,
+       "mandil": "9",
+       "caballo": "Numismatic",
+       "jockey": "Peralta Jorge Luis"
+      },
+      {
+       "puesto": 2,
+       "mandil": "8",
+       "caballo": "Endless Days",
+       "jockey": "Villagra Juan Cruz"
+      },
+      {
+       "puesto": 3,
+       "mandil": "1",
+       "caballo": "Isla Picarona",
+       "jockey": "Escudero Joaquín Alejandro"
+      },
+      {
+       "puesto": 4,
+       "mandil": "6",
+       "caballo": "Tierna Mirada",
+       "jockey": "Fernandes Goncalves Francisco"
+      },
+      {
+       "puesto": 5,
+       "mandil": "3",
+       "caballo": "Bell Beach",
+       "jockey": "Carabajal Lucrecia Mariana"
+      },
+      {
+       "puesto": 6,
+       "mandil": "4",
+       "caballo": "Candy Not Invincible",
+       "jockey": "Velázquez Cristian Ernesto"
+      }
+     ],
      "dividendos": [],
-     "extracto": []
+     "extracto": [],
+     "fuente": "turfpremium"
     },
     {
      "nro": 5,
