@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-20 18:10",
+ "actualizado": "2026-12-20 18:16",
  "hipodromos": {
   "San Isidro": {
    "hipodromo": "San Isidro",
@@ -1222,11 +1222,124 @@
        "mandil": "8",
        "caballo": "Elvi Grace",
        "jockey": "González Lucas Francisco"
+      },
+      {
+       "puesto": 7,
+       "mandil": "2",
+       "caballo": "Leona Frankel",
+       "jockey": "Paoloni Juan Pablo"
+      },
+      {
+       "puesto": 8,
+       "mandil": "5",
+       "caballo": "Coni Chic",
+       "jockey": "Baez Tomas Daniel"
       }
      ],
-     "dividendos": [],
-     "extracto": [],
-     "fuente": "turfpremium"
+     "dividendos": [
+      {
+       "apuesta": "Ganador",
+       "mandil": "1",
+       "dividendo": "2.00"
+      },
+      {
+       "apuesta": "Segundo",
+       "mandil": "1",
+       "dividendo": "1.10"
+      },
+      {
+       "apuesta": "Segundo",
+       "mandil": "4",
+       "dividendo": "1.30"
+      },
+      {
+       "apuesta": "Tercero",
+       "mandil": "1",
+       "dividendo": "1.10"
+      },
+      {
+       "apuesta": "Tercero",
+       "mandil": "4",
+       "dividendo": "1.10"
+      },
+      {
+       "apuesta": "Tercero",
+       "mandil": "7",
+       "dividendo": "1.10"
+      },
+      {
+       "apuesta": "Exacta",
+       "mandil": "1/4",
+       "dividendo": "11500.00"
+      },
+      {
+       "apuesta": "Trifecta",
+       "mandil": "1/4/7",
+       "dividendo": "62700.00"
+      },
+      {
+       "apuesta": "Doble",
+       "mandil": "3/1",
+       "dividendo": "41700.00"
+      }
+     ],
+     "extracto": [
+      {
+       "apu": "GAN",
+       "hit": "01",
+       "combinacion": "01",
+       "dividendo": "$ 2,00"
+      },
+      {
+       "apu": "SEG",
+       "hit": "01",
+       "combinacion": "01",
+       "dividendo": "$ 1,10"
+      },
+      {
+       "apu": "",
+       "hit": "01",
+       "combinacion": "04",
+       "dividendo": "$ 1,30"
+      },
+      {
+       "apu": "TER",
+       "hit": "01",
+       "combinacion": "01",
+       "dividendo": "$ 1,10"
+      },
+      {
+       "apu": "",
+       "hit": "01",
+       "combinacion": "04",
+       "dividendo": "$ 1,10"
+      },
+      {
+       "apu": "",
+       "hit": "01",
+       "combinacion": "07",
+       "dividendo": "$ 1,10"
+      },
+      {
+       "apu": "EXA",
+       "hit": "02",
+       "combinacion": "01-04",
+       "dividendo": "$ 11.500,00"
+      },
+      {
+       "apu": "TRI",
+       "hit": "03",
+       "combinacion": "01-04-07",
+       "dividendo": "$ 62.700,00"
+      },
+      {
+       "apu": "DBL",
+       "hit": "02",
+       "combinacion": "03-01",
+       "dividendo": "$ 41.700,00"
+      }
+     ],
+     "fuente": "oficial"
     },
     {
      "nro": 9,
