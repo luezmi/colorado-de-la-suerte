@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-20 15:28",
+ "actualizado": "2026-12-20 15:33",
  "hipodromos": {
   "San Isidro": {
    "hipodromo": "San Isidro",
@@ -343,16 +343,16 @@
        "jockey": "Fernandes Goncalves Francisco"
       },
       {
+       "puesto": 4,
+       "mandil": "7",
+       "caballo": "Mister Chispa",
+       "jockey": "González Lucas Francisco"
+      },
+      {
        "puesto": 5,
        "mandil": "4",
        "caballo": "Caronero",
        "jockey": "Torres Maldonado Wilfrido Andrés"
-      },
-      {
-       "puesto": 5,
-       "mandil": "7",
-       "caballo": "Mister Chispa",
-       "jockey": "González Lucas Francisco"
       },
       {
        "puesto": 6,
@@ -361,8 +361,76 @@
        "jockey": "Moreyra Wilson Rosario"
       }
      ],
-     "dividendos": [],
-     "extracto": [],
+     "dividendos": [
+      {
+       "apuesta": "Ganador",
+       "mandil": "6",
+       "dividendo": "4.15"
+      },
+      {
+       "apuesta": "Segundo",
+       "mandil": "6",
+       "dividendo": "1.10"
+      },
+      {
+       "apuesta": "Segundo",
+       "mandil": "2",
+       "dividendo": "1.10"
+      },
+      {
+       "apuesta": "Exacta",
+       "mandil": "6/2",
+       "dividendo": "10100.00"
+      },
+      {
+       "apuesta": "Trifecta",
+       "mandil": "6/2/3",
+       "dividendo": "27700.00"
+      },
+      {
+       "apuesta": "Doble",
+       "mandil": "3/6",
+       "dividendo": "23100.00"
+      }
+     ],
+     "extracto": [
+      {
+       "apu": "GAN",
+       "hit": "01",
+       "combinacion": "06",
+       "dividendo": "$ 4,15"
+      },
+      {
+       "apu": "SEG",
+       "hit": "01",
+       "combinacion": "06",
+       "dividendo": "$ 1,10"
+      },
+      {
+       "apu": "",
+       "hit": "01",
+       "combinacion": "02",
+       "dividendo": "$ 1,10"
+      },
+      {
+       "apu": "EXA",
+       "hit": "02",
+       "combinacion": "06-02",
+       "dividendo": "$ 10.100,00"
+      },
+      {
+       "apu": "TRI",
+       "hit": "03",
+       "combinacion": "06-02-03",
+       "dividendo": "$ 27.700,00"
+      },
+      {
+       "apu": "DBL",
+       "hit": "02",
+       "combinacion": "03-06",
+       "dividendo": "$ 23.100,00"
+      }
+     ],
      "fuente": "turfpremium"
     },
     {
