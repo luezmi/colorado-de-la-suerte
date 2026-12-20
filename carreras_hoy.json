@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-20 14:56",
+ "actualizado": "2026-12-20 15:01",
  "hipodromos": {
   "San Isidro": {
    "hipodromo": "San Isidro",
@@ -198,6 +198,18 @@
        "mandil": "4",
        "caballo": "La Ambrosia",
        "jockey": "Soto Sejas Axel Adrián"
+      },
+      {
+       "puesto": 7,
+       "mandil": "8",
+       "caballo": "La Reina Del Oeste",
+       "jockey": "Schneider Maria Eugenia"
+      },
+      {
+       "puesto": 8,
+       "mandil": "7",
+       "caballo": "Point Break (brz)",
+       "jockey": "La Palma Martin Antonio"
       }
      ],
      "dividendos": [
@@ -303,7 +315,7 @@
        "dividendo": "$ 21.800,00"
       }
      ],
-     "fuente": "turfpremium"
+     "fuente": "oficial"
     },
     {
      "nro": 3,
