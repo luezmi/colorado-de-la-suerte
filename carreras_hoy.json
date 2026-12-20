@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-19 20:45",
+ "actualizado": "2026-12-19 21:15",
  "hipodromos": {
   "San Isidro": null,
   "Palermo": {
@@ -2749,10 +2749,36 @@
      "hora": "21:00",
      "premio": "PULIDA (ALT)",
      "distancia": 1000,
-     "estado": "PROGRAMADA",
-     "llegada": [],
+     "estado": "RESULTADO_OFICIAL",
+     "llegada": [
+      {
+       "puesto": 1,
+       "mandil": "12",
+       "caballo": "Galleta Texana",
+       "jockey": "Larrea Frutos Thiago Ever"
+      },
+      {
+       "puesto": 2,
+       "mandil": "14",
+       "caballo": "Madre Superiora",
+       "jockey": "Fernandes Goncalves Francisco"
+      },
+      {
+       "puesto": 3,
+       "mandil": "13",
+       "caballo": "Western Key",
+       "jockey": "Damelia Adan"
+      },
+      {
+       "puesto": 4,
+       "mandil": "5",
+       "caballo": "Nice Day",
+       "jockey": "Candia Gutierrez Elvio Gaspar"
+      }
+     ],
      "dividendos": [],
-     "extracto": []
+     "extracto": [],
+     "fuente": "turfpremium"
     }
    ]
   },
