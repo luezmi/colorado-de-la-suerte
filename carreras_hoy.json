@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-20 15:01",
+ "actualizado": "2026-12-20 15:28",
  "hipodromos": {
   "San Isidro": {
    "hipodromo": "San Isidro",
@@ -321,11 +321,49 @@
      "nro": 3,
      "hora": "15:18",
      "premio": "PREMIO STORM CAT (USA)",
-     "estado": "PROGRAMADA",
+     "estado": "RESULTADO_OFICIAL",
      "distancia": 1000,
-     "llegada": [],
+     "llegada": [
+      {
+       "puesto": 1,
+       "mandil": "6",
+       "caballo": "Venancio",
+       "jockey": "Paoloni Juan Pablo"
+      },
+      {
+       "puesto": 2,
+       "mandil": "2",
+       "caballo": "Full Charango",
+       "jockey": "Peralta Jorge Luis"
+      },
+      {
+       "puesto": 3,
+       "mandil": "3",
+       "caballo": "Cacique",
+       "jockey": "Fernandes Goncalves Francisco"
+      },
+      {
+       "puesto": 5,
+       "mandil": "4",
+       "caballo": "Caronero",
+       "jockey": "Torres Maldonado Wilfrido Andrés"
+      },
+      {
+       "puesto": 5,
+       "mandil": "7",
+       "caballo": "Mister Chispa",
+       "jockey": "González Lucas Francisco"
+      },
+      {
+       "puesto": 6,
+       "mandil": "1",
+       "caballo": "Ouro De Minas",
+       "jockey": "Moreyra Wilson Rosario"
+      }
+     ],
      "dividendos": [],
-     "extracto": []
+     "extracto": [],
+     "fuente": "turfpremium"
     },
     {
      "nro": 4,
