@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-20 20:28",
+ "actualizado": "2026-12-20 20:33",
  "hipodromos": {
   "San Isidro": {
    "hipodromo": "San Isidro",
@@ -1917,11 +1917,136 @@
        "mandil": "8",
        "caballo": "Happy Frank",
        "jockey": "Aserito Rodríguez Maximiliano"
+      },
+      {
+       "puesto": 7,
+       "mandil": "6",
+       "caballo": "Uvita De Oro",
+       "jockey": "Gonzalez Lucas Francisco"
+      },
+      {
+       "puesto": 8,
+       "mandil": "10",
+       "caballo": "Señorita Maite",
+       "jockey": "Aguirre Ramon Ariel"
+      },
+      {
+       "puesto": 9,
+       "mandil": "9",
+       "caballo": "Mora Spring",
+       "jockey": "Paoloni Juan Pablo"
+      },
+      {
+       "puesto": 10,
+       "mandil": "4",
+       "caballo": "Galaxy",
+       "jockey": "Fuentes Ariel Carlos"
       }
      ],
-     "dividendos": [],
-     "extracto": [],
-     "fuente": "turfpremium"
+     "dividendos": [
+      {
+       "apuesta": "Ganador",
+       "mandil": "5",
+       "dividendo": "7.80"
+      },
+      {
+       "apuesta": "Segundo",
+       "mandil": "5",
+       "dividendo": "3.25"
+      },
+      {
+       "apuesta": "Segundo",
+       "mandil": "2",
+       "dividendo": "3.40"
+      },
+      {
+       "apuesta": "Tercero",
+       "mandil": "5",
+       "dividendo": "1.30"
+      },
+      {
+       "apuesta": "Tercero",
+       "mandil": "2",
+       "dividendo": "1.50"
+      },
+      {
+       "apuesta": "Tercero",
+       "mandil": "3",
+       "dividendo": "1.25"
+      },
+      {
+       "apuesta": "Exacta",
+       "mandil": "5/2",
+       "dividendo": "84500.00"
+      },
+      {
+       "apuesta": "Trifecta",
+       "mandil": "5/2/3",
+       "dividendo": "190000.00"
+      },
+      {
+       "apuesta": "Doble",
+       "mandil": "5/5",
+       "dividendo": "436500.00"
+      }
+     ],
+     "extracto": [
+      {
+       "apu": "GAN",
+       "hit": "01",
+       "combinacion": "05",
+       "dividendo": "$ 7,80"
+      },
+      {
+       "apu": "SEG",
+       "hit": "01",
+       "combinacion": "05",
+       "dividendo": "$ 3,25"
+      },
+      {
+       "apu": "",
+       "hit": "01",
+       "combinacion": "02",
+       "dividendo": "$ 3,40"
+      },
+      {
+       "apu": "TER",
+       "hit": "01",
+       "combinacion": "05",
+       "dividendo": "$ 1,30"
+      },
+      {
+       "apu": "",
+       "hit": "01",
+       "combinacion": "02",
+       "dividendo": "$ 1,50"
+      },
+      {
+       "apu": "",
+       "hit": "01",
+       "combinacion": "03",
+       "dividendo": "$ 1,25"
+      },
+      {
+       "apu": "EXA",
+       "hit": "02",
+       "combinacion": "05-02",
+       "dividendo": "$ 84.500,00"
+      },
+      {
+       "apu": "TRI",
+       "hit": "03",
+       "combinacion": "05-02-03",
+       "dividendo": "$ 190.000,00"
+      },
+      {
+       "apu": "DBL",
+       "hit": "02",
+       "combinacion": "05-05",
+       "dividendo": "$ 436.500,00"
+      }
+     ],
+     "fuente": "oficial"
     },
     {
      "nro": 13,
