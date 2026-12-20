@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-20 18:40",
+ "actualizado": "2026-12-20 18:47",
  "hipodromos": {
   "San Isidro": {
    "hipodromo": "San Isidro",
@@ -1383,11 +1383,147 @@
        "mandil": "9",
        "caballo": "Santo Candy",
        "jockey": "Villagra Juan Cruz"
+      },
+      {
+       "puesto": 7,
+       "mandil": "2",
+       "caballo": "Glorioso Gem",
+       "jockey": "Bascuñan Rodrigo Daniel"
+      },
+      {
+       "puesto": 8,
+       "mandil": "5",
+       "caballo": "Emm Jugador",
+       "jockey": "Benitez Vera Jorge Ramon"
+      },
+      {
+       "puesto": 9,
+       "mandil": "3",
+       "caballo": "Dexter",
+       "jockey": "Arce Dario"
+      },
+      {
+       "puesto": 9,
+       "mandil": "7",
+       "caballo": "Limon Y Miel",
+       "jockey": "Ortega Pavon Eduardo"
       }
      ],
-     "dividendos": [],
-     "extracto": [],
-     "fuente": "turfpremium"
+     "dividendos": [
+      {
+       "apuesta": "Ganador",
+       "mandil": "11",
+       "dividendo": "5.45"
+      },
+      {
+       "apuesta": "Segundo",
+       "mandil": "11",
+       "dividendo": "1.50"
+      },
+      {
+       "apuesta": "Segundo",
+       "mandil": "4",
+       "dividendo": "1.40"
+      },
+      {
+       "apuesta": "Tercero",
+       "mandil": "11",
+       "dividendo": "1.35"
+      },
+      {
+       "apuesta": "Tercero",
+       "mandil": "4",
+       "dividendo": "1.55"
+      },
+      {
+       "apuesta": "Tercero",
+       "mandil": "10",
+       "dividendo": "1.55"
+      },
+      {
+       "apuesta": "Imperfecta",
+       "mandil": "4/11",
+       "dividendo": "10800.00"
+      },
+      {
+       "apuesta": "Cuatrifecta",
+       "mandil": "11/4/10/6",
+       "dividendo": "357150.00"
+      },
+      {
+       "apuesta": "Doble",
+       "mandil": "1/11",
+       "dividendo": "27700.00"
+      },
+      {
+       "apuesta": "Cuaterna",
+       "mandil": "4,6/3/1/11",
+       "dividendo": "147450.00"
+      }
+     ],
+     "extracto": [
+      {
+       "apu": "GAN",
+       "hit": "01",
+       "combinacion": "11",
+       "dividendo": "$ 5,45"
+      },
+      {
+       "apu": "SEG",
+       "hit": "01",
+       "combinacion": "11",
+       "dividendo": "$ 1,50"
+      },
+      {
+       "apu": "",
+       "hit": "01",
+       "combinacion": "04",
+       "dividendo": "$ 1,40"
+      },
+      {
+       "apu": "TER",
+       "hit": "01",
+       "combinacion": "11",
+       "dividendo": "$ 1,35"
+      },
+      {
+       "apu": "",
+       "hit": "01",
+       "combinacion": "04",
+       "dividendo": "$ 1,55"
+      },
+      {
+       "apu": "",
+       "hit": "01",
+       "combinacion": "10",
+       "dividendo": "$ 1,55"
+      },
+      {
+       "apu": "IMP",
+       "hit": "02",
+       "combinacion": "04-11",
+       "dividendo": "$ 10.800,00"
+      },
+      {
+       "apu": "CUA",
+       "hit": "04",
+       "combinacion": "11-04-10-06",
+       "dividendo": "$ 357.150,00"
+      },
+      {
+       "apu": "DBL",
+       "hit": "02",
+       "combinacion": "01-11",
+       "dividendo": "$ 27.700,00"
+      },
+      {
+       "apu": "CTA",
+       "hit": "04",
+       "combinacion": "04,06-03-01-11",
+       "dividendo": "$ 147.450,00"
+      }
+     ],
+     "fuente": "oficial"
     },
     {
      "nro": 10,
