@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-20 16:40",
+ "actualizado": "2026-12-20 17:08",
  "hipodromos": {
   "San Isidro": {
    "hipodromo": "San Isidro",
@@ -800,11 +800,49 @@
      "nro": 6,
      "hora": "17:00",
      "premio": "PREMIO MISS TALENTO 2025",
-     "estado": "PROGRAMADA",
+     "estado": "RESULTADO_OFICIAL",
      "distancia": 2000,
-     "llegada": [],
+     "llegada": [
+      {
+       "puesto": 1,
+       "mandil": "4",
+       "caballo": "Cool Francis",
+       "jockey": "Monasterolo Iván Eduardo"
+      },
+      {
+       "puesto": 2,
+       "mandil": "7",
+       "caballo": "Mister Volare",
+       "jockey": "Moreyra Wilson Rosario"
+      },
+      {
+       "puesto": 3,
+       "mandil": "1",
+       "caballo": "Nichol Cat",
+       "jockey": "Cabrera Aníbal José"
+      },
+      {
+       "puesto": 4,
+       "mandil": "8",
+       "caballo": "El Pirata",
+       "jockey": "Alderete Osvaldo Adrián"
+      },
+      {
+       "puesto": 5,
+       "mandil": "3",
+       "caballo": "Angel Win",
+       "jockey": "Villagra Juan Cruz"
+      },
+      {
+       "puesto": 6,
+       "mandil": "9",
+       "caballo": "Rickard",
+       "jockey": "Peralta Jorge Luis"
+      }
+     ],
      "dividendos": [],
-     "extracto": []
+     "extracto": [],
+     "fuente": "turfpremium"
     },
     {
      "nro": 7,
