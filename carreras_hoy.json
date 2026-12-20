@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-20 11:01",
+ "actualizado": "2026-12-20 14:41",
  "hipodromos": {
   "San Isidro": {
    "hipodromo": "San Isidro",
@@ -10,11 +10,139 @@
      "nro": 1,
      "hora": "14:15",
      "premio": "PREMIO CURE THE BLUES (USA) (1°TURNO)",
-     "estado": "PROGRAMADA",
+     "estado": "RESULTADO_OFICIAL",
      "distancia": 1400,
-     "llegada": [],
-     "dividendos": [],
-     "extracto": []
+     "llegada": [
+      {
+       "puesto": 1,
+       "mandil": "8",
+       "caballo": "Emblema Nacional",
+       "jockey": "Villagra Juan Cruz"
+      },
+      {
+       "puesto": 2,
+       "mandil": "7",
+       "caballo": "Milagrosa Boone",
+       "jockey": "Fernandes Goncalves Francisco"
+      },
+      {
+       "puesto": 3,
+       "mandil": "5",
+       "caballo": "City Full",
+       "jockey": "Paoloni Juan Pablo"
+      },
+      {
+       "puesto": 4,
+       "mandil": "4",
+       "caballo": "Copernicana",
+       "jockey": "Moreyra Wilson Rosario"
+      },
+      {
+       "puesto": 5,
+       "mandil": "3",
+       "caballo": "Camina",
+       "jockey": "Pereyra William"
+      },
+      {
+       "puesto": 6,
+       "mandil": "1",
+       "caballo": "Nala",
+       "jockey": "Velázquez Cristian Ernesto"
+      }
+     ],
+     "dividendos": [
+      {
+       "apuesta": "Ganador",
+       "mandil": "8",
+       "dividendo": "4.60"
+      },
+      {
+       "apuesta": "Segundo",
+       "mandil": "8",
+       "dividendo": "1.90"
+      },
+      {
+       "apuesta": "Segundo",
+       "mandil": "7",
+       "dividendo": "1.30"
+      },
+      {
+       "apuesta": "Tercero",
+       "mandil": "8",
+       "dividendo": "1.50"
+      },
+      {
+       "apuesta": "Tercero",
+       "mandil": "7",
+       "dividendo": "1.10"
+      },
+      {
+       "apuesta": "Tercero",
+       "mandil": "5",
+       "dividendo": "2.65"
+      },
+      {
+       "apuesta": "Exacta",
+       "mandil": "8/7",
+       "dividendo": "20700.00"
+      },
+      {
+       "apuesta": "Cuatrifecta",
+       "mandil": "8/7/5/4",
+       "dividendo": "301450.00"
+      }
+     ],
+     "extracto": [
+      {
+       "apu": "GAN",
+       "hit": "01",
+       "combinacion": "08",
+       "dividendo": "$ 4,60"
+      },
+      {
+       "apu": "SEG",
+       "hit": "01",
+       "combinacion": "08",
+       "dividendo": "$ 1,90"
+      },
+      {
+       "apu": "",
+       "hit": "01",
+       "combinacion": "07",
+       "dividendo": "$ 1,30"
+      },
+      {
+       "apu": "TER",
+       "hit": "01",
+       "combinacion": "08",
+       "dividendo": "$ 1,50"
+      },
+      {
+       "apu": "",
+       "hit": "01",
+       "combinacion": "07",
+       "dividendo": "$ 1,10"
+      },
+      {
+       "apu": "",
+       "hit": "01",
+       "combinacion": "05",
+       "dividendo": "$ 2,65"
+      },
+      {
+       "apu": "EXA",
+       "hit": "02",
+       "combinacion": "08-07",
+       "dividendo": "$ 20.700,00"
+      },
+      {
+       "apu": "CUA",
+       "hit": "04",
+       "combinacion": "08-07-05-04",
+       "dividendo": "$ 301.450,00"
+      }
+     ],
+     "fuente": "turfpremium"
     },
     {
      "nro": 2,
