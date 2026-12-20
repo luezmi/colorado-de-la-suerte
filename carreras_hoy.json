@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-20 19:42",
+ "actualizado": "2026-12-20 20:12",
  "hipodromos": {
   "San Isidro": {
    "hipodromo": "San Isidro",
@@ -1736,8 +1736,109 @@
        "jockey": "Peralta Jorge Luis"
       }
      ],
-     "dividendos": [],
-     "extracto": [],
+     "dividendos": [
+      {
+       "apuesta": "Ganador",
+       "mandil": "5",
+       "dividendo": "17.15"
+      },
+      {
+       "apuesta": "Segundo",
+       "mandil": "5",
+       "dividendo": "3.80"
+      },
+      {
+       "apuesta": "Segundo",
+       "mandil": "7",
+       "dividendo": "1.55"
+      },
+      {
+       "apuesta": "Tercero",
+       "mandil": "5",
+       "dividendo": "2.50"
+      },
+      {
+       "apuesta": "Tercero",
+       "mandil": "7",
+       "dividendo": "1.25"
+      },
+      {
+       "apuesta": "Tercero",
+       "mandil": "4",
+       "dividendo": "1.85"
+      },
+      {
+       "apuesta": "Exacta",
+       "mandil": "5/7",
+       "dividendo": "76100.00"
+      },
+      {
+       "apuesta": "Trifecta",
+       "mandil": "5/7/4",
+       "dividendo": "233100.00"
+      },
+      {
+       "apuesta": "Doble",
+       "mandil": "2/5",
+       "dividendo": "138300.00"
+      }
+     ],
+     "extracto": [
+      {
+       "apu": "GAN",
+       "hit": "01",
+       "combinacion": "05",
+       "dividendo": "$ 17,15"
+      },
+      {
+       "apu": "SEG",
+       "hit": "01",
+       "combinacion": "05",
+       "dividendo": "$ 3,80"
+      },
+      {
+       "apu": "",
+       "hit": "01",
+       "combinacion": "07",
+       "dividendo": "$ 1,55"
+      },
+      {
+       "apu": "TER",
+       "hit": "01",
+       "combinacion": "05",
+       "dividendo": "$ 2,50"
+      },
+      {
+       "apu": "",
+       "hit": "01",
+       "combinacion": "07",
+       "dividendo": "$ 1,25"
+      },
+      {
+       "apu": "",
+       "hit": "01",
+       "combinacion": "04",
+       "dividendo": "$ 1,85"
+      },
+      {
+       "apu": "EXA",
+       "hit": "02",
+       "combinacion": "05-07",
+       "dividendo": "$ 76.100,00"
+      },
+      {
+       "apu": "TRI",
+       "hit": "03",
+       "combinacion": "05-07-04",
+       "dividendo": "$ 233.100,00"
+      },
+      {
+       "apu": "DBL",
+       "hit": "02",
+       "combinacion": "02-05",
+       "dividendo": "$ 138.300,00"
+      }
+     ],
      "fuente": "turfpremium"
     },
     {
