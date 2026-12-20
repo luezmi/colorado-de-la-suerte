@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-20 14:41",
+ "actualizado": "2026-12-20 14:42",
  "hipodromos": {
   "San Isidro": {
    "hipodromo": "San Isidro",
@@ -48,6 +48,18 @@
        "mandil": "1",
        "caballo": "Nala",
        "jockey": "Velázquez Cristian Ernesto"
+      },
+      {
+       "puesto": 7,
+       "mandil": "9",
+       "caballo": "Nuestro Secreto",
+       "jockey": "Carrizo Pablo Damián"
+      },
+      {
+       "puesto": 8,
+       "mandil": "10",
+       "caballo": "Ponta Delgada",
+       "jockey": "Gil Santino"
       }
      ],
      "dividendos": [
