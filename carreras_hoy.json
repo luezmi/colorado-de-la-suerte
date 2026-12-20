@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-20 14:44",
+ "actualizado": "2026-12-20 14:51",
  "hipodromos": {
   "San Isidro": {
    "hipodromo": "San Isidro",
@@ -160,11 +160,49 @@
      "nro": 2,
      "hora": "14:44",
      "premio": "PREMIO PARADE MARSHAL (USA)",
-     "estado": "PROGRAMADA",
+     "estado": "RESULTADO_OFICIAL",
      "distancia": 1400,
-     "llegada": [],
+     "llegada": [
+      {
+       "puesto": 1,
+       "mandil": "3",
+       "caballo": "Cala Nuri",
+       "jockey": "Paoloni Juan Pablo"
+      },
+      {
+       "puesto": 2,
+       "mandil": "6",
+       "caballo": "Zarpada Sola",
+       "jockey": "Ortíz Jorge Marcelino"
+      },
+      {
+       "puesto": 3,
+       "mandil": "2",
+       "caballo": "Mas Al Sur",
+       "jockey": "Pereyra William"
+      },
+      {
+       "puesto": 4,
+       "mandil": "1",
+       "caballo": "Triumph And Truth",
+       "jockey": "Gil Santino"
+      },
+      {
+       "puesto": 5,
+       "mandil": "5",
+       "caballo": "City Moda",
+       "jockey": "Recuero Luciano Matías"
+      },
+      {
+       "puesto": 6,
+       "mandil": "4",
+       "caballo": "La Ambrosia",
+       "jockey": "Soto Sejas Axel Adrián"
+      }
+     ],
      "dividendos": [],
-     "extracto": []
+     "extracto": [],
+     "fuente": "turfpremium"
     },
     {
      "nro": 3,
