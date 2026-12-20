@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-20 18:49",
+ "actualizado": "2026-12-20 19:06",
  "hipodromos": {
   "San Isidro": {
    "hipodromo": "San Isidro",
@@ -1529,11 +1529,49 @@
      "nro": 10,
      "hora": "19:00",
      "premio": "PREMIO STORM BIRD (CAN)",
-     "estado": "PROGRAMADA",
+     "estado": "RESULTADO_OFICIAL",
      "distancia": 1400,
-     "llegada": [],
+     "llegada": [
+      {
+       "puesto": 1,
+       "mandil": "2",
+       "caballo": "King And Bomb",
+       "jockey": "Villaruel Mauricio Emanuel"
+      },
+      {
+       "puesto": 2,
+       "mandil": "3",
+       "caballo": "Amigo Tabernero",
+       "jockey": "Paoloni Juan Pablo"
+      },
+      {
+       "puesto": 3,
+       "mandil": "1",
+       "caballo": "Q Chirigue",
+       "jockey": "Pereyra William"
+      },
+      {
+       "puesto": 4,
+       "mandil": "6",
+       "caballo": "Talento Real",
+       "jockey": "Fernandes Goncalves Francisco"
+      },
+      {
+       "puesto": 5,
+       "mandil": "4",
+       "caballo": "Blue Warrior",
+       "jockey": "Ortíz Rodrigo Alejandro"
+      },
+      {
+       "puesto": 6,
+       "mandil": "5",
+       "caballo": "Atsaro",
+       "jockey": "Larrea Frutos Thiago Ever"
+      }
+     ],
      "dividendos": [],
-     "extracto": []
+     "extracto": [],
+     "fuente": "turfpremium"
     },
     {
      "nro": 11,
