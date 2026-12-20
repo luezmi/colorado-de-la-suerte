@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-20 16:19",
+ "actualizado": "2026-12-20 16:27",
  "hipodromos": {
   "San Isidro": {
    "hipodromo": "San Isidro",
@@ -627,11 +627,49 @@
      "nro": 5,
      "hora": "16:22",
      "premio": "PREMIO PURE PRIZE (USA)",
-     "estado": "PROGRAMADA",
+     "estado": "RESULTADO_OFICIAL",
      "distancia": 1000,
-     "llegada": [],
+     "llegada": [
+      {
+       "puesto": 1,
+       "mandil": "5",
+       "caballo": "Angelicada",
+       "jockey": "Moreyra Wilson Rosario"
+      },
+      {
+       "puesto": 2,
+       "mandil": "8",
+       "caballo": "Girl Power",
+       "jockey": "Torres Maldonado Wilfrido Andrés"
+      },
+      {
+       "puesto": 3,
+       "mandil": "9",
+       "caballo": "Santa Jeronima",
+       "jockey": "Monasterolo Iván Eduardo"
+      },
+      {
+       "puesto": 4,
+       "mandil": "3",
+       "caballo": "Alma Para Soñar",
+       "jockey": "Fernandes Goncalves Francisco"
+      },
+      {
+       "puesto": 5,
+       "mandil": "7",
+       "caballo": "Novoymas",
+       "jockey": "Paoloni Juan Pablo"
+      },
+      {
+       "puesto": 6,
+       "mandil": "2",
+       "caballo": "Nena Juguetona",
+       "jockey": "Benítez Vera Jorge Ramón"
+      }
+     ],
      "dividendos": [],
-     "extracto": []
+     "extracto": [],
+     "fuente": "turfpremium"
     },
     {
      "nro": 6,
