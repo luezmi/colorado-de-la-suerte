@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-20 20:12",
+ "actualizado": "2026-12-20 20:28",
  "hipodromos": {
   "San Isidro": {
    "hipodromo": "San Isidro",
@@ -1879,11 +1879,49 @@
      "nro": 12,
      "hora": "20:00",
      "premio": "PREMIO CARO (IRE) (1° TURNO)",
-     "estado": "PROGRAMADA",
+     "estado": "RESULTADO_OFICIAL",
      "distancia": 1000,
-     "llegada": [],
+     "llegada": [
+      {
+       "puesto": 1,
+       "mandil": "5",
+       "caballo": "Ante La Ley",
+       "jockey": "Balmaceda Lautaro Emanuel"
+      },
+      {
+       "puesto": 2,
+       "mandil": "2",
+       "caballo": "La Stratega",
+       "jockey": "Fernandes Goncalves Francisco"
+      },
+      {
+       "puesto": 3,
+       "mandil": "3",
+       "caballo": "Amiguita Rosarito",
+       "jockey": "Carrizo Pablo Damián"
+      },
+      {
+       "puesto": 4,
+       "mandil": "1",
+       "caballo": "Moneyback",
+       "jockey": "Ortíz Jorge Marcelino"
+      },
+      {
+       "puesto": 5,
+       "mandil": "7",
+       "caballo": "La Ultima Carta",
+       "jockey": "Lavigna Francisco Jesús"
+      },
+      {
+       "puesto": 6,
+       "mandil": "8",
+       "caballo": "Happy Frank",
+       "jockey": "Aserito Rodríguez Maximiliano"
+      }
+     ],
      "dividendos": [],
-     "extracto": []
+     "extracto": [],
+     "fuente": "turfpremium"
     },
     {
      "nro": 13,
