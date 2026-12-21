@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-21 17:16",
+ "actualizado": "2026-12-21 17:20",
  "hipodromos": {
   "San Isidro": null,
   "Palermo": {
@@ -1350,7 +1350,7 @@
        "jockey": "Carrizo Pablo Damián"
       },
       {
-       "puesto": 5,
+       "puesto": 6,
        "mandil": "9",
        "caballo": "Hopefull Ride",
        "jockey": "Silva Juan Pablo"
@@ -1428,23 +1428,23 @@
        "dividendo": "678225.00"
       },
       {
-       "apuesta": "Doble",
-       "mandil": "3/8",
-       "dividendo": "105500.00"
-      },
-      {
        "apuesta": "Doble Place",
        "mandil": "3/6",
        "dividendo": "4250.00"
       },
       {
+       "apuesta": "Doble",
+       "mandil": "3/8",
+       "dividendo": "105500.00"
+      },
+      {
        "apuesta": "Triplo",
-       "mandil": "8/3/8",
+       "mandil": "8,9/3/8",
        "dividendo": "109550.00"
       },
       {
        "apuesta": "Cuaterna",
-       "mandil": "3/8/3/8",
+       "mandil": "3,8/8,9/3/8",
        "dividendo": "315750.00"
       }
      ],
@@ -1512,17 +1512,17 @@
       {
        "apu": "TPL",
        "hit": "03",
-       "combinacion": "08-03-08",
+       "combinacion": "08,09-03-08",
        "dividendo": "$ 109.550,00"
       },
       {
        "apu": "CTA",
        "hit": "04",
-       "combinacion": "03-08-03-08",
+       "combinacion": "03,08-08,09-03-08",
        "dividendo": "$ 315.750,00"
       }
      ],
-     "fuente": "turfpremium"
+     "fuente": "oficial"
     },
     {
      "nro": 9,
