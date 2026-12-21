@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-21 13:40",
+ "actualizado": "2026-12-21 13:41",
  "hipodromos": {
   "San Isidro": null,
   "Palermo": {
@@ -17,15 +17,15 @@
      "llegada": [
       {
        "puesto": 1,
-       "mandil": "1",
-       "caballo": "En Globo",
-       "jockey": "Silva Juan Pablo"
-      },
-      {
-       "puesto": 1,
        "mandil": "7",
        "caballo": "Fernet Puro",
        "jockey": "Enrique Brian Rodrigo"
+      },
+      {
+       "puesto": 2,
+       "mandil": "1",
+       "caballo": "En Globo",
+       "jockey": "Silva Juan Pablo"
       },
       {
        "puesto": 3,
@@ -35,15 +35,15 @@
       },
       {
        "puesto": 4,
-       "mandil": "4",
-       "caballo": "Friedrich Frank",
-       "jockey": "Fernandes Goncalves Francisco"
-      },
-      {
-       "puesto": 4,
        "mandil": "9",
        "caballo": "Iginus",
        "jockey": "Schneider María Eugenia"
+      },
+      {
+       "puesto": 5,
+       "mandil": "4",
+       "caballo": "Friedrich Frank",
+       "jockey": "Fernandes Goncalves Francisco"
       },
       {
        "puesto": 6,
