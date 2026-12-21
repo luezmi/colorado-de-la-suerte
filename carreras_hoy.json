@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-21 17:50",
+ "actualizado": "2026-12-21 18:10",
  "hipodromos": {
   "San Isidro": null,
   "Palermo": {
@@ -1668,10 +1668,48 @@
      "hora": "18:00",
      "premio": "PURA BELLOTA",
      "distancia": 1600,
-     "estado": "PROGRAMADA",
-     "llegada": [],
+     "estado": "RESULTADO_OFICIAL",
+     "llegada": [
+      {
+       "puesto": 1,
+       "mandil": "5",
+       "caballo": "Sanaa Springs",
+       "jockey": "González Lucas Francisco"
+      },
+      {
+       "puesto": 2,
+       "mandil": "11",
+       "caballo": "Trend Winning",
+       "jockey": "Balmaceda Lautaro Emanuel"
+      },
+      {
+       "puesto": 3,
+       "mandil": "6",
+       "caballo": "Aspra",
+       "jockey": "Peralta Jorge Luis"
+      },
+      {
+       "puesto": 4,
+       "mandil": "8",
+       "caballo": "Rosita K",
+       "jockey": "Arias Daniel Eduardo"
+      },
+      {
+       "puesto": 5,
+       "mandil": "1",
+       "caballo": "Chamame (Usa)",
+       "jockey": "Miranda Thomas Emanuel"
+      },
+      {
+       "puesto": 6,
+       "mandil": "7",
+       "caballo": "Indiana Sound",
+       "jockey": "Fernandes Goncalves Francisco"
+      }
+     ],
      "dividendos": [],
-     "extracto": []
+     "extracto": [],
+     "fuente": "turfpremium"
     },
     {
      "nro": 11,
