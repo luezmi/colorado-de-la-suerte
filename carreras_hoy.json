@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-21 16:53",
+ "actualizado": "2026-12-21 17:09",
  "hipodromos": {
   "San Isidro": null,
   "Palermo": {
@@ -1317,10 +1317,36 @@
      "hora": "17:00",
      "premio": "SEMBRA FE",
      "distancia": 1000,
-     "estado": "PROGRAMADA",
-     "llegada": [],
+     "estado": "RESULTADO_OFICIAL",
+     "llegada": [
+      {
+       "puesto": 1,
+       "mandil": "8",
+       "caballo": "Pochiloco",
+       "jockey": "Damelia Adan"
+      },
+      {
+       "puesto": 2,
+       "mandil": "6",
+       "caballo": "El Cazonero",
+       "jockey": "Fernandes Goncalves Francisco"
+      },
+      {
+       "puesto": 3,
+       "mandil": "5",
+       "caballo": "The Elegance",
+       "jockey": "Enrique Brian Rodrigo"
+      },
+      {
+       "puesto": 4,
+       "mandil": "10",
+       "caballo": "Amor Fatal",
+       "jockey": "Acuña Leo Nicolás"
+      }
+     ],
      "dividendos": [],
-     "extracto": []
+     "extracto": [],
+     "fuente": "turfpremium"
     },
     {
      "nro": 9,
