@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-21 16:35",
+ "actualizado": "2026-12-21 16:39",
  "hipodromos": {
   "San Isidro": null,
   "Palermo": {
@@ -1122,10 +1122,36 @@
      "hora": "16:30",
      "premio": "DURGA (ALT)",
      "distancia": 1400,
-     "estado": "PROGRAMADA",
-     "llegada": [],
+     "estado": "RESULTADO_OFICIAL",
+     "llegada": [
+      {
+       "puesto": 1,
+       "mandil": "3",
+       "caballo": "Querida Elina",
+       "jockey": "Balmaceda Lautaro Emanuel"
+      },
+      {
+       "puesto": 2,
+       "mandil": "2",
+       "caballo": "Queen Rim",
+       "jockey": "Villagra Juan Cruz"
+      },
+      {
+       "puesto": 3,
+       "mandil": "10",
+       "caballo": "Espejo Y Sombra",
+       "jockey": "Bascuñan Rodrigo Daniel"
+      },
+      {
+       "puesto": 4,
+       "mandil": "6",
+       "caballo": "Hat Black",
+       "jockey": "Villaruel Mauricio Emanuel"
+      }
+     ],
      "dividendos": [],
-     "extracto": []
+     "extracto": [],
+     "fuente": "turfpremium"
     },
     {
      "nro": 8,
