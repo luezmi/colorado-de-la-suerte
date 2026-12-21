@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-21 14:15",
+ "actualizado": "2026-12-21 14:16",
  "hipodromos": {
   "San Isidro": null,
   "Palermo": {
@@ -187,8 +187,120 @@
        "jockey": "Weisheim Enrique Carlos Eduardo"
       }
      ],
-     "dividendos": [],
-     "extracto": [],
+     "dividendos": [
+      {
+       "apuesta": "Ganador",
+       "mandil": "6",
+       "dividendo": "1.85"
+      },
+      {
+       "apuesta": "Segundo",
+       "mandil": "6",
+       "dividendo": "1.60"
+      },
+      {
+       "apuesta": "Segundo",
+       "mandil": "3",
+       "dividendo": "2.80"
+      },
+      {
+       "apuesta": "Tercero",
+       "mandil": "6",
+       "dividendo": "1.20"
+      },
+      {
+       "apuesta": "Tercero",
+       "mandil": "3",
+       "dividendo": "1.60"
+      },
+      {
+       "apuesta": "Tercero",
+       "mandil": "2",
+       "dividendo": "1.65"
+      },
+      {
+       "apuesta": "Imperfecta",
+       "mandil": "3/6",
+       "dividendo": "8300.00"
+      },
+      {
+       "apuesta": "Trifecta",
+       "mandil": "6/3/2",
+       "dividendo": "509300.00"
+      },
+      {
+       "apuesta": "Doble",
+       "mandil": "7/6",
+       "dividendo": "3400.00"
+      },
+      {
+       "apuesta": "Doble Place",
+       "mandil": "7/3",
+       "dividendo": "3000.00"
+      }
+     ],
+     "extracto": [
+      {
+       "apu": "GAN",
+       "hit": "01",
+       "combinacion": "06",
+       "dividendo": "$ 1,85"
+      },
+      {
+       "apu": "SEG",
+       "hit": "01",
+       "combinacion": "06",
+       "dividendo": "$ 1,60"
+      },
+      {
+       "apu": "",
+       "hit": "01",
+       "combinacion": "03",
+       "dividendo": "$ 2,80"
+      },
+      {
+       "apu": "TER",
+       "hit": "01",
+       "combinacion": "06",
+       "dividendo": "$ 1,20"
+      },
+      {
+       "apu": "",
+       "hit": "01",
+       "combinacion": "03",
+       "dividendo": "$ 1,60"
+      },
+      {
+       "apu": "",
+       "hit": "01",
+       "combinacion": "02",
+       "dividendo": "$ 1,65"
+      },
+      {
+       "apu": "IMP",
+       "hit": "02",
+       "combinacion": "03-06",
+       "dividendo": "$ 8.300,00"
+      },
+      {
+       "apu": "TRI",
+       "hit": "03",
+       "combinacion": "06-03-02",
+       "dividendo": "$ 509.300,00"
+      },
+      {
+       "apu": "DBL",
+       "hit": "02",
+       "combinacion": "07-03",
+       "dividendo": "$ 3.000,00"
+      },
+      {
+       "apu": "",
+       "hit": "02",
+       "combinacion": "07-06",
+       "dividendo": "$ 3.400,00"
+      }
+     ],
      "fuente": "turfpremium"
     },
     {
