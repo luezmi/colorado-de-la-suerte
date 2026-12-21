@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-21 20:45",
+ "actualizado": "2026-12-21 20:48",
  "hipodromos": {
   "San Isidro": null,
   "Palermo": {
@@ -2566,6 +2566,60 @@
        "mandil": "2",
        "caballo": "Gardelito",
        "jockey": "Colasso Laureano Vladimir"
+      },
+      {
+       "puesto": 7,
+       "mandil": "4",
+       "caballo": "El Roty",
+       "jockey": "Carrizo Pablo Damián"
+      },
+      {
+       "puesto": 8,
+       "mandil": "15",
+       "caballo": "Telle Man",
+       "jockey": "Rey Mariano Gabriel"
+      },
+      {
+       "puesto": 9,
+       "mandil": "10",
+       "caballo": "Bambi Boy",
+       "jockey": "Candia Gutierrez Elvio Gaspar"
+      },
+      {
+       "puesto": 10,
+       "mandil": "11",
+       "caballo": "Riding High",
+       "jockey": "Correa Franco Javier"
+      },
+      {
+       "puesto": 11,
+       "mandil": "9",
+       "caballo": "Furioso Amazon",
+       "jockey": "Bascuñan Rodrigo Daniel"
+      },
+      {
+       "puesto": 12,
+       "mandil": "1",
+       "caballo": "El Cumbianchero",
+       "jockey": "Díaz Isaias Andrés"
+      },
+      {
+       "puesto": 13,
+       "mandil": "13",
+       "caballo": "Tiburon Beach",
+       "jockey": "Schneider María Eugenia"
+      },
+      {
+       "puesto": 14,
+       "mandil": "12",
+       "caballo": "El Security",
+       "jockey": "Alderete Osvaldo Adrián"
+      },
+      {
+       "puesto": 15,
+       "mandil": "16",
+       "caballo": "Mixiado",
+       "jockey": "Torres Maldonado Wilfrido Andrés"
       }
      ],
      "dividendos": [],
