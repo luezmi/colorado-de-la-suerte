@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-21 19:40",
+ "actualizado": "2026-12-21 19:41",
  "hipodromos": {
   "San Isidro": null,
   "Palermo": {
@@ -2223,9 +2223,9 @@
      "llegada": [
       {
        "puesto": 1,
-       "mandil": "2",
-       "caballo": "Music Day",
-       "jockey": "Monasterolo Iván Eduardo"
+       "mandil": "3",
+       "caballo": "Niño Matico",
+       "jockey": "Candia Gutierrez Elvio Gaspar"
       },
       {
        "puesto": 2,
@@ -2235,15 +2235,15 @@
       },
       {
        "puesto": 3,
-       "mandil": "1",
-       "caballo": "Cool Tex",
-       "jockey": "Fernandes Goncalves Francisco"
+       "mandil": "2",
+       "caballo": "Music Day",
+       "jockey": "Monasterolo Iván Eduardo"
       },
       {
        "puesto": 4,
-       "mandil": "3",
-       "caballo": "Niño Matico",
-       "jockey": "Candia Gutierrez Elvio Gaspar"
+       "mandil": "1",
+       "caballo": "Cool Tex",
+       "jockey": "Fernandes Goncalves Francisco"
       }
      ],
      "dividendos": [],
