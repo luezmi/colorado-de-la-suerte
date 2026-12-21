@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-21 19:56",
+ "actualizado": "2026-12-21 20:10",
  "hipodromos": {
   "San Isidro": null,
   "Palermo": {
@@ -2323,10 +2323,48 @@
      "hora": "20:00",
      "premio": "RELINDA INC (ALT)",
      "distancia": 1400,
-     "estado": "PROGRAMADA",
-     "llegada": [],
+     "estado": "RESULTADO_OFICIAL",
+     "llegada": [
+      {
+       "puesto": 1,
+       "mandil": "7",
+       "caballo": "Live Jamaica",
+       "jockey": "Enrique Brian Rodrigo"
+      },
+      {
+       "puesto": 2,
+       "mandil": "6",
+       "caballo": "Coni Star",
+       "jockey": "Fernandes Goncalves Francisco"
+      },
+      {
+       "puesto": 3,
+       "mandil": "5",
+       "caballo": "Tenaz Soy",
+       "jockey": "Balmaceda Lautaro Emanuel"
+      },
+      {
+       "puesto": 4,
+       "mandil": "2",
+       "caballo": "Pop Queen",
+       "jockey": "Larrea Frutos Thiago Ever"
+      },
+      {
+       "puesto": 5,
+       "mandil": "1",
+       "caballo": "Dicha Feliz",
+       "jockey": "Peralta Jorge Luis"
+      },
+      {
+       "puesto": 6,
+       "mandil": "4",
+       "caballo": "Loca Nicole",
+       "jockey": "Noriega Cobian Lucas Jesús"
+      }
+     ],
      "dividendos": [],
-     "extracto": []
+     "extracto": [],
+     "fuente": "turfpremium"
     },
     {
      "nro": 15,
