@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-21 15:08",
+ "actualizado": "2026-12-21 15:12",
  "hipodromos": {
   "San Isidro": null,
   "Palermo": {
@@ -566,6 +566,60 @@
        "mandil": "10",
        "caballo": "Bonito Emma",
        "jockey": "Peralta Jorge Luis"
+      },
+      {
+       "puesto": 5,
+       "mandil": "15",
+       "caballo": "Saved Again",
+       "jockey": "Recuero Eduardo Alberto"
+      },
+      {
+       "puesto": 6,
+       "mandil": "6",
+       "caballo": "Che Diabolo",
+       "jockey": "Colasso Laureano Vladimir"
+      },
+      {
+       "puesto": 7,
+       "mandil": "2",
+       "caballo": "Master Roberts Top",
+       "jockey": "Ortíz Jorge Marcelino"
+      },
+      {
+       "puesto": 8,
+       "mandil": "11",
+       "caballo": "Reina De Sauce",
+       "jockey": "Villaruel Mauricio Emanuel"
+      },
+      {
+       "puesto": 9,
+       "mandil": "13",
+       "caballo": "Vitto Plus",
+       "jockey": "Weisheim Enrique Carlos Eduardo"
+      },
+      {
+       "puesto": 10,
+       "mandil": "4",
+       "caballo": "Debouchina",
+       "jockey": "Aguirre Ramón Ariel"
+      },
+      {
+       "puesto": 11,
+       "mandil": "9",
+       "caballo": "Horse Real",
+       "jockey": "Cuellar César Leonor"
+      },
+      {
+       "puesto": 12,
+       "mandil": "7",
+       "caballo": "Convoy Jarana",
+       "jockey": "Torres Maldonado Wilfrido Andrés"
+      },
+      {
+       "puesto": 13,
+       "mandil": "1",
+       "caballo": "Clase B",
+       "jockey": "Gil Santino"
       }
      ],
      "dividendos": [],
