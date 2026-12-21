@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-21 20:19",
+ "actualizado": "2026-12-21 20:42",
  "hipodromos": {
   "San Isidro": null,
   "Palermo": {
@@ -2529,10 +2529,24 @@
      "hora": "20:30",
      "premio": "URBAN LADY",
      "distancia": 1400,
-     "estado": "PROGRAMADA",
-     "llegada": [],
+     "estado": "RESULTADO_OFICIAL",
+     "llegada": [
+      {
+       "puesto": 1,
+       "mandil": "3",
+       "caballo": "Ghenge",
+       "jockey": "Arias Daniel Eduardo"
+      },
+      {
+       "puesto": 2,
+       "mandil": "7",
+       "caballo": "El Rafaga",
+       "jockey": "Villaruel Mauricio Emanuel"
+      }
+     ],
      "dividendos": [],
-     "extracto": []
+     "extracto": [],
+     "fuente": "turfpremium"
     },
     {
      "nro": 16,
