@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-21 14:45",
+ "actualizado": "2026-12-21 15:08",
  "hipodromos": {
   "San Isidro": null,
   "Palermo": {
@@ -541,10 +541,36 @@
      "hora": "15:00",
      "premio": "MISTY SPRING",
      "distancia": 1400,
-     "estado": "PROGRAMADA",
-     "llegada": [],
+     "estado": "RESULTADO_OFICIAL",
+     "llegada": [
+      {
+       "puesto": 1,
+       "mandil": "5",
+       "caballo": "Principe Audaz",
+       "jockey": "Frías Rolando Iván"
+      },
+      {
+       "puesto": 2,
+       "mandil": "3",
+       "caballo": "Moon Planet",
+       "jockey": "Fernandes Goncalves Francisco"
+      },
+      {
+       "puesto": 3,
+       "mandil": "12",
+       "caballo": "Golden Warrior",
+       "jockey": "Calvente Gustavo Emiliano"
+      },
+      {
+       "puesto": 4,
+       "mandil": "10",
+       "caballo": "Bonito Emma",
+       "jockey": "Peralta Jorge Luis"
+      }
+     ],
      "dividendos": [],
-     "extracto": []
+     "extracto": [],
+     "fuente": "turfpremium"
     },
     {
      "nro": 5,
