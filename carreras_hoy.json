@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-21 16:39",
+ "actualizado": "2026-12-21 16:41",
  "hipodromos": {
   "San Isidro": null,
   "Palermo": {
@@ -1147,6 +1147,30 @@
        "mandil": "6",
        "caballo": "Hat Black",
        "jockey": "Villaruel Mauricio Emanuel"
+      },
+      {
+       "puesto": 5,
+       "mandil": "1",
+       "caballo": "I'm A Treasure",
+       "jockey": "Damelia Adan"
+      },
+      {
+       "puesto": 6,
+       "mandil": "4",
+       "caballo": "Night In Brazil",
+       "jockey": "Peralta Jorge Luis"
+      },
+      {
+       "puesto": 6,
+       "mandil": "9",
+       "caballo": "Q Pituca",
+       "jockey": "Weisheim Enrique Carlos Eduardo"
+      },
+      {
+       "puesto": 8,
+       "mandil": "5",
+       "caballo": "Talita",
+       "jockey": "Siniani Emiliano Fabrizio"
       }
      ],
      "dividendos": [],
