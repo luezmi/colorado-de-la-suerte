@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-21 20:43",
+ "actualizado": "2026-12-21 20:45",
  "hipodromos": {
   "San Isidro": null,
   "Palermo": {
@@ -2548,6 +2548,24 @@
        "mandil": "6",
        "caballo": "Dos Giant Boboman",
        "jockey": "Fernandes Goncalves Francisco"
+      },
+      {
+       "puesto": 4,
+       "mandil": "17",
+       "caballo": "Atajo Scat",
+       "jockey": "Acuña Leo Nicolás"
+      },
+      {
+       "puesto": 5,
+       "mandil": "5",
+       "caballo": "Owens",
+       "jockey": "Ortega Pavón Eduardo"
+      },
+      {
+       "puesto": 6,
+       "mandil": "2",
+       "caballo": "Gardelito",
+       "jockey": "Colasso Laureano Vladimir"
       }
      ],
      "dividendos": [],
