@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-21 13:20",
+ "actualizado": "2026-12-21 13:40",
  "hipodromos": {
   "San Isidro": null,
   "Palermo": {
@@ -13,10 +13,54 @@
      "hora": "13:30",
      "premio": "CHE MAGA (ALT) (OPCIONAL)",
      "distancia": 1000,
-     "estado": "PROGRAMADA",
-     "llegada": [],
+     "estado": "RESULTADO_OFICIAL",
+     "llegada": [
+      {
+       "puesto": 1,
+       "mandil": "1",
+       "caballo": "En Globo",
+       "jockey": "Silva Juan Pablo"
+      },
+      {
+       "puesto": 1,
+       "mandil": "7",
+       "caballo": "Fernet Puro",
+       "jockey": "Enrique Brian Rodrigo"
+      },
+      {
+       "puesto": 3,
+       "mandil": "3",
+       "caballo": "Mr Texan",
+       "jockey": "Peralta Jorge Luis"
+      },
+      {
+       "puesto": 4,
+       "mandil": "4",
+       "caballo": "Friedrich Frank",
+       "jockey": "Fernandes Goncalves Francisco"
+      },
+      {
+       "puesto": 4,
+       "mandil": "9",
+       "caballo": "Iginus",
+       "jockey": "Schneider María Eugenia"
+      },
+      {
+       "puesto": 6,
+       "mandil": "6",
+       "caballo": "Atenta Mente",
+       "jockey": "Gil Santino"
+      },
+      {
+       "puesto": 7,
+       "mandil": "5",
+       "caballo": "Spanky",
+       "jockey": "Carrizo Pablo Damián"
+      }
+     ],
      "dividendos": [],
-     "extracto": []
+     "extracto": [],
+     "fuente": "turfpremium"
     },
     {
      "nro": 2,
