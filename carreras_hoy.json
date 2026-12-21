@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-21 16:43",
+ "actualizado": "2026-12-21 16:46",
  "hipodromos": {
   "San Isidro": null,
   "Palermo": {
@@ -1185,8 +1185,120 @@
        "jockey": "Cuellar César Leonor"
       }
      ],
-     "dividendos": [],
-     "extracto": [],
+     "dividendos": [
+      {
+       "apuesta": "Ganador",
+       "mandil": "3",
+       "dividendo": "3.65"
+      },
+      {
+       "apuesta": "Segundo",
+       "mandil": "3",
+       "dividendo": "2.00"
+      },
+      {
+       "apuesta": "Segundo",
+       "mandil": "2",
+       "dividendo": "3.35"
+      },
+      {
+       "apuesta": "Tercero",
+       "mandil": "3",
+       "dividendo": "1.20"
+      },
+      {
+       "apuesta": "Tercero",
+       "mandil": "2",
+       "dividendo": "1.45"
+      },
+      {
+       "apuesta": "Tercero",
+       "mandil": "10",
+       "dividendo": "1.10"
+      },
+      {
+       "apuesta": "Exacta",
+       "mandil": "3/2",
+       "dividendo": "13000.00"
+      },
+      {
+       "apuesta": "Trifecta",
+       "mandil": "3/2/10",
+       "dividendo": "27850.00"
+      },
+      {
+       "apuesta": "Doble",
+       "mandil": "8/3",
+       "dividendo": "6950.00"
+      },
+      {
+       "apuesta": "Doble Place",
+       "mandil": "8/2",
+       "dividendo": "2000.00"
+      }
+     ],
+     "extracto": [
+      {
+       "apu": "GAN",
+       "hit": "01",
+       "combinacion": "03",
+       "dividendo": "$ 3,65"
+      },
+      {
+       "apu": "SEG",
+       "hit": "01",
+       "combinacion": "03",
+       "dividendo": "$ 2,00"
+      },
+      {
+       "apu": "",
+       "hit": "01",
+       "combinacion": "02",
+       "dividendo": "$ 3,35"
+      },
+      {
+       "apu": "TER",
+       "hit": "01",
+       "combinacion": "03",
+       "dividendo": "$ 1,20"
+      },
+      {
+       "apu": "",
+       "hit": "01",
+       "combinacion": "02",
+       "dividendo": "$ 1,45"
+      },
+      {
+       "apu": "",
+       "hit": "01",
+       "combinacion": "10",
+       "dividendo": "$ 1,10"
+      },
+      {
+       "apu": "EXA",
+       "hit": "02",
+       "combinacion": "03-02",
+       "dividendo": "$ 13.000,00"
+      },
+      {
+       "apu": "TRI",
+       "hit": "03",
+       "combinacion": "03-02-10",
+       "dividendo": "$ 27.850,00"
+      },
+      {
+       "apu": "DBL",
+       "hit": "02",
+       "combinacion": "08-02",
+       "dividendo": "$ 2.000,00"
+      },
+      {
+       "apu": "",
+       "hit": "02",
+       "combinacion": "08-03",
+       "dividendo": "$ 6.950,00"
+      }
+     ],
      "fuente": "turfpremium"
     },
     {
