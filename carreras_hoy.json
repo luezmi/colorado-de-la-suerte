@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-21 16:00",
+ "actualizado": "2026-12-21 16:09",
  "hipodromos": {
   "San Isidro": null,
   "Palermo": {
@@ -887,10 +887,18 @@
      "hora": "16:00",
      "premio": "SIXES (ALT)",
      "distancia": 1400,
-     "estado": "PROGRAMADA",
-     "llegada": [],
+     "estado": "RESULTADO_OFICIAL",
+     "llegada": [
+      {
+       "puesto": 1,
+       "mandil": "8",
+       "caballo": "Neumatic Fest",
+       "jockey": "Calvente Gustavo Emiliano"
+      }
+     ],
      "dividendos": [],
-     "extracto": []
+     "extracto": [],
+     "fuente": "turfpremium"
     },
     {
      "nro": 7,
