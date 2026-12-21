@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-21 17:09",
+ "actualizado": "2026-12-21 17:11",
  "hipodromos": {
   "San Isidro": null,
   "Palermo": {
@@ -1342,6 +1342,48 @@
        "mandil": "10",
        "caballo": "Amor Fatal",
        "jockey": "Acuña Leo Nicolás"
+      },
+      {
+       "puesto": 5,
+       "mandil": "7",
+       "caballo": "El Vodka",
+       "jockey": "Carrizo Pablo Damián"
+      },
+      {
+       "puesto": 5,
+       "mandil": "9",
+       "caballo": "Hopefull Ride",
+       "jockey": "Silva Juan Pablo"
+      },
+      {
+       "puesto": 7,
+       "mandil": "2",
+       "caballo": "Key Guarani",
+       "jockey": "Haller Exequiel Matías Alberto"
+      },
+      {
+       "puesto": 8,
+       "mandil": "3",
+       "caballo": "Pacific Island",
+       "jockey": "Siniani Emiliano Fabrizio"
+      },
+      {
+       "puesto": 9,
+       "mandil": "11",
+       "caballo": "Todito",
+       "jockey": "Recuero Eduardo Alberto"
+      },
+      {
+       "puesto": 10,
+       "mandil": "4",
+       "caballo": "Fantasia Barata",
+       "jockey": "Bascuñan Rodrigo Daniel"
+      },
+      {
+       "puesto": 11,
+       "mandil": "1",
+       "caballo": "El Rose",
+       "jockey": "Baez Tomas Daniel"
       }
      ],
      "dividendos": [],
