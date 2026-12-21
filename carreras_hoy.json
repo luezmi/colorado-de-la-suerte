@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-21 20:10",
+ "actualizado": "2026-12-21 20:11",
  "hipodromos": {
   "San Isidro": null,
   "Palermo": {
@@ -2360,6 +2360,30 @@
        "mandil": "4",
        "caballo": "Loca Nicole",
        "jockey": "Noriega Cobian Lucas Jesús"
+      },
+      {
+       "puesto": 7,
+       "mandil": "3",
+       "caballo": "Q Ricura",
+       "jockey": "Torres Esteban Emanuel"
+      },
+      {
+       "puesto": 8,
+       "mandil": "10",
+       "caballo": "Amiguita Ganadora",
+       "jockey": "Moreyra Wilson Rosario"
+      },
+      {
+       "puesto": 9,
+       "mandil": "9",
+       "caballo": "Pilchas Gauchas",
+       "jockey": "Candia Gutierrez Elvio Gaspar"
+      },
+      {
+       "puesto": 10,
+       "mandil": "8",
+       "caballo": "Spring Charm",
+       "jockey": "Coria Facundo Marcelo"
       }
      ],
      "dividendos": [],
