@@ -2,6 +2,1911 @@
  "San Isidro": [
   {
    "hipodromo": "San Isidro",
+   "fecha": "2026-12-20",
+   "reunion": 116,
+   "fuente": "https://hipodromosanisidro.com/programacion/programa-oficial/2026-12-20",
+   "carreras": [
+    {
+     "nro": 1,
+     "hora": "14:15",
+     "premio": "PREMIO CURE THE BLUES (USA) (1°TURNO)",
+     "estado": "RESULTADO_OFICIAL",
+     "distancia": 1400,
+     "llegada": [
+      {
+       "puesto": 1,
+       "mandil": "8",
+       "caballo": "EMBLEMA NACIONAL",
+       "jockey": "VILLAGRA JUAN CRUZ",
+       "sport": "4.60"
+      },
+      {
+       "puesto": 2,
+       "mandil": "7",
+       "caballo": "MILAGROSA BOONE",
+       "jockey": "FERNANDES GONCALVES FRANCISCO",
+       "sport": "2.65"
+      },
+      {
+       "puesto": 3,
+       "mandil": "5",
+       "caballo": "CITY FULL",
+       "jockey": "PAOLONI JUAN PABLO",
+       "sport": "10.45"
+      },
+      {
+       "puesto": 4,
+       "mandil": "4",
+       "caballo": "COPERNICANA",
+       "jockey": "MOREYRA WILSON ROSARIO",
+       "sport": "3.40"
+      }
+     ],
+     "dividendos": [
+      {
+       "apuesta": "Ganador",
+       "mandil": "8",
+       "dividendo": "4.60"
+      },
+      {
+       "apuesta": "Segundo",
+       "mandil": "7",
+       "dividendo": "1.30"
+      },
+      {
+       "apuesta": "Segundo",
+       "mandil": "8",
+       "dividendo": "1.90"
+      },
+      {
+       "apuesta": "Tercero",
+       "mandil": "5",
+       "dividendo": "2.65"
+      },
+      {
+       "apuesta": "Tercero",
+       "mandil": "7",
+       "dividendo": "1.10"
+      },
+      {
+       "apuesta": "Tercero",
+       "mandil": "8",
+       "dividendo": "1.50"
+      },
+      {
+       "apuesta": "Exacta",
+       "mandil": "8/7",
+       "dividendo": "20700.00"
+      },
+      {
+       "apuesta": "Cuatrifecta",
+       "mandil": "8/7/5/4",
+       "dividendo": "301450.00"
+      }
+     ],
+     "extracto": [
+      {
+       "apu": "GAN",
+       "hit": "01",
+       "combinacion": "08",
+       "dividendo": "$ 4,60"
+      },
+      {
+       "apu": "SEG",
+       "hit": "01",
+       "combinacion": "08",
+       "dividendo": "$ 1,90"
+      },
+      {
+       "apu": "",
+       "hit": "01",
+       "combinacion": "07",
+       "dividendo": "$ 1,30"
+      },
+      {
+       "apu": "TER",
+       "hit": "01",
+       "combinacion": "08",
+       "dividendo": "$ 1,50"
+      },
+      {
+       "apu": "",
+       "hit": "01",
+       "combinacion": "07",
+       "dividendo": "$ 1,10"
+      },
+      {
+       "apu": "",
+       "hit": "01",
+       "combinacion": "05",
+       "dividendo": "$ 2,65"
+      },
+      {
+       "apu": "EXA",
+       "hit": "02",
+       "combinacion": "08-07",
+       "dividendo": "$ 20.700,00"
+      },
+      {
+       "apu": "CUA",
+       "hit": "04",
+       "combinacion": "08-07-05-04",
+       "dividendo": "$ 301.450,00"
+      }
+     ]
+    },
+    {
+     "nro": 2,
+     "hora": "14:44",
+     "premio": "PREMIO PARADE MARSHAL (USA)",
+     "estado": "RESULTADO_OFICIAL",
+     "distancia": 1400,
+     "llegada": [
+      {
+       "puesto": 1,
+       "mandil": "3",
+       "caballo": "CALA NURI",
+       "jockey": "PAOLONI JUAN PABLO",
+       "sport": "3.30"
+      },
+      {
+       "puesto": 2,
+       "mandil": "6",
+       "caballo": "ZARPADA SOLA",
+       "jockey": "ORTIZ JORGE MARCELINO",
+       "sport": "29.75"
+      },
+      {
+       "puesto": 3,
+       "mandil": "2",
+       "caballo": "MAS AL SUR",
+       "jockey": "PEREYRA WILLIAM",
+       "sport": "8.75"
+      },
+      {
+       "puesto": 4,
+       "mandil": "1",
+       "caballo": "TRIUMPH AND TRUTH",
+       "jockey": "GIL SANTINO",
+       "sport": "48.90"
+      }
+     ],
+     "dividendos": [
+      {
+       "apuesta": "Ganador",
+       "mandil": "3",
+       "dividendo": "3.30"
+      },
+      {
+       "apuesta": "Segundo",
+       "mandil": "3",
+       "dividendo": "1.75"
+      },
+      {
+       "apuesta": "Segundo",
+       "mandil": "6",
+       "dividendo": "4.70"
+      },
+      {
+       "apuesta": "Tercero",
+       "mandil": "2",
+       "dividendo": "2.25"
+      },
+      {
+       "apuesta": "Tercero",
+       "mandil": "3",
+       "dividendo": "1.50"
+      },
+      {
+       "apuesta": "Tercero",
+       "mandil": "6",
+       "dividendo": "5.00"
+      },
+      {
+       "apuesta": "Exacta",
+       "mandil": "3/6",
+       "dividendo": "41300.00"
+      },
+      {
+       "apuesta": "Trifecta",
+       "mandil": "3/6/2",
+       "dividendo": "141100.00"
+      },
+      {
+       "apuesta": "Doble",
+       "mandil": "8/3",
+       "dividendo": "21800.00"
+      }
+     ],
+     "extracto": [
+      {
+       "apu": "GAN",
+       "hit": "01",
+       "combinacion": "03",
+       "dividendo": "$ 3,30"
+      },
+      {
+       "apu": "SEG",
+       "hit": "01",
+       "combinacion": "03",
+       "dividendo": "$ 1,75"
+      },
+      {
+       "apu": "",
+       "hit": "01",
+       "combinacion": "06",
+       "dividendo": "$ 4,70"
+      },
+      {
+       "apu": "TER",
+       "hit": "01",
+       "combinacion": "03",
+       "dividendo": "$ 1,50"
+      },
+      {
+       "apu": "",
+       "hit": "01",
+       "combinacion": "06",
+       "dividendo": "$ 5,00"
+      },
+      {
+       "apu": "",
+       "hit": "01",
+       "combinacion": "02",
+       "dividendo": "$ 2,25"
+      },
+      {
+       "apu": "EXA",
+       "hit": "02",
+       "combinacion": "03-06",
+       "dividendo": "$ 41.300,00"
+      },
+      {
+       "apu": "TRI",
+       "hit": "03",
+       "combinacion": "03-06-02",
+       "dividendo": "$ 141.100,00"
+      },
+      {
+       "apu": "DBL",
+       "hit": "02",
+       "combinacion": "08-03",
+       "dividendo": "$ 21.800,00"
+      }
+     ]
+    },
+    {
+     "nro": 3,
+     "hora": "15:18",
+     "premio": "PREMIO STORM CAT (USA)",
+     "estado": "RESULTADO_OFICIAL",
+     "distancia": 1000,
+     "llegada": [
+      {
+       "puesto": 1,
+       "mandil": "6",
+       "caballo": "VENANCIO",
+       "jockey": "PAOLONI JUAN PABLO",
+       "sport": "4.15"
+      },
+      {
+       "puesto": 2,
+       "mandil": "2",
+       "caballo": "FULL CHARANGO",
+       "jockey": "PERALTA JORGE LUIS",
+       "sport": "1.50"
+      },
+      {
+       "puesto": 3,
+       "mandil": "3",
+       "caballo": "CACIQUE",
+       "jockey": "FERNANDES GONCALVES FRANCISCO",
+       "sport": "9.85"
+      },
+      {
+       "puesto": 4,
+       "mandil": "7",
+       "caballo": "MISTER CHISPA",
+       "jockey": "GONZALEZ LUCAS FRANCISCO",
+       "sport": "26.20"
+      }
+     ],
+     "dividendos": [
+      {
+       "apuesta": "Ganador",
+       "mandil": "6",
+       "dividendo": "4.15"
+      },
+      {
+       "apuesta": "Segundo",
+       "mandil": "2",
+       "dividendo": "1.10"
+      },
+      {
+       "apuesta": "Segundo",
+       "mandil": "6",
+       "dividendo": "1.10"
+      },
+      {
+       "apuesta": "Exacta",
+       "mandil": "6/2",
+       "dividendo": "10100.00"
+      },
+      {
+       "apuesta": "Trifecta",
+       "mandil": "6/2/3",
+       "dividendo": "27700.00"
+      },
+      {
+       "apuesta": "Doble",
+       "mandil": "3/6",
+       "dividendo": "23100.00"
+      }
+     ],
+     "extracto": [
+      {
+       "apu": "GAN",
+       "hit": "01",
+       "combinacion": "06",
+       "dividendo": "$ 4,15"
+      },
+      {
+       "apu": "SEG",
+       "hit": "01",
+       "combinacion": "06",
+       "dividendo": "$ 1,10"
+      },
+      {
+       "apu": "",
+       "hit": "01",
+       "combinacion": "02",
+       "dividendo": "$ 1,10"
+      },
+      {
+       "apu": "EXA",
+       "hit": "02",
+       "combinacion": "06-02",
+       "dividendo": "$ 10.100,00"
+      },
+      {
+       "apu": "TRI",
+       "hit": "03",
+       "combinacion": "06-02-03",
+       "dividendo": "$ 27.700,00"
+      },
+      {
+       "apu": "DBL",
+       "hit": "02",
+       "combinacion": "03-06",
+       "dividendo": "$ 23.100,00"
+      }
+     ]
+    },
+    {
+     "nro": 4,
+     "hora": "15:50",
+     "premio": "PREMIO CURE THE BLUES (USA) (2°TURNO)",
+     "estado": "RESULTADO_OFICIAL",
+     "distancia": 1400,
+     "llegada": [
+      {
+       "puesto": 1,
+       "mandil": "9",
+       "caballo": "NUMISMATIC",
+       "jockey": "PERALTA JORGE LUIS",
+       "sport": "2.55"
+      },
+      {
+       "puesto": 2,
+       "mandil": "8",
+       "caballo": "ENDLESS DAYS",
+       "jockey": "VILLAGRA JUAN CRUZ",
+       "sport": "3.05"
+      },
+      {
+       "puesto": 3,
+       "mandil": "1",
+       "caballo": "ISLA PICARONA",
+       "jockey": "ESCUDERO JOAQUIN ALEJANDRO",
+       "sport": "15.45"
+      },
+      {
+       "puesto": 4,
+       "mandil": "6",
+       "caballo": "TIERNA MIRADA",
+       "jockey": "FERNANDES GONCALVES FRANCISCO",
+       "sport": "7.40"
+      }
+     ],
+     "dividendos": [
+      {
+       "apuesta": "Ganador",
+       "mandil": "9",
+       "dividendo": "2.55"
+      },
+      {
+       "apuesta": "Segundo",
+       "mandil": "8",
+       "dividendo": "1.55"
+      },
+      {
+       "apuesta": "Segundo",
+       "mandil": "9",
+       "dividendo": "1.90"
+      },
+      {
+       "apuesta": "Tercero",
+       "mandil": "1",
+       "dividendo": "2.65"
+      },
+      {
+       "apuesta": "Tercero",
+       "mandil": "8",
+       "dividendo": "1.55"
+      },
+      {
+       "apuesta": "Tercero",
+       "mandil": "9",
+       "dividendo": "2.00"
+      },
+      {
+       "apuesta": "Exacta",
+       "mandil": "9/8",
+       "dividendo": "13300.00"
+      },
+      {
+       "apuesta": "Doble",
+       "mandil": "6/9",
+       "dividendo": "24500.00"
+      },
+      {
+       "apuesta": "Cuaterna",
+       "mandil": "8/3/6/9",
+       "dividendo": "514300.00"
+      },
+      {
+       "apuesta": "Cuatrifecta",
+       "mandil": "9/8/1/6",
+       "dividendo": "234550.00"
+      }
+     ],
+     "extracto": [
+      {
+       "apu": "GAN",
+       "hit": "01",
+       "combinacion": "09",
+       "dividendo": "$ 2,55"
+      },
+      {
+       "apu": "SEG",
+       "hit": "01",
+       "combinacion": "09",
+       "dividendo": "$ 1,90"
+      },
+      {
+       "apu": "",
+       "hit": "01",
+       "combinacion": "08",
+       "dividendo": "$ 1,55"
+      },
+      {
+       "apu": "TER",
+       "hit": "01",
+       "combinacion": "09",
+       "dividendo": "$ 2,00"
+      },
+      {
+       "apu": "",
+       "hit": "01",
+       "combinacion": "08",
+       "dividendo": "$ 1,55"
+      },
+      {
+       "apu": "",
+       "hit": "01",
+       "combinacion": "01",
+       "dividendo": "$ 2,65"
+      },
+      {
+       "apu": "EXA",
+       "hit": "02",
+       "combinacion": "09-08",
+       "dividendo": "$ 13.300,00"
+      },
+      {
+       "apu": "CUA",
+       "hit": "04",
+       "combinacion": "09-08-01-06",
+       "dividendo": "$ 234.550,00"
+      },
+      {
+       "apu": "DBL",
+       "hit": "02",
+       "combinacion": "06-09",
+       "dividendo": "$ 24.500,00"
+      },
+      {
+       "apu": "CTA",
+       "hit": "04",
+       "combinacion": "08-03-06-09",
+       "dividendo": "$ 514.300,00"
+      }
+     ]
+    },
+    {
+     "nro": 5,
+     "hora": "16:22",
+     "premio": "PREMIO PURE PRIZE (USA)",
+     "estado": "RESULTADO_OFICIAL",
+     "distancia": 1000,
+     "llegada": [
+      {
+       "puesto": 1,
+       "mandil": "5",
+       "caballo": "ANGELICADA",
+       "jockey": "MOREYRA WILSON ROSARIO",
+       "sport": "6.45"
+      },
+      {
+       "puesto": 2,
+       "mandil": "8",
+       "caballo": "GIRL POWER",
+       "jockey": "TORRES MALDONADO WILFRIDO A.",
+       "sport": "53.75"
+      },
+      {
+       "puesto": 3,
+       "mandil": "9",
+       "caballo": "SANTA JERONIMA",
+       "jockey": "MONASTEROLO IVAN EDUARDO",
+       "sport": "2.55"
+      },
+      {
+       "puesto": 4,
+       "mandil": "3",
+       "caballo": "ALMA PARA SOÑAR",
+       "jockey": "FERNANDES GONCALVES FRANCISCO",
+       "sport": "7.70"
+      }
+     ],
+     "dividendos": [
+      {
+       "apuesta": "Ganador",
+       "mandil": "5",
+       "dividendo": "6.45"
+      },
+      {
+       "apuesta": "Segundo",
+       "mandil": "5",
+       "dividendo": "2.85"
+      },
+      {
+       "apuesta": "Segundo",
+       "mandil": "8",
+       "dividendo": "12.30"
+      },
+      {
+       "apuesta": "Tercero",
+       "mandil": "5",
+       "dividendo": "1.50"
+      },
+      {
+       "apuesta": "Tercero",
+       "mandil": "8",
+       "dividendo": "2.50"
+      },
+      {
+       "apuesta": "Tercero",
+       "mandil": "9",
+       "dividendo": "1.15"
+      },
+      {
+       "apuesta": "Exacta",
+       "mandil": "5/8",
+       "dividendo": "295700.00"
+      },
+      {
+       "apuesta": "Trifecta",
+       "mandil": "5/8/9",
+       "dividendo": "490300.00"
+      },
+      {
+       "apuesta": "Doble",
+       "mandil": "9/5",
+       "dividendo": "27500.00"
+      }
+     ],
+     "extracto": [
+      {
+       "apu": "GAN",
+       "hit": "01",
+       "combinacion": "05",
+       "dividendo": "$ 6,45"
+      },
+      {
+       "apu": "SEG",
+       "hit": "01",
+       "combinacion": "05",
+       "dividendo": "$ 2,85"
+      },
+      {
+       "apu": "",
+       "hit": "01",
+       "combinacion": "08",
+       "dividendo": "$ 12,30"
+      },
+      {
+       "apu": "TER",
+       "hit": "01",
+       "combinacion": "05",
+       "dividendo": "$ 1,50"
+      },
+      {
+       "apu": "",
+       "hit": "01",
+       "combinacion": "08",
+       "dividendo": "$ 2,50"
+      },
+      {
+       "apu": "",
+       "hit": "01",
+       "combinacion": "09",
+       "dividendo": "$ 1,15"
+      },
+      {
+       "apu": "EXA",
+       "hit": "02",
+       "combinacion": "05-08",
+       "dividendo": "$ 295.700,00"
+      },
+      {
+       "apu": "TRI",
+       "hit": "03",
+       "combinacion": "05-08-09",
+       "dividendo": "$ 490.300,00"
+      },
+      {
+       "apu": "DBL",
+       "hit": "02",
+       "combinacion": "09-05",
+       "dividendo": "$ 27.500,00"
+      }
+     ]
+    },
+    {
+     "nro": 6,
+     "hora": "17:00",
+     "premio": "PREMIO MISS TALENTO 2025",
+     "estado": "RESULTADO_OFICIAL",
+     "distancia": 2000,
+     "llegada": [
+      {
+       "puesto": 1,
+       "mandil": "4",
+       "caballo": "COOL FRANCIS",
+       "jockey": "MONASTEROLO IVAN EDUARDO",
+       "sport": "1.80"
+      },
+      {
+       "puesto": 2,
+       "mandil": "7",
+       "caballo": "MISTER VOLARE",
+       "jockey": "MOREYRA WILSON ROSARIO",
+       "sport": "5.30"
+      },
+      {
+       "puesto": 3,
+       "mandil": "1",
+       "caballo": "NICHOL CAT",
+       "jockey": "CABRERA ANIBAL JOSE",
+       "sport": "29.20"
+      },
+      {
+       "puesto": 4,
+       "mandil": "8",
+       "caballo": "EL PIRATA",
+       "jockey": "ALDERETE OSVALDO ADRIAN",
+       "sport": "8.40"
+      }
+     ],
+     "dividendos": [
+      {
+       "apuesta": "Ganador",
+       "mandil": "4",
+       "dividendo": "1.80"
+      },
+      {
+       "apuesta": "Segundo",
+       "mandil": "4",
+       "dividendo": "1.15"
+      },
+      {
+       "apuesta": "Segundo",
+       "mandil": "7",
+       "dividendo": "1.30"
+      },
+      {
+       "apuesta": "Tercero",
+       "mandil": "1",
+       "dividendo": "4.90"
+      },
+      {
+       "apuesta": "Tercero",
+       "mandil": "4",
+       "dividendo": "1.20"
+      },
+      {
+       "apuesta": "Tercero",
+       "mandil": "7",
+       "dividendo": "1.55"
+      },
+      {
+       "apuesta": "Exacta",
+       "mandil": "4/7",
+       "dividendo": "13500.00"
+      },
+      {
+       "apuesta": "Trifecta",
+       "mandil": "4/7/1",
+       "dividendo": "216800.00"
+      },
+      {
+       "apuesta": "Doble",
+       "mandil": "5/4",
+       "dividendo": "32900.00"
+      },
+      {
+       "apuesta": "Cuaterna",
+       "mandil": "6/9/5/4,6",
+       "dividendo": "72225.00"
+      }
+     ],
+     "extracto": [
+      {
+       "apu": "GAN",
+       "hit": "01",
+       "combinacion": "04",
+       "dividendo": "$ 1,80"
+      },
+      {
+       "apu": "SEG",
+       "hit": "01",
+       "combinacion": "04",
+       "dividendo": "$ 1,15"
+      },
+      {
+       "apu": "",
+       "hit": "01",
+       "combinacion": "07",
+       "dividendo": "$ 1,30"
+      },
+      {
+       "apu": "TER",
+       "hit": "01",
+       "combinacion": "04",
+       "dividendo": "$ 1,20"
+      },
+      {
+       "apu": "",
+       "hit": "01",
+       "combinacion": "07",
+       "dividendo": "$ 1,55"
+      },
+      {
+       "apu": "",
+       "hit": "01",
+       "combinacion": "01",
+       "dividendo": "$ 4,90"
+      },
+      {
+       "apu": "EXA",
+       "hit": "02",
+       "combinacion": "04-07",
+       "dividendo": "$ 13.500,00"
+      },
+      {
+       "apu": "TRI",
+       "hit": "03",
+       "combinacion": "04-07-01",
+       "dividendo": "$ 216.800,00"
+      },
+      {
+       "apu": "DBL",
+       "hit": "02",
+       "combinacion": "05-04",
+       "dividendo": "$ 32.900,00"
+      },
+      {
+       "apu": "CTA",
+       "hit": "04",
+       "combinacion": "06-09-05-04,06",
+       "dividendo": "$ 72.225,00"
+      }
+     ]
+    },
+    {
+     "nro": 7,
+     "hora": "17:30",
+     "premio": "PREMIO SEEKING THE GOLD (USA) (1° TURNO)",
+     "estado": "RESULTADO_OFICIAL",
+     "distancia": 1400,
+     "llegada": [
+      {
+       "puesto": 1,
+       "mandil": "3",
+       "caballo": "BIMBO KID",
+       "jockey": "ACUÑA LEO NICOLAS",
+       "sport": "7.70"
+      },
+      {
+       "puesto": 2,
+       "mandil": "5",
+       "caballo": "DANIEL LODE",
+       "jockey": "PEREYRA WILLIAM",
+       "sport": "1.85"
+      },
+      {
+       "puesto": 3,
+       "mandil": "6",
+       "caballo": "TREASURE BURG",
+       "jockey": "ORTIZ JORGE MARCELINO",
+       "sport": "101.85"
+      },
+      {
+       "puesto": 4,
+       "mandil": "7",
+       "caballo": "FOREVER BOMB",
+       "jockey": "VALLE MARTIN JAVIER",
+       "sport": "15.10"
+      }
+     ],
+     "dividendos": [
+      {
+       "apuesta": "Ganador",
+       "mandil": "3",
+       "dividendo": "7.70"
+      },
+      {
+       "apuesta": "Segundo",
+       "mandil": "3",
+       "dividendo": "1.90"
+      },
+      {
+       "apuesta": "Segundo",
+       "mandil": "5",
+       "dividendo": "1.20"
+      },
+      {
+       "apuesta": "Tercero",
+       "mandil": "3",
+       "dividendo": "1.40"
+      },
+      {
+       "apuesta": "Tercero",
+       "mandil": "5",
+       "dividendo": "1.10"
+      },
+      {
+       "apuesta": "Tercero",
+       "mandil": "6",
+       "dividendo": "9.65"
+      },
+      {
+       "apuesta": "Exacta",
+       "mandil": "3/5",
+       "dividendo": "30200.00"
+      },
+      {
+       "apuesta": "Doble",
+       "mandil": "4/3",
+       "dividendo": "32500.00"
+      },
+      {
+       "apuesta": "Triplo",
+       "mandil": "5/4/3",
+       "dividendo": "378000.00"
+      },
+      {
+       "apuesta": "Cuaterna",
+       "mandil": "9/5/4,6/3",
+       "dividendo": "304800.00"
+      },
+      {
+       "apuesta": "Cadena",
+       "mandil": "3/6/9/5/4,6/3",
+       "dividendo": "15449775.00"
+      },
+      {
+       "apuesta": "Cuatrifecta",
+       "mandil": "3/5/6/7",
+       "dividendo": "4007800.00"
+      }
+     ],
+     "extracto": [
+      {
+       "apu": "GAN",
+       "hit": "01",
+       "combinacion": "03",
+       "dividendo": "$ 7,70"
+      },
+      {
+       "apu": "SEG",
+       "hit": "01",
+       "combinacion": "03",
+       "dividendo": "$ 1,90"
+      },
+      {
+       "apu": "",
+       "hit": "01",
+       "combinacion": "05",
+       "dividendo": "$ 1,20"
+      },
+      {
+       "apu": "TER",
+       "hit": "01",
+       "combinacion": "03",
+       "dividendo": "$ 1,40"
+      },
+      {
+       "apu": "",
+       "hit": "01",
+       "combinacion": "05",
+       "dividendo": "$ 1,10"
+      },
+      {
+       "apu": "",
+       "hit": "01",
+       "combinacion": "06",
+       "dividendo": "$ 9,65"
+      },
+      {
+       "apu": "EXA",
+       "hit": "02",
+       "combinacion": "03-05",
+       "dividendo": "$ 30.200,00"
+      },
+      {
+       "apu": "CUA",
+       "hit": "04",
+       "combinacion": "03-05-06-07",
+       "dividendo": "$ 4.007.800,00"
+      },
+      {
+       "apu": "DBL",
+       "hit": "02",
+       "combinacion": "04-03",
+       "dividendo": "$ 32.500,00"
+      },
+      {
+       "apu": "TPL",
+       "hit": "03",
+       "combinacion": "05-04-03",
+       "dividendo": "$ 378.000,00"
+      },
+      {
+       "apu": "CTA",
+       "hit": "04",
+       "combinacion": "09-05-04,06-03",
+       "dividendo": "$ 304.800,00"
+      },
+      {
+       "apu": "5Y6",
+       "hit": "05",
+       "combinacion": "03-06-09-05-04,06-03",
+       "dividendo": "$ 15.449.775,00"
+      }
+     ]
+    },
+    {
+     "nro": 8,
+     "hora": "18:00",
+     "premio": "CLÁSICO BLUE PRIZE",
+     "estado": "RESULTADO_OFICIAL",
+     "distancia": 2000,
+     "llegada": [
+      {
+       "puesto": 1,
+       "mandil": "1",
+       "caballo": "RESILINCIA HOLIDAY",
+       "jockey": "FERNANDES GONCALVES FRANCISCO",
+       "sport": "2.00"
+      },
+      {
+       "puesto": 2,
+       "mandil": "4",
+       "caballo": "DONA ZOE",
+       "jockey": "PEREYRA WILLIAM",
+       "sport": "3.60"
+      },
+      {
+       "puesto": 3,
+       "mandil": "7",
+       "caballo": "LISANZA",
+       "jockey": "LAVIGNA FRANCISCO JESUS",
+       "sport": "6.80"
+      },
+      {
+       "puesto": 4,
+       "mandil": "6",
+       "caballo": "VALLEY FARM",
+       "jockey": "VALLE MARTIN JAVIER",
+       "sport": "6.85"
+      }
+     ],
+     "dividendos": [
+      {
+       "apuesta": "Ganador",
+       "mandil": "1",
+       "dividendo": "2.00"
+      },
+      {
+       "apuesta": "Segundo",
+       "mandil": "1",
+       "dividendo": "1.10"
+      },
+      {
+       "apuesta": "Segundo",
+       "mandil": "4",
+       "dividendo": "1.30"
+      },
+      {
+       "apuesta": "Tercero",
+       "mandil": "1",
+       "dividendo": "1.10"
+      },
+      {
+       "apuesta": "Tercero",
+       "mandil": "4",
+       "dividendo": "1.10"
+      },
+      {
+       "apuesta": "Tercero",
+       "mandil": "7",
+       "dividendo": "1.10"
+      },
+      {
+       "apuesta": "Exacta",
+       "mandil": "1/4",
+       "dividendo": "11500.00"
+      },
+      {
+       "apuesta": "Trifecta",
+       "mandil": "1/4/7",
+       "dividendo": "62700.00"
+      },
+      {
+       "apuesta": "Doble",
+       "mandil": "3/1",
+       "dividendo": "41700.00"
+      }
+     ],
+     "extracto": [
+      {
+       "apu": "GAN",
+       "hit": "01",
+       "combinacion": "01",
+       "dividendo": "$ 2,00"
+      },
+      {
+       "apu": "SEG",
+       "hit": "01",
+       "combinacion": "01",
+       "dividendo": "$ 1,10"
+      },
+      {
+       "apu": "",
+       "hit": "01",
+       "combinacion": "04",
+       "dividendo": "$ 1,30"
+      },
+      {
+       "apu": "TER",
+       "hit": "01",
+       "combinacion": "01",
+       "dividendo": "$ 1,10"
+      },
+      {
+       "apu": "",
+       "hit": "01",
+       "combinacion": "04",
+       "dividendo": "$ 1,10"
+      },
+      {
+       "apu": "",
+       "hit": "01",
+       "combinacion": "07",
+       "dividendo": "$ 1,10"
+      },
+      {
+       "apu": "EXA",
+       "hit": "02",
+       "combinacion": "01-04",
+       "dividendo": "$ 11.500,00"
+      },
+      {
+       "apu": "TRI",
+       "hit": "03",
+       "combinacion": "01-04-07",
+       "dividendo": "$ 62.700,00"
+      },
+      {
+       "apu": "DBL",
+       "hit": "02",
+       "combinacion": "03-01",
+       "dividendo": "$ 41.700,00"
+      }
+     ]
+    },
+    {
+     "nro": 9,
+     "hora": "18:30",
+     "premio": "PREMIO SEEKING THE GOLD (USA) (2° TURNO)",
+     "estado": "RESULTADO_OFICIAL",
+     "distancia": 1400,
+     "llegada": [
+      {
+       "puesto": 1,
+       "mandil": "11",
+       "caballo": "DAY LEWIS",
+       "jockey": "PEREYRA WILLIAM",
+       "sport": "5.45"
+      },
+      {
+       "puesto": 2,
+       "mandil": "4",
+       "caballo": "EOLO",
+       "jockey": "MONASTEROLO IVAN EDUARDO",
+       "sport": "3.40"
+      },
+      {
+       "puesto": 3,
+       "mandil": "10",
+       "caballo": "SIGLOS",
+       "jockey": "MOREYRA WILSON ROSARIO",
+       "sport": "14.70"
+      },
+      {
+       "puesto": 4,
+       "mandil": "6",
+       "caballo": "VICIO",
+       "jockey": "GONZALEZ LUCAS FRANCISCO",
+       "sport": "49.50"
+      }
+     ],
+     "dividendos": [
+      {
+       "apuesta": "Ganador",
+       "mandil": "11",
+       "dividendo": "5.45"
+      },
+      {
+       "apuesta": "Segundo",
+       "mandil": "4",
+       "dividendo": "1.40"
+      },
+      {
+       "apuesta": "Segundo",
+       "mandil": "11",
+       "dividendo": "1.50"
+      },
+      {
+       "apuesta": "Tercero",
+       "mandil": "4",
+       "dividendo": "1.55"
+      },
+      {
+       "apuesta": "Tercero",
+       "mandil": "10",
+       "dividendo": "1.55"
+      },
+      {
+       "apuesta": "Tercero",
+       "mandil": "11",
+       "dividendo": "1.35"
+      },
+      {
+       "apuesta": "Imperfecta",
+       "mandil": "4/11",
+       "dividendo": "10800.00"
+      },
+      {
+       "apuesta": "Doble",
+       "mandil": "1/11",
+       "dividendo": "27700.00"
+      },
+      {
+       "apuesta": "Cuaterna",
+       "mandil": "4,6/3/1/11",
+       "dividendo": "147450.00"
+      },
+      {
+       "apuesta": "Cuatrifecta",
+       "mandil": "11/4/10/6",
+       "dividendo": "357150.00"
+      }
+     ],
+     "extracto": [
+      {
+       "apu": "GAN",
+       "hit": "01",
+       "combinacion": "11",
+       "dividendo": "$ 5,45"
+      },
+      {
+       "apu": "SEG",
+       "hit": "01",
+       "combinacion": "11",
+       "dividendo": "$ 1,50"
+      },
+      {
+       "apu": "",
+       "hit": "01",
+       "combinacion": "04",
+       "dividendo": "$ 1,40"
+      },
+      {
+       "apu": "TER",
+       "hit": "01",
+       "combinacion": "11",
+       "dividendo": "$ 1,35"
+      },
+      {
+       "apu": "",
+       "hit": "01",
+       "combinacion": "04",
+       "dividendo": "$ 1,55"
+      },
+      {
+       "apu": "",
+       "hit": "01",
+       "combinacion": "10",
+       "dividendo": "$ 1,55"
+      },
+      {
+       "apu": "IMP",
+       "hit": "02",
+       "combinacion": "04-11",
+       "dividendo": "$ 10.800,00"
+      },
+      {
+       "apu": "CUA",
+       "hit": "04",
+       "combinacion": "11-04-10-06",
+       "dividendo": "$ 357.150,00"
+      },
+      {
+       "apu": "DBL",
+       "hit": "02",
+       "combinacion": "01-11",
+       "dividendo": "$ 27.700,00"
+      },
+      {
+       "apu": "CTA",
+       "hit": "04",
+       "combinacion": "04,06-03-01-11",
+       "dividendo": "$ 147.450,00"
+      }
+     ]
+    },
+    {
+     "nro": 10,
+     "hora": "19:00",
+     "premio": "PREMIO STORM BIRD (CAN)",
+     "estado": "RESULTADO_OFICIAL",
+     "distancia": 1400,
+     "llegada": [
+      {
+       "puesto": 1,
+       "mandil": "2",
+       "caballo": "KING AND BOMB",
+       "jockey": "VILLARUEL MAURICIO EMANUEL",
+       "sport": "5.60"
+      },
+      {
+       "puesto": 2,
+       "mandil": "3",
+       "caballo": "AMIGO TABERNERO",
+       "jockey": "PAOLONI JUAN PABLO",
+       "sport": "5.60"
+      },
+      {
+       "puesto": 3,
+       "mandil": "1",
+       "caballo": "Q CHIRIGUE",
+       "jockey": "PEREYRA WILLIAM",
+       "sport": "2.55"
+      },
+      {
+       "puesto": 4,
+       "mandil": "6",
+       "caballo": "TALENTO REAL",
+       "jockey": "FERNANDES GONCALVES FRANCISCO",
+       "sport": "4.40"
+      }
+     ],
+     "dividendos": [
+      {
+       "apuesta": "Ganador",
+       "mandil": "2",
+       "dividendo": "5.60"
+      },
+      {
+       "apuesta": "Segundo",
+       "mandil": "2",
+       "dividendo": "2.80"
+      },
+      {
+       "apuesta": "Segundo",
+       "mandil": "3",
+       "dividendo": "3.25"
+      },
+      {
+       "apuesta": "Tercero",
+       "mandil": "1",
+       "dividendo": "1.10"
+      },
+      {
+       "apuesta": "Tercero",
+       "mandil": "2",
+       "dividendo": "1.20"
+      },
+      {
+       "apuesta": "Tercero",
+       "mandil": "3",
+       "dividendo": "1.30"
+      },
+      {
+       "apuesta": "Exacta",
+       "mandil": "2/3",
+       "dividendo": "93000.00"
+      },
+      {
+       "apuesta": "Trifecta",
+       "mandil": "2/3/1",
+       "dividendo": "374100.00"
+      },
+      {
+       "apuesta": "Doble",
+       "mandil": "11/2",
+       "dividendo": "123200.00"
+      }
+     ],
+     "extracto": [
+      {
+       "apu": "GAN",
+       "hit": "01",
+       "combinacion": "02",
+       "dividendo": "$ 5,60"
+      },
+      {
+       "apu": "SEG",
+       "hit": "01",
+       "combinacion": "02",
+       "dividendo": "$ 2,80"
+      },
+      {
+       "apu": "",
+       "hit": "01",
+       "combinacion": "03",
+       "dividendo": "$ 3,25"
+      },
+      {
+       "apu": "TER",
+       "hit": "01",
+       "combinacion": "02",
+       "dividendo": "$ 1,20"
+      },
+      {
+       "apu": "",
+       "hit": "01",
+       "combinacion": "03",
+       "dividendo": "$ 1,30"
+      },
+      {
+       "apu": "",
+       "hit": "01",
+       "combinacion": "01",
+       "dividendo": "$ 1,10"
+      },
+      {
+       "apu": "EXA",
+       "hit": "02",
+       "combinacion": "02-03",
+       "dividendo": "$ 93.000,00"
+      },
+      {
+       "apu": "TRI",
+       "hit": "03",
+       "combinacion": "02-03-01",
+       "dividendo": "$ 374.100,00"
+      },
+      {
+       "apu": "DBL",
+       "hit": "02",
+       "combinacion": "11-02",
+       "dividendo": "$ 123.200,00"
+      }
+     ]
+    },
+    {
+     "nro": 11,
+     "hora": "19:30",
+     "premio": "PREMIO BLUES FOR SALE",
+     "estado": "RESULTADO_OFICIAL",
+     "distancia": 1000,
+     "llegada": [
+      {
+       "puesto": 1,
+       "mandil": "5",
+       "caballo": "CLARA CUTY",
+       "jockey": "GONZALEZ LUCAS FRANCISCO",
+       "sport": "17.15"
+      },
+      {
+       "puesto": 2,
+       "mandil": "7",
+       "caballo": "SANTA CALMA",
+       "jockey": "VILLARUEL MAURICIO EMANUEL",
+       "sport": "2.50"
+      },
+      {
+       "puesto": 3,
+       "mandil": "4",
+       "caballo": "FORTY DESEADA",
+       "jockey": "PAOLONI JUAN PABLO",
+       "sport": "3.75"
+      },
+      {
+       "puesto": 4,
+       "mandil": "8",
+       "caballo": "NISA",
+       "jockey": "MOREYRA WILSON ROSARIO",
+       "sport": "10.85"
+      }
+     ],
+     "dividendos": [
+      {
+       "apuesta": "Ganador",
+       "mandil": "5",
+       "dividendo": "17.15"
+      },
+      {
+       "apuesta": "Segundo",
+       "mandil": "5",
+       "dividendo": "3.80"
+      },
+      {
+       "apuesta": "Segundo",
+       "mandil": "7",
+       "dividendo": "1.55"
+      },
+      {
+       "apuesta": "Tercero",
+       "mandil": "4",
+       "dividendo": "1.85"
+      },
+      {
+       "apuesta": "Tercero",
+       "mandil": "5",
+       "dividendo": "2.50"
+      },
+      {
+       "apuesta": "Tercero",
+       "mandil": "7",
+       "dividendo": "1.25"
+      },
+      {
+       "apuesta": "Exacta",
+       "mandil": "5/7",
+       "dividendo": "76300.00"
+      },
+      {
+       "apuesta": "Trifecta",
+       "mandil": "5/7/4",
+       "dividendo": "233100.00"
+      },
+      {
+       "apuesta": "Doble",
+       "mandil": "2/5",
+       "dividendo": "138300.00"
+      },
+      {
+       "apuesta": "Triplo",
+       "mandil": "11/2/5",
+       "dividendo": "4000000.00"
+      },
+      {
+       "apuesta": "Cuaterna",
+       "mandil": "1/11/2/5",
+       "dividendo": "5072400.00"
+      },
+      {
+       "apuesta": "Quintuplo",
+       "mandil": "3/1/11/2/5",
+       "dividendo": "0.00"
+      }
+     ],
+     "extracto": [
+      {
+       "apu": "GAN",
+       "hit": "01",
+       "combinacion": "05",
+       "dividendo": "$ 17,15"
+      },
+      {
+       "apu": "SEG",
+       "hit": "01",
+       "combinacion": "05",
+       "dividendo": "$ 3,80"
+      },
+      {
+       "apu": "",
+       "hit": "01",
+       "combinacion": "07",
+       "dividendo": "$ 1,55"
+      },
+      {
+       "apu": "TER",
+       "hit": "01",
+       "combinacion": "05",
+       "dividendo": "$ 2,50"
+      },
+      {
+       "apu": "",
+       "hit": "01",
+       "combinacion": "07",
+       "dividendo": "$ 1,25"
+      },
+      {
+       "apu": "",
+       "hit": "01",
+       "combinacion": "04",
+       "dividendo": "$ 1,85"
+      },
+      {
+       "apu": "EXA",
+       "hit": "02",
+       "combinacion": "05-07",
+       "dividendo": "$ 76.300,00"
+      },
+      {
+       "apu": "TRI",
+       "hit": "03",
+       "combinacion": "05-07-04",
+       "dividendo": "$ 233.100,00"
+      },
+      {
+       "apu": "DBL",
+       "hit": "02",
+       "combinacion": "02-05",
+       "dividendo": "$ 138.300,00"
+      },
+      {
+       "apu": "TPL",
+       "hit": "03",
+       "combinacion": "11-02-05",
+       "dividendo": "$ 4.000.000,00"
+      },
+      {
+       "apu": "CTA",
+       "hit": "04",
+       "combinacion": "01-11-02-05",
+       "dividendo": "$ 5.072.400,00"
+      },
+      {
+       "apu": "QTP",
+       "hit": "05",
+       "combinacion": "03-01-11-02-05",
+       "dividendo": "$ 0,00"
+      }
+     ]
+    },
+    {
+     "nro": 12,
+     "hora": "20:00",
+     "premio": "PREMIO CARO (IRE) (1° TURNO)",
+     "estado": "RESULTADO_OFICIAL",
+     "distancia": 1000,
+     "llegada": [
+      {
+       "puesto": 1,
+       "mandil": "5",
+       "caballo": "ANTE LA LEY",
+       "jockey": "BALMACEDA LAUTARO EMANUEL",
+       "sport": "7.80"
+      },
+      {
+       "puesto": 2,
+       "mandil": "2",
+       "caballo": "LA STRATEGA",
+       "jockey": "FERNANDES GONCALVES FRANCISCO",
+       "sport": "5.20"
+      },
+      {
+       "puesto": 3,
+       "mandil": "3",
+       "caballo": "AMIGUITA ROSARITO",
+       "jockey": "CARRIZO PABLO DAMIAN",
+       "sport": "2.50"
+      },
+      {
+       "puesto": 4,
+       "mandil": "1",
+       "caballo": "MONEYBACK",
+       "jockey": "ORTIZ JORGE MARCELINO",
+       "sport": "76.40"
+      }
+     ],
+     "dividendos": [
+      {
+       "apuesta": "Ganador",
+       "mandil": "5",
+       "dividendo": "7.80"
+      },
+      {
+       "apuesta": "Segundo",
+       "mandil": "2",
+       "dividendo": "3.40"
+      },
+      {
+       "apuesta": "Segundo",
+       "mandil": "5",
+       "dividendo": "3.25"
+      },
+      {
+       "apuesta": "Tercero",
+       "mandil": "2",
+       "dividendo": "1.50"
+      },
+      {
+       "apuesta": "Tercero",
+       "mandil": "3",
+       "dividendo": "1.25"
+      },
+      {
+       "apuesta": "Tercero",
+       "mandil": "5",
+       "dividendo": "1.30"
+      },
+      {
+       "apuesta": "Exacta",
+       "mandil": "5/2",
+       "dividendo": "84500.00"
+      },
+      {
+       "apuesta": "Trifecta",
+       "mandil": "5/2/3",
+       "dividendo": "190000.00"
+      },
+      {
+       "apuesta": "Doble",
+       "mandil": "5/5",
+       "dividendo": "436500.00"
+      }
+     ],
+     "extracto": [
+      {
+       "apu": "GAN",
+       "hit": "01",
+       "combinacion": "05",
+       "dividendo": "$ 7,80"
+      },
+      {
+       "apu": "SEG",
+       "hit": "01",
+       "combinacion": "05",
+       "dividendo": "$ 3,25"
+      },
+      {
+       "apu": "",
+       "hit": "01",
+       "combinacion": "02",
+       "dividendo": "$ 3,40"
+      },
+      {
+       "apu": "TER",
+       "hit": "01",
+       "combinacion": "05",
+       "dividendo": "$ 1,30"
+      },
+      {
+       "apu": "",
+       "hit": "01",
+       "combinacion": "02",
+       "dividendo": "$ 1,50"
+      },
+      {
+       "apu": "",
+       "hit": "01",
+       "combinacion": "03",
+       "dividendo": "$ 1,25"
+      },
+      {
+       "apu": "EXA",
+       "hit": "02",
+       "combinacion": "05-02",
+       "dividendo": "$ 84.500,00"
+      },
+      {
+       "apu": "TRI",
+       "hit": "03",
+       "combinacion": "05-02-03",
+       "dividendo": "$ 190.000,00"
+      },
+      {
+       "apu": "DBL",
+       "hit": "02",
+       "combinacion": "05-05",
+       "dividendo": "$ 436.500,00"
+      }
+     ]
+    },
+    {
+     "nro": 13,
+     "hora": "20:30",
+     "premio": "PREMIO CARO (IRE) (2° TURNO)",
+     "estado": "RESULTADO_OFICIAL",
+     "distancia": 1000,
+     "llegada": [
+      {
+       "puesto": 1,
+       "mandil": "3",
+       "caballo": "BESO EN LA NARIZ",
+       "jockey": "VILLEGAS ROMINA DEL VALLE",
+       "sport": "21.15"
+      },
+      {
+       "puesto": 2,
+       "mandil": "8",
+       "caballo": "MARIPOSA TECKNICOLOR",
+       "jockey": "LAVIGNA FRANCISCO JESUS",
+       "sport": "9.95"
+      },
+      {
+       "puesto": 3,
+       "mandil": "7",
+       "caballo": "RUBIA RULER",
+       "jockey": "SILVA JUAN PABLO",
+       "sport": "2.65"
+      },
+      {
+       "puesto": 4,
+       "mandil": "4",
+       "caballo": "LINDA TUCUMANA",
+       "jockey": "ORTEGA PAVON EDUARDO",
+       "sport": "6.20"
+      }
+     ],
+     "dividendos": [
+      {
+       "apuesta": "Ganador",
+       "mandil": "3",
+       "dividendo": "21.15"
+      },
+      {
+       "apuesta": "Segundo",
+       "mandil": "3",
+       "dividendo": "5.65"
+      },
+      {
+       "apuesta": "Segundo",
+       "mandil": "8",
+       "dividendo": "3.75"
+      },
+      {
+       "apuesta": "Tercero",
+       "mandil": "3",
+       "dividendo": "2.30"
+      },
+      {
+       "apuesta": "Tercero",
+       "mandil": "7",
+       "dividendo": "1.70"
+      },
+      {
+       "apuesta": "Tercero",
+       "mandil": "8",
+       "dividendo": "3.35"
+      },
+      {
+       "apuesta": "Imperfecta",
+       "mandil": "3/8",
+       "dividendo": "309000.00"
+      },
+      {
+       "apuesta": "Doble",
+       "mandil": "5/3",
+       "dividendo": "2642850.00"
+      },
+      {
+       "apuesta": "Triplo",
+       "mandil": "5/5/3",
+       "dividendo": "0.00"
+      },
+      {
+       "apuesta": "Cuaterna",
+       "mandil": "2/5/5/3",
+       "dividendo": "0.00"
+      },
+      {
+       "apuesta": "Cuatrifecta",
+       "mandil": "3/8/7/4",
+       "dividendo": "0.00"
+      }
+     ],
+     "extracto": [
+      {
+       "apu": "GAN",
+       "hit": "01",
+       "combinacion": "03",
+       "dividendo": "$ 21,15"
+      },
+      {
+       "apu": "SEG",
+       "hit": "01",
+       "combinacion": "03",
+       "dividendo": "$ 5,65"
+      },
+      {
+       "apu": "",
+       "hit": "01",
+       "combinacion": "08",
+       "dividendo": "$ 3,75"
+      },
+      {
+       "apu": "TER",
+       "hit": "01",
+       "combinacion": "03",
+       "dividendo": "$ 2,30"
+      },
+      {
+       "apu": "",
+       "hit": "01",
+       "combinacion": "08",
+       "dividendo": "$ 3,35"
+      },
+      {
+       "apu": "",
+       "hit": "01",
+       "combinacion": "07",
+       "dividendo": "$ 1,70"
+      },
+      {
+       "apu": "IMP",
+       "hit": "02",
+       "combinacion": "03-08",
+       "dividendo": "$ 309.000,00"
+      },
+      {
+       "apu": "CUA",
+       "hit": "04",
+       "combinacion": "03-08-07-04",
+       "dividendo": "$ 0,00"
+      },
+      {
+       "apu": "DBL",
+       "hit": "02",
+       "combinacion": "05-03",
+       "dividendo": "$ 2.642.850,00"
+      },
+      {
+       "apu": "TPL",
+       "hit": "03",
+       "combinacion": "05-05-03",
+       "dividendo": "$ 0,00"
+      },
+      {
+       "apu": "CTA",
+       "hit": "04",
+       "combinacion": "02-05-05-03",
+       "dividendo": "$ 0,00"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "hipodromo": "San Isidro",
    "fecha": "2026-12-18",
    "reunion": 115,
    "fuente": "https://hipodromosanisidro.com/programacion/programa-oficial/2026-12-18",
@@ -3588,2644 +5493,6 @@
        "hit": "04",
        "combinacion": "04,06-01-01-08",
        "dividendo": "$ 129.000,00"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "hipodromo": "San Isidro",
-   "fecha": "2026-12-12",
-   "reunion": 113,
-   "fuente": "https://hipodromosanisidro.com/programacion/programa-oficial/2026-12-12",
-   "carreras": [
-    {
-     "nro": 1,
-     "hora": "12:15",
-     "premio": "PREMIO REPÚBLICA DEL PERÚ",
-     "estado": "RESULTADO_OFICIAL",
-     "distancia": 1600,
-     "llegada": [
-      {
-       "puesto": 1,
-       "mandil": "4",
-       "caballo": "PATIENCE ESCALIER",
-       "jockey": "MOREYRA WILSON ROSARIO",
-       "sport": "4.30"
-      },
-      {
-       "puesto": 2,
-       "mandil": "7",
-       "caballo": "THE GOLDEN DISK",
-       "jockey": "ENRIQUE BRIAN RODRIGO",
-       "sport": "6.05"
-      },
-      {
-       "puesto": 3,
-       "mandil": "3",
-       "caballo": "FULL JANO",
-       "jockey": "CALVENTE GUSTAVO EMILIANO",
-       "sport": "17.15"
-      },
-      {
-       "puesto": 4,
-       "mandil": "9",
-       "caballo": "NICE GARDEN",
-       "jockey": "PAIZ LEANDRO JAVIER",
-       "sport": "30.05"
-      }
-     ],
-     "dividendos": [
-      {
-       "apuesta": "Ganador",
-       "mandil": "4",
-       "dividendo": "4.30"
-      },
-      {
-       "apuesta": "Segundo",
-       "mandil": "4",
-       "dividendo": "1.95"
-      },
-      {
-       "apuesta": "Segundo",
-       "mandil": "7",
-       "dividendo": "1.75"
-      },
-      {
-       "apuesta": "Tercero",
-       "mandil": "3",
-       "dividendo": "1.85"
-      },
-      {
-       "apuesta": "Tercero",
-       "mandil": "4",
-       "dividendo": "2.05"
-      },
-      {
-       "apuesta": "Tercero",
-       "mandil": "7",
-       "dividendo": "1.35"
-      },
-      {
-       "apuesta": "Exacta",
-       "mandil": "4/7",
-       "dividendo": "34100.00"
-      },
-      {
-       "apuesta": "Trifecta",
-       "mandil": "4/7/3",
-       "dividendo": "270700.00"
-      }
-     ],
-     "extracto": [
-      {
-       "apu": "GAN",
-       "hit": "01",
-       "combinacion": "04",
-       "dividendo": "$ 4,30"
-      },
-      {
-       "apu": "SEG",
-       "hit": "01",
-       "combinacion": "04",
-       "dividendo": "$ 1,95"
-      },
-      {
-       "apu": "",
-       "hit": "01",
-       "combinacion": "07",
-       "dividendo": "$ 1,75"
-      },
-      {
-       "apu": "TER",
-       "hit": "01",
-       "combinacion": "04",
-       "dividendo": "$ 2,05"
-      },
-      {
-       "apu": "",
-       "hit": "01",
-       "combinacion": "07",
-       "dividendo": "$ 1,35"
-      },
-      {
-       "apu": "",
-       "hit": "01",
-       "combinacion": "03",
-       "dividendo": "$ 1,85"
-      },
-      {
-       "apu": "EXA",
-       "hit": "02",
-       "combinacion": "04-07",
-       "dividendo": "$ 34.100,00"
-      },
-      {
-       "apu": "TRI",
-       "hit": "03",
-       "combinacion": "04-07-03",
-       "dividendo": "$ 270.700,00"
-      }
-     ]
-    },
-    {
-     "nro": 2,
-     "hora": "12:45",
-     "premio": "PREMIO JOCKEY CLUB DO RIO GRANDE DO SUL",
-     "estado": "RESULTADO_OFICIAL",
-     "distancia": 1600,
-     "llegada": [
-      {
-       "puesto": 1,
-       "mandil": "9",
-       "caballo": "ROYAL STRAIGHT (BRZ)",
-       "jockey": "GIANNETTI ADRIAN MAXIMILIANO",
-       "sport": "1.85"
-      },
-      {
-       "puesto": 2,
-       "mandil": "7",
-       "caballo": "VACATION CHUCK",
-       "jockey": "LA PALMA MARTIN ANTONIO",
-       "sport": "64.90"
-      },
-      {
-       "puesto": 3,
-       "mandil": "4",
-       "caballo": "TU MAR",
-       "jockey": "VILLAGRA JUAN CRUZ",
-       "sport": "9.40"
-      },
-      {
-       "puesto": 4,
-       "mandil": "8",
-       "caballo": "DON VENENO",
-       "jockey": "ENRIQUE BRIAN RODRIGO",
-       "sport": "10.00"
-      }
-     ],
-     "dividendos": [
-      {
-       "apuesta": "Ganador",
-       "mandil": "9",
-       "dividendo": "1.85"
-      },
-      {
-       "apuesta": "Segundo",
-       "mandil": "7",
-       "dividendo": "8.35"
-      },
-      {
-       "apuesta": "Segundo",
-       "mandil": "9",
-       "dividendo": "1.75"
-      },
-      {
-       "apuesta": "Tercero",
-       "mandil": "4",
-       "dividendo": "2.10"
-      },
-      {
-       "apuesta": "Tercero",
-       "mandil": "7",
-       "dividendo": "3.20"
-      },
-      {
-       "apuesta": "Tercero",
-       "mandil": "9",
-       "dividendo": "1.20"
-      },
-      {
-       "apuesta": "Exacta",
-       "mandil": "9/7",
-       "dividendo": "51500.00"
-      },
-      {
-       "apuesta": "Trifecta",
-       "mandil": "9/7/4",
-       "dividendo": "388600.00"
-      },
-      {
-       "apuesta": "Doble",
-       "mandil": "4/9",
-       "dividendo": "15200.00"
-      }
-     ],
-     "extracto": [
-      {
-       "apu": "GAN",
-       "hit": "01",
-       "combinacion": "09",
-       "dividendo": "$ 1,85"
-      },
-      {
-       "apu": "SEG",
-       "hit": "01",
-       "combinacion": "09",
-       "dividendo": "$ 1,75"
-      },
-      {
-       "apu": "",
-       "hit": "01",
-       "combinacion": "07",
-       "dividendo": "$ 8,35"
-      },
-      {
-       "apu": "TER",
-       "hit": "01",
-       "combinacion": "09",
-       "dividendo": "$ 1,20"
-      },
-      {
-       "apu": "",
-       "hit": "01",
-       "combinacion": "07",
-       "dividendo": "$ 3,20"
-      },
-      {
-       "apu": "",
-       "hit": "01",
-       "combinacion": "04",
-       "dividendo": "$ 2,10"
-      },
-      {
-       "apu": "EXA",
-       "hit": "02",
-       "combinacion": "09-07",
-       "dividendo": "$ 51.500,00"
-      },
-      {
-       "apu": "TRI",
-       "hit": "03",
-       "combinacion": "09-07-04",
-       "dividendo": "$ 388.600,00"
-      },
-      {
-       "apu": "DBL",
-       "hit": "02",
-       "combinacion": "04-09",
-       "dividendo": "$ 15.200,00"
-      }
-     ]
-    },
-    {
-     "nro": 3,
-     "hora": "13:15",
-     "premio": "PREMIO REPÚBLICA ORIENTAL DEL URUGUAY",
-     "estado": "RESULTADO_OFICIAL",
-     "distancia": 1600,
-     "llegada": [
-      {
-       "puesto": 1,
-       "mandil": "6",
-       "caballo": "REAL MONEY (BRZ)",
-       "jockey": "GIANNETTI ADRIAN MAXIMILIANO",
-       "sport": "2.55"
-      },
-      {
-       "puesto": 2,
-       "mandil": "5",
-       "caballo": "DEAR SCAPE",
-       "jockey": "VALLE MARTIN JAVIER",
-       "sport": "9.30"
-      },
-      {
-       "puesto": 3,
-       "mandil": "9",
-       "caballo": "LA BEAUVOIRE",
-       "jockey": "PEREYRA WILLIAM",
-       "sport": "3.60"
-      },
-      {
-       "puesto": 4,
-       "mandil": "10",
-       "caballo": "VILLA ALEMANA",
-       "jockey": "MONASTEROLO IVAN EDUARDO",
-       "sport": "40.70"
-      }
-     ],
-     "dividendos": [
-      {
-       "apuesta": "Ganador",
-       "mandil": "6",
-       "dividendo": "2.55"
-      },
-      {
-       "apuesta": "Segundo",
-       "mandil": "5",
-       "dividendo": "1.95"
-      },
-      {
-       "apuesta": "Segundo",
-       "mandil": "6",
-       "dividendo": "1.65"
-      },
-      {
-       "apuesta": "Tercero",
-       "mandil": "5",
-       "dividendo": "1.10"
-      },
-      {
-       "apuesta": "Tercero",
-       "mandil": "6",
-       "dividendo": "1.10"
-      },
-      {
-       "apuesta": "Tercero",
-       "mandil": "9",
-       "dividendo": "1.10"
-      },
-      {
-       "apuesta": "Exacta",
-       "mandil": "6/5",
-       "dividendo": "18400.00"
-      },
-      {
-       "apuesta": "Trifecta",
-       "mandil": "6/5/9",
-       "dividendo": "45700.00"
-      },
-      {
-       "apuesta": "Doble",
-       "mandil": "9/6",
-       "dividendo": "6500.00"
-      }
-     ],
-     "extracto": [
-      {
-       "apu": "GAN",
-       "hit": "01",
-       "combinacion": "06",
-       "dividendo": "$ 2,55"
-      },
-      {
-       "apu": "SEG",
-       "hit": "01",
-       "combinacion": "06",
-       "dividendo": "$ 1,65"
-      },
-      {
-       "apu": "",
-       "hit": "01",
-       "combinacion": "05",
-       "dividendo": "$ 1,95"
-      },
-      {
-       "apu": "TER",
-       "hit": "01",
-       "combinacion": "06",
-       "dividendo": "$ 1,10"
-      },
-      {
-       "apu": "",
-       "hit": "01",
-       "combinacion": "05",
-       "dividendo": "$ 1,10"
-      },
-      {
-       "apu": "",
-       "hit": "01",
-       "combinacion": "09",
-       "dividendo": "$ 1,10"
-      },
-      {
-       "apu": "EXA",
-       "hit": "02",
-       "combinacion": "06-05",
-       "dividendo": "$ 18.400,00"
-      },
-      {
-       "apu": "TRI",
-       "hit": "03",
-       "combinacion": "06-05-09",
-       "dividendo": "$ 45.700,00"
-      },
-      {
-       "apu": "DBL",
-       "hit": "02",
-       "combinacion": "09-06",
-       "dividendo": "$ 6.500,00"
-      }
-     ]
-    },
-    {
-     "nro": 4,
-     "hora": "13:45",
-     "premio": "PREMIO LIMPIOLUX 60 AÑOS",
-     "estado": "RESULTADO_OFICIAL",
-     "distancia": 1600,
-     "llegada": [
-      {
-       "puesto": 1,
-       "mandil": "2",
-       "caballo": "INTENSE BEAUTY",
-       "jockey": "SILVA JUAN PABLO",
-       "sport": "4.75"
-      },
-      {
-       "puesto": 2,
-       "mandil": "7",
-       "caballo": "MEDALLA RARA",
-       "jockey": "BANEGAS KEVIN",
-       "sport": "8.55"
-      },
-      {
-       "puesto": 3,
-       "mandil": "4",
-       "caballo": "LA TETAZE",
-       "jockey": "PEREYRA WILLIAM",
-       "sport": "10.10"
-      },
-      {
-       "puesto": 4,
-       "mandil": "1",
-       "caballo": "CRESTA ROJA PASS",
-       "jockey": "MONASTEROLO IVAN EDUARDO",
-       "sport": "2.85"
-      }
-     ],
-     "dividendos": [
-      {
-       "apuesta": "Ganador",
-       "mandil": "2",
-       "dividendo": "4.75"
-      },
-      {
-       "apuesta": "Segundo",
-       "mandil": "2",
-       "dividendo": "2.45"
-      },
-      {
-       "apuesta": "Segundo",
-       "mandil": "7",
-       "dividendo": "3.40"
-      },
-      {
-       "apuesta": "Tercero",
-       "mandil": "2",
-       "dividendo": "2.10"
-      },
-      {
-       "apuesta": "Tercero",
-       "mandil": "4",
-       "dividendo": "2.10"
-      },
-      {
-       "apuesta": "Tercero",
-       "mandil": "7",
-       "dividendo": "1.70"
-      },
-      {
-       "apuesta": "Exacta",
-       "mandil": "2/7",
-       "dividendo": "41600.00"
-      },
-      {
-       "apuesta": "Trifecta",
-       "mandil": "2/7/4",
-       "dividendo": "513600.00"
-      },
-      {
-       "apuesta": "Doble",
-       "mandil": "6/2",
-       "dividendo": "14800.00"
-      }
-     ],
-     "extracto": [
-      {
-       "apu": "GAN",
-       "hit": "01",
-       "combinacion": "02",
-       "dividendo": "$ 4,75"
-      },
-      {
-       "apu": "SEG",
-       "hit": "01",
-       "combinacion": "02",
-       "dividendo": "$ 2,45"
-      },
-      {
-       "apu": "",
-       "hit": "01",
-       "combinacion": "07",
-       "dividendo": "$ 3,40"
-      },
-      {
-       "apu": "TER",
-       "hit": "01",
-       "combinacion": "02",
-       "dividendo": "$ 2,10"
-      },
-      {
-       "apu": "",
-       "hit": "01",
-       "combinacion": "07",
-       "dividendo": "$ 1,70"
-      },
-      {
-       "apu": "",
-       "hit": "01",
-       "combinacion": "04",
-       "dividendo": "$ 2,10"
-      },
-      {
-       "apu": "EXA",
-       "hit": "02",
-       "combinacion": "02-07",
-       "dividendo": "$ 41.600,00"
-      },
-      {
-       "apu": "TRI",
-       "hit": "03",
-       "combinacion": "02-07-04",
-       "dividendo": "$ 513.600,00"
-      },
-      {
-       "apu": "DBL",
-       "hit": "02",
-       "combinacion": "06-02",
-       "dividendo": "$ 14.800,00"
-      }
-     ]
-    },
-    {
-     "nro": 5,
-     "hora": "14:15",
-     "premio": "PREMIO JOCKEY CLUB DE TURQUÍA",
-     "estado": "RESULTADO_OFICIAL",
-     "distancia": 1400,
-     "llegada": [
-      {
-       "puesto": 1,
-       "mandil": "9",
-       "caballo": "LITIGADA",
-       "jockey": "MONASTEROLO IVAN EDUARDO",
-       "sport": "5.05"
-      },
-      {
-       "puesto": 2,
-       "mandil": "1",
-       "caballo": "CASINO DRIVE",
-       "jockey": "VALLE MARTIN JAVIER",
-       "sport": "6.95"
-      },
-      {
-       "puesto": 3,
-       "mandil": "8",
-       "caballo": "DOÑA TAQUILLA",
-       "jockey": "BANEGAS KEVIN",
-       "sport": "13.95"
-      },
-      {
-       "puesto": 4,
-       "mandil": "12",
-       "caballo": "SABIA EPONA",
-       "jockey": "CORIA FACUNDO MARCELO",
-       "sport": "16.05"
-      }
-     ],
-     "dividendos": [
-      {
-       "apuesta": "Ganador",
-       "mandil": "9",
-       "dividendo": "5.05"
-      },
-      {
-       "apuesta": "Segundo",
-       "mandil": "1",
-       "dividendo": "2.50"
-      },
-      {
-       "apuesta": "Segundo",
-       "mandil": "9",
-       "dividendo": "2.65"
-      },
-      {
-       "apuesta": "Tercero",
-       "mandil": "1",
-       "dividendo": "3.10"
-      },
-      {
-       "apuesta": "Tercero",
-       "mandil": "8",
-       "dividendo": "2.60"
-      },
-      {
-       "apuesta": "Tercero",
-       "mandil": "9",
-       "dividendo": "2.20"
-      },
-      {
-       "apuesta": "Imperfecta",
-       "mandil": "1/9",
-       "dividendo": "24200.00"
-      },
-      {
-       "apuesta": "Doble",
-       "mandil": "2/9",
-       "dividendo": "27100.00"
-      },
-      {
-       "apuesta": "Cuaterna",
-       "mandil": "9/6/2/9",
-       "dividendo": "309200.00"
-      },
-      {
-       "apuesta": "Quintuplo",
-       "mandil": "4/9/6/2/9",
-       "dividendo": "663300.00"
-      },
-      {
-       "apuesta": "Cuatrifecta",
-       "mandil": "9/1/8/12",
-       "dividendo": "899575.00"
-      }
-     ],
-     "extracto": [
-      {
-       "apu": "GAN",
-       "hit": "01",
-       "combinacion": "09",
-       "dividendo": "$ 5,05"
-      },
-      {
-       "apu": "SEG",
-       "hit": "01",
-       "combinacion": "09",
-       "dividendo": "$ 2,65"
-      },
-      {
-       "apu": "",
-       "hit": "01",
-       "combinacion": "01",
-       "dividendo": "$ 2,50"
-      },
-      {
-       "apu": "TER",
-       "hit": "01",
-       "combinacion": "09",
-       "dividendo": "$ 2,20"
-      },
-      {
-       "apu": "",
-       "hit": "01",
-       "combinacion": "01",
-       "dividendo": "$ 3,10"
-      },
-      {
-       "apu": "",
-       "hit": "01",
-       "combinacion": "08",
-       "dividendo": "$ 2,60"
-      },
-      {
-       "apu": "IMP",
-       "hit": "02",
-       "combinacion": "01-09",
-       "dividendo": "$ 24.200,00"
-      },
-      {
-       "apu": "CUA",
-       "hit": "04",
-       "combinacion": "09-01-08-12",
-       "dividendo": "$ 899.575,00"
-      },
-      {
-       "apu": "DBL",
-       "hit": "02",
-       "combinacion": "02-09",
-       "dividendo": "$ 27.100,00"
-      },
-      {
-       "apu": "CTA",
-       "hit": "04",
-       "combinacion": "09-06-02-09",
-       "dividendo": "$ 309.200,00"
-      },
-      {
-       "apu": "QTP",
-       "hit": "05",
-       "combinacion": "04-09-06-02-09",
-       "dividendo": "$ 663.300,00"
-      }
-     ]
-    },
-    {
-     "nro": 6,
-     "hora": "14:45",
-     "premio": "PREMIO SANCOR SEGUROS",
-     "estado": "RESULTADO_OFICIAL",
-     "distancia": 1000,
-     "llegada": [
-      {
-       "puesto": 1,
-       "mandil": "5",
-       "caballo": "CADITANO",
-       "jockey": "CARRIZO PABLO DAMIAN",
-       "sport": "3.75"
-      },
-      {
-       "puesto": 2,
-       "mandil": "3",
-       "caballo": "EL BRAGADENSE",
-       "jockey": "LARREA FRUTOS THIAGO EVER",
-       "sport": "50.35"
-      },
-      {
-       "puesto": 3,
-       "mandil": "9",
-       "caballo": "ENTERPRISE VALUE",
-       "jockey": "ASERITO RODRIGUEZ MAXIMILIANO",
-       "sport": "42.50"
-      },
-      {
-       "puesto": 4,
-       "mandil": "7",
-       "caballo": "TAN GLORIOSO",
-       "jockey": "DYKE HECTOR EZEQUIEL",
-       "sport": "4.00"
-      }
-     ],
-     "dividendos": [
-      {
-       "apuesta": "Ganador",
-       "mandil": "5",
-       "dividendo": "3.75"
-      },
-      {
-       "apuesta": "Segundo",
-       "mandil": "3",
-       "dividendo": "9.45"
-      },
-      {
-       "apuesta": "Segundo",
-       "mandil": "5",
-       "dividendo": "2.90"
-      },
-      {
-       "apuesta": "Tercero",
-       "mandil": "3",
-       "dividendo": "3.85"
-      },
-      {
-       "apuesta": "Tercero",
-       "mandil": "5",
-       "dividendo": "2.05"
-      },
-      {
-       "apuesta": "Tercero",
-       "mandil": "9",
-       "dividendo": "5.00"
-      },
-      {
-       "apuesta": "Imperfecta",
-       "mandil": "3/5",
-       "dividendo": "218700.00"
-      },
-      {
-       "apuesta": "Trifecta",
-       "mandil": "5/3/9",
-       "dividendo": "3160900.00"
-      },
-      {
-       "apuesta": "Doble",
-       "mandil": "9/5",
-       "dividendo": "41000.00"
-      }
-     ],
-     "extracto": [
-      {
-       "apu": "GAN",
-       "hit": "01",
-       "combinacion": "05",
-       "dividendo": "$ 3,75"
-      },
-      {
-       "apu": "SEG",
-       "hit": "01",
-       "combinacion": "05",
-       "dividendo": "$ 2,90"
-      },
-      {
-       "apu": "",
-       "hit": "01",
-       "combinacion": "03",
-       "dividendo": "$ 9,45"
-      },
-      {
-       "apu": "TER",
-       "hit": "01",
-       "combinacion": "05",
-       "dividendo": "$ 2,05"
-      },
-      {
-       "apu": "",
-       "hit": "01",
-       "combinacion": "03",
-       "dividendo": "$ 3,85"
-      },
-      {
-       "apu": "",
-       "hit": "01",
-       "combinacion": "09",
-       "dividendo": "$ 5,00"
-      },
-      {
-       "apu": "IMP",
-       "hit": "02",
-       "combinacion": "03-05",
-       "dividendo": "$ 218.700,00"
-      },
-      {
-       "apu": "TRI",
-       "hit": "03",
-       "combinacion": "05-03-09",
-       "dividendo": "$ 3.160.900,00"
-      },
-      {
-       "apu": "DBL",
-       "hit": "02",
-       "combinacion": "09-05",
-       "dividendo": "$ 41.000,00"
-      }
-     ]
-    },
-    {
-     "nro": 7,
-     "hora": "15:15",
-     "premio": "PREMIO REVISTA PALERMO",
-     "estado": "RESULTADO_OFICIAL",
-     "distancia": 1000,
-     "llegada": [
-      {
-       "puesto": 1,
-       "mandil": "1",
-       "caballo": "AIRPLANE MODE",
-       "jockey": "BANEGAS KEVIN",
-       "sport": "3.00"
-      },
-      {
-       "puesto": 2,
-       "mandil": "7",
-       "caballo": "TANGO Y BLUES",
-       "jockey": "PERALTA JORGE LUIS",
-       "sport": "14.20"
-      },
-      {
-       "puesto": 3,
-       "mandil": "3",
-       "caballo": "MONTE LINDO",
-       "jockey": "BASCUÑAN RODRIGO DANIEL",
-       "sport": "3.65"
-      },
-      {
-       "puesto": 4,
-       "mandil": "8",
-       "caballo": "CERRO URITORCO",
-       "jockey": "CARRIZO PABLO DAMIAN",
-       "sport": "7.50"
-      }
-     ],
-     "dividendos": [
-      {
-       "apuesta": "Ganador",
-       "mandil": "1",
-       "dividendo": "3.00"
-      },
-      {
-       "apuesta": "Segundo",
-       "mandil": "1",
-       "dividendo": "2.50"
-      },
-      {
-       "apuesta": "Segundo",
-       "mandil": "7",
-       "dividendo": "6.65"
-      },
-      {
-       "apuesta": "Tercero",
-       "mandil": "1",
-       "dividendo": "2.75"
-      },
-      {
-       "apuesta": "Tercero",
-       "mandil": "3",
-       "dividendo": "2.05"
-      },
-      {
-       "apuesta": "Tercero",
-       "mandil": "7",
-       "dividendo": "3.65"
-      },
-      {
-       "apuesta": "Imperfecta",
-       "mandil": "1/7",
-       "dividendo": "28200.00"
-      },
-      {
-       "apuesta": "Trifecta",
-       "mandil": "1/7/3",
-       "dividendo": "101300.00"
-      },
-      {
-       "apuesta": "Doble",
-       "mandil": "5/1",
-       "dividendo": "28300.00"
-      },
-      {
-       "apuesta": "Cuaterna",
-       "mandil": "2/9/5/1",
-       "dividendo": "180900.00"
-      }
-     ],
-     "extracto": [
-      {
-       "apu": "GAN",
-       "hit": "01",
-       "combinacion": "01",
-       "dividendo": "$ 3,00"
-      },
-      {
-       "apu": "SEG",
-       "hit": "01",
-       "combinacion": "01",
-       "dividendo": "$ 2,50"
-      },
-      {
-       "apu": "",
-       "hit": "01",
-       "combinacion": "07",
-       "dividendo": "$ 6,65"
-      },
-      {
-       "apu": "TER",
-       "hit": "01",
-       "combinacion": "01",
-       "dividendo": "$ 2,75"
-      },
-      {
-       "apu": "",
-       "hit": "01",
-       "combinacion": "07",
-       "dividendo": "$ 3,65"
-      },
-      {
-       "apu": "",
-       "hit": "01",
-       "combinacion": "03",
-       "dividendo": "$ 2,05"
-      },
-      {
-       "apu": "IMP",
-       "hit": "02",
-       "combinacion": "01-07",
-       "dividendo": "$ 28.200,00"
-      },
-      {
-       "apu": "TRI",
-       "hit": "03",
-       "combinacion": "01-07-03",
-       "dividendo": "$ 101.300,00"
-      },
-      {
-       "apu": "DBL",
-       "hit": "02",
-       "combinacion": "05-01",
-       "dividendo": "$ 28.300,00"
-      },
-      {
-       "apu": "CTA",
-       "hit": "04",
-       "combinacion": "02-09-05-01",
-       "dividendo": "$ 180.900,00"
-      }
-     ]
-    },
-    {
-     "nro": 8,
-     "hora": "15:45",
-     "premio": "PREMIO DIARIO POPULAR",
-     "estado": "RESULTADO_OFICIAL",
-     "distancia": 1000,
-     "llegada": [
-      {
-       "puesto": 1,
-       "mandil": "8",
-       "caballo": "AMIGABLE",
-       "jockey": "ARMOHA LEOPOLDO MATEO",
-       "sport": "25.60"
-      },
-      {
-       "puesto": 2,
-       "mandil": "14",
-       "caballo": "CUENCA DEL SALADO",
-       "jockey": "PERALTA JORGE LUIS",
-       "sport": "7.30"
-      },
-      {
-       "puesto": 3,
-       "mandil": "4",
-       "caballo": "ONDA HIPPIE",
-       "jockey": "ORTEGA PAVON EDUARDO",
-       "sport": "7.35"
-      },
-      {
-       "puesto": 4,
-       "mandil": "13",
-       "caballo": "TINA'S RIDE",
-       "jockey": "PEREYRA WILLIAM",
-       "sport": "37.20"
-      }
-     ],
-     "dividendos": [
-      {
-       "apuesta": "Ganador",
-       "mandil": "8",
-       "dividendo": "25.60"
-      },
-      {
-       "apuesta": "Segundo",
-       "mandil": "8",
-       "dividendo": "5.35"
-      },
-      {
-       "apuesta": "Segundo",
-       "mandil": "14",
-       "dividendo": "2.85"
-      },
-      {
-       "apuesta": "Tercero",
-       "mandil": "4",
-       "dividendo": "1.45"
-      },
-      {
-       "apuesta": "Tercero",
-       "mandil": "8",
-       "dividendo": "2.40"
-      },
-      {
-       "apuesta": "Tercero",
-       "mandil": "14",
-       "dividendo": "1.65"
-      },
-      {
-       "apuesta": "Imperfecta",
-       "mandil": "8/14",
-       "dividendo": "96700.00"
-      },
-      {
-       "apuesta": "Doble",
-       "mandil": "1/2",
-       "dividendo": "4900.00"
-      },
-      {
-       "apuesta": "Doble",
-       "mandil": "1/8",
-       "dividendo": "89500.00"
-      },
-      {
-       "apuesta": "Cadena",
-       "mandil": "6/2/9/5/1/8",
-       "dividendo": "32421525.00"
-      },
-      {
-       "apuesta": "Cuatrifecta",
-       "mandil": "8/14/4/13",
-       "dividendo": "1532775.00"
-      }
-     ],
-     "extracto": [
-      {
-       "apu": "GAN",
-       "hit": "01",
-       "combinacion": "08",
-       "dividendo": "$ 25,60"
-      },
-      {
-       "apu": "SEG",
-       "hit": "01",
-       "combinacion": "08",
-       "dividendo": "$ 5,35"
-      },
-      {
-       "apu": "",
-       "hit": "01",
-       "combinacion": "14",
-       "dividendo": "$ 2,85"
-      },
-      {
-       "apu": "TER",
-       "hit": "01",
-       "combinacion": "08",
-       "dividendo": "$ 2,40"
-      },
-      {
-       "apu": "",
-       "hit": "01",
-       "combinacion": "14",
-       "dividendo": "$ 1,65"
-      },
-      {
-       "apu": "",
-       "hit": "01",
-       "combinacion": "04",
-       "dividendo": "$ 1,45"
-      },
-      {
-       "apu": "IMP",
-       "hit": "02",
-       "combinacion": "08-14",
-       "dividendo": "$ 96.700,00"
-      },
-      {
-       "apu": "CUA",
-       "hit": "04",
-       "combinacion": "08-14-04-13",
-       "dividendo": "$ 1.532.775,00"
-      },
-      {
-       "apu": "DBL",
-       "hit": "02",
-       "combinacion": "01-02",
-       "dividendo": "$ 4.900,00"
-      },
-      {
-       "apu": "",
-       "hit": "02",
-       "combinacion": "01-08",
-       "dividendo": "$ 89.500,00"
-      },
-      {
-       "apu": "5Y6",
-       "hit": "05",
-       "combinacion": "06-02-09-05-01-08",
-       "dividendo": "$ 32.421.525,00"
-      }
-     ]
-    },
-    {
-     "nro": 9,
-     "hora": "16:20",
-     "premio": "GRAN PREMIO FÉLIX DE ALZAGA UNZUÉ - INTERNACIONAL G1",
-     "estado": "RESULTADO_OFICIAL",
-     "distancia": 1000,
-     "llegada": [
-      {
-       "puesto": 1,
-       "mandil": "21",
-       "caballo": "IMPERIAL GOLDEN",
-       "jockey": "PEREYRA WILLIAM",
-       "sport": "20.55"
-      },
-      {
-       "puesto": 2,
-       "mandil": "6",
-       "caballo": "CAMUFLAJE",
-       "jockey": "MONASTEROLO IVAN EDUARDO",
-       "sport": "36.10"
-      },
-      {
-       "puesto": 3,
-       "mandil": "2",
-       "caballo": "LA COMBATIENTE",
-       "jockey": "NORIEGA COBIAN LUCAS JESUS",
-       "sport": "90.05"
-      },
-      {
-       "puesto": 4,
-       "mandil": "19",
-       "caballo": "ES POR AMOR",
-       "jockey": "CARRIZO PABLO DAMIAN",
-       "sport": "6.00"
-      }
-     ],
-     "dividendos": [
-      {
-       "apuesta": "Ganador",
-       "mandil": "21",
-       "dividendo": "20.55"
-      },
-      {
-       "apuesta": "Segundo",
-       "mandil": "6",
-       "dividendo": "9.20"
-      },
-      {
-       "apuesta": "Segundo",
-       "mandil": "21",
-       "dividendo": "8.30"
-      },
-      {
-       "apuesta": "Tercero",
-       "mandil": "2",
-       "dividendo": "16.55"
-      },
-      {
-       "apuesta": "Tercero",
-       "mandil": "6",
-       "dividendo": "6.70"
-      },
-      {
-       "apuesta": "Tercero",
-       "mandil": "21",
-       "dividendo": "7.30"
-      },
-      {
-       "apuesta": "Imperfecta",
-       "mandil": "6/21",
-       "dividendo": "1028200.00"
-      },
-      {
-       "apuesta": "Doble",
-       "mandil": "8/21",
-       "dividendo": "348400.00"
-      },
-      {
-       "apuesta": "Cuaterna",
-       "mandil": "5/1/8/21",
-       "dividendo": "5858100.00"
-      },
-      {
-       "apuesta": "Quintuplo",
-       "mandil": "9/5/1/8/21",
-       "dividendo": "0.00"
-      },
-      {
-       "apuesta": "Cuatrifecta",
-       "mandil": "21/6/2/19",
-       "dividendo": "0.00"
-      }
-     ],
-     "extracto": [
-      {
-       "apu": "GAN",
-       "hit": "01",
-       "combinacion": "21",
-       "dividendo": "$ 20,55"
-      },
-      {
-       "apu": "SEG",
-       "hit": "01",
-       "combinacion": "21",
-       "dividendo": "$ 8,30"
-      },
-      {
-       "apu": "",
-       "hit": "01",
-       "combinacion": "06",
-       "dividendo": "$ 9,20"
-      },
-      {
-       "apu": "TER",
-       "hit": "01",
-       "combinacion": "21",
-       "dividendo": "$ 7,30"
-      },
-      {
-       "apu": "",
-       "hit": "01",
-       "combinacion": "06",
-       "dividendo": "$ 6,70"
-      },
-      {
-       "apu": "",
-       "hit": "01",
-       "combinacion": "02",
-       "dividendo": "$ 16,55"
-      },
-      {
-       "apu": "IMP",
-       "hit": "02",
-       "combinacion": "06-21",
-       "dividendo": "$ 1.028.200,00"
-      },
-      {
-       "apu": "CUA",
-       "hit": "04",
-       "combinacion": "21-06-02-19",
-       "dividendo": "$ 0,00"
-      },
-      {
-       "apu": "DBL",
-       "hit": "02",
-       "combinacion": "08-21",
-       "dividendo": "$ 348.400,00"
-      },
-      {
-       "apu": "CTA",
-       "hit": "04",
-       "combinacion": "05-01-08-21",
-       "dividendo": "$ 5.858.100,00"
-      },
-      {
-       "apu": "QTP",
-       "hit": "05",
-       "combinacion": "09-05-01-08-21",
-       "dividendo": "$ 0,00"
-      }
-     ]
-    },
-    {
-     "nro": 10,
-     "hora": "16:55",
-     "premio": "GRAN PREMIO JOAQUIN S. DE ANCHORENA - INTERNACIONAL G1",
-     "estado": "RESULTADO_OFICIAL",
-     "distancia": 1600,
-     "llegada": [
-      {
-       "puesto": 1,
-       "mandil": "5",
-       "caballo": "REAL WORLD",
-       "jockey": "BORDA GONZALO DAMIAN",
-       "sport": "27.45"
-      },
-      {
-       "puesto": 2,
-       "mandil": "1",
-       "caballo": "COLIFATO NOVO",
-       "jockey": "MONASTEROLO IVAN EDUARDO",
-       "sport": "1.65"
-      },
-      {
-       "puesto": 3,
-       "mandil": "12",
-       "caballo": "QUE TARDE GRIS",
-       "jockey": "GIANNETTI ADRIAN MAXIMILIANO",
-       "sport": "7.90"
-      },
-      {
-       "puesto": 4,
-       "mandil": "7",
-       "caballo": "OPINIUM",
-       "jockey": "ENRIQUE BRIAN RODRIGO",
-       "sport": "20.75"
-      }
-     ],
-     "dividendos": [
-      {
-       "apuesta": "Ganador",
-       "mandil": "5",
-       "dividendo": "27.45"
-      },
-      {
-       "apuesta": "Segundo",
-       "mandil": "1",
-       "dividendo": "1.50"
-      },
-      {
-       "apuesta": "Segundo",
-       "mandil": "5",
-       "dividendo": "5.30"
-      },
-      {
-       "apuesta": "Tercero",
-       "mandil": "1",
-       "dividendo": "1.40"
-      },
-      {
-       "apuesta": "Tercero",
-       "mandil": "5",
-       "dividendo": "3.60"
-      },
-      {
-       "apuesta": "Tercero",
-       "mandil": "12",
-       "dividendo": "1.90"
-      },
-      {
-       "apuesta": "Imperfecta",
-       "mandil": "1/5",
-       "dividendo": "26000.00"
-      },
-      {
-       "apuesta": "Trifecta",
-       "mandil": "5/1/12",
-       "dividendo": "2929750.00"
-      },
-      {
-       "apuesta": "Doble",
-       "mandil": "21/5",
-       "dividendo": "4864500.00"
-      }
-     ],
-     "extracto": [
-      {
-       "apu": "GAN",
-       "hit": "01",
-       "combinacion": "05",
-       "dividendo": "$ 27,45"
-      },
-      {
-       "apu": "SEG",
-       "hit": "01",
-       "combinacion": "05",
-       "dividendo": "$ 5,30"
-      },
-      {
-       "apu": "",
-       "hit": "01",
-       "combinacion": "01",
-       "dividendo": "$ 1,50"
-      },
-      {
-       "apu": "TER",
-       "hit": "01",
-       "combinacion": "05",
-       "dividendo": "$ 3,60"
-      },
-      {
-       "apu": "",
-       "hit": "01",
-       "combinacion": "01",
-       "dividendo": "$ 1,40"
-      },
-      {
-       "apu": "",
-       "hit": "01",
-       "combinacion": "12",
-       "dividendo": "$ 1,90"
-      },
-      {
-       "apu": "IMP",
-       "hit": "02",
-       "combinacion": "01-05",
-       "dividendo": "$ 26.000,00"
-      },
-      {
-       "apu": "TRI",
-       "hit": "03",
-       "combinacion": "05-01-12",
-       "dividendo": "$ 2.929.750,00"
-      },
-      {
-       "apu": "DBL",
-       "hit": "02",
-       "combinacion": "21-05",
-       "dividendo": "$ 4.864.500,00"
-      }
-     ]
-    },
-    {
-     "nro": 11,
-     "hora": "17:30",
-     "premio": "PREMIO HIPÓDROMO DE LA PLATA",
-     "estado": "RESULTADO_OFICIAL",
-     "distancia": 1600,
-     "llegada": [
-      {
-       "puesto": 1,
-       "mandil": "4",
-       "caballo": "SOUTH ROCK",
-       "jockey": "GIANNETTI ADRIAN MAXIMILIANO",
-       "sport": "2.50"
-      },
-      {
-       "puesto": 2,
-       "mandil": "3",
-       "caballo": "NIGHT CRAWLER",
-       "jockey": "CALVENTE GUSTAVO EMILIANO",
-       "sport": "4.80"
-      },
-      {
-       "puesto": 3,
-       "mandil": "7",
-       "caballo": "SUEÑO VIVO",
-       "jockey": "ENRIQUE BRIAN RODRIGO",
-       "sport": "13.75"
-      },
-      {
-       "puesto": 4,
-       "mandil": "6",
-       "caballo": "SPECIAL HORSE",
-       "jockey": "PEREYRA WILLIAM",
-       "sport": "8.50"
-      }
-     ],
-     "dividendos": [
-      {
-       "apuesta": "Ganador",
-       "mandil": "4",
-       "dividendo": "2.50"
-      },
-      {
-       "apuesta": "Segundo",
-       "mandil": "3",
-       "dividendo": "1.35"
-      },
-      {
-       "apuesta": "Segundo",
-       "mandil": "4",
-       "dividendo": "1.20"
-      },
-      {
-       "apuesta": "Tercero",
-       "mandil": "3",
-       "dividendo": "1.10"
-      },
-      {
-       "apuesta": "Tercero",
-       "mandil": "4",
-       "dividendo": "1.10"
-      },
-      {
-       "apuesta": "Tercero",
-       "mandil": "7",
-       "dividendo": "1.20"
-      },
-      {
-       "apuesta": "Exacta",
-       "mandil": "4/3",
-       "dividendo": "13400.00"
-      },
-      {
-       "apuesta": "Trifecta",
-       "mandil": "4/3/7",
-       "dividendo": "101300.00"
-      },
-      {
-       "apuesta": "Doble",
-       "mandil": "5/4",
-       "dividendo": "137900.00"
-      },
-      {
-       "apuesta": "Triplo",
-       "mandil": "21/5/4",
-       "dividendo": "9853750.00"
-      },
-      {
-       "apuesta": "Cuaterna",
-       "mandil": "8/21/5/4",
-       "dividendo": "0.00"
-      },
-      {
-       "apuesta": "Quintuplo",
-       "mandil": "1/8/21/5/4",
-       "dividendo": "0.00"
-      }
-     ],
-     "extracto": [
-      {
-       "apu": "GAN",
-       "hit": "01",
-       "combinacion": "04",
-       "dividendo": "$ 2,50"
-      },
-      {
-       "apu": "SEG",
-       "hit": "01",
-       "combinacion": "04",
-       "dividendo": "$ 1,20"
-      },
-      {
-       "apu": "",
-       "hit": "01",
-       "combinacion": "03",
-       "dividendo": "$ 1,35"
-      },
-      {
-       "apu": "TER",
-       "hit": "01",
-       "combinacion": "04",
-       "dividendo": "$ 1,10"
-      },
-      {
-       "apu": "",
-       "hit": "01",
-       "combinacion": "03",
-       "dividendo": "$ 1,10"
-      },
-      {
-       "apu": "",
-       "hit": "01",
-       "combinacion": "07",
-       "dividendo": "$ 1,20"
-      },
-      {
-       "apu": "EXA",
-       "hit": "02",
-       "combinacion": "04-03",
-       "dividendo": "$ 13.400,00"
-      },
-      {
-       "apu": "TRI",
-       "hit": "03",
-       "combinacion": "04-03-07",
-       "dividendo": "$ 101.300,00"
-      },
-      {
-       "apu": "DBL",
-       "hit": "02",
-       "combinacion": "05-04",
-       "dividendo": "$ 137.900,00"
-      },
-      {
-       "apu": "TPL",
-       "hit": "03",
-       "combinacion": "21-05-04",
-       "dividendo": "$ 9.853.750,00"
-      },
-      {
-       "apu": "CTA",
-       "hit": "04",
-       "combinacion": "08-21-05-04",
-       "dividendo": "$ 0,00"
-      },
-      {
-       "apu": "QTP",
-       "hit": "05",
-       "combinacion": "01-08-21-05-04",
-       "dividendo": "$ 0,00"
-      }
-     ]
-    },
-    {
-     "nro": 12,
-     "hora": "18:05",
-     "premio": "GRAN PREMIO COPA DE PLATA - ROBERTO VÁSQUEZ MANSILLA - INTERNACIONAL G1",
-     "estado": "RESULTADO_OFICIAL",
-     "distancia": 2000,
-     "llegada": [
-      {
-       "puesto": 1,
-       "mandil": "18",
-       "caballo": "SE VA COLANDO",
-       "jockey": "FERNANDES GONCALVES FRANCISCO",
-       "sport": "15.25"
-      },
-      {
-       "puesto": 2,
-       "mandil": "3",
-       "caballo": "SIESTA",
-       "jockey": "BORDA GONZALO DAMIAN",
-       "sport": "41.05"
-      },
-      {
-       "puesto": 3,
-       "mandil": "12",
-       "caballo": "BOUDICA (PER)",
-       "jockey": "BANEGAS KEVIN",
-       "sport": "11.00"
-      },
-      {
-       "puesto": 4,
-       "mandil": "15",
-       "caballo": "PARATI (USA)",
-       "jockey": "MONTOYA MARTIN",
-       "sport": "75.05"
-      }
-     ],
-     "dividendos": [
-      {
-       "apuesta": "Ganador",
-       "mandil": "18",
-       "dividendo": "15.25"
-      },
-      {
-       "apuesta": "Segundo",
-       "mandil": "3",
-       "dividendo": "13.15"
-      },
-      {
-       "apuesta": "Segundo",
-       "mandil": "18",
-       "dividendo": "5.05"
-      },
-      {
-       "apuesta": "Tercero",
-       "mandil": "3",
-       "dividendo": "10.80"
-      },
-      {
-       "apuesta": "Tercero",
-       "mandil": "12",
-       "dividendo": "5.15"
-      },
-      {
-       "apuesta": "Tercero",
-       "mandil": "18",
-       "dividendo": "4.45"
-      },
-      {
-       "apuesta": "Imperfecta",
-       "mandil": "3/18",
-       "dividendo": "727900.00"
-      },
-      {
-       "apuesta": "Doble",
-       "mandil": "4/18",
-       "dividendo": "83900.00"
-      },
-      {
-       "apuesta": "Cuatrifecta",
-       "mandil": "18/3/12/15",
-       "dividendo": "0.00"
-      }
-     ],
-     "extracto": [
-      {
-       "apu": "GAN",
-       "hit": "01",
-       "combinacion": "18",
-       "dividendo": "$ 15,25"
-      },
-      {
-       "apu": "SEG",
-       "hit": "01",
-       "combinacion": "18",
-       "dividendo": "$ 5,05"
-      },
-      {
-       "apu": "",
-       "hit": "01",
-       "combinacion": "03",
-       "dividendo": "$ 13,15"
-      },
-      {
-       "apu": "TER",
-       "hit": "01",
-       "combinacion": "18",
-       "dividendo": "$ 4,45"
-      },
-      {
-       "apu": "",
-       "hit": "01",
-       "combinacion": "03",
-       "dividendo": "$ 10,80"
-      },
-      {
-       "apu": "",
-       "hit": "01",
-       "combinacion": "12",
-       "dividendo": "$ 5,15"
-      },
-      {
-       "apu": "IMP",
-       "hit": "02",
-       "combinacion": "03-18",
-       "dividendo": "$ 727.900,00"
-      },
-      {
-       "apu": "CUA",
-       "hit": "04",
-       "combinacion": "18-03-12-15",
-       "dividendo": "$ 0,00"
-      },
-      {
-       "apu": "DBL",
-       "hit": "02",
-       "combinacion": "04-18",
-       "dividendo": "$ 83.900,00"
-      }
-     ]
-    },
-    {
-     "nro": 13,
-     "hora": "18:40",
-     "premio": "PREMIO BICENTENARIO DEL REGIMIENTO DE ARTILLERÍA I - BRIGADIER GENERAL TOMÁS DE IRIARTE",
-     "estado": "RESULTADO_OFICIAL",
-     "distancia": 1200,
-     "llegada": [
-      {
-       "puesto": 1,
-       "mandil": "7",
-       "caballo": "SWEET SABRINA",
-       "jockey": "MONASTEROLO IVAN EDUARDO",
-       "sport": "2.95"
-      },
-      {
-       "puesto": 2,
-       "mandil": "6",
-       "caballo": "MOON'S FILLY",
-       "jockey": "FERNANDES GONCALVES FRANCISCO",
-       "sport": "3.05"
-      },
-      {
-       "puesto": 3,
-       "mandil": "1",
-       "caballo": "HEROINA DEL SUR",
-       "jockey": "CORIA FACUNDO MARCELO",
-       "sport": "4.95"
-      },
-      {
-       "puesto": 4,
-       "mandil": "4",
-       "caballo": "ME HACES BIEN",
-       "jockey": "ENRIQUE BRIAN RODRIGO",
-       "sport": "9.75"
-      }
-     ],
-     "dividendos": [
-      {
-       "apuesta": "Ganador",
-       "mandil": "7",
-       "dividendo": "2.95"
-      },
-      {
-       "apuesta": "Segundo",
-       "mandil": "6",
-       "dividendo": "1.45"
-      },
-      {
-       "apuesta": "Segundo",
-       "mandil": "7",
-       "dividendo": "1.40"
-      },
-      {
-       "apuesta": "Exacta",
-       "mandil": "7/6",
-       "dividendo": "11700.00"
-      },
-      {
-       "apuesta": "Trifecta",
-       "mandil": "7/6/1",
-       "dividendo": "17600.00"
-      },
-      {
-       "apuesta": "Doble",
-       "mandil": "18/7",
-       "dividendo": "97400.00"
-      },
-      {
-       "apuesta": "Triplo",
-       "mandil": "4/18/7",
-       "dividendo": "558250.00"
-      }
-     ],
-     "extracto": [
-      {
-       "apu": "GAN",
-       "hit": "01",
-       "combinacion": "07",
-       "dividendo": "$ 2,95"
-      },
-      {
-       "apu": "SEG",
-       "hit": "01",
-       "combinacion": "07",
-       "dividendo": "$ 1,40"
-      },
-      {
-       "apu": "",
-       "hit": "01",
-       "combinacion": "06",
-       "dividendo": "$ 1,45"
-      },
-      {
-       "apu": "EXA",
-       "hit": "02",
-       "combinacion": "07-06",
-       "dividendo": "$ 11.700,00"
-      },
-      {
-       "apu": "TRI",
-       "hit": "03",
-       "combinacion": "07-06-01",
-       "dividendo": "$ 17.600,00"
-      },
-      {
-       "apu": "DBL",
-       "hit": "02",
-       "combinacion": "18-07",
-       "dividendo": "$ 97.400,00"
-      },
-      {
-       "apu": "TPL",
-       "hit": "03",
-       "combinacion": "04-18-07",
-       "dividendo": "$ 558.250,00"
-      }
-     ]
-    },
-    {
-     "nro": 14,
-     "hora": "19:30",
-     "premio": "GRAN PREMIO CARLOS PELLEGRINI - INTERNACIONAL G1",
-     "estado": "RESULTADO_OFICIAL",
-     "distancia": 2400,
-     "llegada": [
-      {
-       "puesto": 1,
-       "mandil": "2",
-       "caballo": "STAY TUNE",
-       "jockey": "FERNANDES GONCALVES FRANCISCO",
-       "sport": "7.45"
-      },
-      {
-       "puesto": 2,
-       "mandil": "14",
-       "caballo": "THE GLADIATOR'S HAT",
-       "jockey": "ORTEGA PAVON EDUARDO",
-       "sport": "7.85"
-      },
-      {
-       "puesto": 3,
-       "mandil": "12",
-       "caballo": "CAMADIGATO (BRZ)",
-       "jockey": "GULART ACEDENIR",
-       "sport": "22.20"
-      },
-      {
-       "puesto": 4,
-       "mandil": "4",
-       "caballo": "CHARM",
-       "jockey": "VALLE MARTIN JAVIER",
-       "sport": "18.95"
-      }
-     ],
-     "dividendos": [
-      {
-       "apuesta": "Ganador",
-       "mandil": "2",
-       "dividendo": "7.45"
-      },
-      {
-       "apuesta": "Segundo",
-       "mandil": "2",
-       "dividendo": "3.70"
-      },
-      {
-       "apuesta": "Segundo",
-       "mandil": "14",
-       "dividendo": "3.25"
-      },
-      {
-       "apuesta": "Tercero",
-       "mandil": "2",
-       "dividendo": "2.55"
-      },
-      {
-       "apuesta": "Tercero",
-       "mandil": "12",
-       "dividendo": "8.15"
-      },
-      {
-       "apuesta": "Tercero",
-       "mandil": "14",
-       "dividendo": "2.60"
-      },
-      {
-       "apuesta": "Imperfecta",
-       "mandil": "2/14",
-       "dividendo": "31300.00"
-      },
-      {
-       "apuesta": "Doble",
-       "mandil": "7/2",
-       "dividendo": "268650.00"
-      },
-      {
-       "apuesta": "Quintuplo",
-       "mandil": "5/4/18/7/2",
-       "dividendo": "0.00"
-      },
-      {
-       "apuesta": "Cuatrifecta",
-       "mandil": "2/14/12/4",
-       "dividendo": "46746100.00"
-      }
-     ],
-     "extracto": [
-      {
-       "apu": "GAN",
-       "hit": "01",
-       "combinacion": "02",
-       "dividendo": "$ 7,45"
-      },
-      {
-       "apu": "SEG",
-       "hit": "01",
-       "combinacion": "02",
-       "dividendo": "$ 3,70"
-      },
-      {
-       "apu": "",
-       "hit": "01",
-       "combinacion": "14",
-       "dividendo": "$ 3,25"
-      },
-      {
-       "apu": "TER",
-       "hit": "01",
-       "combinacion": "02",
-       "dividendo": "$ 2,55"
-      },
-      {
-       "apu": "",
-       "hit": "01",
-       "combinacion": "14",
-       "dividendo": "$ 2,60"
-      },
-      {
-       "apu": "",
-       "hit": "01",
-       "combinacion": "12",
-       "dividendo": "$ 8,15"
-      },
-      {
-       "apu": "IMP",
-       "hit": "02",
-       "combinacion": "02-14",
-       "dividendo": "$ 31.300,00"
-      },
-      {
-       "apu": "CUA",
-       "hit": "04",
-       "combinacion": "02-14-12-04",
-       "dividendo": "$ 46.746.100,00"
-      },
-      {
-       "apu": "DBL",
-       "hit": "02",
-       "combinacion": "07-02",
-       "dividendo": "$ 268.650,00"
-      },
-      {
-       "apu": "QTP",
-       "hit": "05",
-       "combinacion": "05-04-18-07-02",
-       "dividendo": "$ 0,00"
-      }
-     ]
-    },
-    {
-     "nro": 15,
-     "hora": "20:15",
-     "premio": "PREMIO ORGANIZACIÓN SUDAMERICANA DE FOMENTO DEL SANGRE PURA DE CARRERA (OSAF)",
-     "estado": "RESULTADO_OFICIAL",
-     "distancia": 2000,
-     "llegada": [
-      {
-       "puesto": 1,
-       "mandil": "3",
-       "caballo": "ES DIVINA",
-       "jockey": "BANEGAS KEVIN",
-       "sport": "2.85"
-      },
-      {
-       "puesto": 2,
-       "mandil": "1",
-       "caballo": "AGUA ESTIMADA",
-       "jockey": "ORTIZ JORGE MARCELINO",
-       "sport": "31.35"
-      },
-      {
-       "puesto": 3,
-       "mandil": "8",
-       "caballo": "CITY TAPIT",
-       "jockey": "VALLE MARTIN JAVIER",
-       "sport": "5.80"
-      },
-      {
-       "puesto": 4,
-       "mandil": "4",
-       "caballo": "VAL BADIA",
-       "jockey": "CALVENTE GUSTAVO EMILIANO",
-       "sport": "21.35"
-      }
-     ],
-     "dividendos": [
-      {
-       "apuesta": "Ganador",
-       "mandil": "3",
-       "dividendo": "2.85"
-      },
-      {
-       "apuesta": "Segundo",
-       "mandil": "1",
-       "dividendo": "2.05"
-      },
-      {
-       "apuesta": "Segundo",
-       "mandil": "3",
-       "dividendo": "1.25"
-      },
-      {
-       "apuesta": "Exacta",
-       "mandil": "3/1",
-       "dividendo": "21600.00"
-      },
-      {
-       "apuesta": "Trifecta",
-       "mandil": "3/1/8",
-       "dividendo": "39800.00"
-      },
-      {
-       "apuesta": "Doble",
-       "mandil": "2/3",
-       "dividendo": "24600.00"
-      },
-      {
-       "apuesta": "Triplo",
-       "mandil": "7/2/3",
-       "dividendo": "155250.00"
-      },
-      {
-       "apuesta": "Cuaterna",
-       "mandil": "18/7/2/2,3",
-       "dividendo": "1654300.00"
-      }
-     ],
-     "extracto": [
-      {
-       "apu": "GAN",
-       "hit": "01",
-       "combinacion": "03",
-       "dividendo": "$ 2,85"
-      },
-      {
-       "apu": "SEG",
-       "hit": "01",
-       "combinacion": "03",
-       "dividendo": "$ 1,25"
-      },
-      {
-       "apu": "",
-       "hit": "01",
-       "combinacion": "01",
-       "dividendo": "$ 2,05"
-      },
-      {
-       "apu": "EXA",
-       "hit": "02",
-       "combinacion": "03-01",
-       "dividendo": "$ 21.600,00"
-      },
-      {
-       "apu": "TRI",
-       "hit": "03",
-       "combinacion": "03-01-08",
-       "dividendo": "$ 39.800,00"
-      },
-      {
-       "apu": "DBL",
-       "hit": "02",
-       "combinacion": "02-03",
-       "dividendo": "$ 24.600,00"
-      },
-      {
-       "apu": "TPL",
-       "hit": "03",
-       "combinacion": "07-02-03",
-       "dividendo": "$ 155.250,00"
-      },
-      {
-       "apu": "CTA",
-       "hit": "04",
-       "combinacion": "18-07-02-02,03",
-       "dividendo": "$ 1.654.300,00"
-      }
-     ]
-    },
-    {
-     "nro": 16,
-     "hora": "20:45",
-     "premio": "PREMIO CÍRCULO DE PROPIETARIOS DE CABALLERIZAS DEL SPC",
-     "estado": "RESULTADO_OFICIAL",
-     "distancia": 1200,
-     "llegada": [
-      {
-       "puesto": 1,
-       "mandil": "3",
-       "caballo": "MULSUM",
-       "jockey": "MOREYRA WILSON ROSARIO",
-       "sport": "20.45"
-      },
-      {
-       "puesto": 2,
-       "mandil": "2",
-       "caballo": "SIMPLE RULE",
-       "jockey": "FERNANDES GONCALVES FRANCISCO",
-       "sport": "62.40"
-      },
-      {
-       "puesto": 3,
-       "mandil": "5",
-       "caballo": "MASTER OF FORTUNE",
-       "jockey": "ENRIQUE BRIAN RODRIGO",
-       "sport": "22.05"
-      },
-      {
-       "puesto": 4,
-       "mandil": "1",
-       "caballo": "CURIOSO HONEY",
-       "jockey": "ESCUDERO JOAQUIN ALEJANDRO",
-       "sport": "9.10"
-      }
-     ],
-     "dividendos": [
-      {
-       "apuesta": "Ganador",
-       "mandil": "3",
-       "dividendo": "20.45"
-      },
-      {
-       "apuesta": "Segundo",
-       "mandil": "2",
-       "dividendo": "12.50"
-      },
-      {
-       "apuesta": "Segundo",
-       "mandil": "3",
-       "dividendo": "5.50"
-      },
-      {
-       "apuesta": "Tercero",
-       "mandil": "2",
-       "dividendo": "4.35"
-      },
-      {
-       "apuesta": "Tercero",
-       "mandil": "3",
-       "dividendo": "5.95"
-      },
-      {
-       "apuesta": "Tercero",
-       "mandil": "5",
-       "dividendo": "2.05"
-      },
-      {
-       "apuesta": "Exacta",
-       "mandil": "3/2",
-       "dividendo": "388500.00"
-      },
-      {
-       "apuesta": "Trifecta",
-       "mandil": "3/2/5",
-       "dividendo": "1131600.00"
-      },
-      {
-       "apuesta": "Doble",
-       "mandil": "3/3",
-       "dividendo": "46500.00"
-      }
-     ],
-     "extracto": [
-      {
-       "apu": "GAN",
-       "hit": "01",
-       "combinacion": "03",
-       "dividendo": "$ 20,45"
-      },
-      {
-       "apu": "SEG",
-       "hit": "01",
-       "combinacion": "03",
-       "dividendo": "$ 5,50"
-      },
-      {
-       "apu": "",
-       "hit": "01",
-       "combinacion": "02",
-       "dividendo": "$ 12,50"
-      },
-      {
-       "apu": "TER",
-       "hit": "01",
-       "combinacion": "03",
-       "dividendo": "$ 5,95"
-      },
-      {
-       "apu": "",
-       "hit": "01",
-       "combinacion": "02",
-       "dividendo": "$ 4,35"
-      },
-      {
-       "apu": "",
-       "hit": "01",
-       "combinacion": "05",
-       "dividendo": "$ 2,05"
-      },
-      {
-       "apu": "EXA",
-       "hit": "02",
-       "combinacion": "03-02",
-       "dividendo": "$ 388.500,00"
-      },
-      {
-       "apu": "TRI",
-       "hit": "03",
-       "combinacion": "03-02-05",
-       "dividendo": "$ 1.131.600,00"
-      },
-      {
-       "apu": "DBL",
-       "hit": "02",
-       "combinacion": "03-03",
-       "dividendo": "$ 46.500,00"
-      }
-     ]
-    },
-    {
-     "nro": 17,
-     "hora": "21:15",
-     "premio": "PREMIO ASOCIACIÓN DE PROPIETARIOS DE CABALLOS DE CARRERAS",
-     "estado": "RESULTADO_OFICIAL",
-     "distancia": 1600,
-     "llegada": [
-      {
-       "puesto": 1,
-       "mandil": "3",
-       "caballo": "DON AUTENTICO",
-       "jockey": "ENRIQUE BRIAN RODRIGO",
-       "sport": "2.70"
-      },
-      {
-       "puesto": 2,
-       "mandil": "5",
-       "caballo": "CASINO JACK",
-       "jockey": "FERNANDES GONCALVES FRANCISCO",
-       "sport": "3.25"
-      },
-      {
-       "puesto": 3,
-       "mandil": "6",
-       "caballo": "RUIDOS DE IGUALDAD",
-       "jockey": "PEREYRA WILLIAM",
-       "sport": "14.00"
-      },
-      {
-       "puesto": 4,
-       "mandil": "9",
-       "caballo": "GUARDIAN DE LA BAHIA",
-       "jockey": "VELAZQUEZ CRISTIAN ERNESTO",
-       "sport": "141.85"
-      }
-     ],
-     "dividendos": [
-      {
-       "apuesta": "Ganador",
-       "mandil": "3",
-       "dividendo": "2.70"
-      },
-      {
-       "apuesta": "Segundo",
-       "mandil": "3",
-       "dividendo": "1.10"
-      },
-      {
-       "apuesta": "Segundo",
-       "mandil": "5",
-       "dividendo": "1.10"
-      },
-      {
-       "apuesta": "Tercero",
-       "mandil": "3",
-       "dividendo": "1.10"
-      },
-      {
-       "apuesta": "Tercero",
-       "mandil": "5",
-       "dividendo": "1.10"
-      },
-      {
-       "apuesta": "Tercero",
-       "mandil": "6",
-       "dividendo": "1.70"
-      },
-      {
-       "apuesta": "Imperfecta",
-       "mandil": "3/5",
-       "dividendo": "5500.00"
-      },
-      {
-       "apuesta": "Trifecta",
-       "mandil": "3/5/6",
-       "dividendo": "150750.00"
-      },
-      {
-       "apuesta": "Doble",
-       "mandil": "3/3",
-       "dividendo": "95000.00"
-      }
-     ],
-     "extracto": [
-      {
-       "apu": "GAN",
-       "hit": "01",
-       "combinacion": "03",
-       "dividendo": "$ 2,70"
-      },
-      {
-       "apu": "SEG",
-       "hit": "01",
-       "combinacion": "03",
-       "dividendo": "$ 1,10"
-      },
-      {
-       "apu": "",
-       "hit": "01",
-       "combinacion": "05",
-       "dividendo": "$ 1,10"
-      },
-      {
-       "apu": "TER",
-       "hit": "01",
-       "combinacion": "03",
-       "dividendo": "$ 1,10"
-      },
-      {
-       "apu": "",
-       "hit": "01",
-       "combinacion": "05",
-       "dividendo": "$ 1,10"
-      },
-      {
-       "apu": "",
-       "hit": "01",
-       "combinacion": "06",
-       "dividendo": "$ 1,70"
-      },
-      {
-       "apu": "IMP",
-       "hit": "02",
-       "combinacion": "03-05",
-       "dividendo": "$ 5.500,00"
-      },
-      {
-       "apu": "TRI",
-       "hit": "03",
-       "combinacion": "03-05-06",
-       "dividendo": "$ 150.750,00"
-      },
-      {
-       "apu": "DBL",
-       "hit": "02",
-       "combinacion": "03-03",
-       "dividendo": "$ 95.000,00"
-      }
-     ]
-    },
-    {
-     "nro": 18,
-     "hora": "21:45",
-     "premio": "PREMIO CRIADORES ARGENTINOS DEL SPC",
-     "estado": "RESULTADO_OFICIAL",
-     "distancia": 1600,
-     "llegada": [
-      {
-       "puesto": 1,
-       "mandil": "10",
-       "caballo": "WATERLIGHT",
-       "jockey": "BANEGAS KEVIN",
-       "sport": "2.40"
-      },
-      {
-       "puesto": 2,
-       "mandil": "7",
-       "caballo": "TEEN ANGEL",
-       "jockey": "ORTEGA PAVON EDUARDO",
-       "sport": "15.95"
-      },
-      {
-       "puesto": 3,
-       "mandil": "5",
-       "caballo": "EASY BEACH",
-       "jockey": "MONASTEROLO IVAN EDUARDO",
-       "sport": "14.00"
-      },
-      {
-       "puesto": 4,
-       "mandil": "12",
-       "caballo": "PIOGGIA",
-       "jockey": "LAVIGNA FRANCISCO JESUS",
-       "sport": "83.40"
-      }
-     ],
-     "dividendos": [
-      {
-       "apuesta": "Ganador",
-       "mandil": "10",
-       "dividendo": "2.40"
-      },
-      {
-       "apuesta": "Segundo",
-       "mandil": "7",
-       "dividendo": "2.55"
-      },
-      {
-       "apuesta": "Segundo",
-       "mandil": "10",
-       "dividendo": "1.85"
-      },
-      {
-       "apuesta": "Tercero",
-       "mandil": "5",
-       "dividendo": "2.10"
-      },
-      {
-       "apuesta": "Tercero",
-       "mandil": "7",
-       "dividendo": "1.40"
-      },
-      {
-       "apuesta": "Tercero",
-       "mandil": "10",
-       "dividendo": "1.45"
-      },
-      {
-       "apuesta": "Imperfecta",
-       "mandil": "7/10",
-       "dividendo": "243000.00"
-      },
-      {
-       "apuesta": "Doble",
-       "mandil": "3/10",
-       "dividendo": "73350.00"
-      },
-      {
-       "apuesta": "Triplo",
-       "mandil": "3/3/10",
-       "dividendo": "454500.00"
-      },
-      {
-       "apuesta": "Cuaterna",
-       "mandil": "2,3/3/3,4/10",
-       "dividendo": "362300.00"
-      },
-      {
-       "apuesta": "Quintuplo",
-       "mandil": "2/2,3/3/3,4/10",
-       "dividendo": "3431600.00"
-      },
-      {
-       "apuesta": "Cuatrifecta",
-       "mandil": "10/7/5/12",
-       "dividendo": "5000000.00"
-      }
-     ],
-     "extracto": [
-      {
-       "apu": "GAN",
-       "hit": "01",
-       "combinacion": "10",
-       "dividendo": "$ 2,40"
-      },
-      {
-       "apu": "SEG",
-       "hit": "01",
-       "combinacion": "10",
-       "dividendo": "$ 1,85"
-      },
-      {
-       "apu": "",
-       "hit": "01",
-       "combinacion": "07",
-       "dividendo": "$ 2,55"
-      },
-      {
-       "apu": "TER",
-       "hit": "01",
-       "combinacion": "10",
-       "dividendo": "$ 1,45"
-      },
-      {
-       "apu": "",
-       "hit": "01",
-       "combinacion": "07",
-       "dividendo": "$ 1,40"
-      },
-      {
-       "apu": "",
-       "hit": "01",
-       "combinacion": "05",
-       "dividendo": "$ 2,10"
-      },
-      {
-       "apu": "IMP",
-       "hit": "02",
-       "combinacion": "07-10",
-       "dividendo": "$ 243.000,00"
-      },
-      {
-       "apu": "CUA",
-       "hit": "04",
-       "combinacion": "10-07-05-12",
-       "dividendo": "$ 5.000.000,00"
-      },
-      {
-       "apu": "DBL",
-       "hit": "02",
-       "combinacion": "03-10",
-       "dividendo": "$ 73.350,00"
-      },
-      {
-       "apu": "TPL",
-       "hit": "03",
-       "combinacion": "03-03-10",
-       "dividendo": "$ 454.500,00"
-      },
-      {
-       "apu": "CTA",
-       "hit": "04",
-       "combinacion": "02,03-03-03,04-10",
-       "dividendo": "$ 362.300,00"
-      },
-      {
-       "apu": "QTP",
-       "hit": "05",
-       "combinacion": "02-02,03-03-03,04-10",
-       "dividendo": "$ 3.431.600,00"
       }
      ]
     }
