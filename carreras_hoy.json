@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-21 19:13",
+ "actualizado": "2026-12-21 19:14",
  "hipodromos": {
   "San Isidro": null,
   "Palermo": {
@@ -2046,6 +2046,12 @@
       },
       {
        "puesto": 5,
+       "mandil": "9",
+       "caballo": "Fervoroso",
+       "jockey": "Torres Maldonado Wilfrido Andrés"
+      },
+      {
+       "puesto": 6,
        "mandil": "1",
        "caballo": "Como Te Digo",
        "jockey": "Cabrera Aníbal José"
@@ -2061,6 +2067,24 @@
        "mandil": "2",
        "caballo": "Franchu V",
        "jockey": "Damelia Adan"
+      },
+      {
+       "puesto": 8,
+       "mandil": "5",
+       "caballo": "Val Aeronautico",
+       "jockey": "Gil Santino"
+      },
+      {
+       "puesto": 9,
+       "mandil": "4",
+       "caballo": "Evo El Diez",
+       "jockey": "Larrea Frutos Thiago Ever"
+      },
+      {
+       "puesto": 10,
+       "mandil": "3",
+       "caballo": "Indio Note",
+       "jockey": "Frías Rolando Iván"
       }
      ],
      "dividendos": [],
