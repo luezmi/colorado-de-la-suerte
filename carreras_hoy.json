@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-22 19:03",
+ "actualizado": "2026-12-22 19:12",
  "hipodromos": {
   "San Isidro": null,
   "Palermo": null,
@@ -1483,6 +1483,42 @@
        "mandil": "4",
        "caballo": "Melan Song",
        "jockey": "Fernández Luis Miguel"
+      },
+      {
+       "puesto": 4,
+       "mandil": "8",
+       "caballo": "Niebla Peligrosa",
+       "jockey": "Aguirre Ramón Ariel"
+      },
+      {
+       "puesto": 5,
+       "mandil": "2",
+       "caballo": "Dubai Sauzan",
+       "jockey": "Gil Santino"
+      },
+      {
+       "puesto": 6,
+       "mandil": "5",
+       "caballo": "Podoroska",
+       "jockey": "Arias Daniel Eduardo"
+      },
+      {
+       "puesto": 7,
+       "mandil": "1",
+       "caballo": "Valid Mora",
+       "jockey": "García Walter Lautaro"
+      },
+      {
+       "puesto": 8,
+       "mandil": "6",
+       "caballo": "Jessie's Girl",
+       "jockey": "Weisheim Enrique Carlos Eduardo"
+      },
+      {
+       "puesto": 9,
+       "mandil": "3",
+       "caballo": "Copada Girl",
+       "jockey": "Jeréz Raúl Alberto"
       }
      ],
      "dividendos": [],
