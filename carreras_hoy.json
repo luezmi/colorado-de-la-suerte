@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-22 16:41",
+ "actualizado": "2026-12-22 16:42",
  "hipodromos": {
   "San Isidro": null,
   "Palermo": null,
@@ -684,6 +684,12 @@
        "jockey": "Peralta Jorge Luis"
       },
       {
+       "puesto": 3,
+       "mandil": "6",
+       "caballo": "Foggy Of Song",
+       "jockey": "Moreyra Wilson Rosario"
+      },
+      {
        "puesto": 4,
        "mandil": "7",
        "caballo": "Save",
@@ -694,6 +700,24 @@
        "mandil": "8",
        "caballo": "Trenza Morena",
        "jockey": "Carrizo Pablo Damián"
+      },
+      {
+       "puesto": 6,
+       "mandil": "2",
+       "caballo": "Beauty De Triomphe",
+       "jockey": "Arias Daniel Eduardo"
+      },
+      {
+       "puesto": 7,
+       "mandil": "1",
+       "caballo": "Galardona",
+       "jockey": "Ortega Pavón Eduardo"
+      },
+      {
+       "puesto": 8,
+       "mandil": "5",
+       "caballo": "Gota Clara Sos",
+       "jockey": "Enrique Brian Rodrigo"
       }
      ],
      "dividendos": [],
