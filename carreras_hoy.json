@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-22 16:54",
+ "actualizado": "2026-12-22 17:07",
  "hipodromos": {
   "San Isidro": null,
   "Palermo": null,
@@ -807,11 +807,19 @@
      "nro": 6,
      "hora": "17:00",
      "premio": "EMMANUEL",
-     "estado": "PROGRAMADA",
+     "estado": "RESULTADO_OFICIAL",
      "distancia": 1600,
-     "llegada": [],
+     "llegada": [
+      {
+       "puesto": 1,
+       "mandil": "5",
+       "caballo": "Rabid Hawyer",
+       "jockey": "Jeréz Raúl Alberto"
+      }
+     ],
      "dividendos": [],
-     "extracto": []
+     "extracto": [],
+     "fuente": "turfpremium"
     },
     {
      "nro": 7,
