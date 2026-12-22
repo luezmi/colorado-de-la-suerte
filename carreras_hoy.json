@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-22 18:34",
+ "actualizado": "2026-12-22 18:41",
  "hipodromos": {
   "San Isidro": null,
   "Palermo": null,
@@ -1306,6 +1306,30 @@
        "mandil": "4",
        "caballo": "El Charizard",
        "jockey": "Jeréz Raúl Alberto"
+      },
+      {
+       "puesto": 3,
+       "mandil": "8",
+       "caballo": "El Cebollita",
+       "jockey": "Muñiz Maximo Jesús"
+      },
+      {
+       "puesto": 4,
+       "mandil": "7",
+       "caballo": "Fredy Sprout",
+       "jockey": "Yalet Ángel Irineo"
+      },
+      {
+       "puesto": 5,
+       "mandil": "6",
+       "caballo": "Luk Texano",
+       "jockey": "Benítez Vera Jorge Ramón"
+      },
+      {
+       "puesto": 6,
+       "mandil": "5",
+       "caballo": "My Kingdom",
+       "jockey": "Gallego Ariel Arnaldo"
       }
      ],
      "dividendos": [],
