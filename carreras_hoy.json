@@ -682,6 +682,18 @@
        "mandil": "3",
        "caballo": "La Watson",
        "jockey": "Peralta Jorge Luis"
+      },
+      {
+       "puesto": 4,
+       "mandil": "7",
+       "caballo": "Save",
+       "jockey": "Balmaceda Lautaro Emanuel"
+      },
+      {
+       "puesto": 5,
+       "mandil": "8",
+       "caballo": "Trenza Morena",
+       "jockey": "Carrizo Pablo Damián"
       }
      ],
      "dividendos": [],
