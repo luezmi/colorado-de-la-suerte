@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-22 17:16",
+ "actualizado": "2026-12-22 17:33",
  "hipodromos": {
   "San Isidro": null,
   "Palermo": null,
@@ -956,11 +956,61 @@
      "nro": 7,
      "hora": "17:30",
      "premio": "PUENTE DE NANTES",
-     "estado": "PROGRAMADA",
+     "estado": "RESULTADO_OFICIAL",
      "distancia": 2000,
-     "llegada": [],
+     "llegada": [
+      {
+       "puesto": 1,
+       "mandil": "6",
+       "caballo": "Big Capo",
+       "jockey": "Weisheim Enrique Carlos Eduardo"
+      },
+      {
+       "puesto": 2,
+       "mandil": "7",
+       "caballo": "Puntero Solo",
+       "jockey": "Villagra Juan Cruz"
+      },
+      {
+       "puesto": 3,
+       "mandil": "5",
+       "caballo": "El Garrafa Morris",
+       "jockey": "González Lucas Francisco"
+      },
+      {
+       "puesto": 4,
+       "mandil": "8",
+       "caballo": "Azul Cielo",
+       "jockey": "Mansilla Gonzalo Lautaro"
+      },
+      {
+       "puesto": 5,
+       "mandil": "10",
+       "caballo": "Guapo Atrincherado",
+       "jockey": "Peralta Jorge Luis"
+      },
+      {
+       "puesto": 6,
+       "mandil": "1",
+       "caballo": "Impregnado Sr",
+       "jockey": "Martínez Elías Daniel"
+      },
+      {
+       "puesto": 7,
+       "mandil": "2",
+       "caballo": "Barrio Parque",
+       "jockey": "Balmaceda Lautaro Emanuel"
+      },
+      {
+       "puesto": 8,
+       "mandil": "4",
+       "caballo": "Dantesco",
+       "jockey": "Paoloni Juan Pablo"
+      }
+     ],
      "dividendos": [],
-     "extracto": []
+     "extracto": [],
+     "fuente": "turfpremium"
     },
     {
      "nro": 8,
