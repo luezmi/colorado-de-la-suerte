@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-22 17:12",
+ "actualizado": "2026-12-22 17:16",
  "hipodromos": {
   "San Isidro": null,
   "Palermo": null,
@@ -847,8 +847,109 @@
        "jockey": "Villegas Romina Del Valle"
       }
      ],
-     "dividendos": [],
-     "extracto": [],
+     "dividendos": [
+      {
+       "apuesta": "Ganador",
+       "mandil": "5",
+       "dividendo": "2.25"
+      },
+      {
+       "apuesta": "Segundo",
+       "mandil": "5",
+       "dividendo": "2.00"
+      },
+      {
+       "apuesta": "Segundo",
+       "mandil": "11",
+       "dividendo": "6.15"
+      },
+      {
+       "apuesta": "Tercero",
+       "mandil": "5",
+       "dividendo": "1.45"
+      },
+      {
+       "apuesta": "Tercero",
+       "mandil": "11",
+       "dividendo": "4.35"
+      },
+      {
+       "apuesta": "Tercero",
+       "mandil": "1",
+       "dividendo": "2.95"
+      },
+      {
+       "apuesta": "Exacta",
+       "mandil": "5/11",
+       "dividendo": "13625.00"
+      },
+      {
+       "apuesta": "Trifecta",
+       "mandil": "5/11/1",
+       "dividendo": "47750.00"
+      },
+      {
+       "apuesta": "Doble",
+       "mandil": "4/5",
+       "dividendo": "3700.00"
+      }
+     ],
+     "extracto": [
+      {
+       "apu": "GAN",
+       "hit": "01",
+       "combinacion": "05",
+       "dividendo": "$ 2,25"
+      },
+      {
+       "apu": "SEG",
+       "hit": "01",
+       "combinacion": "05",
+       "dividendo": "$ 2,00"
+      },
+      {
+       "apu": "",
+       "hit": "01",
+       "combinacion": "11",
+       "dividendo": "$ 6,15"
+      },
+      {
+       "apu": "TER",
+       "hit": "01",
+       "combinacion": "05",
+       "dividendo": "$ 1,45"
+      },
+      {
+       "apu": "",
+       "hit": "01",
+       "combinacion": "11",
+       "dividendo": "$ 4,35"
+      },
+      {
+       "apu": "",
+       "hit": "01",
+       "combinacion": "01",
+       "dividendo": "$ 2,95"
+      },
+      {
+       "apu": "EXA",
+       "hit": "02",
+       "combinacion": "05-11",
+       "dividendo": "$ 13.625,00"
+      },
+      {
+       "apu": "TRI",
+       "hit": "03",
+       "combinacion": "05-11-01",
+       "dividendo": "$ 47.750,00"
+      },
+      {
+       "apu": "DBL",
+       "hit": "02",
+       "combinacion": "04-05",
+       "dividendo": "$ 3.700,00"
+      }
+     ],
      "fuente": "turfpremium"
     },
     {
