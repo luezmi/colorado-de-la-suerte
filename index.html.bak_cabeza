@@ -1253,7 +1253,7 @@ else{window.open("https://www.mercadopago.com.ar/","_blank")}return false}
             <p class="x-past" id="q-past" hidden><span class="chip chip--solid" id="q-past-label"></span><button type="button" class="x-histback" id="q-today">Volver a hoy</button></p>
             <div class="x-signscroll">
               <div class="x-sign" id="q-sign">
-                <img src="cartel_cabezas_sitio.jpg?v=1797973518" width="1376" height="849" alt="Cartel de la agencia con las cabezas del día del martes 22/12/2026" data-fecha="" />
+                <img src="cartel_cabezas_sitio.jpg?v=1797973770" width="1376" height="849" alt="Cartel de la agencia con las cabezas del día del martes 22/12/2026" data-fecha="" />
                 <img src="cartel_2026-12-21.jpg?v=2212M2" width="1376" height="849" alt="Cartel de la agencia con las cabezas del lunes 21/12/2026" data-fecha="2026-12-21" loading="lazy" hidden />
                 <img src="cartel_2026-12-19.jpg?v=2212M2" width="1376" height="849" alt="Cartel de la agencia con las cabezas del sábado 19/12/2026" data-fecha="2026-12-19" loading="lazy" hidden />
                 <img src="cartel_2026-12-18.jpg?v=2212M2" width="1376" height="849" alt="Cartel de la agencia con las cabezas del viernes 18/12/2026" data-fecha="2026-12-18" loading="lazy" hidden />
@@ -1791,7 +1791,28 @@ else{window.open("https://www.mercadopago.com.ar/","_blank")}return false}
             "3821",
             "7870"
           ],
-          "Vespertina": [],
+          "Vespertina": [
+            "2810",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
           "Nocturna": []
         },
         "Santa Fe": {
@@ -3249,7 +3270,7 @@ else{window.open("https://www.mercadopago.com.ar/","_blank")}return false}
       })();
     </script>
     <script type="application/json" id="x-carreras-data">{
- "actualizado": "2026-12-22 18:03",
+ "actualizado": "2026-12-22 18:12",
  "hipodromos": {
   "San Isidro": null,
   "Palermo": null,
@@ -4353,10 +4374,189 @@ else{window.open("https://www.mercadopago.com.ar/","_blank")}return false}
        "mandil": "13",
        "caballo": "Seek Wave",
        "jockey": "Cabrera Aníbal José"
+      },
+      {
+       "puesto": 2,
+       "mandil": "12",
+       "caballo": "Escape Room",
+       "jockey": "Peralta Jorge Luis"
+      },
+      {
+       "puesto": 3,
+       "mandil": "11",
+       "caballo": "Arcanum",
+       "jockey": "Sosa Miguel Ángel Omar"
+      },
+      {
+       "puesto": 4,
+       "mandil": "6",
+       "caballo": "Sebi Torres",
+       "jockey": "Balmaceda Lautaro Emanuel"
+      },
+      {
+       "puesto": 5,
+       "mandil": "15",
+       "caballo": "Redentor Scat",
+       "jockey": "Rivarola Juan Cruz"
+      },
+      {
+       "puesto": 6,
+       "mandil": "16",
+       "caballo": "Señor Dan",
+       "jockey": "Arias Daniel Eduardo"
+      },
+      {
+       "puesto": 7,
+       "mandil": "10",
+       "caballo": "Opreso",
+       "jockey": "Candia Gutierrez Elvio Gaspar"
+      },
+      {
+       "puesto": 8,
+       "mandil": "1",
+       "caballo": "Noni Letal",
+       "jockey": "Mendez Kevin Emmanuel"
+      },
+      {
+       "puesto": 8,
+       "mandil": "5",
+       "caballo": "Don Chamame",
+       "jockey": "Arias Santiago Nicolás"
+      },
+      {
+       "puesto": 10,
+       "mandil": "2",
+       "caballo": "Colour Vision",
+       "jockey": "Martínez Elías Daniel"
+      },
+      {
+       "puesto": 11,
+       "mandil": "3",
+       "caballo": "Ander Fil",
+       "jockey": "Gómez Dario Ramón"
+      },
+      {
+       "puesto": 12,
+       "mandil": "14",
+       "caballo": "Garufa Mask",
+       "jockey": "Paoloni Juan Pablo"
+      },
+      {
+       "puesto": 13,
+       "mandil": "8",
+       "caballo": "Eyes Have It",
+       "jockey": "Benítez Vera Jorge Ramón"
+      },
+      {
+       "puesto": 14,
+       "mandil": "9",
+       "caballo": "Curioso Azteca",
+       "jockey": "Lencinas Darío Ezequiel"
       }
      ],
-     "dividendos": [],
-     "extracto": [],
+     "dividendos": [
+      {
+       "apuesta": "Ganador",
+       "mandil": "13",
+       "dividendo": "11.75"
+      },
+      {
+       "apuesta": "Segundo",
+       "mandil": "13",
+       "dividendo": "3.50"
+      },
+      {
+       "apuesta": "Segundo",
+       "mandil": "12",
+       "dividendo": "1.70"
+      },
+      {
+       "apuesta": "Tercero",
+       "mandil": "13",
+       "dividendo": "2.35"
+      },
+      {
+       "apuesta": "Tercero",
+       "mandil": "12",
+       "dividendo": "1.40"
+      },
+      {
+       "apuesta": "Tercero",
+       "mandil": "11",
+       "dividendo": "3.25"
+      },
+      {
+       "apuesta": "Imperfecta",
+       "mandil": "12/13",
+       "dividendo": "8700.00"
+      },
+      {
+       "apuesta": "Trifecta",
+       "mandil": "13/12/11",
+       "dividendo": "124950.00"
+      },
+      {
+       "apuesta": "Doble",
+       "mandil": "6/13",
+       "dividendo": "327250.00"
+      }
+     ],
+     "extracto": [
+      {
+       "apu": "GAN",
+       "hit": "01",
+       "combinacion": "13",
+       "dividendo": "$ 11,75"
+      },
+      {
+       "apu": "SEG",
+       "hit": "01",
+       "combinacion": "13",
+       "dividendo": "$ 3,50"
+      },
+      {
+       "apu": "",
+       "hit": "01",
+       "combinacion": "12",
+       "dividendo": "$ 1,70"
+      },
+      {
+       "apu": "TER",
+       "hit": "01",
+       "combinacion": "13",
+       "dividendo": "$ 2,35"
+      },
+      {
+       "apu": "",
+       "hit": "01",
+       "combinacion": "12",
+       "dividendo": "$ 1,40"
+      },
+      {
+       "apu": "",
+       "hit": "01",
+       "combinacion": "11",
+       "dividendo": "$ 3,25"
+      },
+      {
+       "apu": "IMP",
+       "hit": "02",
+       "combinacion": "12-13",
+       "dividendo": "$ 8.700,00"
+      },
+      {
+       "apu": "TRI",
+       "hit": "03",
+       "combinacion": "13-12-11",
+       "dividendo": "$ 124.950,00"
+      },
+      {
+       "apu": "DBL",
+       "hit": "02",
+       "combinacion": "06-13",
+       "dividendo": "$ 327.250,00"
+      }
+     ],
      "fuente": "turfpremium"
     },
     {
