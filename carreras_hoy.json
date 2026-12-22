@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-22 15:42",
+ "actualizado": "2026-12-22 16:08",
  "hipodromos": {
   "San Isidro": null,
   "Palermo": null,
@@ -466,11 +466,25 @@
      "nro": 4,
      "hora": "16:00",
      "premio": "JUNGLE EMPEROR",
-     "estado": "PROGRAMADA",
+     "estado": "RESULTADO_OFICIAL",
      "distancia": 1000,
-     "llegada": [],
+     "llegada": [
+      {
+       "puesto": 1,
+       "mandil": "14",
+       "caballo": "Tio Pilo",
+       "jockey": "Muñiz Matías Jesús"
+      },
+      {
+       "puesto": 2,
+       "mandil": "5",
+       "caballo": "Tudor Dinasty",
+       "jockey": "Enrique Brian Rodrigo"
+      }
+     ],
      "dividendos": [],
-     "extracto": []
+     "extracto": [],
+     "fuente": "turfpremium"
     },
     {
      "nro": 5,
