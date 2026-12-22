@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-22 20:15",
+ "actualizado": "2026-12-22 20:37",
  "hipodromos": {
   "San Isidro": null,
   "Palermo": null,
@@ -1888,11 +1888,31 @@
      "nro": 13,
      "hora": "20:30",
      "premio": "PRESUROSO NOV",
-     "estado": "PROGRAMADA",
+     "estado": "RESULTADO_OFICIAL",
      "distancia": 1200,
-     "llegada": [],
+     "llegada": [
+      {
+       "puesto": 1,
+       "mandil": "1",
+       "caballo": "Furtivo",
+       "jockey": "Arias Daniel Eduardo"
+      },
+      {
+       "puesto": 2,
+       "mandil": "12",
+       "caballo": "Fama De Pistolero",
+       "jockey": "Siniani Emiliano Fabrizio"
+      },
+      {
+       "puesto": 3,
+       "mandil": "13",
+       "caballo": "Pipino Mustafa",
+       "jockey": "Gil Santino"
+      }
+     ],
      "dividendos": [],
-     "extracto": []
+     "extracto": [],
+     "fuente": "turfpremium"
     }
    ]
   }
