@@ -1253,7 +1253,7 @@ else{window.open("https://www.mercadopago.com.ar/","_blank")}return false}
             <p class="x-past" id="q-past" hidden><span class="chip chip--solid" id="q-past-label"></span><button type="button" class="x-histback" id="q-today">Volver a hoy</button></p>
             <div class="x-signscroll">
               <div class="x-sign" id="q-sign">
-                <img src="cartel_cabezas_sitio.jpg?v=1797898297" width="1376" height="849" alt="Cartel de la agencia con las cabezas del día del lunes 21/12/2026" data-fecha="" />
+                <img src="cartel_cabezas_sitio.jpg?v=1797898422" width="1376" height="849" alt="Cartel de la agencia con las cabezas del día del lunes 21/12/2026" data-fecha="" />
                 <img src="cartel_2026-12-19.jpg?v=20261219-2130" width="1376" height="849" alt="Cartel de la agencia con las cabezas del sábado 19/12/2026" data-fecha="2026-12-19" loading="lazy" hidden />
                 <img src="cartel_2026-12-18.jpg?v=20261219-2130" width="1376" height="849" alt="Cartel de la agencia con las cabezas del viernes 18/12/2026" data-fecha="2026-12-18" loading="lazy" hidden />
                 <img src="cartel_2026-12-17.jpg?v=20261219-2130" width="1376" height="849" alt="Cartel de la agencia con las cabezas del jueves 17/12/2026" data-fecha="2026-12-17" loading="lazy" hidden />
@@ -1653,7 +1653,7 @@ else{window.open("https://www.mercadopago.com.ar/","_blank")}return false}
             ""
           ],
           "Nocturna": [
-            "",
+            "2575",
             "",
             "",
             "",
@@ -3522,7 +3522,7 @@ else{window.open("https://www.mercadopago.com.ar/","_blank")}return false}
       })();
     </script>
     <script type="application/json" id="x-carreras-data">{
- "actualizado": "2026-12-21 21:12",
+ "actualizado": "2026-12-21 21:17",
  "hipodromos": {
   "San Isidro": null,
   "Palermo": {
@@ -6303,6 +6303,42 @@ else{window.open("https://www.mercadopago.com.ar/","_blank")}return false}
        "mandil": "14",
        "caballo": "Nymeria Kennedy",
        "jockey": "Acuña Leo Nicolás"
+      },
+      {
+       "puesto": 7,
+       "mandil": "3",
+       "caballo": "Masia",
+       "jockey": "Torres Maldonado Wilfrido Andrés"
+      },
+      {
+       "puesto": 8,
+       "mandil": "6",
+       "caballo": "Dunne Talent",
+       "jockey": "Paiz Leandro Javier"
+      },
+      {
+       "puesto": 9,
+       "mandil": "12",
+       "caballo": "Gentil Texana",
+       "jockey": "González Lucas Francisco"
+      },
+      {
+       "puesto": 10,
+       "mandil": "10",
+       "caballo": "Candy Bonita",
+       "jockey": "Sosa Miguel Ángel Omar"
+      },
+      {
+       "puesto": 11,
+       "mandil": "13",
+       "caballo": "The Hat Of Honesty",
+       "jockey": "Bascuñan Rodrigo Daniel"
+      },
+      {
+       "puesto": 12,
+       "mandil": "8",
+       "caballo": "Muero Por Boss",
+       "jockey": "Yalet Ángel Irineo"
       }
      ],
      "dividendos": [],
