@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-22 19:44",
+ "actualizado": "2026-12-22 19:51",
  "hipodromos": {
   "San Isidro": null,
   "Palermo": null,
@@ -1615,6 +1615,72 @@
        "mandil": "16",
        "caballo": "Rio Moyano",
        "jockey": "Gómez Dario Ramón"
+      },
+      {
+       "puesto": 7,
+       "mandil": "3",
+       "caballo": "Aromo En Flor",
+       "jockey": "Arreguy Francisco Agustín"
+      },
+      {
+       "puesto": 8,
+       "mandil": "18",
+       "caballo": "The Great Equal",
+       "jockey": "Siniani Emiliano Fabrizio"
+      },
+      {
+       "puesto": 9,
+       "mandil": "11",
+       "caballo": "Beso Time",
+       "jockey": "Villagra Raúl Eduardo"
+      },
+      {
+       "puesto": 10,
+       "mandil": "20",
+       "caballo": "Un Jolgorio",
+       "jockey": "Mansilla Gonzalo Lautaro"
+      },
+      {
+       "puesto": 11,
+       "mandil": "8",
+       "caballo": "Evo Panchito",
+       "jockey": "Arias Daniel Eduardo"
+      },
+      {
+       "puesto": 12,
+       "mandil": "15",
+       "caballo": "Rare Triomphe",
+       "jockey": "Rivarola Juan Cruz"
+      },
+      {
+       "puesto": 14,
+       "mandil": "13",
+       "caballo": "Rio Guapo",
+       "jockey": "Peralta Jorge Luis"
+      },
+      {
+       "puesto": 15,
+       "mandil": "4",
+       "caballo": "Salvador Glorioso",
+       "jockey": "Delli Quadri Matías Humberto"
+      },
+      {
+       "puesto": 16,
+       "mandil": "12",
+       "caballo": "Country Texano",
+       "jockey": "Gil Santino"
+      },
+      {
+       "puesto": 17,
+       "mandil": "1",
+       "caballo": "Limonero",
+       "jockey": "Arias Santiago Nicolás"
+      },
+      {
+       "puesto": 19,
+       "mandil": "19",
+       "caballo": "Trigales",
+       "jockey": "Jeréz Raúl Alberto"
       }
      ],
      "dividendos": [],
