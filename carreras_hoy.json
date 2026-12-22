@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-22 15:41",
+ "actualizado": "2026-12-22 15:42",
  "hipodromos": {
   "San Isidro": null,
   "Palermo": null,
@@ -390,8 +390,76 @@
        "jockey": "Weisheim Enrique Carlos Eduardo"
       }
      ],
-     "dividendos": [],
-     "extracto": [],
+     "dividendos": [
+      {
+       "apuesta": "Ganador",
+       "mandil": "7",
+       "dividendo": "8.35"
+      },
+      {
+       "apuesta": "Segundo",
+       "mandil": "7",
+       "dividendo": "9.75"
+      },
+      {
+       "apuesta": "Segundo",
+       "mandil": "1",
+       "dividendo": "3.65"
+      },
+      {
+       "apuesta": "Exacta",
+       "mandil": "7/1",
+       "dividendo": "11575.00"
+      },
+      {
+       "apuesta": "Trifecta",
+       "mandil": "7/1/4",
+       "dividendo": "102200.00"
+      },
+      {
+       "apuesta": "Doble",
+       "mandil": "11/7",
+       "dividendo": "48750.00"
+      }
+     ],
+     "extracto": [
+      {
+       "apu": "GAN",
+       "hit": "01",
+       "combinacion": "07",
+       "dividendo": "$ 8,35"
+      },
+      {
+       "apu": "SEG",
+       "hit": "01",
+       "combinacion": "07",
+       "dividendo": "$ 9,75"
+      },
+      {
+       "apu": "",
+       "hit": "01",
+       "combinacion": "01",
+       "dividendo": "$ 3,65"
+      },
+      {
+       "apu": "EXA",
+       "hit": "02",
+       "combinacion": "07-01",
+       "dividendo": "$ 11.575,00"
+      },
+      {
+       "apu": "TRI",
+       "hit": "03",
+       "combinacion": "07-01-04",
+       "dividendo": "$ 102.200,00"
+      },
+      {
+       "apu": "DBL",
+       "hit": "02",
+       "combinacion": "11-07",
+       "dividendo": "$ 48.750,00"
+      }
+     ],
      "fuente": "turfpremium"
     },
     {
