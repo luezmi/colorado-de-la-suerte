@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-22 19:51",
+ "actualizado": "2026-12-22 20:05",
  "hipodromos": {
   "San Isidro": null,
   "Palermo": null,
@@ -1691,11 +1691,37 @@
      "nro": 12,
      "hora": "20:00",
      "premio": "TOP MAKER",
-     "estado": "PROGRAMADA",
+     "estado": "RESULTADO_OFICIAL",
      "distancia": 1000,
-     "llegada": [],
+     "llegada": [
+      {
+       "puesto": 1,
+       "mandil": "8",
+       "caballo": "Ecoute Moi",
+       "jockey": "Balmaceda Lautaro Emanuel"
+      },
+      {
+       "puesto": 2,
+       "mandil": "14",
+       "caballo": "Seisena Frank",
+       "jockey": "Damelia Adan"
+      },
+      {
+       "puesto": 4,
+       "mandil": "4",
+       "caballo": "La Celita",
+       "jockey": "Diestra Ballarre Juan Bautista"
+      },
+      {
+       "puesto": 5,
+       "mandil": "10",
+       "caballo": "Bruja Dream",
+       "jockey": "Arias Daniel Eduardo"
+      }
+     ],
      "dividendos": [],
-     "extracto": []
+     "extracto": [],
+     "fuente": "turfpremium"
     },
     {
      "nro": 13,
