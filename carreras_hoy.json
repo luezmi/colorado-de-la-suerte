@@ -1,8 +1,144 @@
 {
- "actualizado": "2026-12-22 08:05",
+ "actualizado": "2026-12-22 13:30",
  "hipodromos": {
   "San Isidro": null,
   "Palermo": null,
-  "La Plata": null
+  "La Plata": {
+   "hipodromo": "La Plata",
+   "fecha": "2026-12-22",
+   "fuente": "https://www.hipodromolaplata.gba.gov.ar/hplp/ih_carreraspdf/04_programas/2026-12-22_programa.pdf",
+   "carreras": [
+    {
+     "nro": 1,
+     "hora": "14:30",
+     "premio": "CURTUA VAN",
+     "estado": "PROGRAMADA",
+     "distancia": 1500,
+     "llegada": [],
+     "dividendos": [],
+     "extracto": []
+    },
+    {
+     "nro": 2,
+     "hora": "15:00",
+     "premio": "ORIGEN ROMANO",
+     "estado": "PROGRAMADA",
+     "distancia": 1000,
+     "llegada": [],
+     "dividendos": [],
+     "extracto": []
+    },
+    {
+     "nro": 3,
+     "hora": "15:30",
+     "premio": "GAMEIRO",
+     "estado": "PROGRAMADA",
+     "distancia": 1700,
+     "llegada": [],
+     "dividendos": [],
+     "extracto": []
+    },
+    {
+     "nro": 4,
+     "hora": "16:00",
+     "premio": "JUNGLE EMPEROR",
+     "estado": "PROGRAMADA",
+     "distancia": 1000,
+     "llegada": [],
+     "dividendos": [],
+     "extracto": []
+    },
+    {
+     "nro": 5,
+     "hora": "16:30",
+     "premio": "PREMIO CLASICO LOS CRIADORES (G2)",
+     "estado": "PROGRAMADA",
+     "distancia": 2000,
+     "llegada": [],
+     "dividendos": [],
+     "extracto": []
+    },
+    {
+     "nro": 6,
+     "hora": "17:00",
+     "premio": "EMMANUEL",
+     "estado": "PROGRAMADA",
+     "distancia": 1600,
+     "llegada": [],
+     "dividendos": [],
+     "extracto": []
+    },
+    {
+     "nro": 7,
+     "hora": "17:30",
+     "premio": "PUENTE DE NANTES",
+     "estado": "PROGRAMADA",
+     "distancia": 2000,
+     "llegada": [],
+     "dividendos": [],
+     "extracto": []
+    },
+    {
+     "nro": 8,
+     "hora": "18:00",
+     "premio": "HANDICAP HIPODROMO DE SAN ISIDRO",
+     "estado": "PROGRAMADA",
+     "distancia": 1200,
+     "llegada": [],
+     "dividendos": [],
+     "extracto": []
+    },
+    {
+     "nro": 9,
+     "hora": "18:30",
+     "premio": "TOMERO",
+     "estado": "PROGRAMADA",
+     "distancia": 1600,
+     "llegada": [],
+     "dividendos": [],
+     "extracto": []
+    },
+    {
+     "nro": 10,
+     "hora": "19:00",
+     "premio": "EMOCION KEY",
+     "estado": "PROGRAMADA",
+     "distancia": 1600,
+     "llegada": [],
+     "dividendos": [],
+     "extracto": []
+    },
+    {
+     "nro": 11,
+     "hora": "19:30",
+     "premio": "UP ONE STEP",
+     "estado": "PROGRAMADA",
+     "distancia": 1200,
+     "llegada": [],
+     "dividendos": [],
+     "extracto": []
+    },
+    {
+     "nro": 12,
+     "hora": "20:00",
+     "premio": "TOP MAKER",
+     "estado": "PROGRAMADA",
+     "distancia": 1000,
+     "llegada": [],
+     "dividendos": [],
+     "extracto": []
+    },
+    {
+     "nro": 13,
+     "hora": "20:30",
+     "premio": "PRESUROSO NOV",
+     "estado": "PROGRAMADA",
+     "distancia": 1200,
+     "llegada": [],
+     "dividendos": [],
+     "extracto": []
+    }
+   ]
+  }
  }
 }
