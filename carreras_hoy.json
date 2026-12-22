@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-22 16:08",
+ "actualizado": "2026-12-22 16:11",
  "hipodromos": {
   "San Isidro": null,
   "Palermo": null,
@@ -480,6 +480,72 @@
        "mandil": "5",
        "caballo": "Tudor Dinasty",
        "jockey": "Enrique Brian Rodrigo"
+      },
+      {
+       "puesto": 3,
+       "mandil": "3",
+       "caballo": "Bando Ritual",
+       "jockey": "Martínez Elías Daniel"
+      },
+      {
+       "puesto": 4,
+       "mandil": "2",
+       "caballo": "Corredor Dream",
+       "jockey": "Gallego Ariel Arnaldo"
+      },
+      {
+       "puesto": 5,
+       "mandil": "11",
+       "caballo": "Inca Brujo",
+       "jockey": "Guida Lucas"
+      },
+      {
+       "puesto": 6,
+       "mandil": "7",
+       "caballo": "Linkeame",
+       "jockey": "Paredes Luciano Alberto"
+      },
+      {
+       "puesto": 7,
+       "mandil": "1",
+       "caballo": "Oficio De Vivir",
+       "jockey": "Chávez Lucas Ignacio De Jesús"
+      },
+      {
+       "puesto": 8,
+       "mandil": "12",
+       "caballo": "Vuriloche",
+       "jockey": "Delli Quadri Ignacio Daniel"
+      },
+      {
+       "puesto": 9,
+       "mandil": "6",
+       "caballo": "Sir Macho",
+       "jockey": "Menendez Franco Daniel"
+      },
+      {
+       "puesto": 10,
+       "mandil": "9",
+       "caballo": "Serpentino",
+       "jockey": "Rivarola Juan Cruz"
+      },
+      {
+       "puesto": 11,
+       "mandil": "10",
+       "caballo": "Cholo Chuck",
+       "jockey": "Muñiz Maximo Jesús"
+      },
+      {
+       "puesto": 12,
+       "mandil": "8",
+       "caballo": "Don Oscar",
+       "jockey": "Mansilla Gonzalo Lautaro"
+      },
+      {
+       "puesto": 13,
+       "mandil": "4",
+       "caballo": "Elseptimoesdecaldera",
+       "jockey": "Gómez Dario Ramón"
       }
      ],
      "dividendos": [],
