@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-21 21:18",
+ "actualizado": "2026-12-21 21:27",
  "hipodromos": {
   "San Isidro": null,
   "Palermo": {
@@ -2759,33 +2759,33 @@
       },
       {
        "puesto": 3,
-       "mandil": "5",
-       "caballo": "Prime Girl",
-       "jockey": "Ortíz Jorge Marcelino"
-      },
-      {
-       "puesto": 4,
        "mandil": "9",
        "caballo": "Invitala",
        "jockey": "Balmaceda Lautaro Emanuel"
       },
       {
-       "puesto": 5,
+       "puesto": 4,
        "mandil": "1",
        "caballo": "Emma Ethiqueta",
        "jockey": "Galdeano Leandro Daniel"
       },
       {
-       "puesto": 6,
+       "puesto": 5,
        "mandil": "14",
        "caballo": "Nymeria Kennedy",
        "jockey": "Acuña Leo Nicolás"
       },
       {
-       "puesto": 7,
+       "puesto": 6,
        "mandil": "3",
        "caballo": "Masia",
        "jockey": "Torres Maldonado Wilfrido Andrés"
+      },
+      {
+       "puesto": 7,
+       "mandil": "12",
+       "caballo": "Gentil Texana",
+       "jockey": "González Lucas Francisco"
       },
       {
        "puesto": 8,
@@ -2795,44 +2795,167 @@
       },
       {
        "puesto": 9,
-       "mandil": "12",
-       "caballo": "Gentil Texana",
-       "jockey": "González Lucas Francisco"
-      },
-      {
-       "puesto": 10,
        "mandil": "10",
        "caballo": "Candy Bonita",
        "jockey": "Sosa Miguel Ángel Omar"
       },
       {
-       "puesto": 11,
+       "puesto": 10,
        "mandil": "13",
        "caballo": "The Hat Of Honesty",
        "jockey": "Bascuñan Rodrigo Daniel"
       },
       {
-       "puesto": 12,
+       "puesto": 11,
        "mandil": "11",
        "caballo": "Silvermist",
        "jockey": "Paoloni Juan Pablo"
       },
       {
-       "puesto": 13,
+       "puesto": 12,
        "mandil": "8",
        "caballo": "Muero Por Boss",
        "jockey": "Yalet Ángel Irineo"
       },
       {
-       "puesto": 14,
+       "puesto": 13,
        "mandil": "2",
        "caballo": "La Plusbelle",
        "jockey": "Siniani Emiliano Fabrizio"
+      },
+      {
+       "puesto": 14,
+       "mandil": "5",
+       "caballo": "Prime Girl",
+       "jockey": "Ortíz Jorge Marcelino"
       }
      ],
-     "dividendos": [],
-     "extracto": [],
-     "fuente": "turfpremium"
+     "dividendos": [
+      {
+       "apuesta": "Ganador",
+       "mandil": "4",
+       "dividendo": "3.05"
+      },
+      {
+       "apuesta": "Segundo",
+       "mandil": "4",
+       "dividendo": "1.30"
+      },
+      {
+       "apuesta": "Segundo",
+       "mandil": "7",
+       "dividendo": "1.60"
+      },
+      {
+       "apuesta": "Tercero",
+       "mandil": "4",
+       "dividendo": "1.25"
+      },
+      {
+       "apuesta": "Tercero",
+       "mandil": "7",
+       "dividendo": "2.00"
+      },
+      {
+       "apuesta": "Tercero",
+       "mandil": "9",
+       "dividendo": "3.05"
+      },
+      {
+       "apuesta": "Imperfecta",
+       "mandil": "4/7",
+       "dividendo": "31700.00"
+      },
+      {
+       "apuesta": "Doble Place",
+       "mandil": "3/7",
+       "dividendo": "60700.00"
+      },
+      {
+       "apuesta": "Doble",
+       "mandil": "3/4",
+       "dividendo": "148600.00"
+      },
+      {
+       "apuesta": "Triplo",
+       "mandil": "7/3/4",
+       "dividendo": "187500.00"
+      },
+      {
+       "apuesta": "Cuaterna",
+       "mandil": "3/7/3/4",
+       "dividendo": "1095800.00"
+      }
+     ],
+     "extracto": [
+      {
+       "apu": "GAN",
+       "hit": "01",
+       "combinacion": "04",
+       "dividendo": "$ 3,05"
+      },
+      {
+       "apu": "SEG",
+       "hit": "01",
+       "combinacion": "04",
+       "dividendo": "$ 1,30"
+      },
+      {
+       "apu": "",
+       "hit": "01",
+       "combinacion": "07",
+       "dividendo": "$ 1,60"
+      },
+      {
+       "apu": "TER",
+       "hit": "01",
+       "combinacion": "04",
+       "dividendo": "$ 1,25"
+      },
+      {
+       "apu": "",
+       "hit": "01",
+       "combinacion": "07",
+       "dividendo": "$ 2,00"
+      },
+      {
+       "apu": "",
+       "hit": "01",
+       "combinacion": "09",
+       "dividendo": "$ 3,05"
+      },
+      {
+       "apu": "IMP",
+       "hit": "02",
+       "combinacion": "04-07",
+       "dividendo": "$ 31.700,00"
+      },
+      {
+       "apu": "DBL",
+       "hit": "02",
+       "combinacion": "03-07",
+       "dividendo": "$ 60.700,00"
+      },
+      {
+       "apu": "",
+       "hit": "02",
+       "combinacion": "03-04",
+       "dividendo": "$ 148.600,00"
+      },
+      {
+       "apu": "TPL",
+       "hit": "03",
+       "combinacion": "07-03-04",
+       "dividendo": "$ 187.500,00"
+      },
+      {
+       "apu": "CTA",
+       "hit": "04",
+       "combinacion": "03-07-03-04",
+       "dividendo": "$ 1.095.800,00"
+      }
+     ],
+     "fuente": "oficial"
     }
    ]
   },
