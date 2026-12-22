@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-22 18:12",
+ "actualizado": "2026-12-22 18:24",
  "hipodromos": {
   "San Isidro": null,
   "Palermo": null,
@@ -1172,15 +1172,15 @@
       },
       {
        "puesto": 13,
-       "mandil": "8",
-       "caballo": "Eyes Have It",
-       "jockey": "Benítez Vera Jorge Ramón"
-      },
-      {
-       "puesto": 14,
        "mandil": "9",
        "caballo": "Curioso Azteca",
        "jockey": "Lencinas Darío Ezequiel"
+      },
+      {
+       "puesto": 14,
+       "mandil": "8",
+       "caballo": "Eyes Have It",
+       "jockey": "Benítez Vera Jorge Ramón"
       }
      ],
      "dividendos": [
