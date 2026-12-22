@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-22 15:06",
+ "actualizado": "2026-12-22 15:11",
  "hipodromos": {
   "San Isidro": null,
   "Palermo": null,
@@ -155,6 +155,30 @@
        "mandil": "10",
        "caballo": "Atorre",
        "jockey": "Menendez Mauricio Daniel"
+      },
+      {
+       "puesto": 3,
+       "mandil": "9",
+       "caballo": "La Lizy",
+       "jockey": "Mendez Kevin Emmanuel"
+      },
+      {
+       "puesto": 4,
+       "mandil": "12",
+       "caballo": "Uptown Funk",
+       "jockey": "Rivarola Juan Cruz"
+      },
+      {
+       "puesto": 5,
+       "mandil": "5",
+       "caballo": "Silver Grey",
+       "jockey": "Gil Santino"
+      },
+      {
+       "puesto": 6,
+       "mandil": "14",
+       "caballo": "Muy Piojosa",
+       "jockey": "Weisheim Enrique Carlos Eduardo"
       }
      ],
      "dividendos": [],
