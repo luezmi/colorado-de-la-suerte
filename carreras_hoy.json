@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-22 20:05",
+ "actualizado": "2026-12-22 20:12",
  "hipodromos": {
   "San Isidro": null,
   "Palermo": null,
@@ -1707,6 +1707,12 @@
        "jockey": "Damelia Adan"
       },
       {
+       "puesto": 3,
+       "mandil": "3",
+       "caballo": "Beautiful Texas",
+       "jockey": "Martínez Elías Daniel"
+      },
+      {
        "puesto": 4,
        "mandil": "4",
        "caballo": "La Celita",
@@ -1714,9 +1720,63 @@
       },
       {
        "puesto": 5,
+       "mandil": "11",
+       "caballo": "La Classic",
+       "jockey": "Montoya Martín"
+      },
+      {
+       "puesto": 6,
        "mandil": "10",
        "caballo": "Bruja Dream",
        "jockey": "Arias Daniel Eduardo"
+      },
+      {
+       "puesto": 7,
+       "mandil": "2",
+       "caballo": "Doña Trick",
+       "jockey": "Gil Santino"
+      },
+      {
+       "puesto": 8,
+       "mandil": "9",
+       "caballo": "Nuova Fade",
+       "jockey": "Arias Santiago Nicolás"
+      },
+      {
+       "puesto": 9,
+       "mandil": "13",
+       "caballo": "Leopard Feet",
+       "jockey": "Menendez Franco Daniel"
+      },
+      {
+       "puesto": 10,
+       "mandil": "12",
+       "caballo": "Tatuada Sar",
+       "jockey": "Chaves Urbano José"
+      },
+      {
+       "puesto": 11,
+       "mandil": "6",
+       "caballo": "Quitapenas",
+       "jockey": "Cabrera Aníbal José"
+      },
+      {
+       "puesto": 12,
+       "mandil": "1",
+       "caballo": "Magnanima Mia",
+       "jockey": "Salazar Ramiro Exequiel"
+      },
+      {
+       "puesto": 13,
+       "mandil": "5",
+       "caballo": "Solo Se Bailar",
+       "jockey": "Peralta Jorge Luis"
+      },
+      {
+       "puesto": 14,
+       "mandil": "7",
+       "caballo": "Leonada Chat",
+       "jockey": "Paoloni Juan Pablo"
       }
      ],
      "dividendos": [],
