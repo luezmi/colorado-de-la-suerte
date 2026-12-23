@@ -1253,7 +1253,7 @@ else{window.open("https://www.mercadopago.com.ar/","_blank")}return false}
             <p class="x-past" id="q-past" hidden><span class="chip chip--solid" id="q-past-label"></span><button type="button" class="x-histback" id="q-today">Volver a hoy</button></p>
             <div class="x-signscroll">
               <div class="x-sign" id="q-sign">
-                <img src="cartel_cabezas_sitio.jpg?v=1797984392" width="1376" height="849" alt="Cartel de la agencia con las cabezas del día del martes 22/12/2026" data-fecha="" />
+                <img src="cartel_cabezas_sitio.jpg?v=1797984539" width="1376" height="849" alt="Cartel de la agencia con las cabezas del día del martes 22/12/2026" data-fecha="" />
                 <img src="cartel_2026-12-21.jpg?v=2212M2" width="1376" height="849" alt="Cartel de la agencia con las cabezas del lunes 21/12/2026" data-fecha="2026-12-21" loading="lazy" hidden />
                 <img src="cartel_2026-12-19.jpg?v=2212M2" width="1376" height="849" alt="Cartel de la agencia con las cabezas del sábado 19/12/2026" data-fecha="2026-12-19" loading="lazy" hidden />
                 <img src="cartel_2026-12-18.jpg?v=2212M2" width="1376" height="849" alt="Cartel de la agencia con las cabezas del viernes 18/12/2026" data-fecha="2026-12-18" loading="lazy" hidden />
@@ -2128,7 +2128,28 @@ else{window.open("https://www.mercadopago.com.ar/","_blank")}return false}
             "",
             ""
           ],
-          "Nocturna": []
+          "Nocturna": [
+            "0423",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ]
         },
         "Uruguaya": {
           "Matutina": [
