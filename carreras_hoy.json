@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-23 15:37",
+ "actualizado": "2026-12-23 15:40",
  "hipodromos": {
   "San Isidro": {
    "hipodromo": "San Isidro",
@@ -437,6 +437,36 @@
        "mandil": "2",
        "caballo": "Love Forever",
        "jockey": "Ortega Pavón Eduardo"
+      },
+      {
+       "puesto": 7,
+       "mandil": "12",
+       "caballo": "Summer Music",
+       "jockey": "Carrizo Pablo Damián"
+      },
+      {
+       "puesto": 8,
+       "mandil": "3",
+       "caballo": "Gargaleta",
+       "jockey": "Valle Martín Javier"
+      },
+      {
+       "puesto": 9,
+       "mandil": "6",
+       "caballo": "The Attractive",
+       "jockey": "Barrueco Ramiro Rodolfo"
+      },
+      {
+       "puesto": 10,
+       "mandil": "13",
+       "caballo": "Che Latina",
+       "jockey": "Armoha Leopoldo Mateo"
+      },
+      {
+       "puesto": 11,
+       "mandil": "10",
+       "caballo": "Spring Violence",
+       "jockey": "Moreyra Wilson Rosario"
       }
      ],
      "dividendos": [],
