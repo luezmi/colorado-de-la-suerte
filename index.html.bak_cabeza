@@ -1246,14 +1246,14 @@ else{window.open("https://www.mercadopago.com.ar/","_blank")}return false}
           <div class="head">
             
             <h2>Las cabezas del día, en nuestro cartel.</h2>
-            <p class="head__sub x-updated">Actualizado: Miércoles 23/12/2026, 12:30</p>
+            <p class="head__sub x-updated">Actualizado: miércoles 23/12/2026, 15:20</p>
           </div>
           <div>
             <p class="x-hint">Tocá un número para ver los 20 premios</p>
             <p class="x-past" id="q-past" hidden><span class="chip chip--solid" id="q-past-label"></span><button type="button" class="x-histback" id="q-today">Volver a hoy</button></p>
             <div class="x-signscroll">
               <div class="x-sign" id="q-sign">
-                <img src="cartel_cabezas_sitio.jpg?v=1798049606" width="1376" height="849" alt="Cartel de la agencia con las cabezas del día del miércoles 23/12/2026" data-fecha="" />
+                <img src="cartel_cabezas_sitio.jpg?v=1798049765" width="1376" height="849" alt="Cartel de la agencia con las cabezas del día del miércoles 23/12/2026" data-fecha="" />
                 <img src="cartel_2026-12-22.jpg?v=20261222-2130" width="1376" height="849" alt="Cartel de la agencia con las cabezas del martes 22/12/2026" data-fecha="2026-12-22" loading="lazy" hidden />
                 <img src="cartel_2026-12-21.jpg?v=20261222-2130" width="1376" height="849" alt="Cartel de la agencia con las cabezas del lunes 21/12/2026" data-fecha="2026-12-21" loading="lazy" hidden />
                 <img src="cartel_2026-12-19.jpg?v=20261222-2130" width="1376" height="849" alt="Cartel de la agencia con las cabezas del sábado 19/12/2026" data-fecha="2026-12-19" loading="lazy" hidden />
@@ -1610,25 +1610,25 @@ else{window.open("https://www.mercadopago.com.ar/","_blank")}return false}
           ],
           "Matutina": [
             "2220",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            ""
+            "6269",
+            "8215",
+            "6922",
+            "3522",
+            "1258",
+            "7318",
+            "4542",
+            "0190",
+            "8420",
+            "6868",
+            "9454",
+            "1492",
+            "1997",
+            "3027",
+            "7262",
+            "5250",
+            "2211",
+            "0847",
+            "5909"
           ],
           "Vespertina": [],
           "Nocturna": []
@@ -1680,25 +1680,25 @@ else{window.open("https://www.mercadopago.com.ar/","_blank")}return false}
           ],
           "Matutina": [
             "5748",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            ""
+            "2001",
+            "1407",
+            "7041",
+            "8033",
+            "0930",
+            "8458",
+            "6366",
+            "6738",
+            "1693",
+            "2950",
+            "2810",
+            "8461",
+            "5770",
+            "3111",
+            "8348",
+            "4312",
+            "8951",
+            "2760",
+            "8921"
           ],
           "Vespertina": [],
           "Nocturna": []
@@ -1750,25 +1750,25 @@ else{window.open("https://www.mercadopago.com.ar/","_blank")}return false}
           ],
           "Matutina": [
             "3380",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            ""
+            "0658",
+            "2255",
+            "5616",
+            "3468",
+            "8298",
+            "8176",
+            "3590",
+            "0004",
+            "7638",
+            "8381",
+            "6534",
+            "9533",
+            "8544",
+            "6580",
+            "9112",
+            "8147",
+            "8766",
+            "1618",
+            "2525"
           ],
           "Vespertina": [],
           "Nocturna": []
@@ -1820,25 +1820,25 @@ else{window.open("https://www.mercadopago.com.ar/","_blank")}return false}
           ],
           "Matutina": [
             "2770",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            ""
+            "0652",
+            "0137",
+            "0539",
+            "7469",
+            "7555",
+            "6843",
+            "8008",
+            "1017",
+            "0328",
+            "2793",
+            "5317",
+            "1876",
+            "3400",
+            "2090",
+            "9908",
+            "0136",
+            "1245",
+            "7121",
+            "3760"
           ],
           "Vespertina": [],
           "Nocturna": []
@@ -1888,7 +1888,28 @@ else{window.open("https://www.mercadopago.com.ar/","_blank")}return false}
             "0900",
             "8705"
           ],
-          "Matutina": [],
+          "Matutina": [
+            "6883",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
           "Vespertina": [],
           "Nocturna": []
         },
@@ -1963,28 +1984,7 @@ else{window.open("https://www.mercadopago.com.ar/","_blank")}return false}
           "Nocturna": []
         },
         "Uruguaya": {
-          "Matutina": [
-            "2496",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            ""
-          ],
+          "Matutina": [],
           "Nocturna": []
         }
       };
@@ -3162,7 +3162,7 @@ else{window.open("https://www.mercadopago.com.ar/","_blank")}return false}
       })();
     </script>
     <script type="application/json" id="x-carreras-data">{
- "actualizado": "2026-12-23 15:11",
+ "actualizado": "2026-12-23 15:15",
  "hipodromos": {
   "San Isidro": {
    "hipodromo": "San Isidro",
@@ -3490,7 +3490,7 @@ else{window.open("https://www.mercadopago.com.ar/","_blank")}return false}
       {
        "apuesta": "Ganador",
        "mandil": "7",
-       "dividendo": "1.75"
+       "dividendo": "2.70"
       },
       {
        "apuesta": "Segundo",
@@ -3523,7 +3523,7 @@ else{window.open("https://www.mercadopago.com.ar/","_blank")}return false}
        "apu": "GAN",
        "hit": "01",
        "combinacion": "07",
-       "dividendo": "$ 1,75"
+       "dividendo": "$ 2,70"
       },
       {
        "apu": "SEG",
@@ -3556,7 +3556,7 @@ else{window.open("https://www.mercadopago.com.ar/","_blank")}return false}
        "dividendo": "$ 10.200,00"
       }
      ],
-     "fuente": "turfpremium"
+     "fuente": "oficial"
     },
     {
      "nro": 4,
