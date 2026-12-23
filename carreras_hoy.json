@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-23 14:20",
+ "actualizado": "2026-12-23 14:36",
  "hipodromos": {
   "San Isidro": {
    "hipodromo": "San Isidro",
@@ -161,11 +161,55 @@
      "nro": 2,
      "hora": "14:30",
      "premio": "PREMIO MISS KELLY 2012",
-     "estado": "PROGRAMADA",
+     "estado": "RESULTADO_OFICIAL",
      "distancia": 1600,
-     "llegada": [],
+     "llegada": [
+      {
+       "puesto": 1,
+       "mandil": "5",
+       "caballo": "Espalda Con El Mar",
+       "jockey": "Capra Pablo Aramis Sahir"
+      },
+      {
+       "puesto": 2,
+       "mandil": "7",
+       "caballo": "Port Chester",
+       "jockey": "Montoya Martín"
+      },
+      {
+       "puesto": 3,
+       "mandil": "3",
+       "caballo": "El Loco Risk",
+       "jockey": "Aserito Rodríguez Maximiliano"
+      },
+      {
+       "puesto": 4,
+       "mandil": "1",
+       "caballo": "Raul Bill",
+       "jockey": "Cardozo Diego Nicolás"
+      },
+      {
+       "puesto": 5,
+       "mandil": "6",
+       "caballo": "Tio Atlantico",
+       "jockey": "Menendez Mauricio Daniel"
+      },
+      {
+       "puesto": 6,
+       "mandil": "2",
+       "caballo": "Hi Navy",
+       "jockey": "Correa Franco Javier"
+      },
+      {
+       "puesto": 7,
+       "mandil": "4",
+       "caballo": "Happy Runner",
+       "jockey": "Cuellar César Leonor"
+      }
+     ],
      "dividendos": [],
-     "extracto": []
+     "extracto": [],
+     "fuente": "turfpremium"
     },
     {
      "nro": 3,
