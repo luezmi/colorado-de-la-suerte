@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-23 19:48",
+ "actualizado": "2026-12-23 20:09",
  "hipodromos": {
   "San Isidro": {
    "hipodromo": "San Isidro",
@@ -1792,11 +1792,49 @@
      "nro": 13,
      "hora": "20:00",
      "premio": "PREMIO LA JAMONETA 2002",
-     "estado": "PROGRAMADA",
+     "estado": "RESULTADO_OFICIAL",
      "distancia": 1100,
-     "llegada": [],
+     "llegada": [
+      {
+       "puesto": 1,
+       "mandil": "5",
+       "caballo": "El Negro Orfebre",
+       "jockey": "Aguirre Ramón Ariel"
+      },
+      {
+       "puesto": 2,
+       "mandil": "8",
+       "caballo": "Fileto Time",
+       "jockey": "Peralta Jorge Luis"
+      },
+      {
+       "puesto": 2,
+       "mandil": "12",
+       "caballo": "The Militant",
+       "jockey": "Aserito Rodríguez Maximiliano"
+      },
+      {
+       "puesto": 4,
+       "mandil": "7",
+       "caballo": "Irion",
+       "jockey": "Valdéz Agustina Belén"
+      },
+      {
+       "puesto": 5,
+       "mandil": "3",
+       "caballo": "El Himalaya",
+       "jockey": "Larrea Frutos Thiago Ever"
+      },
+      {
+       "puesto": 6,
+       "mandil": "13",
+       "caballo": "El Del Puro",
+       "jockey": "La Palma Martín Antonio"
+      }
+     ],
      "dividendos": [],
-     "extracto": []
+     "extracto": [],
+     "fuente": "turfpremium"
     }
    ]
   },
