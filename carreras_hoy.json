@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-23 14:45",
+ "actualizado": "2026-12-23 15:06",
  "hipodromos": {
   "San Isidro": {
    "hipodromo": "San Isidro",
@@ -283,11 +283,49 @@
      "nro": 3,
      "hora": "15:00",
      "premio": "PREMIO MISS SPACE 2011",
-     "estado": "PROGRAMADA",
+     "estado": "RESULTADO_OFICIAL",
      "distancia": 1600,
-     "llegada": [],
+     "llegada": [
+      {
+       "puesto": 1,
+       "mandil": "7",
+       "caballo": "Preston Boss",
+       "jockey": "Pereyra William"
+      },
+      {
+       "puesto": 2,
+       "mandil": "1",
+       "caballo": "Total Segurity",
+       "jockey": "Veliz Jeremías Raúl"
+      },
+      {
+       "puesto": 3,
+       "mandil": "5",
+       "caballo": "Furioso Manner",
+       "jockey": "Villagra Juan Cruz"
+      },
+      {
+       "puesto": 4,
+       "mandil": "6",
+       "caballo": "Vamos Hercules",
+       "jockey": "Schneider María Eugenia"
+      },
+      {
+       "puesto": 5,
+       "mandil": "3",
+       "caballo": "Fancy Model",
+       "jockey": "Sosa Miguel Ángel Omar"
+      },
+      {
+       "puesto": 6,
+       "mandil": "2",
+       "caballo": "Mezzopiano",
+       "jockey": "Recuero Luciano Matías"
+      }
+     ],
      "dividendos": [],
-     "extracto": []
+     "extracto": [],
+     "fuente": "turfpremium"
     },
     {
      "nro": 4,
