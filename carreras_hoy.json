@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-23 20:09",
+ "actualizado": "2026-12-23 20:12",
  "hipodromos": {
   "San Isidro": {
    "hipodromo": "San Isidro",
@@ -1808,7 +1808,7 @@
        "jockey": "Peralta Jorge Luis"
       },
       {
-       "puesto": 2,
+       "puesto": 3,
        "mandil": "12",
        "caballo": "The Militant",
        "jockey": "Aserito Rodríguez Maximiliano"
@@ -1830,6 +1830,48 @@
        "mandil": "13",
        "caballo": "El Del Puro",
        "jockey": "La Palma Martín Antonio"
+      },
+      {
+       "puesto": 7,
+       "mandil": "10",
+       "caballo": "Spacial City",
+       "jockey": "Salazar Ramiro Exequiel"
+      },
+      {
+       "puesto": 8,
+       "mandil": "14",
+       "caballo": "Easing Saint",
+       "jockey": "Carrizo Pablo Damián"
+      },
+      {
+       "puesto": 9,
+       "mandil": "9",
+       "caballo": "Ross Poldark",
+       "jockey": "Coria Facundo Marcelo"
+      },
+      {
+       "puesto": 10,
+       "mandil": "1",
+       "caballo": "Megustanlosviernes",
+       "jockey": "Carabajal Lucrecia Mariana"
+      },
+      {
+       "puesto": 11,
+       "mandil": "11",
+       "caballo": "Candy Power",
+       "jockey": "Moreyra Wilson Rosario"
+      },
+      {
+       "puesto": 12,
+       "mandil": "4",
+       "caballo": "Fama De Pistolero",
+       "jockey": "Siniani Emiliano Fabrizio"
+      },
+      {
+       "puesto": 13,
+       "mandil": "2",
+       "caballo": "Hemero",
+       "jockey": "Maidana Thomas"
       }
      ],
      "dividendos": [],
