@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-23 15:11",
+ "actualizado": "2026-12-23 15:14",
  "hipodromos": {
   "San Isidro": {
    "hipodromo": "San Isidro",
@@ -327,7 +327,7 @@
       {
        "apuesta": "Ganador",
        "mandil": "7",
-       "dividendo": "1.75"
+       "dividendo": "2.70"
       },
       {
        "apuesta": "Segundo",
@@ -360,7 +360,7 @@
        "apu": "GAN",
        "hit": "01",
        "combinacion": "07",
-       "dividendo": "$ 1,75"
+       "dividendo": "$ 2,70"
       },
       {
        "apu": "SEG",
@@ -393,7 +393,7 @@
        "dividendo": "$ 10.200,00"
       }
      ],
-     "fuente": "turfpremium"
+     "fuente": "oficial"
     },
     {
      "nro": 4,
