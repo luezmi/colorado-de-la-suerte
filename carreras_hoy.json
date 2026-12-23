@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-23 15:50",
+ "actualizado": "2026-12-23 16:05",
  "hipodromos": {
   "San Isidro": {
    "hipodromo": "San Isidro",
@@ -607,11 +607,49 @@
      "nro": 5,
      "hora": "16:00",
      "premio": "PREMIO THE BEST GLORY 2008",
-     "estado": "PROGRAMADA",
+     "estado": "RESULTADO_OFICIAL",
      "distancia": 1200,
-     "llegada": [],
+     "llegada": [
+      {
+       "puesto": 1,
+       "mandil": "7",
+       "caballo": "Lomachenko",
+       "jockey": "Colasso Laureano Vladimir"
+      },
+      {
+       "puesto": 2,
+       "mandil": "2",
+       "caballo": "Eneizarra",
+       "jockey": "Carabajal Lucrecia Mariana"
+      },
+      {
+       "puesto": 3,
+       "mandil": "1",
+       "caballo": "Quintero",
+       "jockey": "La Palma Martín Antonio"
+      },
+      {
+       "puesto": 4,
+       "mandil": "6",
+       "caballo": "Timoteo In Spring",
+       "jockey": "Salazar Ramiro Exequiel"
+      },
+      {
+       "puesto": 5,
+       "mandil": "4",
+       "caballo": "Don Master",
+       "jockey": "Ortíz Rodrigo Alejandro"
+      },
+      {
+       "puesto": 6,
+       "mandil": "3",
+       "caballo": "Black Boss",
+       "jockey": "Recuero Luciano Matías"
+      }
+     ],
      "dividendos": [],
-     "extracto": []
+     "extracto": [],
+     "fuente": "turfpremium"
     },
     {
      "nro": 6,
