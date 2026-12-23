@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-23 20:12",
+ "actualizado": "2026-12-23 20:18",
  "hipodromos": {
   "San Isidro": {
    "hipodromo": "San Isidro",
@@ -1874,8 +1874,120 @@
        "jockey": "Maidana Thomas"
       }
      ],
-     "dividendos": [],
-     "extracto": [],
+     "dividendos": [
+      {
+       "apuesta": "Ganador",
+       "mandil": "5",
+       "dividendo": "7.10"
+      },
+      {
+       "apuesta": "Segundo",
+       "mandil": "5",
+       "dividendo": "4.65"
+      },
+      {
+       "apuesta": "Segundo",
+       "mandil": "8",
+       "dividendo": "4.60"
+      },
+      {
+       "apuesta": "Tercero",
+       "mandil": "5",
+       "dividendo": "2.95"
+      },
+      {
+       "apuesta": "Tercero",
+       "mandil": "8",
+       "dividendo": "5.65"
+      },
+      {
+       "apuesta": "Tercero",
+       "mandil": "12",
+       "dividendo": "1.45"
+      },
+      {
+       "apuesta": "Imperfecta",
+       "mandil": "5/8",
+       "dividendo": "222750.00"
+      },
+      {
+       "apuesta": "Cuatrifecta",
+       "mandil": "5/8/12/7",
+       "dividendo": "9950000.00"
+      },
+      {
+       "apuesta": "Doble",
+       "mandil": "5/5",
+       "dividendo": "4474800.00"
+      },
+      {
+       "apuesta": "Cuaterna",
+       "mandil": "7/5/5/5",
+       "dividendo": "11658800.00"
+      }
+     ],
+     "extracto": [
+      {
+       "apu": "GAN",
+       "hit": "01",
+       "combinacion": "05",
+       "dividendo": "$ 7,10"
+      },
+      {
+       "apu": "SEG",
+       "hit": "01",
+       "combinacion": "05",
+       "dividendo": "$ 4,65"
+      },
+      {
+       "apu": "",
+       "hit": "01",
+       "combinacion": "08",
+       "dividendo": "$ 4,60"
+      },
+      {
+       "apu": "TER",
+       "hit": "01",
+       "combinacion": "05",
+       "dividendo": "$ 2,95"
+      },
+      {
+       "apu": "",
+       "hit": "01",
+       "combinacion": "08",
+       "dividendo": "$ 5,65"
+      },
+      {
+       "apu": "",
+       "hit": "01",
+       "combinacion": "12",
+       "dividendo": "$ 1,45"
+      },
+      {
+       "apu": "IMP",
+       "hit": "02",
+       "combinacion": "05-08",
+       "dividendo": "$ 222.750,00"
+      },
+      {
+       "apu": "CUA",
+       "hit": "04",
+       "combinacion": "05-08-12-07",
+       "dividendo": "$ 9.950.000,00"
+      },
+      {
+       "apu": "DBL",
+       "hit": "02",
+       "combinacion": "05-05",
+       "dividendo": "$ 4.474.800,00"
+      },
+      {
+       "apu": "CTA",
+       "hit": "04",
+       "combinacion": "07-05-05-05",
+       "dividendo": "$ 11.658.800,00"
+      }
+     ],
      "fuente": "turfpremium"
     }
    ]
