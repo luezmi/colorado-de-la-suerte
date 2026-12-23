@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-23 14:43",
+ "actualizado": "2026-12-23 14:45",
  "hipodromos": {
   "San Isidro": {
    "hipodromo": "San Isidro",
@@ -277,7 +277,7 @@
        "dividendo": "$ 8.100,00"
       }
      ],
-     "fuente": "turfpremium"
+     "fuente": "oficial"
     },
     {
      "nro": 3,
