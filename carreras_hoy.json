@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-23 15:15",
+ "actualizado": "2026-12-23 15:37",
  "hipodromos": {
   "San Isidro": {
    "hipodromo": "San Isidro",
@@ -399,11 +399,49 @@
      "nro": 4,
      "hora": "15:30",
      "premio": "PREMIO CON METAFORA 2005  (ALTERNATIVA) (OPCIONAL)",
-     "estado": "PROGRAMADA",
+     "estado": "RESULTADO_OFICIAL",
      "distancia": 1200,
-     "llegada": [],
+     "llegada": [
+      {
+       "puesto": 1,
+       "mandil": "1",
+       "caballo": "Olimpica",
+       "jockey": "Weisheim Enrique Carlos Eduardo"
+      },
+      {
+       "puesto": 2,
+       "mandil": "8",
+       "caballo": "Lanochequemequieras",
+       "jockey": "Coria Facundo Marcelo"
+      },
+      {
+       "puesto": 3,
+       "mandil": "15",
+       "caballo": "Latina Soy",
+       "jockey": "Schneider María Eugenia"
+      },
+      {
+       "puesto": 4,
+       "mandil": "11",
+       "caballo": "Amiguita Infernal",
+       "jockey": "Monasterolo Iván Eduardo"
+      },
+      {
+       "puesto": 5,
+       "mandil": "14",
+       "caballo": "Cenicienta Time",
+       "jockey": "Escudero Joaquín Alejandro"
+      },
+      {
+       "puesto": 6,
+       "mandil": "2",
+       "caballo": "Love Forever",
+       "jockey": "Ortega Pavón Eduardo"
+      }
+     ],
      "dividendos": [],
-     "extracto": []
+     "extracto": [],
+     "fuente": "turfpremium"
     },
     {
      "nro": 5,
