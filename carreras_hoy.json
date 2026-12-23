@@ -1352,25 +1352,25 @@
        "jockey": "Espinoza José Del Jesús"
       },
       {
-       "puesto": 5,
+       "puesto": 4,
        "mandil": "9",
        "caballo": "Siriniana",
        "jockey": "Siniani Emiliano Fabrizio"
       },
       {
-       "puesto": 6,
+       "puesto": 5,
        "mandil": "1",
        "caballo": "Savile Thunder",
        "jockey": "Sediari Gabriel Alejandro"
       },
       {
-       "puesto": 7,
+       "puesto": 6,
        "mandil": "8",
        "caballo": "Mill Beach",
        "jockey": "Aguirre Ramón Ariel"
       },
       {
-       "puesto": 8,
+       "puesto": 7,
        "mandil": "3",
        "caballo": "Chismosa Grey",
        "jockey": "Vai Luis Fernando"
@@ -1446,7 +1446,7 @@
        "dividendo": "$ 26.300,00"
       }
      ],
-     "fuente": "turfpremium"
+     "fuente": "oficial"
     },
     {
      "nro": 11,
