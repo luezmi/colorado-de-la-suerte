@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-23 17:19",
+ "actualizado": "2026-12-23 17:21",
  "hipodromos": {
   "San Isidro": {
    "hipodromo": "San Isidro",
@@ -884,7 +884,7 @@
        "jockey": "Tarragona Rubén Darío"
       },
       {
-       "puesto": 4,
+       "puesto": 5,
        "mandil": "3",
        "caballo": "Fuego Y Alma",
        "jockey": "Fleitas María Inés"
@@ -935,17 +935,17 @@
       },
       {
        "apuesta": "Triplo",
-       "mandil": "7/7/7",
+       "mandil": "7/7,9,12/7",
        "dividendo": "26700.00"
       },
       {
        "apuesta": "Cuaterna",
-       "mandil": "8/7/7/7",
+       "mandil": "8,9/5,7/2,6,7,9,10,12/7",
        "dividendo": "33300.00"
       },
       {
        "apuesta": "5y6",
-       "mandil": "5/7/8/7/7/7",
+       "mandil": "5/4,7/8,9/5,7/2,6,7,9,10,12/7",
        "dividendo": "20450.00"
       }
      ],
@@ -989,23 +989,23 @@
       {
        "apu": "TPL",
        "hit": "03",
-       "combinacion": "07-07-07",
+       "combinacion": "07-07,09,12-07",
        "dividendo": "$ 26.700,00"
       },
       {
        "apu": "CTA",
        "hit": "04",
-       "combinacion": "08-07-07-07",
+       "combinacion": "08,09-05,07-02,06,07,09,10,12-07",
        "dividendo": "$ 33.300,00"
       },
       {
        "apu": "5Y6",
        "hit": "06",
-       "combinacion": "05-07-08-07-07-07",
+       "combinacion": "05-04,07-08,09-05,07-02,06,07,09,10,12-07",
        "dividendo": "$ 20.450,00"
       }
      ],
-     "fuente": "turfpremium"
+     "fuente": "oficial"
     },
     {
      "nro": 8,
