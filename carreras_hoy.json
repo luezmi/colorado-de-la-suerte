@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-23 16:05",
+ "actualizado": "2026-12-23 16:12",
  "hipodromos": {
   "San Isidro": {
    "hipodromo": "San Isidro",
@@ -647,8 +647,76 @@
        "jockey": "Recuero Luciano Matías"
       }
      ],
-     "dividendos": [],
-     "extracto": [],
+     "dividendos": [
+      {
+       "apuesta": "Ganador",
+       "mandil": "7",
+       "dividendo": "2.30"
+      },
+      {
+       "apuesta": "Segundo",
+       "mandil": "7",
+       "dividendo": "1.10"
+      },
+      {
+       "apuesta": "Segundo",
+       "mandil": "2",
+       "dividendo": "1.45"
+      },
+      {
+       "apuesta": "Exacta",
+       "mandil": "7/2",
+       "dividendo": "9700.00"
+      },
+      {
+       "apuesta": "Trifecta",
+       "mandil": "7/2/1",
+       "dividendo": "15900.00"
+      },
+      {
+       "apuesta": "Doble",
+       "mandil": "8/7",
+       "dividendo": "11400.00"
+      }
+     ],
+     "extracto": [
+      {
+       "apu": "GAN",
+       "hit": "01",
+       "combinacion": "07",
+       "dividendo": "$ 2,30"
+      },
+      {
+       "apu": "SEG",
+       "hit": "01",
+       "combinacion": "07",
+       "dividendo": "$ 1,10"
+      },
+      {
+       "apu": "",
+       "hit": "01",
+       "combinacion": "02",
+       "dividendo": "$ 1,45"
+      },
+      {
+       "apu": "EXA",
+       "hit": "02",
+       "combinacion": "07-02",
+       "dividendo": "$ 9.700,00"
+      },
+      {
+       "apu": "TRI",
+       "hit": "03",
+       "combinacion": "07-02-01",
+       "dividendo": "$ 15.900,00"
+      },
+      {
+       "apu": "DBL",
+       "hit": "02",
+       "combinacion": "08-07",
+       "dividendo": "$ 11.400,00"
+      }
+     ],
      "fuente": "turfpremium"
     },
     {
