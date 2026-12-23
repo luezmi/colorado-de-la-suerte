@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-23 19:37",
+ "actualizado": "2026-12-23 19:41",
  "hipodromos": {
   "San Isidro": {
    "hipodromo": "San Isidro",
@@ -1651,6 +1651,24 @@
        "mandil": "11",
        "caballo": "Alma Misionera",
        "jockey": "Fernández Mario Enrique"
+      },
+      {
+       "puesto": 9,
+       "mandil": "8",
+       "caballo": "Funny Sister",
+       "jockey": "Alderete Osvaldo Adrián"
+      },
+      {
+       "puesto": 10,
+       "mandil": "1",
+       "caballo": "La Juradora",
+       "jockey": "Peralta Jorge Luis"
+      },
+      {
+       "puesto": 11,
+       "mandil": "3",
+       "caballo": "Blaze Fizz",
+       "jockey": "Miranda Thomas Emanuel"
       }
      ],
      "dividendos": [],
