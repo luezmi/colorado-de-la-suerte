@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-23 17:05",
+ "actualizado": "2026-12-23 17:18",
  "hipodromos": {
   "San Isidro": {
    "hipodromo": "San Isidro",
@@ -902,8 +902,87 @@
        "jockey": "Barrueco Ramiro Rodolfo"
       }
      ],
-     "dividendos": [],
-     "extracto": [],
+     "dividendos": [
+      {
+       "apuesta": "Ganador",
+       "mandil": "7",
+       "dividendo": "2.15"
+      },
+      {
+       "apuesta": "Segundo",
+       "mandil": "7",
+       "dividendo": "1.10"
+      },
+      {
+       "apuesta": "Segundo",
+       "mandil": "6",
+       "dividendo": "1.10"
+      },
+      {
+       "apuesta": "Exacta",
+       "mandil": "7/6",
+       "dividendo": "5900.00"
+      },
+      {
+       "apuesta": "Trifecta",
+       "mandil": "7/6/2",
+       "dividendo": "29600.00"
+      },
+      {
+       "apuesta": "Doble",
+       "mandil": "7/7",
+       "dividendo": "10700.00"
+      },
+      {
+       "apuesta": "5y6",
+       "mandil": "5/7/8/7/7/7",
+       "dividendo": "20450.00"
+      }
+     ],
+     "extracto": [
+      {
+       "apu": "GAN",
+       "hit": "01",
+       "combinacion": "07",
+       "dividendo": "$ 2,15"
+      },
+      {
+       "apu": "SEG",
+       "hit": "01",
+       "combinacion": "07",
+       "dividendo": "$ 1,10"
+      },
+      {
+       "apu": "",
+       "hit": "01",
+       "combinacion": "06",
+       "dividendo": "$ 1,10"
+      },
+      {
+       "apu": "EXA",
+       "hit": "02",
+       "combinacion": "07-06",
+       "dividendo": "$ 5.900,00"
+      },
+      {
+       "apu": "TRI",
+       "hit": "03",
+       "combinacion": "07-06-02",
+       "dividendo": "$ 29.600,00"
+      },
+      {
+       "apu": "DBL",
+       "hit": "02",
+       "combinacion": "07-07",
+       "dividendo": "$ 10.700,00"
+      },
+      {
+       "apu": "5Y6",
+       "hit": "06",
+       "combinacion": "05-07-08-07-07-07",
+       "dividendo": "$ 20.450,00"
+      }
+     ],
      "fuente": "turfpremium"
     },
     {
