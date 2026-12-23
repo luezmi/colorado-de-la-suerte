@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-23 18:46",
+ "actualizado": "2026-12-23 19:06",
  "hipodromos": {
   "San Isidro": {
    "hipodromo": "San Isidro",
@@ -1452,11 +1452,55 @@
      "nro": 11,
      "hora": "19:00",
      "premio": "PREMIO CAUSEWAY GIRL 2025  (ALTERNATIVA)",
-     "estado": "PROGRAMADA",
+     "estado": "RESULTADO_OFICIAL",
      "distancia": 1200,
-     "llegada": [],
+     "llegada": [
+      {
+       "puesto": 1,
+       "mandil": "5",
+       "caballo": "Establishment",
+       "jockey": "Pereyra William"
+      },
+      {
+       "puesto": 2,
+       "mandil": "3",
+       "caballo": "Clicquot Rich",
+       "jockey": "Moreyra Wilson Rosario"
+      },
+      {
+       "puesto": 3,
+       "mandil": "1",
+       "caballo": "Señor Lake",
+       "jockey": "Velázquez Cristian Ernesto"
+      },
+      {
+       "puesto": 4,
+       "mandil": "4",
+       "caballo": "Estela De Mar",
+       "jockey": "Valle Martín Javier"
+      },
+      {
+       "puesto": 5,
+       "mandil": "7",
+       "caballo": "Llanero Rye",
+       "jockey": "Candia Gutierrez Elvio Gaspar"
+      },
+      {
+       "puesto": 6,
+       "mandil": "6",
+       "caballo": "Think Nice",
+       "jockey": "Armoha Leopoldo Mateo"
+      },
+      {
+       "puesto": 7,
+       "mandil": "2",
+       "caballo": "Farale",
+       "jockey": "Paoloni Juan Pablo"
+      }
+     ],
      "dividendos": [],
-     "extracto": []
+     "extracto": [],
+     "fuente": "turfpremium"
     },
     {
      "nro": 12,
