@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-23 16:45",
+ "actualizado": "2026-12-23 17:05",
  "hipodromos": {
   "San Isidro": {
    "hipodromo": "San Isidro",
@@ -856,11 +856,55 @@
      "nro": 7,
      "hora": "17:00",
      "premio": "PREMIO NEVADA DEL ALBA 2004  (ALTERNATIVA)",
-     "estado": "PROGRAMADA",
+     "estado": "RESULTADO_OFICIAL",
      "distancia": 1600,
-     "llegada": [],
+     "llegada": [
+      {
+       "puesto": 1,
+       "mandil": "7",
+       "caballo": "Teruel",
+       "jockey": "Valle Martín Javier"
+      },
+      {
+       "puesto": 2,
+       "mandil": "6",
+       "caballo": "Xabi (Brz)",
+       "jockey": "Torres Maldonado Wilfrido Andrés"
+      },
+      {
+       "puesto": 3,
+       "mandil": "2",
+       "caballo": "Suspicaz Dark",
+       "jockey": "Pereyra William"
+      },
+      {
+       "puesto": 4,
+       "mandil": "1",
+       "caballo": "Xa (Brz)",
+       "jockey": "Tarragona Rubén Darío"
+      },
+      {
+       "puesto": 4,
+       "mandil": "3",
+       "caballo": "Fuego Y Alma",
+       "jockey": "Fleitas María Inés"
+      },
+      {
+       "puesto": 6,
+       "mandil": "5",
+       "caballo": "Gandalf Joy",
+       "jockey": "Dyke Héctor Ezequiel"
+      },
+      {
+       "puesto": 7,
+       "mandil": "4",
+       "caballo": "Sexy Sixties",
+       "jockey": "Barrueco Ramiro Rodolfo"
+      }
+     ],
      "dividendos": [],
-     "extracto": []
+     "extracto": [],
+     "fuente": "turfpremium"
     },
     {
      "nro": 8,
