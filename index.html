@@ -7864,6 +7864,23 @@ function run(){document.querySelectorAll(".x-g").forEach(function(c){
  c.appendChild(p);});}
 if(document.readyState!="loading")run();else document.addEventListener("DOMContentLoaded",run);
 })();</script>
+<script id="x-notifesp">/* Lucas 24/12 12:00: la app (APK <= v14, SorteoReceiver) avisa "Sorteo X en vivo, está empezando ahora" a horario FIJO 10:15/12:00/15:00/18:00/21:00
+y no conoce el horario especial de 24/12 y 31/12 (Previa 10:15, Primera 13:00, Nocturna 15:00). Desde la página: en esos días (y la noche anterior, después
+del último sorteo) se apaga el aviso fijo de la app y se programan avisos sueltos (setRaceAlert) a las horas especiales que faltan; el primer día normal
+que se abra la app se vuelve a prender el aviso fijo (solo si estaba prendido). Los demás días no cambia nada. */
+(function(){try{var A=window.ElegiApp;if(!A||typeof A.setNotif!=="function"||typeof A.isNotifOn!=="function")return;
+var ESP=["2026-12-24","2026-12-31"],HS=[["Previa",615],["Primera",780],["Nocturna",900]],K="xnotif_esp";
+function art(t){var d=new Date((t||Date.now())-3*3600e3),p=function(n){return String(n).padStart(2,"0");};return {d:d.getUTCFullYear()+"-"+p(d.getUTCMonth()+1)+"-"+p(d.getUTCDate()),m:d.getUTCHours()*60+d.getUTCMinutes(),w:d.getUTCDay()};}
+function ms(fecha,min){var x=fecha.split("-");return Date.UTC(+x[0],+x[1]-1,+x[2],0,min)+3*3600e3;}
+var n=art(),man=art(Date.now()+864e5),esp=null;
+if(ESP.indexOf(n.d)>=0)esp=n.d;else if(ESP.indexOf(man.d)>=0&&n.m>=(n.w===3?22*60+5:21*60+5))esp=man.d;/* noche anterior, después del último aviso fijo */
+var st=null;try{st=JSON.parse(localStorage.getItem(K)||"null");}catch(e){}
+if(esp){var on=false;try{on=!!A.isNotifOn();}catch(e){}
+  if(on){st={on:1,hasta:esp};try{localStorage.setItem(K,JSON.stringify(st));}catch(e){}A.setNotif(false);}
+  if(st&&st.on&&typeof A.setRaceAlert==="function"){st.hasta=esp>st.hasta?esp:st.hasta;try{localStorage.setItem(K,JSON.stringify(st));}catch(e){}
+    for(var i=0;i<HS.length;i++){var w=ms(esp,HS[i][1]);if(w>Date.now()+30e3)A.setRaceAlert("quiniela|"+esp+"|"+HS[i][0],true,w,"Sorteo "+HS[i][0]+" en vivo: está empezando ahora. Abrí la app para verlo.");}}
+}else if(st&&st.on&&n.d>st.hasta){try{localStorage.removeItem(K);}catch(e){}A.setNotif(true);}
+}catch(e){}})();</script>
 <!-- aviso-actualizar-app -->
 <script>
 (function(){
