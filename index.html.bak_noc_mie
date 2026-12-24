@@ -1246,7 +1246,7 @@ else{window.open("https://www.mercadopago.com.ar/","_blank")}return false}
           <div class="head">
             
             <h2>Las cabezas del día, en nuestro cartel.</h2>
-            <p class="head__sub x-updated">Actualizado: miércoles 23/12/2026, 18:35</p>
+            <p class="head__sub x-updated">Actualizado: miércoles 23/12/2026, 21:38</p>
           </div>
           <div>
             <p class="x-hint">Tocá un número para ver los 20 premios</p>
@@ -1322,7 +1322,7 @@ else{window.open("https://www.mercadopago.com.ar/","_blank")}return false}
             <p class="fineprint">Transmisión oficial de cada hipódromo. Jugá tu Turfito en la agencia o por WhatsApp. +18</p>
             <div class="x-turfres" id="turf-results" aria-live="polite" hidden></div>
             <div class="x-turfprev" id="turf-prev" hidden></div>
-            <p class="x-wabtn-row" id="turf-revista"><a class="x-histbtn" href="revista_turf.pdf?v=2212" download="Martes 22-12.pdf" target="_blank" rel="noopener"><span aria-hidden="true">📥</span> Descargar revista <span id="turf-revista-name">(Martes 22-12)</span></a></p>
+            <p class="x-wabtn-row" id="turf-revista"><a class="x-histbtn" href="revista_turf.pdf?v=20261223-1646" download="Miércoles 23-12.pdf" target="_blank" rel="noopener"><span aria-hidden="true">📥</span> Descargar revista <span id="turf-revista-name">(Miércoles 23-12)</span></a></p>
             <p class="x-wabtn-row"><a class="x-wabtn" href="https://wa.me/5491163603490?text=Hola!%20Quiero%20jugar%20al%20Turfito" target="_blank" rel="noopener"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><use href="#x-wa-ico" /></svg>Jugá Turfito por WhatsApp</a></p>
           </div>
         </section>
@@ -1337,13 +1337,13 @@ else{window.open("https://www.mercadopago.com.ar/","_blank")}return false}
             <div class="x-g x-g--poceada">
               <h3 class="x-g__logo"><img src="logo_poceada.png" alt="Quiniela Poceada (Ciudad)" /></h3>
               <p class="x-price">Valor de la jugada <b>$2.000</b></p>
-              <p class="x-meta">Sorteo 9803 · martes 22/12/2026</p>
-              <ul class="x-balls" aria-label="Números sorteados"><li>10</li><li>14</li><li>20</li><li>24</li><li>29</li><li>38</li><li>46</li><li>47</li><li>49</li><li>53</li><li>59</li><li>61</li><li>65</li><li>73</li><li>77</li><li>84</li><li>86</li><li>89</li><li>93</li><li>97</li></ul>
-              <ul><li>8 aciertos: <strong>VACANTE</strong> · $239.751.996</li><li>7 aciertos: <strong>VACANTE</strong> · $2.407.536</li><li>6 aciertos: <strong>9 ganadores</strong> · $156.044 c/u</li><li>5 aciertos: <strong>91 ganadores</strong> · recuperan la apuesta</li><li>Letras: <strong>LRTX</strong></li></ul>
+              <p class="x-meta">Sorteo 9804 · miércoles 23/12/2026</p>
+              <ul class="x-balls" aria-label="Números sorteados"><li>08</li><li>16</li><li>22</li><li>24</li><li>31</li><li>40</li><li>41</li><li>46</li><li>47</li><li>51</li><li>56</li><li>62</li><li>69</li><li>80</li><li>85</li><li>86</li><li>90</li><li>93</li><li>94</li><li>97</li></ul>
+              <ul><li>8 aciertos: <strong>VACANTE</strong> · $252.937.608</li><li>7 aciertos: <strong>VACANTE</strong> · $5.285.412</li><li>6 aciertos: <strong>4 ganadores</strong> · $419.690 c/u</li><li>5 aciertos: <strong>121 ganadores</strong> · recuperan la apuesta</li><li>Letras: <strong>JLPW</strong></li></ul>
               <div class="x-pot">
                 <p class="x-pozo__game">Próximo pozo</p>
-                <p class="x-pozo__fig">$258.000.000</p>
-                <p class="x-pozo__when">Miércoles 23/12</p>
+                <p class="x-pozo__fig">$277.100.000</p>
+                <p class="x-pozo__when">Jueves 24/12</p>
               </div>
               <a class="x-wabtn" href="https://wa.me/5491163603490?text=Hola!%20Quiero%20jugar%20a%20la%20Quiniela%20Poceada" target="_blank" rel="noopener"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><use href="#x-wa-ico" /></svg>Jugá por WhatsApp</a>
             </div>
@@ -1766,25 +1766,25 @@ else{window.open("https://www.mercadopago.com.ar/","_blank")}return false}
           ],
           "Nocturna": [
             "5552",
-            "",
-            "",
+            "9570",
+            "7999",
             "2414",
             "9520",
             "1171",
-            "",
+            "1601",
             "7763",
             "3507",
             "1959",
             "5848",
-            "",
-            "",
+            "8600",
+            "4317",
             "3474",
-            "",
+            "7749",
             "2140",
             "5509",
             "3205",
             "4706",
-            ""
+            "6064"
           ]
         },
         "Córdoba": {
