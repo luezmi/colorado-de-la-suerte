@@ -1246,24 +1246,24 @@ else{window.open("https://www.mercadopago.com.ar/","_blank")}return false}
           <div class="head">
             
             <h2>Las cabezas del día, en nuestro cartel.</h2>
-            <p class="head__sub x-updated">Actualizado: jueves 24/12/2026, 13:27</p>
+            <p class="head__sub x-updated">Actualizado: jueves 24/12/2026, 15:25</p>
           </div>
           <div>
             <p class="x-hint">Tocá un número para ver los 20 premios</p>
             <p class="x-past" id="q-past" hidden><span class="chip chip--solid" id="q-past-label"></span><button type="button" class="x-histback" id="q-today">Volver a hoy</button></p>
             <div class="x-signscroll">
               <div class="x-sign" id="q-sign">
-                <img src="cartel_cabezas_sitio.jpg?v=1798135799" width="1376" height="849" alt="Cartel de la agencia con las cabezas del día del jueves 24/12/2026" data-fecha="" />
-                <img src="cartel_2026-12-22.jpg?v=20261222-2130" width="1376" height="849" alt="Cartel de la agencia con las cabezas del martes 22/12/2026" data-fecha="2026-12-22" loading="lazy" hidden />
-                <img src="cartel_2026-12-21.jpg?v=20261222-2130" width="1376" height="849" alt="Cartel de la agencia con las cabezas del lunes 21/12/2026" data-fecha="2026-12-21" loading="lazy" hidden />
-                <img src="cartel_2026-12-19.jpg?v=20261222-2130" width="1376" height="849" alt="Cartel de la agencia con las cabezas del sábado 19/12/2026" data-fecha="2026-12-19" loading="lazy" hidden />
-                <img src="cartel_2026-12-18.jpg?v=20261222-2130" width="1376" height="849" alt="Cartel de la agencia con las cabezas del viernes 18/12/2026" data-fecha="2026-12-18" loading="lazy" hidden />
-                <img src="cartel_2026-12-17.jpg?v=20261222-2130" width="1376" height="849" alt="Cartel de la agencia con las cabezas del jueves 17/12/2026" data-fecha="2026-12-17" loading="lazy" hidden />
-                <img src="cartel_2026-12-16.jpg?v=20261222-2130" width="1376" height="849" alt="Cartel de la agencia con las cabezas del miércoles 16/12/2026" data-fecha="2026-12-16" loading="lazy" hidden />
-                <img src="cartel_2026-12-15.jpg?v=20261222-2130" width="1376" height="849" alt="Cartel de la agencia con las cabezas del martes 15/12/2026" data-fecha="2026-12-15" loading="lazy" hidden />
-                <img src="cartel_2026-12-14.jpg?v=20261222-2130" width="1376" height="849" alt="Cartel de la agencia con las cabezas del lunes 14/12/2026" data-fecha="2026-12-14" loading="lazy" hidden />
-                <img src="cartel_2026-12-12.jpg?v=20261222-2130" width="1376" height="849" alt="Cartel de la agencia con las cabezas del sábado 12/12/2026" data-fecha="2026-12-12" loading="lazy" hidden />
-                <img src="cartel_2026-12-11.jpg?v=20261222-2130" width="1376" height="849" alt="Cartel de la agencia con las cabezas del viernes 11/12/2026" data-fecha="2026-12-11" loading="lazy" hidden />
+                <img src="cartel_cabezas_sitio.jpg?v=1798136041" width="1376" height="849" alt="Cartel de la agencia con las cabezas del día del jueves 24/12/2026" data-fecha="" />
+                <img src="cartel_2026-12-24.jpg?v=20261224-1525" width="1376" height="849" alt="Cartel de la agencia con las cabezas del jueves 24/12/2026" data-fecha="2026-12-24" loading="lazy" hidden />
+                <img src="cartel_2026-12-23.jpg?v=20261224-1525" width="1376" height="849" alt="Cartel de la agencia con las cabezas del miércoles 23/12/2026" data-fecha="2026-12-23" loading="lazy" hidden />
+                <img src="cartel_2026-12-22.jpg?v=20261224-1525" width="1376" height="849" alt="Cartel de la agencia con las cabezas del martes 22/12/2026" data-fecha="2026-12-22" loading="lazy" hidden />
+                <img src="cartel_2026-12-21.jpg?v=20261224-1525" width="1376" height="849" alt="Cartel de la agencia con las cabezas del lunes 21/12/2026" data-fecha="2026-12-21" loading="lazy" hidden />
+                <img src="cartel_2026-12-19.jpg?v=20261224-1525" width="1376" height="849" alt="Cartel de la agencia con las cabezas del sábado 19/12/2026" data-fecha="2026-12-19" loading="lazy" hidden />
+                <img src="cartel_2026-12-18.jpg?v=20261224-1525" width="1376" height="849" alt="Cartel de la agencia con las cabezas del viernes 18/12/2026" data-fecha="2026-12-18" loading="lazy" hidden />
+                <img src="cartel_2026-12-17.jpg?v=20261224-1525" width="1376" height="849" alt="Cartel de la agencia con las cabezas del jueves 17/12/2026" data-fecha="2026-12-17" loading="lazy" hidden />
+                <img src="cartel_2026-12-16.jpg?v=20261224-1525" width="1376" height="849" alt="Cartel de la agencia con las cabezas del miércoles 16/12/2026" data-fecha="2026-12-16" loading="lazy" hidden />
+                <img src="cartel_2026-12-15.jpg?v=20261224-1525" width="1376" height="849" alt="Cartel de la agencia con las cabezas del martes 15/12/2026" data-fecha="2026-12-15" loading="lazy" hidden />
+                <img src="cartel_2026-12-14.jpg?v=20261224-1525" width="1376" height="849" alt="Cartel de la agencia con las cabezas del lunes 14/12/2026" data-fecha="2026-12-14" loading="lazy" hidden />
               </div>
             </div>
             <p class="x-wabtn-row"><button type="button" class="x-histbtn" id="h-toggle" aria-expanded="false" aria-controls="h-panel"><span aria-hidden="true">📅</span> Ver resultados de otro día</button><button type="button" class="x-dlbtn" id="q-dl"><span aria-hidden="true">⬇</span> Descargar imagen</button><span aria-hidden="true" style="position:absolute!important;width:1px!important;height:1px!important;overflow:hidden!important;clip:rect(0 0 0 0)!important;clip-path:inset(50%)!important;opacity:0!important;pointer-events:none!important;margin:0!important;padding:0!important;border:0!important"><img id="q-gif" src="cabezas_animada.gif?v=20261212-2125" alt="" aria-hidden="true" width="1" height="1" style="width:1px!important;height:1px!important;max-width:1px!important;display:block!important" /></span></p>
@@ -1337,13 +1337,13 @@ else{window.open("https://www.mercadopago.com.ar/","_blank")}return false}
             <div class="x-g x-g--poceada">
               <h3 class="x-g__logo"><img src="logo_poceada.png" alt="Quiniela Poceada (Ciudad)" /></h3>
               <p class="x-price">Valor de la jugada <b>$2.000</b></p>
-              <p class="x-meta">Sorteo 9804 · miércoles 23/12/2026</p>
-              <ul class="x-balls" aria-label="Números sorteados"><li>08</li><li>16</li><li>22</li><li>24</li><li>31</li><li>40</li><li>41</li><li>46</li><li>47</li><li>51</li><li>56</li><li>62</li><li>69</li><li>80</li><li>85</li><li>86</li><li>90</li><li>93</li><li>94</li><li>97</li></ul>
-              <ul><li>8 aciertos: <strong>VACANTE</strong> · $252.937.608</li><li>7 aciertos: <strong>VACANTE</strong> · $5.285.412</li><li>6 aciertos: <strong>4 ganadores</strong> · $419.690 c/u</li><li>5 aciertos: <strong>121 ganadores</strong> · $2.000 c/u</li><li>Letras: <strong>JLPW</strong></li></ul>
+              <p class="x-meta">Sorteo 9805 · jueves 24/12/2026</p>
+              <ul class="x-balls" aria-label="Números sorteados"><li>07</li><li>16</li><li>17</li><li>18</li><li>23</li><li>24</li><li>27</li><li>29</li><li>31</li><li>34</li><li>40</li><li>41</li><li>43</li><li>44</li><li>46</li><li>74</li><li>81</li><li>84</li><li>94</li><li>96</li></ul>
+              <ul><li>8 aciertos: <strong>VACANTE</strong> · $261.917.970</li><li>7 aciertos: <strong>VACANTE</strong> · $7.369.272</li><li>6 aciertos: <strong>12 ganadores</strong> · $101.299 c/u</li><li>5 aciertos: <strong>136 ganadores</strong> · recuperan la apuesta</li><li>Letras: <strong>IDDG</strong></li></ul>
               <div class="x-pot">
                 <p class="x-pozo__game">Próximo pozo</p>
-                <p class="x-pozo__fig">$277.100.000</p>
-                <p class="x-pozo__when">Jueves 24/12</p>
+                <p class="x-pozo__fig">$283.000.000</p>
+                <p class="x-pozo__when">Viernes 25/12</p>
               </div>
               <a class="x-wabtn" href="https://wa.me/5491163603490?text=Hola!%20Quiero%20jugar%20a%20la%20Quiniela%20Poceada" target="_blank" rel="noopener"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><use href="#x-wa-ico" /></svg>Jugá por WhatsApp</a>
             </div>
@@ -1561,7 +1561,7 @@ else{window.open("https://www.mercadopago.com.ar/","_blank")}return false}
     <script>
       // Resultados de la quiniela: reemplazá estos números cada día (20 premios por sorteo, en orden).
       // Jueves 24/12/2026, 10:40: Previa. Arrays de 20 premios en orden; "" = premio sin dato (se muestra "—"); [] = sin datos.
-      var LETRAS_IMG = {"Previa": "OUPZ", "Primera": "OGLT"};
+      var LETRAS_IMG = {"Previa": "OUPZ", "Primera": "OGLT", "Nocturna": "IDDG"};
     var RESULTADOS = {
         "Ciudad": {
           "Previa": [
@@ -1610,7 +1610,28 @@ else{window.open("https://www.mercadopago.com.ar/","_blank")}return false}
           ],
           "Matutina": [],
           "Vespertina": [],
-          "Nocturna": []
+          "Nocturna": [
+            "9831",
+            "5043",
+            "3296",
+            "6424",
+            "0784",
+            "3744",
+            "5129",
+            "8440",
+            "5546",
+            "0427",
+            "6807",
+            "7784",
+            "5918",
+            "2417",
+            "3681",
+            "1394",
+            "0241",
+            "7523",
+            "2507",
+            "0917"
+          ]
         },
         "Provincia": {
           "Previa": [
@@ -1661,25 +1682,25 @@ else{window.open("https://www.mercadopago.com.ar/","_blank")}return false}
           "Vespertina": [],
           "Nocturna": [
             "5650",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            ""
+            "3152",
+            "8486",
+            "6766",
+            "1197",
+            "6782",
+            "7759",
+            "1416",
+            "7258",
+            "0924",
+            "5283",
+            "8545",
+            "2300",
+            "0727",
+            "3463",
+            "2304",
+            "7389",
+            "6088",
+            "8205",
+            "0923"
           ]
         },
         "Córdoba": {
@@ -1731,25 +1752,25 @@ else{window.open("https://www.mercadopago.com.ar/","_blank")}return false}
           "Vespertina": [],
           "Nocturna": [
             "4412",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            ""
+            "3333",
+            "7513",
+            "5421",
+            "3795",
+            "6953",
+            "7019",
+            "7779",
+            "5914",
+            "6907",
+            "1218",
+            "9085",
+            "1542",
+            "8440",
+            "9520",
+            "2553",
+            "6866",
+            "0373",
+            "8091",
+            "8701"
           ]
         },
         "Santa Fe": {
@@ -1801,25 +1822,25 @@ else{window.open("https://www.mercadopago.com.ar/","_blank")}return false}
           "Vespertina": [],
           "Nocturna": [
             "4103",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            ""
+            "0555",
+            "1416",
+            "1416",
+            "4201",
+            "7393",
+            "9964",
+            "4043",
+            "7728",
+            "1991",
+            "8237",
+            "3142",
+            "6335",
+            "4018",
+            "6900",
+            "2620",
+            "2623",
+            "2500",
+            "1390",
+            "2768"
           ]
         },
         "Entre Ríos": {
@@ -1871,25 +1892,25 @@ else{window.open("https://www.mercadopago.com.ar/","_blank")}return false}
           "Vespertina": [],
           "Nocturna": [
             "2434",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            ""
+            "3064",
+            "5765",
+            "4741",
+            "3444",
+            "8523",
+            "7182",
+            "8513",
+            "7086",
+            "4075",
+            "1305",
+            "2219",
+            "4662",
+            "3941",
+            "3274",
+            "6944",
+            "5524",
+            "5668",
+            "0874",
+            "8968"
           ]
         },
         "Mendoza": {
@@ -1941,25 +1962,25 @@ else{window.open("https://www.mercadopago.com.ar/","_blank")}return false}
           "Vespertina": [],
           "Nocturna": [
             "7779",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            ""
+            "5754",
+            "3875",
+            "7793",
+            "9043",
+            "7770",
+            "7791",
+            "8743",
+            "0808",
+            "7108",
+            "2688",
+            "3214",
+            "3758",
+            "0084",
+            "4504",
+            "3989",
+            "4920",
+            "9159",
+            "9849",
+            "7721"
           ]
         },
         "Uruguaya": {
