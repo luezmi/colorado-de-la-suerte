@@ -8124,6 +8124,210 @@ if(esp){var on=false;try{on=!!A.isNotifOn();}catch(e){}
     for(var i=0;i<HS.length;i++){var w=ms(esp,HS[i][1]);if(w>Date.now()+30e3)A.setRaceAlert("quiniela|"+esp+"|"+HS[i][0],true,w,"Sorteo "+HS[i][0]+" en vivo: está empezando ahora. Abrí la app para verlo.");}}
 }else if(st&&st.on&&n.d>st.hasta){try{localStorage.removeItem(K);}catch(e){}A.setNotif(true);}
 }catch(e){}})();</script>
+<!-- x-zoomcartel: Lucas 25/12 "que se pueda hacer zoom al cartel de la quiniela; la gente que ve poco no lee los números". Botón "Ver el cartel en grande" + tocar el cartel fuera de un número -> pantalla completa con pellizco (2 dedos), doble toque, arrastrar, botones + / − y X grande. Copia del cartel VISIBLE (imagen del día o del historial + capa x-qlive en vivo), se recopia sola cuando la capa cambia. JS propio con touch events: anda en el WebView de la app Android (que no trae zoom nativo) sin APK nueva. -->
+<style id="x-zoomcartel-css">
+.x-zc-open{display:flex;align-items:center;justify-content:center;gap:8px;margin:0 auto 10px;min-height:48px;padding:10px 20px;border:0;border-radius:999px;background:linear-gradient(180deg,#4FB3E3 0,#2A86BF 100%);color:#fff;font:700 17px/1.2 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;box-shadow:0 3px 0 #1C5F8A,0 6px 14px -6px rgba(0,0,0,.45);cursor:pointer;-webkit-tap-highlight-color:transparent}
+.x-zc-open:active{transform:translateY(2px);box-shadow:0 1px 0 #1C5F8A}
+.x-zc-open svg{width:22px;height:22px;flex:none}
+#x-zc-ov{position:fixed;inset:0;z-index:2147483600;background:#0a0e14;overflow:hidden;touch-action:none;overscroll-behavior:contain;-webkit-user-select:none;user-select:none;-webkit-tap-highlight-color:transparent}
+#x-zc-ov[hidden]{display:none!important}
+#x-zc-ov .x-zc-stage{position:absolute;left:0;top:0;width:1376px;height:849px;transform-origin:0 0;will-change:transform}
+#x-zc-ov .x-zc-stage.x-zc-anim{transition:transform .25s ease-out}
+#x-zc-ov .x-zc-stage>.x-sign{width:1376px!important;height:849px!important;max-width:none!important;aspect-ratio:auto!important;margin:0!important;border-radius:0!important;box-shadow:none!important;cursor:default!important;transform:none!important}
+#x-zc-ov .x-zc-stage .x-qlive__n,#x-zc-ov .x-zc-stage .x-qlive__fecha{animation:none!important}
+#x-zc-ov .x-zc-stage .x-hot{display:none!important}
+#x-zc-ov .x-zc-stage img{pointer-events:none;-webkit-user-drag:none}
+#x-zc-ov .x-zc-x{position:absolute;top:calc(10px + env(safe-area-inset-top,0px));right:calc(10px + env(safe-area-inset-right,0px));width:64px;height:64px;border-radius:50%;border:3px solid #fff;background:#c62828;color:#fff;font:700 40px/1 Arial,sans-serif;display:flex;align-items:center;justify-content:center;box-shadow:0 4px 14px rgba(0,0,0,.5);cursor:pointer;z-index:3;padding:0}
+#x-zc-ov .x-zc-bar{position:absolute;left:0;right:0;bottom:calc(12px + env(safe-area-inset-bottom,0px));display:flex;justify-content:center;align-items:center;gap:14px;z-index:3;pointer-events:none}
+#x-zc-ov .x-zc-b{pointer-events:auto;width:60px;height:60px;border-radius:50%;border:3px solid #fff;background:rgba(42,134,191,.95);color:#fff;font:700 38px/1 Arial,sans-serif;display:flex;align-items:center;justify-content:center;box-shadow:0 4px 14px rgba(0,0,0,.5);cursor:pointer;padding:0}
+#x-zc-ov .x-zc-hint{pointer-events:none;color:#fff;background:rgba(0,0,0,.55);border-radius:12px;padding:8px 12px;font:600 15px/1.25 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;text-align:center;max-width:min(60vw,320px);transition:opacity .4s}
+#x-zc-ov .x-zc-hint.x-zc-off{opacity:0}
+</style>
+<script id="x-zoomcartel">
+(function () {
+  var sign = document.getElementById("q-sign");
+  if (!sign || window.__xZoomCartel) return;
+  window.__xZoomCartel = 1;
+  var W = 1376, H = 849, MAXZ = 6;
+  var ov, stage, hint, cur = null, s = 1, tx = 0, ty = 0, s0 = 1, opened = false, mo = null, tmr = null, pushed = false;
+  var LUPA = '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="6.5" fill="none" stroke="#fff" stroke-width="2.6"/><path d="M15 15l6 6" stroke="#fff" stroke-width="3" stroke-linecap="round"/><path d="M10 7v6M7 10h6" stroke="#fff" stroke-width="2.2" stroke-linecap="round"/></svg>';
+
+  // Botón grande arriba del cartel
+  var wrap = sign.closest(".x-signscroll") || sign;
+  var bt = document.createElement("button");
+  bt.type = "button"; bt.className = "x-zc-open"; bt.id = "x-zc-btn";
+  bt.innerHTML = LUPA + "<span>Ver el cartel en grande</span>";
+  bt.addEventListener("click", function () { abrir(); });
+  wrap.parentNode.insertBefore(bt, wrap);
+
+  // Tocar el cartel fuera de un número (o un número sin datos) también lo agranda.
+  // Si el toque abrió los 20 premios (q-modal), no hace nada.
+  sign.addEventListener("click", function (e) {
+    if (e.target.closest && e.target.closest(".x-hot")) return;
+    setTimeout(function () {
+      var m = document.getElementById("q-modal");
+      if (m && (m.open || m.hasAttribute("open"))) return;
+      abrir();
+    }, 0);
+  });
+
+  function armar() {
+    ov = document.createElement("div");
+    ov.setAttribute("role", "dialog"); ov.setAttribute("aria-modal", "true"); ov.setAttribute("aria-label", "Cartel de la quiniela en grande");
+    ov.hidden = true;
+    ov.innerHTML = '<div class="x-zc-stage"></div>' +
+      '<button type="button" class="x-zc-x" aria-label="Cerrar">\u2715</button>' +
+      '<div class="x-zc-bar"><button type="button" class="x-zc-b" data-z="-1" aria-label="Achicar">\u2212</button>' +
+      '<div class="x-zc-hint">Pellizcá con dos dedos o tocá dos veces para agrandar</div>' +
+      '<button type="button" class="x-zc-b" data-z="1" aria-label="Agrandar">+</button></div>';
+    ov.id = "x-zc-ov";
+    document.body.appendChild(ov);
+    stage = ov.querySelector(".x-zc-stage"); hint = ov.querySelector(".x-zc-hint");
+    ov.querySelector(".x-zc-x").addEventListener("click", function (e) { e.stopPropagation(); cerrar(); });
+    [].forEach.call(ov.querySelectorAll(".x-zc-b"), function (b) {
+      b.addEventListener("click", function (e) {
+        e.stopPropagation();
+        var f = b.getAttribute("data-z") === "1" ? 1.6 : 1 / 1.6;
+        zoomA(s * f, innerWidth / 2, innerHeight / 2, true);
+      });
+    });
+    gestos();
+    addEventListener("resize", function () { if (opened) { var r = s / s0; medir(); s = Math.max(s0, s0 * r); limitar(); aplicar(false); } });
+    addEventListener("keydown", function (e) { if (opened && (e.key === "Escape" || e.key === "Esc")) cerrar(); });
+    addEventListener("popstate", function () { if (opened) { pushed = false; cerrar(); } });
+  }
+
+  // Copia del cartel tal como se ve (imagen visible + capas en vivo), a tamaño real 1376x849
+  function copiar() {
+    if (!stage) return;
+    var k = sign.cloneNode(true);
+    var ratio = W / (sign.clientWidth || W);
+    var a = sign.querySelectorAll("*"), c = k.querySelectorAll("*");
+    for (var i = 0; i < a.length && i < c.length; i++) {
+      var fs = a[i].style && a[i].style.fontSize;
+      if (fs && /px$/.test(fs)) c[i].style.fontSize = (parseFloat(fs) * ratio) + "px";
+    }
+    k.removeAttribute("id");
+    [].forEach.call(k.querySelectorAll("[id]"), function (n) { n.removeAttribute("id"); });
+    [].forEach.call(k.querySelectorAll(".x-hot,img[hidden]"), function (n) { n.parentNode.removeChild(n); });
+    [].forEach.call(k.querySelectorAll("img"), function (n) { n.removeAttribute("loading"); });
+    if (cur) stage.replaceChild(k, cur); else stage.appendChild(k);
+    cur = k;
+  }
+  function vigilar() {
+    if (mo || !window.MutationObserver) return;
+    mo = new MutationObserver(function () { clearTimeout(tmr); tmr = setTimeout(copiar, 250); });
+    mo.observe(sign, { subtree: true, childList: true, attributes: true, characterData: true });
+  }
+
+  function medir() {
+    var vw = innerWidth, vh = innerHeight;
+    s0 = Math.min(vw * 0.98 / W, (vh - 170) / H, vw > vh ? (vh * 0.98) / H : 9);
+    if (!(s0 > 0)) s0 = vw / W;
+  }
+  function maxS() { return Math.max(s0 * MAXZ, 2.2); }
+  function limitar() {
+    var vw = innerWidth, vh = innerHeight, cw = W * s, ch = H * s;
+    if (cw <= vw) tx = (vw - cw) / 2; else tx = Math.min(0, Math.max(vw - cw, tx));
+    if (ch <= vh) ty = (vh - ch) / 2; else ty = Math.min(0, Math.max(vh - ch, ty));
+  }
+  function aplicar(anim) {
+    if (anim) { stage.classList.add("x-zc-anim"); clearTimeout(aplicar.t); aplicar.t = setTimeout(function () { stage.classList.remove("x-zc-anim"); }, 280); }
+    else stage.classList.remove("x-zc-anim");
+    stage.style.transform = "translate(" + tx + "px," + ty + "px) scale(" + s + ")";
+  }
+  function zoomA(ns, px, py, anim) {
+    ns = Math.max(s0, Math.min(maxS(), ns));
+    var cx = (px - tx) / s, cy = (py - ty) / s;
+    s = ns; tx = px - cx * s; ty = py - cy * s;
+    limitar(); aplicar(anim);
+    if (s > s0 * 1.05 && hint) hint.classList.add("x-zc-off");
+  }
+
+  function gestos() {
+    var t0 = null, lastTap = 0, lastX = 0, lastY = 0, moved = false, pinch = null, pan = null;
+    function d(a, b) { return Math.hypot(a.clientX - b.clientX, a.clientY - b.clientY); }
+    ov.addEventListener("touchstart", function (e) {
+      if (e.target.closest && e.target.closest("button")) return;
+      e.preventDefault();
+      var T = e.touches;
+      if (T.length >= 2) {
+        pinch = { d: d(T[0], T[1]) || 1, s: s, mx: (T[0].clientX + T[1].clientX) / 2, my: (T[0].clientY + T[1].clientY) / 2, tx: tx, ty: ty };
+        pan = null; moved = true;
+      } else if (T.length === 1) {
+        pan = { x: T[0].clientX, y: T[0].clientY, tx: tx, ty: ty }; pinch = null;
+        moved = false; t0 = Date.now();
+      }
+    }, { passive: false });
+    ov.addEventListener("touchmove", function (e) {
+      if (e.target.closest && e.target.closest("button")) return;
+      e.preventDefault();
+      var T = e.touches;
+      if (pinch && T.length >= 2) {
+        var ns = Math.max(s0 * 0.85, Math.min(maxS(), pinch.s * d(T[0], T[1]) / pinch.d));
+        var mx = (T[0].clientX + T[1].clientX) / 2, my = (T[0].clientY + T[1].clientY) / 2;
+        var cx = (pinch.mx - pinch.tx) / pinch.s, cy = (pinch.my - pinch.ty) / pinch.s;
+        s = ns; tx = mx - cx * s; ty = my - cy * s;
+        aplicar(false);
+        if (hint) hint.classList.add("x-zc-off");
+      } else if (pan && T.length === 1) {
+        var dx = T[0].clientX - pan.x, dy = T[0].clientY - pan.y;
+        if (Math.abs(dx) + Math.abs(dy) > 8) moved = true;
+        tx = pan.tx + dx; ty = pan.ty + dy; limitar(); aplicar(false);
+      }
+    }, { passive: false });
+    ov.addEventListener("touchend", function (e) {
+      if (e.target.closest && e.target.closest("button")) return;
+      e.preventDefault();
+      var T = e.touches;
+      if (T.length === 1) { pinch = null; pan = { x: T[0].clientX, y: T[0].clientY, tx: tx, ty: ty }; return; }
+      if (T.length === 0) {
+        if (pinch || s < s0) { if (s < s0) s = s0; limitar(); aplicar(true); }
+        var ct = e.changedTouches[0];
+        if (!moved && !pinch && ct && Date.now() - t0 < 350) {
+          var now = Date.now();
+          if (now - lastTap < 350 && Math.hypot(ct.clientX - lastX, ct.clientY - lastY) < 40) {
+            dobleToque(ct.clientX, ct.clientY); lastTap = 0;
+          } else { lastTap = now; lastX = ct.clientX; lastY = ct.clientY; }
+        }
+        pinch = null; pan = null;
+      }
+    }, { passive: false });
+    // Computadora: rueda, arrastrar y doble clic
+    var drag = null;
+    ov.addEventListener("wheel", function (e) { e.preventDefault(); zoomA(s * (e.deltaY < 0 ? 1.15 : 1 / 1.15), e.clientX, e.clientY, false); }, { passive: false });
+    ov.addEventListener("mousedown", function (e) { if (e.target.closest("button")) return; drag = { x: e.clientX, y: e.clientY, tx: tx, ty: ty }; e.preventDefault(); });
+    addEventListener("mousemove", function (e) { if (!drag) return; tx = drag.tx + e.clientX - drag.x; ty = drag.ty + e.clientY - drag.y; limitar(); aplicar(false); });
+    addEventListener("mouseup", function () { drag = null; });
+    ov.addEventListener("dblclick", function (e) { if (e.target.closest("button")) return; dobleToque(e.clientX, e.clientY); });
+  }
+  function dobleToque(x, y) {
+    if (s > s0 * 1.3) { s = s0; limitar(); aplicar(true); }
+    else zoomA(s0 * 2.8, x, y, true);
+  }
+
+  var ovPrev = "", bodyPrev = "";
+  function abrir() {
+    if (opened) return;
+    if (!ov) armar();
+    copiar(); vigilar();
+    opened = true; ov.hidden = false;
+    ovPrev = document.documentElement.style.overflow; bodyPrev = document.body.style.overflow;
+    document.documentElement.style.overflow = "hidden"; document.body.style.overflow = "hidden";
+    medir(); s = s0; limitar(); aplicar(false);
+    if (hint) hint.classList.remove("x-zc-off");
+    try { history.pushState({ xzoom: 1 }, ""); pushed = true; } catch (e) { pushed = false; }
+  }
+  function cerrar() {
+    if (!opened) return;
+    opened = false; ov.hidden = true;
+    document.documentElement.style.overflow = ovPrev; document.body.style.overflow = bodyPrev;
+    if (mo) { mo.disconnect(); mo = null; }
+    if (pushed) { pushed = false; try { if (history.state && history.state.xzoom) history.back(); } catch (e) {} }
+  }
+  window.xZoomCartel = { abrir: abrir, cerrar: cerrar };
+})();
+</script>
 <!-- aviso-actualizar-app -->
 <script>
 (function(){
