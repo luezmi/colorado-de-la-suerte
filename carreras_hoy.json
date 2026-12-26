@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-26 17:03",
+ "actualizado": "2026-12-26 17:07",
  "hipodromos": {
   "San Isidro": {
    "hipodromo": "San Isidro",
@@ -815,15 +815,15 @@
       },
       {
        "puesto": 4,
-       "mandil": "1",
-       "caballo": "Polaris E",
-       "jockey": "Acuña Leo Nicolás"
-      },
-      {
-       "puesto": 4,
        "mandil": "6",
        "caballo": "El Gran Roman",
        "jockey": "Larrea Frutos Thiago Ever"
+      },
+      {
+       "puesto": 5,
+       "mandil": "1",
+       "caballo": "Polaris E",
+       "jockey": "Acuña Leo Nicolás"
       },
       {
        "puesto": 6,
@@ -919,7 +919,7 @@
        "dividendo": "$ 176.200,00"
       }
      ],
-     "fuente": "turfpremium"
+     "fuente": "oficial"
     },
     {
      "nro": 7,
