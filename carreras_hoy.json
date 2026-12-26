@@ -1,7 +1,143 @@
 {
- "actualizado": "2026-12-24 14:45",
+ "actualizado": "2026-12-26 08:05",
  "hipodromos": {
-  "San Isidro": null,
+  "San Isidro": {
+   "hipodromo": "San Isidro",
+   "fecha": "2026-12-26",
+   "fuente": "https://hipodromosanisidro.com/programacion/programa-oficial/2026-12-26",
+   "carreras": [
+    {
+     "nro": 1,
+     "hora": "14:15",
+     "premio": "PREMIO CASUAL DREAM 2014",
+     "estado": "PROGRAMADA",
+     "distancia": 1200,
+     "llegada": [],
+     "dividendos": [],
+     "extracto": []
+    },
+    {
+     "nro": 2,
+     "hora": "14:44",
+     "premio": "PREMIO COMPARSERO 2016",
+     "estado": "PROGRAMADA",
+     "distancia": 1000,
+     "llegada": [],
+     "dividendos": [],
+     "extracto": []
+    },
+    {
+     "nro": 3,
+     "hora": "15:18",
+     "premio": "PREMIO AJOOL 2019",
+     "estado": "PROGRAMADA",
+     "distancia": 1400,
+     "llegada": [],
+     "dividendos": [],
+     "extracto": []
+    },
+    {
+     "nro": 4,
+     "hora": "15:50",
+     "premio": "PREMIO EL FANGOTE 2015",
+     "estado": "PROGRAMADA",
+     "distancia": 1200,
+     "llegada": [],
+     "dividendos": [],
+     "extracto": []
+    },
+    {
+     "nro": 5,
+     "hora": "16:22",
+     "premio": "PREMIO COLIFATO NOVO 2025",
+     "estado": "PROGRAMADA",
+     "distancia": 1400,
+     "llegada": [],
+     "dividendos": [],
+     "extracto": []
+    },
+    {
+     "nro": 6,
+     "hora": "16:50",
+     "premio": "PREMIO EL ATLANTICO 2017",
+     "estado": "PROGRAMADA",
+     "distancia": 1600,
+     "llegada": [],
+     "dividendos": [],
+     "extracto": []
+    },
+    {
+     "nro": 7,
+     "hora": "17:20",
+     "premio": "PREMIO ZILLION STARS 2022",
+     "estado": "PROGRAMADA",
+     "distancia": 1200,
+     "llegada": [],
+     "dividendos": [],
+     "extracto": []
+    },
+    {
+     "nro": 8,
+     "hora": "17:50",
+     "premio": "CLÁSICO INVASOR G3",
+     "estado": "PROGRAMADA",
+     "distancia": 1400,
+     "llegada": [],
+     "dividendos": [],
+     "extracto": []
+    },
+    {
+     "nro": 9,
+     "hora": "18:20",
+     "premio": "CLÁSICO POTRI PE",
+     "estado": "PROGRAMADA",
+     "distancia": 1000,
+     "llegada": [],
+     "dividendos": [],
+     "extracto": []
+    },
+    {
+     "nro": 10,
+     "hora": "18:50",
+     "premio": "PREMIO EXPRESSIVE SMART 2021",
+     "estado": "PROGRAMADA",
+     "distancia": 1000,
+     "llegada": [],
+     "dividendos": [],
+     "extracto": []
+    },
+    {
+     "nro": 11,
+     "hora": "19:20",
+     "premio": "PREMIO ELOGIADO 2018",
+     "estado": "PROGRAMADA",
+     "distancia": 1000,
+     "llegada": [],
+     "dividendos": [],
+     "extracto": []
+    },
+    {
+     "nro": 12,
+     "hora": "19:50",
+     "premio": "PREMIO MUSIC VAN 2013 (1° TURNO)",
+     "estado": "PROGRAMADA",
+     "distancia": 1200,
+     "llegada": [],
+     "dividendos": [],
+     "extracto": []
+    },
+    {
+     "nro": 13,
+     "hora": "20:20",
+     "premio": "PREMIO MUSIC VAN 2013 (2° TURNO)",
+     "estado": "PROGRAMADA",
+     "distancia": 1200,
+     "llegada": [],
+     "dividendos": [],
+     "extracto": []
+    }
+   ]
+  },
   "Palermo": null,
   "La Plata": null
  }
