@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-26 17:56",
+ "actualizado": "2026-12-26 18:08",
  "hipodromos": {
   "San Isidro": {
    "hipodromo": "San Isidro",
@@ -1172,14 +1172,122 @@
       },
       {
        "puesto": 6,
+       "mandil": "5",
+       "caballo": "Talented Hit",
+       "jockey": "Ortega Pavon Eduardo"
+      },
+      {
+       "puesto": 7,
+       "mandil": "10",
+       "caballo": "Lunfardo",
+       "jockey": "Pereyra William"
+      },
+      {
+       "puesto": 8,
        "mandil": "9",
        "caballo": "Joy Conquistador",
        "jockey": "Valle Martín Javier"
+      },
+      {
+       "puesto": 9,
+       "mandil": "2",
+       "caballo": "Baby Daddy",
+       "jockey": "Acuña Leo Nicolas"
       }
      ],
-     "dividendos": [],
-     "extracto": [],
-     "fuente": "turfpremium"
+     "dividendos": [
+      {
+       "apuesta": "Ganador",
+       "mandil": "3",
+       "dividendo": "14.95"
+      },
+      {
+       "apuesta": "Segundo",
+       "mandil": "3",
+       "dividendo": "5.45"
+      },
+      {
+       "apuesta": "Segundo",
+       "mandil": "1",
+       "dividendo": "4.25"
+      },
+      {
+       "apuesta": "Tercero",
+       "mandil": "3",
+       "dividendo": "3.10"
+      },
+      {
+       "apuesta": "Tercero",
+       "mandil": "1",
+       "dividendo": "2.05"
+      },
+      {
+       "apuesta": "Tercero",
+       "mandil": "7",
+       "dividendo": "2.60"
+      },
+      {
+       "apuesta": "Exacta",
+       "mandil": "3/1",
+       "dividendo": "92100.00"
+      },
+      {
+       "apuesta": "Doble",
+       "mandil": "5/3",
+       "dividendo": "49500.00"
+      }
+     ],
+     "extracto": [
+      {
+       "apu": "GAN",
+       "hit": "01",
+       "combinacion": "03",
+       "dividendo": "$ 14,95"
+      },
+      {
+       "apu": "SEG",
+       "hit": "01",
+       "combinacion": "03",
+       "dividendo": "$ 5,45"
+      },
+      {
+       "apu": "",
+       "hit": "01",
+       "combinacion": "01",
+       "dividendo": "$ 4,25"
+      },
+      {
+       "apu": "TER",
+       "hit": "01",
+       "combinacion": "03",
+       "dividendo": "$ 3,10"
+      },
+      {
+       "apu": "",
+       "hit": "01",
+       "combinacion": "01",
+       "dividendo": "$ 2,05"
+      },
+      {
+       "apu": "",
+       "hit": "01",
+       "combinacion": "07",
+       "dividendo": "$ 2,60"
+      },
+      {
+       "apu": "EXA",
+       "hit": "02",
+       "combinacion": "03-01",
+       "dividendo": "$ 92.100,00"
+      },
+      {
+       "apu": "DBL",
+       "hit": "02",
+       "combinacion": "05-03",
+       "dividendo": "$ 49.500,00"
+      }
+     ],
+     "fuente": "oficial"
     },
     {
      "nro": 9,
