@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-26 15:32",
+ "actualizado": "2026-12-26 15:58",
  "hipodromos": {
   "San Isidro": {
    "hipodromo": "San Isidro",
@@ -428,11 +428,49 @@
      "nro": 4,
      "hora": "15:50",
      "premio": "PREMIO EL FANGOTE 2015",
-     "estado": "PROGRAMADA",
+     "estado": "RESULTADO_OFICIAL",
      "distancia": 1200,
-     "llegada": [],
+     "llegada": [
+      {
+       "puesto": 1,
+       "mandil": "1",
+       "caballo": "The Last Mad",
+       "jockey": "Moreyra Wilson Rosario"
+      },
+      {
+       "puesto": 2,
+       "mandil": "12",
+       "caballo": "Petricor Stripes",
+       "jockey": "Valle Martín Javier"
+      },
+      {
+       "puesto": 3,
+       "mandil": "5",
+       "caballo": "Surge Luz",
+       "jockey": "Ortíz Jorge Marcelino"
+      },
+      {
+       "puesto": 4,
+       "mandil": "10",
+       "caballo": "La Portalita",
+       "jockey": "Larrea Frutos Thiago Ever"
+      },
+      {
+       "puesto": 5,
+       "mandil": "3",
+       "caballo": "Rudens",
+       "jockey": "Cardozo Diego Nicolás"
+      },
+      {
+       "puesto": 6,
+       "mandil": "7",
+       "caballo": "Amiguita Marta",
+       "jockey": "Jeréz Raúl Alberto"
+      }
+     ],
      "dividendos": [],
-     "extracto": []
+     "extracto": [],
+     "fuente": "turfpremium"
     },
     {
      "nro": 5,
