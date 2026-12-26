@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-26 18:59",
+ "actualizado": "2026-12-26 19:05",
  "hipodromos": {
   "San Isidro": {
    "hipodromo": "San Isidro",
@@ -1470,15 +1470,15 @@
      "llegada": [
       {
        "puesto": 1,
-       "mandil": "1",
-       "caballo": "William Orpen",
-       "jockey": "Larrea Frutos Thiago Ever"
-      },
-      {
-       "puesto": 1,
        "mandil": "6",
        "caballo": "Mask Bonito",
        "jockey": "Paoloni Juan Pablo"
+      },
+      {
+       "puesto": 2,
+       "mandil": "1",
+       "caballo": "William Orpen",
+       "jockey": "Larrea Frutos Thiago Ever"
       },
       {
        "puesto": 3,
@@ -1505,8 +1505,109 @@
        "jockey": "Coria Facundo Marcelo"
       }
      ],
-     "dividendos": [],
-     "extracto": [],
+     "dividendos": [
+      {
+       "apuesta": "Ganador",
+       "mandil": "6",
+       "dividendo": "15.80"
+      },
+      {
+       "apuesta": "Segundo",
+       "mandil": "6",
+       "dividendo": "2.70"
+      },
+      {
+       "apuesta": "Segundo",
+       "mandil": "1",
+       "dividendo": "1.65"
+      },
+      {
+       "apuesta": "Tercero",
+       "mandil": "6",
+       "dividendo": "1.60"
+      },
+      {
+       "apuesta": "Tercero",
+       "mandil": "1",
+       "dividendo": "1.30"
+      },
+      {
+       "apuesta": "Tercero",
+       "mandil": "5",
+       "dividendo": "4.40"
+      },
+      {
+       "apuesta": "Exacta",
+       "mandil": "6/1",
+       "dividendo": "218500.00"
+      },
+      {
+       "apuesta": "Trifecta",
+       "mandil": "6/1/5",
+       "dividendo": "2204500.00"
+      },
+      {
+       "apuesta": "Doble",
+       "mandil": "4/6",
+       "dividendo": "78000.00"
+      }
+     ],
+     "extracto": [
+      {
+       "apu": "GAN",
+       "hit": "01",
+       "combinacion": "06",
+       "dividendo": "$ 15,80"
+      },
+      {
+       "apu": "SEG",
+       "hit": "01",
+       "combinacion": "06",
+       "dividendo": "$ 2,70"
+      },
+      {
+       "apu": "",
+       "hit": "01",
+       "combinacion": "01",
+       "dividendo": "$ 1,65"
+      },
+      {
+       "apu": "TER",
+       "hit": "01",
+       "combinacion": "06",
+       "dividendo": "$ 1,60"
+      },
+      {
+       "apu": "",
+       "hit": "01",
+       "combinacion": "01",
+       "dividendo": "$ 1,30"
+      },
+      {
+       "apu": "",
+       "hit": "01",
+       "combinacion": "05",
+       "dividendo": "$ 4,40"
+      },
+      {
+       "apu": "EXA",
+       "hit": "02",
+       "combinacion": "06-01",
+       "dividendo": "$ 218.500,00"
+      },
+      {
+       "apu": "TRI",
+       "hit": "03",
+       "combinacion": "06-01-05",
+       "dividendo": "$ 2.204.500,00"
+      },
+      {
+       "apu": "DBL",
+       "hit": "02",
+       "combinacion": "04-06",
+       "dividendo": "$ 78.000,00"
+      }
+     ],
      "fuente": "turfpremium"
     },
     {
