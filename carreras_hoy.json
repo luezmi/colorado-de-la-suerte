@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-26 18:07",
+ "actualizado": "2026-12-26 18:27",
  "hipodromos": {
   "San Isidro": {
    "hipodromo": "San Isidro",
@@ -1293,11 +1293,61 @@
      "nro": 9,
      "hora": "18:20",
      "premio": "CLÁSICO POTRI PE",
-     "estado": "PROGRAMADA",
+     "estado": "RESULTADO_OFICIAL",
      "distancia": 1000,
-     "llegada": [],
+     "llegada": [
+      {
+       "puesto": 1,
+       "mandil": "4",
+       "caballo": "Doña Taifa",
+       "jockey": "Valle Martín Javier"
+      },
+      {
+       "puesto": 2,
+       "mandil": "6",
+       "caballo": "The Great Fantastic",
+       "jockey": "Pereyra William"
+      },
+      {
+       "puesto": 3,
+       "mandil": "2",
+       "caballo": "Amigable",
+       "jockey": "Armoha Leopoldo Mateo"
+      },
+      {
+       "puesto": 4,
+       "mandil": "7",
+       "caballo": "Espouse",
+       "jockey": "Larrea Frutos Thiago Ever"
+      },
+      {
+       "puesto": 5,
+       "mandil": "3",
+       "caballo": "The New Star",
+       "jockey": "Cardozo Diego Nicolás"
+      },
+      {
+       "puesto": 6,
+       "mandil": "8",
+       "caballo": "Texana Rye",
+       "jockey": "Gómez Dario Ramón"
+      },
+      {
+       "puesto": 7,
+       "mandil": "1",
+       "caballo": "Zamba Grande",
+       "jockey": "Moreyra Wilson Rosario"
+      },
+      {
+       "puesto": 8,
+       "mandil": "5",
+       "caballo": "Yria",
+       "jockey": "Recuero Eduardo Alberto"
+      }
+     ],
      "dividendos": [],
-     "extracto": []
+     "extracto": [],
+     "fuente": "turfpremium"
     },
     {
      "nro": 10,
