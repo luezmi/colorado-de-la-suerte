@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-26 16:58",
+ "actualizado": "2026-12-26 17:03",
  "hipodromos": {
   "San Isidro": {
    "hipodromo": "San Isidro",
@@ -838,8 +838,87 @@
        "jockey": "Mansilla Gonzalo Lautaro"
       }
      ],
-     "dividendos": [],
-     "extracto": [],
+     "dividendos": [
+      {
+       "apuesta": "Ganador",
+       "mandil": "4",
+       "dividendo": "2.65"
+      },
+      {
+       "apuesta": "Segundo",
+       "mandil": "4",
+       "dividendo": "1.65"
+      },
+      {
+       "apuesta": "Segundo",
+       "mandil": "5",
+       "dividendo": "1.75"
+      },
+      {
+       "apuesta": "Exacta",
+       "mandil": "4/5",
+       "dividendo": "14100.00"
+      },
+      {
+       "apuesta": "Trifecta",
+       "mandil": "4/5/7",
+       "dividendo": "37600.00"
+      },
+      {
+       "apuesta": "Doble",
+       "mandil": "7/4",
+       "dividendo": "19100.00"
+      },
+      {
+       "apuesta": "Cuaterna",
+       "mandil": "4/1/7/4",
+       "dividendo": "176200.00"
+      }
+     ],
+     "extracto": [
+      {
+       "apu": "GAN",
+       "hit": "01",
+       "combinacion": "04",
+       "dividendo": "$ 2,65"
+      },
+      {
+       "apu": "SEG",
+       "hit": "01",
+       "combinacion": "04",
+       "dividendo": "$ 1,65"
+      },
+      {
+       "apu": "",
+       "hit": "01",
+       "combinacion": "05",
+       "dividendo": "$ 1,75"
+      },
+      {
+       "apu": "EXA",
+       "hit": "02",
+       "combinacion": "04-05",
+       "dividendo": "$ 14.100,00"
+      },
+      {
+       "apu": "TRI",
+       "hit": "03",
+       "combinacion": "04-05-07",
+       "dividendo": "$ 37.600,00"
+      },
+      {
+       "apu": "DBL",
+       "hit": "02",
+       "combinacion": "07-04",
+       "dividendo": "$ 19.100,00"
+      },
+      {
+       "apu": "CTA",
+       "hit": "04",
+       "combinacion": "04-01-07-04",
+       "dividendo": "$ 176.200,00"
+      }
+     ],
      "fuente": "turfpremium"
     },
     {
