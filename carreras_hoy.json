@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-26 14:56",
+ "actualizado": "2026-12-26 14:57",
  "hipodromos": {
   "San Isidro": {
    "hipodromo": "San Isidro",
@@ -219,15 +219,15 @@
       },
       {
        "puesto": 6,
-       "mandil": "6",
-       "caballo": "Lightning Bolt",
-       "jockey": "Coria Facundo Marcelo"
-      },
-      {
-       "puesto": 7,
        "mandil": "5",
        "caballo": "Pripioca Mio",
        "jockey": "Calvente Gustavo Emiliano"
+      },
+      {
+       "puesto": 7,
+       "mandil": "6",
+       "caballo": "Lightning Bolt",
+       "jockey": "Coria Facundo Marcelo"
       }
      ],
      "dividendos": [
@@ -300,7 +300,7 @@
        "dividendo": "$ 35.700,00"
       }
      ],
-     "fuente": "turfpremium"
+     "fuente": "oficial"
     },
     {
      "nro": 3,
