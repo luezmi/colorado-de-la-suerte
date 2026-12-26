@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-26 15:58",
+ "actualizado": "2026-12-26 16:07",
  "hipodromos": {
   "San Isidro": {
    "hipodromo": "San Isidro",
@@ -466,11 +466,153 @@
        "mandil": "7",
        "caballo": "Amiguita Marta",
        "jockey": "Jeréz Raúl Alberto"
+      },
+      {
+       "puesto": 7,
+       "mandil": "2",
+       "caballo": "Alpha Pasion",
+       "jockey": "Acuña Leo Nicolas"
+      },
+      {
+       "puesto": 8,
+       "mandil": "8",
+       "caballo": "Coquet Hit",
+       "jockey": "Paoloni Juan Pablo"
+      },
+      {
+       "puesto": 9,
+       "mandil": "4",
+       "caballo": "Amiga De Dia",
+       "jockey": "Monasterolo Ivan Eduardo"
+      },
+      {
+       "puesto": 10,
+       "mandil": "6",
+       "caballo": "Luna Curiosa",
+       "jockey": "Gil Santino"
+      },
+      {
+       "puesto": 11,
+       "mandil": "11",
+       "caballo": "Camorra",
+       "jockey": "Carabajal Lucrecia Mariana"
       }
      ],
-     "dividendos": [],
-     "extracto": [],
-     "fuente": "turfpremium"
+     "dividendos": [
+      {
+       "apuesta": "Ganador",
+       "mandil": "1",
+       "dividendo": "8.60"
+      },
+      {
+       "apuesta": "Segundo",
+       "mandil": "1",
+       "dividendo": "3.60"
+      },
+      {
+       "apuesta": "Segundo",
+       "mandil": "12",
+       "dividendo": "2.50"
+      },
+      {
+       "apuesta": "Tercero",
+       "mandil": "1",
+       "dividendo": "2.45"
+      },
+      {
+       "apuesta": "Tercero",
+       "mandil": "12",
+       "dividendo": "1.90"
+      },
+      {
+       "apuesta": "Tercero",
+       "mandil": "5",
+       "dividendo": "3.65"
+      },
+      {
+       "apuesta": "Imperfecta",
+       "mandil": "1/12",
+       "dividendo": "44700.00"
+      },
+      {
+       "apuesta": "Cuatrifecta",
+       "mandil": "1/12/5/10",
+       "dividendo": "1838000.00"
+      },
+      {
+       "apuesta": "Doble",
+       "mandil": "4/1",
+       "dividendo": "39800.00"
+      },
+      {
+       "apuesta": "Cuaterna",
+       "mandil": "5/2/4/1",
+       "dividendo": "916800.00"
+      }
+     ],
+     "extracto": [
+      {
+       "apu": "GAN",
+       "hit": "01",
+       "combinacion": "01",
+       "dividendo": "$ 8,60"
+      },
+      {
+       "apu": "SEG",
+       "hit": "01",
+       "combinacion": "01",
+       "dividendo": "$ 3,60"
+      },
+      {
+       "apu": "",
+       "hit": "01",
+       "combinacion": "12",
+       "dividendo": "$ 2,50"
+      },
+      {
+       "apu": "TER",
+       "hit": "01",
+       "combinacion": "01",
+       "dividendo": "$ 2,45"
+      },
+      {
+       "apu": "",
+       "hit": "01",
+       "combinacion": "12",
+       "dividendo": "$ 1,90"
+      },
+      {
+       "apu": "",
+       "hit": "01",
+       "combinacion": "05",
+       "dividendo": "$ 3,65"
+      },
+      {
+       "apu": "IMP",
+       "hit": "02",
+       "combinacion": "01-12",
+       "dividendo": "$ 44.700,00"
+      },
+      {
+       "apu": "CUA",
+       "hit": "04",
+       "combinacion": "01-12-05-10",
+       "dividendo": "$ 1.838.000,00"
+      },
+      {
+       "apu": "DBL",
+       "hit": "02",
+       "combinacion": "04-01",
+       "dividendo": "$ 39.800,00"
+      },
+      {
+       "apu": "CTA",
+       "hit": "04",
+       "combinacion": "05-02-04-01",
+       "dividendo": "$ 916.800,00"
+      }
+     ],
+     "fuente": "oficial"
     },
     {
      "nro": 5,
