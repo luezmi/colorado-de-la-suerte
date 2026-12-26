@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-26 08:05",
+ "actualizado": "2026-12-26 14:20",
  "hipodromos": {
   "San Isidro": {
    "hipodromo": "San Isidro",
@@ -10,11 +10,37 @@
      "nro": 1,
      "hora": "14:15",
      "premio": "PREMIO CASUAL DREAM 2014",
-     "estado": "PROGRAMADA",
+     "estado": "RESULTADO_OFICIAL",
      "distancia": 1200,
-     "llegada": [],
+     "llegada": [
+      {
+       "puesto": 1,
+       "mandil": "5",
+       "caballo": "Recife",
+       "jockey": "Valle Martín Javier"
+      },
+      {
+       "puesto": 2,
+       "mandil": "9",
+       "caballo": "Namaste",
+       "jockey": "Calvente Gustavo Emiliano"
+      },
+      {
+       "puesto": 3,
+       "mandil": "11",
+       "caballo": "Kyprinos",
+       "jockey": "Monasterolo Iván Eduardo"
+      },
+      {
+       "puesto": 4,
+       "mandil": "7",
+       "caballo": "El Loco Wizard",
+       "jockey": "Villagra Juan Cruz"
+      }
+     ],
      "dividendos": [],
-     "extracto": []
+     "extracto": [],
+     "fuente": "turfpremium"
     },
     {
      "nro": 2,
