@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-26 16:42",
+ "actualizado": "2026-12-26 16:58",
  "hipodromos": {
   "San Isidro": {
    "hipodromo": "San Isidro",
@@ -792,11 +792,55 @@
      "nro": 6,
      "hora": "16:50",
      "premio": "PREMIO EL ATLANTICO 2017",
-     "estado": "PROGRAMADA",
+     "estado": "RESULTADO_OFICIAL",
      "distancia": 1600,
-     "llegada": [],
+     "llegada": [
+      {
+       "puesto": 1,
+       "mandil": "4",
+       "caballo": "Blue Dollar",
+       "jockey": "Ortíz Jorge Marcelino"
+      },
+      {
+       "puesto": 2,
+       "mandil": "5",
+       "caballo": "Midnight Runner",
+       "jockey": "González Lucas Francisco"
+      },
+      {
+       "puesto": 3,
+       "mandil": "7",
+       "caballo": "Celebrate Hat",
+       "jockey": "Weisheim Enrique Carlos Eduardo"
+      },
+      {
+       "puesto": 4,
+       "mandil": "1",
+       "caballo": "Polaris E",
+       "jockey": "Acuña Leo Nicolás"
+      },
+      {
+       "puesto": 4,
+       "mandil": "6",
+       "caballo": "El Gran Roman",
+       "jockey": "Larrea Frutos Thiago Ever"
+      },
+      {
+       "puesto": 6,
+       "mandil": "3",
+       "caballo": "Iskender",
+       "jockey": "Gil Santino"
+      },
+      {
+       "puesto": 7,
+       "mandil": "2",
+       "caballo": "Amarroto",
+       "jockey": "Mansilla Gonzalo Lautaro"
+      }
+     ],
      "dividendos": [],
-     "extracto": []
+     "extracto": [],
+     "fuente": "turfpremium"
     },
     {
      "nro": 7,
