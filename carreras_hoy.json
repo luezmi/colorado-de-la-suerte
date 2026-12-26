@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-26 14:31",
+ "actualizado": "2026-12-26 14:51",
  "hipodromos": {
   "San Isidro": {
    "hipodromo": "San Isidro",
@@ -184,11 +184,55 @@
      "nro": 2,
      "hora": "14:44",
      "premio": "PREMIO COMPARSERO 2016",
-     "estado": "PROGRAMADA",
+     "estado": "RESULTADO_OFICIAL",
      "distancia": 1000,
-     "llegada": [],
+     "llegada": [
+      {
+       "puesto": 1,
+       "mandil": "2",
+       "caballo": "Don Mohicano",
+       "jockey": "Acuña Leo Nicolás"
+      },
+      {
+       "puesto": 2,
+       "mandil": "7",
+       "caballo": "Epoch Era",
+       "jockey": "La Palma Martín Antonio"
+      },
+      {
+       "puesto": 3,
+       "mandil": "4",
+       "caballo": "El Paradigma",
+       "jockey": "Ortega Pavón Eduardo"
+      },
+      {
+       "puesto": 4,
+       "mandil": "3",
+       "caballo": "Pasado De Copas",
+       "jockey": "Gil Santino"
+      },
+      {
+       "puesto": 5,
+       "mandil": "1",
+       "caballo": "Sunny Ray",
+       "jockey": "Valle Martín Javier"
+      },
+      {
+       "puesto": 6,
+       "mandil": "6",
+       "caballo": "Lightning Bolt",
+       "jockey": "Coria Facundo Marcelo"
+      },
+      {
+       "puesto": 7,
+       "mandil": "5",
+       "caballo": "Pripioca Mio",
+       "jockey": "Calvente Gustavo Emiliano"
+      }
+     ],
      "dividendos": [],
-     "extracto": []
+     "extracto": [],
+     "fuente": "turfpremium"
     },
     {
      "nro": 3,
