@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-26 15:24",
+ "actualizado": "2026-12-26 15:29",
  "hipodromos": {
   "San Isidro": {
    "hipodromo": "San Isidro",
@@ -352,8 +352,76 @@
        "jockey": "Cuellar César Leonor"
       }
      ],
-     "dividendos": [],
-     "extracto": [],
+     "dividendos": [
+      {
+       "apuesta": "Ganador",
+       "mandil": "4",
+       "dividendo": "2.90"
+      },
+      {
+       "apuesta": "Segundo",
+       "mandil": "4",
+       "dividendo": "1.50"
+      },
+      {
+       "apuesta": "Segundo",
+       "mandil": "3",
+       "dividendo": "2.40"
+      },
+      {
+       "apuesta": "Exacta",
+       "mandil": "4/3",
+       "dividendo": "7100.00"
+      },
+      {
+       "apuesta": "Trifecta",
+       "mandil": "4/3/7",
+       "dividendo": "46100.00"
+      },
+      {
+       "apuesta": "Doble",
+       "mandil": "2/4",
+       "dividendo": "18700.00"
+      }
+     ],
+     "extracto": [
+      {
+       "apu": "GAN",
+       "hit": "01",
+       "combinacion": "04",
+       "dividendo": "$ 2,90"
+      },
+      {
+       "apu": "SEG",
+       "hit": "01",
+       "combinacion": "04",
+       "dividendo": "$ 1,50"
+      },
+      {
+       "apu": "",
+       "hit": "01",
+       "combinacion": "03",
+       "dividendo": "$ 2,40"
+      },
+      {
+       "apu": "EXA",
+       "hit": "02",
+       "combinacion": "04-03",
+       "dividendo": "$ 7.100,00"
+      },
+      {
+       "apu": "TRI",
+       "hit": "03",
+       "combinacion": "04-03-07",
+       "dividendo": "$ 46.100,00"
+      },
+      {
+       "apu": "DBL",
+       "hit": "02",
+       "combinacion": "02-04",
+       "dividendo": "$ 18.700,00"
+      }
+     ],
      "fuente": "turfpremium"
     },
     {
