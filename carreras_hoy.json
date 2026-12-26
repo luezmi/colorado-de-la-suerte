@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-26 20:04",
+ "actualizado": "2026-12-26 20:08",
  "hipodromos": {
   "San Isidro": {
    "hipodromo": "San Isidro",
@@ -1867,15 +1867,15 @@
       },
       {
        "puesto": 10,
-       "mandil": "2",
-       "caballo": "Adora Rim",
-       "jockey": "Cabrera Aníbal José"
-      },
-      {
-       "puesto": 11,
        "mandil": "1",
        "caballo": "Tundra Siberiana",
        "jockey": "Espinoza José Del Jesús"
+      },
+      {
+       "puesto": 11,
+       "mandil": "2",
+       "caballo": "Adora Rim",
+       "jockey": "Cabrera Aníbal José"
       },
       {
        "puesto": 12,
@@ -1916,6 +1916,11 @@
        "dividendo": "1.55"
       },
       {
+       "apuesta": "Tercero",
+       "mandil": "9",
+       "dividendo": "2.15"
+      },
+      {
        "apuesta": "Imperfecta",
        "mandil": "7/8",
        "dividendo": "20800.00"
@@ -1924,6 +1929,11 @@
        "apuesta": "Trifecta",
        "mandil": "8/7/6",
        "dividendo": "81400.00"
+      },
+      {
+       "apuesta": "Trifecta",
+       "mandil": "8/7/9",
+       "dividendo": "147700.00"
       },
       {
        "apuesta": "Doble",
@@ -1969,6 +1979,12 @@
        "dividendo": "$ 1,55"
       },
       {
+       "apu": "",
+       "hit": "01",
+       "combinacion": "09",
+       "dividendo": "$ 2,15"
+      },
+      {
        "apu": "IMP",
        "hit": "02",
        "combinacion": "07-08",
@@ -1981,13 +1997,19 @@
        "dividendo": "$ 81.400,00"
       },
       {
+       "apu": "",
+       "hit": "03",
+       "combinacion": "08-07-09",
+       "dividendo": "$ 147.700,00"
+      },
+      {
        "apu": "DBL",
        "hit": "02",
        "combinacion": "06-08",
        "dividendo": "$ 90.200,00"
       }
      ],
-     "fuente": "turfpremium"
+     "fuente": "oficial"
     },
     {
      "nro": 13,
