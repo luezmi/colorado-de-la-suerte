@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-26 17:26",
+ "actualizado": "2026-12-26 17:37",
  "hipodromos": {
   "San Isidro": {
    "hipodromo": "San Isidro",
@@ -930,15 +930,15 @@
      "llegada": [
       {
        "puesto": 1,
-       "mandil": "1",
-       "caballo": "The Northman",
-       "jockey": "Mansilla Gonzalo Lautaro"
-      },
-      {
-       "puesto": 1,
        "mandil": "5",
        "caballo": "Roman Flame",
        "jockey": "Ortega Pavón Eduardo"
+      },
+      {
+       "puesto": 2,
+       "mandil": "1",
+       "caballo": "The Northman",
+       "jockey": "Mansilla Gonzalo Lautaro"
       },
       {
        "puesto": 3,
@@ -957,10 +957,169 @@
        "mandil": "8",
        "caballo": "Heroina Del Sur",
        "jockey": "Gil Santino"
+      },
+      {
+       "puesto": 6,
+       "mandil": "10",
+       "caballo": "Muchacho Calavera",
+       "jockey": "Paoloni Juan Pablo"
+      },
+      {
+       "puesto": 7,
+       "mandil": "4",
+       "caballo": "Engualichao",
+       "jockey": "Noriega Juan Carlos"
+      },
+      {
+       "puesto": 8,
+       "mandil": "7",
+       "caballo": "Gringo Bandido",
+       "jockey": "Acuña Leo Nicolás"
+      },
+      {
+       "puesto": 9,
+       "mandil": "11",
+       "caballo": "Hanna",
+       "jockey": "Toñanez Rafael Facundo"
+      },
+      {
+       "puesto": 10,
+       "mandil": "3",
+       "caballo": "Pacto De Sangre",
+       "jockey": "Machado Maximiliano Hernán"
+      },
+      {
+       "puesto": 11,
+       "mandil": "2",
+       "caballo": "City For Sale",
+       "jockey": "Coria Facundo Marcelo"
       }
      ],
-     "dividendos": [],
-     "extracto": [],
+     "dividendos": [
+      {
+       "apuesta": "Ganador",
+       "mandil": "5",
+       "dividendo": "2.80"
+      },
+      {
+       "apuesta": "Segundo",
+       "mandil": "5",
+       "dividendo": "1.50"
+      },
+      {
+       "apuesta": "Segundo",
+       "mandil": "1",
+       "dividendo": "6.00"
+      },
+      {
+       "apuesta": "Tercero",
+       "mandil": "5",
+       "dividendo": "1.30"
+      },
+      {
+       "apuesta": "Tercero",
+       "mandil": "1",
+       "dividendo": "3.20"
+      },
+      {
+       "apuesta": "Tercero",
+       "mandil": "6",
+       "dividendo": "1.50"
+      },
+      {
+       "apuesta": "Exacta",
+       "mandil": "5/1",
+       "dividendo": "40500.00"
+      },
+      {
+       "apuesta": "Cuatrifecta",
+       "mandil": "5/1/6/9",
+       "dividendo": "1901900.00"
+      },
+      {
+       "apuesta": "Doble",
+       "mandil": "4/5",
+       "dividendo": "17100.00"
+      },
+      {
+       "apuesta": "Triplo",
+       "mandil": "7/4/5",
+       "dividendo": "69200.00"
+      },
+      {
+       "apuesta": "Cuaterna",
+       "mandil": "1/7/4/5",
+       "dividendo": "274800.00"
+      }
+     ],
+     "extracto": [
+      {
+       "apu": "GAN",
+       "hit": "01",
+       "combinacion": "05",
+       "dividendo": "$ 2,80"
+      },
+      {
+       "apu": "SEG",
+       "hit": "01",
+       "combinacion": "05",
+       "dividendo": "$ 1,50"
+      },
+      {
+       "apu": "",
+       "hit": "01",
+       "combinacion": "01",
+       "dividendo": "$ 6,00"
+      },
+      {
+       "apu": "TER",
+       "hit": "01",
+       "combinacion": "05",
+       "dividendo": "$ 1,30"
+      },
+      {
+       "apu": "",
+       "hit": "01",
+       "combinacion": "01",
+       "dividendo": "$ 3,20"
+      },
+      {
+       "apu": "",
+       "hit": "01",
+       "combinacion": "06",
+       "dividendo": "$ 1,50"
+      },
+      {
+       "apu": "EXA",
+       "hit": "02",
+       "combinacion": "05-01",
+       "dividendo": "$ 40.500,00"
+      },
+      {
+       "apu": "CUA",
+       "hit": "04",
+       "combinacion": "05-01-06-09",
+       "dividendo": "$ 1.901.900,00"
+      },
+      {
+       "apu": "DBL",
+       "hit": "02",
+       "combinacion": "04-05",
+       "dividendo": "$ 17.100,00"
+      },
+      {
+       "apu": "TPL",
+       "hit": "03",
+       "combinacion": "07-04-05",
+       "dividendo": "$ 69.200,00"
+      },
+      {
+       "apu": "CTA",
+       "hit": "04",
+       "combinacion": "01-07-04-05",
+       "dividendo": "$ 274.800,00"
+      }
+     ],
      "fuente": "turfpremium"
     },
     {
