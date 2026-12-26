@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-26 19:11",
+ "actualizado": "2026-12-26 19:13",
  "hipodromos": {
   "San Isidro": {
    "hipodromo": "San Isidro",
@@ -1503,6 +1503,24 @@
        "mandil": "2",
        "caballo": "Aca Estoy Yo",
        "jockey": "Coria Facundo Marcelo"
+      },
+      {
+       "puesto": 7,
+       "mandil": "7",
+       "caballo": "Carnaval De Venecia",
+       "jockey": "Gil Santino"
+      },
+      {
+       "puesto": 8,
+       "mandil": "8",
+       "caballo": "Fronterizo",
+       "jockey": "Carrizo Pablo Damian"
+      },
+      {
+       "puesto": 9,
+       "mandil": "4",
+       "caballo": "Angustiado Pass",
+       "jockey": "Moreyra Wilson Rosario"
       }
      ],
      "dividendos": [
@@ -1510,6 +1528,11 @@
        "apuesta": "Ganador",
        "mandil": "6",
        "dividendo": "15.80"
+      },
+      {
+       "apuesta": "Ganador",
+       "mandil": "1",
+       "dividendo": "6.30"
       },
       {
        "apuesta": "Segundo",
@@ -1538,13 +1561,28 @@
       },
       {
        "apuesta": "Exacta",
+       "mandil": "1/6",
+       "dividendo": "54600.00"
+      },
+      {
+       "apuesta": "Exacta",
        "mandil": "6/1",
        "dividendo": "218500.00"
       },
       {
        "apuesta": "Trifecta",
+       "mandil": "1/6/5",
+       "dividendo": "4409100.00"
+      },
+      {
+       "apuesta": "Trifecta",
        "mandil": "6/1/5",
        "dividendo": "2204500.00"
+      },
+      {
+       "apuesta": "Doble",
+       "mandil": "4/1",
+       "dividendo": "43500.00"
       },
       {
        "apuesta": "Doble",
@@ -1558,6 +1596,12 @@
        "hit": "01",
        "combinacion": "06",
        "dividendo": "$ 15,80"
+      },
+      {
+       "apu": "",
+       "hit": "01",
+       "combinacion": "01",
+       "dividendo": "$ 6,30"
       },
       {
        "apu": "SEG",
@@ -1596,19 +1640,37 @@
        "dividendo": "$ 218.500,00"
       },
       {
+       "apu": "",
+       "hit": "02",
+       "combinacion": "01-06",
+       "dividendo": "$ 54.600,00"
+      },
+      {
        "apu": "TRI",
        "hit": "03",
        "combinacion": "06-01-05",
        "dividendo": "$ 2.204.500,00"
       },
       {
+       "apu": "",
+       "hit": "03",
+       "combinacion": "01-06-05",
+       "dividendo": "$ 4.409.100,00"
+      },
+      {
        "apu": "DBL",
+       "hit": "02",
+       "combinacion": "04-01",
+       "dividendo": "$ 43.500,00"
+      },
+      {
+       "apu": "",
        "hit": "02",
        "combinacion": "04-06",
        "dividendo": "$ 78.000,00"
       }
      ],
-     "fuente": "turfpremium"
+     "fuente": "oficial"
     },
     {
      "nro": 11,
