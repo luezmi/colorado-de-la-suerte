@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-26 18:27",
+ "actualizado": "2026-12-26 18:33",
  "hipodromos": {
   "San Isidro": {
    "hipodromo": "San Isidro",
@@ -1345,9 +1345,121 @@
        "jockey": "Recuero Eduardo Alberto"
       }
      ],
-     "dividendos": [],
-     "extracto": [],
-     "fuente": "turfpremium"
+     "dividendos": [
+      {
+       "apuesta": "Ganador",
+       "mandil": "4",
+       "dividendo": "6.00"
+      },
+      {
+       "apuesta": "Segundo",
+       "mandil": "4",
+       "dividendo": "2.05"
+      },
+      {
+       "apuesta": "Segundo",
+       "mandil": "6",
+       "dividendo": "1.80"
+      },
+      {
+       "apuesta": "Tercero",
+       "mandil": "4",
+       "dividendo": "1.50"
+      },
+      {
+       "apuesta": "Tercero",
+       "mandil": "6",
+       "dividendo": "1.25"
+      },
+      {
+       "apuesta": "Tercero",
+       "mandil": "2",
+       "dividendo": "2.45"
+      },
+      {
+       "apuesta": "Exacta",
+       "mandil": "4/6",
+       "dividendo": "24800.00"
+      },
+      {
+       "apuesta": "Trifecta",
+       "mandil": "4/6/2",
+       "dividendo": "179600.00"
+      },
+      {
+       "apuesta": "Doble",
+       "mandil": "3/4",
+       "dividendo": "1363500.00"
+      },
+      {
+       "apuesta": "Cuaterna",
+       "mandil": "4/5/3/4",
+       "dividendo": "617700.00"
+      }
+     ],
+     "extracto": [
+      {
+       "apu": "GAN",
+       "hit": "01",
+       "combinacion": "04",
+       "dividendo": "$ 6,00"
+      },
+      {
+       "apu": "SEG",
+       "hit": "01",
+       "combinacion": "04",
+       "dividendo": "$ 2,05"
+      },
+      {
+       "apu": "",
+       "hit": "01",
+       "combinacion": "06",
+       "dividendo": "$ 1,80"
+      },
+      {
+       "apu": "TER",
+       "hit": "01",
+       "combinacion": "04",
+       "dividendo": "$ 1,50"
+      },
+      {
+       "apu": "",
+       "hit": "01",
+       "combinacion": "06",
+       "dividendo": "$ 1,25"
+      },
+      {
+       "apu": "",
+       "hit": "01",
+       "combinacion": "02",
+       "dividendo": "$ 2,45"
+      },
+      {
+       "apu": "EXA",
+       "hit": "02",
+       "combinacion": "04-06",
+       "dividendo": "$ 24.800,00"
+      },
+      {
+       "apu": "TRI",
+       "hit": "03",
+       "combinacion": "04-06-02",
+       "dividendo": "$ 179.600,00"
+      },
+      {
+       "apu": "DBL",
+       "hit": "02",
+       "combinacion": "03-04",
+       "dividendo": "$ 1.363.500,00"
+      },
+      {
+       "apu": "CTA",
+       "hit": "04",
+       "combinacion": "04-05-03-04",
+       "dividendo": "$ 617.700,00"
+      }
+     ],
+     "fuente": "oficial"
     },
     {
      "nro": 10,
