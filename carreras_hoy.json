@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-26 16:41",
+ "actualizado": "2026-12-26 16:42",
  "hipodromos": {
   "San Isidro": {
    "hipodromo": "San Isidro",
@@ -694,9 +694,99 @@
        "jockey": "Villegas Romina Del Valle"
       }
      ],
-     "dividendos": [],
-     "extracto": [],
-     "fuente": "turfpremium"
+     "dividendos": [
+      {
+       "apuesta": "Ganador",
+       "mandil": "7",
+       "dividendo": "4.55"
+      },
+      {
+       "apuesta": "Segundo",
+       "mandil": "7",
+       "dividendo": "3.20"
+      },
+      {
+       "apuesta": "Segundo",
+       "mandil": "5",
+       "dividendo": "10.20"
+      },
+      {
+       "apuesta": "Tercero",
+       "mandil": "7",
+       "dividendo": "2.75"
+      },
+      {
+       "apuesta": "Tercero",
+       "mandil": "5",
+       "dividendo": "3.90"
+      },
+      {
+       "apuesta": "Tercero",
+       "mandil": "1",
+       "dividendo": "3.90"
+      },
+      {
+       "apuesta": "Imperfecta",
+       "mandil": "5/7",
+       "dividendo": "100600.00"
+      },
+      {
+       "apuesta": "Doble",
+       "mandil": "1/7",
+       "dividendo": "41500.00"
+      }
+     ],
+     "extracto": [
+      {
+       "apu": "GAN",
+       "hit": "01",
+       "combinacion": "07",
+       "dividendo": "$ 4,55"
+      },
+      {
+       "apu": "SEG",
+       "hit": "01",
+       "combinacion": "07",
+       "dividendo": "$ 3,20"
+      },
+      {
+       "apu": "",
+       "hit": "01",
+       "combinacion": "05",
+       "dividendo": "$ 10,20"
+      },
+      {
+       "apu": "TER",
+       "hit": "01",
+       "combinacion": "07",
+       "dividendo": "$ 2,75"
+      },
+      {
+       "apu": "",
+       "hit": "01",
+       "combinacion": "05",
+       "dividendo": "$ 3,90"
+      },
+      {
+       "apu": "",
+       "hit": "01",
+       "combinacion": "01",
+       "dividendo": "$ 3,90"
+      },
+      {
+       "apu": "IMP",
+       "hit": "02",
+       "combinacion": "05-07",
+       "dividendo": "$ 100.600,00"
+      },
+      {
+       "apu": "DBL",
+       "hit": "02",
+       "combinacion": "01-07",
+       "dividendo": "$ 41.500,00"
+      }
+     ],
+     "fuente": "oficial"
     },
     {
      "nro": 6,
