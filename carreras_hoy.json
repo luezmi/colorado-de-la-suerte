@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-26 17:37",
+ "actualizado": "2026-12-26 17:38",
  "hipodromos": {
   "San Isidro": {
    "hipodromo": "San Isidro",
@@ -1050,6 +1050,11 @@
        "apuesta": "Cuaterna",
        "mandil": "1/7/4/5",
        "dividendo": "274800.00"
+      },
+      {
+       "apuesta": "5y6",
+       "mandil": "2/4/1/7/4/5",
+       "dividendo": "115175.00"
       }
      ],
      "extracto": [
@@ -1118,9 +1123,15 @@
        "hit": "04",
        "combinacion": "01-07-04-05",
        "dividendo": "$ 274.800,00"
+      },
+      {
+       "apu": "5Y6",
+       "hit": "06",
+       "combinacion": "02-04-01-07-04-05",
+       "dividendo": "$ 115.175,00"
       }
      ],
-     "fuente": "turfpremium"
+     "fuente": "oficial"
     },
     {
      "nro": 8,
