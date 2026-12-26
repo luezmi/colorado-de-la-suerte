@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-26 19:57",
+ "actualizado": "2026-12-26 20:04",
  "hipodromos": {
   "San Isidro": {
    "hipodromo": "San Isidro",
@@ -1846,10 +1846,147 @@
        "mandil": "11",
        "caballo": "Flute Magic",
        "jockey": "Siniani Emiliano Fabrizio"
+      },
+      {
+       "puesto": 7,
+       "mandil": "10",
+       "caballo": "Mon Amour",
+       "jockey": "Ortega Pavón Eduardo"
+      },
+      {
+       "puesto": 8,
+       "mandil": "4",
+       "caballo": "Barbotina",
+       "jockey": "Monasterolo Iván Eduardo"
+      },
+      {
+       "puesto": 9,
+       "mandil": "5",
+       "caballo": "Tina's Ride",
+       "jockey": "Pereyra William"
+      },
+      {
+       "puesto": 10,
+       "mandil": "2",
+       "caballo": "Adora Rim",
+       "jockey": "Cabrera Aníbal José"
+      },
+      {
+       "puesto": 11,
+       "mandil": "1",
+       "caballo": "Tundra Siberiana",
+       "jockey": "Espinoza José Del Jesús"
+      },
+      {
+       "puesto": 12,
+       "mandil": "12",
+       "caballo": "Sound Lady",
+       "jockey": "Ortíz Jorge Marcelino"
       }
      ],
-     "dividendos": [],
-     "extracto": [],
+     "dividendos": [
+      {
+       "apuesta": "Ganador",
+       "mandil": "8",
+       "dividendo": "2.85"
+      },
+      {
+       "apuesta": "Segundo",
+       "mandil": "8",
+       "dividendo": "1.65"
+      },
+      {
+       "apuesta": "Segundo",
+       "mandil": "7",
+       "dividendo": "1.90"
+      },
+      {
+       "apuesta": "Tercero",
+       "mandil": "8",
+       "dividendo": "1.50"
+      },
+      {
+       "apuesta": "Tercero",
+       "mandil": "7",
+       "dividendo": "1.40"
+      },
+      {
+       "apuesta": "Tercero",
+       "mandil": "6",
+       "dividendo": "1.55"
+      },
+      {
+       "apuesta": "Imperfecta",
+       "mandil": "7/8",
+       "dividendo": "20800.00"
+      },
+      {
+       "apuesta": "Trifecta",
+       "mandil": "8/7/6",
+       "dividendo": "81400.00"
+      },
+      {
+       "apuesta": "Doble",
+       "mandil": "6/8",
+       "dividendo": "90200.00"
+      }
+     ],
+     "extracto": [
+      {
+       "apu": "GAN",
+       "hit": "01",
+       "combinacion": "08",
+       "dividendo": "$ 2,85"
+      },
+      {
+       "apu": "SEG",
+       "hit": "01",
+       "combinacion": "08",
+       "dividendo": "$ 1,65"
+      },
+      {
+       "apu": "",
+       "hit": "01",
+       "combinacion": "07",
+       "dividendo": "$ 1,90"
+      },
+      {
+       "apu": "TER",
+       "hit": "01",
+       "combinacion": "08",
+       "dividendo": "$ 1,50"
+      },
+      {
+       "apu": "",
+       "hit": "01",
+       "combinacion": "07",
+       "dividendo": "$ 1,40"
+      },
+      {
+       "apu": "",
+       "hit": "01",
+       "combinacion": "06",
+       "dividendo": "$ 1,55"
+      },
+      {
+       "apu": "IMP",
+       "hit": "02",
+       "combinacion": "07-08",
+       "dividendo": "$ 20.800,00"
+      },
+      {
+       "apu": "TRI",
+       "hit": "03",
+       "combinacion": "08-07-06",
+       "dividendo": "$ 81.400,00"
+      },
+      {
+       "apu": "DBL",
+       "hit": "02",
+       "combinacion": "06-08",
+       "dividendo": "$ 90.200,00"
+      }
+     ],
      "fuente": "turfpremium"
     },
     {
