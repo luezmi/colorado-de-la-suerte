@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-26 14:51",
+ "actualizado": "2026-12-26 14:56",
  "hipodromos": {
   "San Isidro": {
    "hipodromo": "San Isidro",
@@ -230,8 +230,76 @@
        "jockey": "Calvente Gustavo Emiliano"
       }
      ],
-     "dividendos": [],
-     "extracto": [],
+     "dividendos": [
+      {
+       "apuesta": "Ganador",
+       "mandil": "2",
+       "dividendo": "7.50"
+      },
+      {
+       "apuesta": "Segundo",
+       "mandil": "2",
+       "dividendo": "2.95"
+      },
+      {
+       "apuesta": "Segundo",
+       "mandil": "7",
+       "dividendo": "4.60"
+      },
+      {
+       "apuesta": "Exacta",
+       "mandil": "2/7",
+       "dividendo": "94200.00"
+      },
+      {
+       "apuesta": "Trifecta",
+       "mandil": "2/7/4",
+       "dividendo": "248600.00"
+      },
+      {
+       "apuesta": "Doble",
+       "mandil": "5/2",
+       "dividendo": "35700.00"
+      }
+     ],
+     "extracto": [
+      {
+       "apu": "GAN",
+       "hit": "01",
+       "combinacion": "02",
+       "dividendo": "$ 7,50"
+      },
+      {
+       "apu": "SEG",
+       "hit": "01",
+       "combinacion": "02",
+       "dividendo": "$ 2,95"
+      },
+      {
+       "apu": "",
+       "hit": "01",
+       "combinacion": "07",
+       "dividendo": "$ 4,60"
+      },
+      {
+       "apu": "EXA",
+       "hit": "02",
+       "combinacion": "02-07",
+       "dividendo": "$ 94.200,00"
+      },
+      {
+       "apu": "TRI",
+       "hit": "03",
+       "combinacion": "02-07-04",
+       "dividendo": "$ 248.600,00"
+      },
+      {
+       "apu": "DBL",
+       "hit": "02",
+       "combinacion": "05-02",
+       "dividendo": "$ 35.700,00"
+      }
+     ],
      "fuente": "turfpremium"
     },
     {
