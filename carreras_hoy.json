@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-26 14:57",
+ "actualizado": "2026-12-26 15:22",
  "hipodromos": {
   "San Isidro": {
    "hipodromo": "San Isidro",
@@ -306,11 +306,31 @@
      "nro": 3,
      "hora": "15:18",
      "premio": "PREMIO AJOOL 2019",
-     "estado": "PROGRAMADA",
+     "estado": "RESULTADO_OFICIAL",
      "distancia": 1400,
-     "llegada": [],
+     "llegada": [
+      {
+       "puesto": 1,
+       "mandil": "4",
+       "caballo": "Colmada De Flores",
+       "jockey": "Monasterolo Iván Eduardo"
+      },
+      {
+       "puesto": 2,
+       "mandil": "3",
+       "caballo": "Noche De Gin's",
+       "jockey": "Ortíz Jorge Marcelino"
+      },
+      {
+       "puesto": 3,
+       "mandil": "7",
+       "caballo": "Empress Love",
+       "jockey": "Calvente Gustavo Emiliano"
+      }
+     ],
      "dividendos": [],
-     "extracto": []
+     "extracto": [],
+     "fuente": "turfpremium"
     },
     {
      "nro": 4,
