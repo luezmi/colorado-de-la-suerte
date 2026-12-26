@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-26 16:07",
+ "actualizado": "2026-12-26 16:29",
  "hipodromos": {
   "San Isidro": {
    "hipodromo": "San Isidro",
@@ -618,11 +618,43 @@
      "nro": 5,
      "hora": "16:22",
      "premio": "PREMIO COLIFATO NOVO 2025",
-     "estado": "PROGRAMADA",
+     "estado": "RESULTADO_OFICIAL",
      "distancia": 1400,
-     "llegada": [],
+     "llegada": [
+      {
+       "puesto": 1,
+       "mandil": "7",
+       "caballo": "Derby Day",
+       "jockey": "Valle Martín Javier"
+      },
+      {
+       "puesto": 2,
+       "mandil": "5",
+       "caballo": "Soberano Boone",
+       "jockey": "Balmaceda Lautaro Emanuel"
+      },
+      {
+       "puesto": 3,
+       "mandil": "1",
+       "caballo": "Teleo",
+       "jockey": "Gil Santino"
+      },
+      {
+       "puesto": 4,
+       "mandil": "9",
+       "caballo": "Escape Especial",
+       "jockey": "Monasterolo Iván Eduardo"
+      },
+      {
+       "puesto": 5,
+       "mandil": "12",
+       "caballo": "Ryan (Brz)",
+       "jockey": "Borda Gonzalo Damián"
+      }
+     ],
      "dividendos": [],
-     "extracto": []
+     "extracto": [],
+     "fuente": "turfpremium"
     },
     {
      "nro": 6,
