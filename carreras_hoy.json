@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-26 16:29",
+ "actualizado": "2026-12-26 16:41",
  "hipodromos": {
   "San Isidro": {
    "hipodromo": "San Isidro",
@@ -650,6 +650,48 @@
        "mandil": "12",
        "caballo": "Ryan (Brz)",
        "jockey": "Borda Gonzalo Damián"
+      },
+      {
+       "puesto": 6,
+       "mandil": "8",
+       "caballo": "Ermitao",
+       "jockey": "Coria Facundo Marcelo"
+      },
+      {
+       "puesto": 7,
+       "mandil": "6",
+       "caballo": "Make Camp",
+       "jockey": "Cabrera Aníbal José"
+      },
+      {
+       "puesto": 8,
+       "mandil": "4",
+       "caballo": "Bagualon",
+       "jockey": "Carrizo Pablo Damián"
+      },
+      {
+       "puesto": 9,
+       "mandil": "3",
+       "caballo": "Sandi Galan",
+       "jockey": "Pereyra William"
+      },
+      {
+       "puesto": 10,
+       "mandil": "2",
+       "caballo": "Amandi",
+       "jockey": "Arce Darío"
+      },
+      {
+       "puesto": 11,
+       "mandil": "10",
+       "caballo": "Kaloneri",
+       "jockey": "González Lucas Francisco"
+      },
+      {
+       "puesto": 12,
+       "mandil": "11",
+       "caballo": "Emotion Teylor",
+       "jockey": "Villegas Romina Del Valle"
       }
      ],
      "dividendos": [],
