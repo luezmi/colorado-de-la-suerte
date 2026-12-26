@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-26 19:25",
+ "actualizado": "2026-12-26 19:32",
  "hipodromos": {
   "San Isidro": {
    "hipodromo": "San Isidro",
@@ -1710,8 +1710,98 @@
        "jockey": "Borda Gonzalo Damián"
       }
      ],
-     "dividendos": [],
-     "extracto": [],
+     "dividendos": [
+      {
+       "apuesta": "Ganador",
+       "mandil": "6",
+       "dividendo": "14.40"
+      },
+      {
+       "apuesta": "Segundo",
+       "mandil": "6",
+       "dividendo": "6.45"
+      },
+      {
+       "apuesta": "Segundo",
+       "mandil": "5",
+       "dividendo": "8.35"
+      },
+      {
+       "apuesta": "Exacta",
+       "mandil": "6/5",
+       "dividendo": "45900.00"
+      },
+      {
+       "apuesta": "Trifecta",
+       "mandil": "6/5/2",
+       "dividendo": "251200.00"
+      },
+      {
+       "apuesta": "Doble",
+       "mandil": "6/6",
+       "dividendo": "353700.00"
+      },
+      {
+       "apuesta": "Triplo",
+       "mandil": "4/6/6",
+       "dividendo": "2839000.00"
+      },
+      {
+       "apuesta": "Quintuplo",
+       "mandil": "5/3/4/6/6",
+       "dividendo": "28942650.00"
+      }
+     ],
+     "extracto": [
+      {
+       "apu": "GAN",
+       "hit": "01",
+       "combinacion": "06",
+       "dividendo": "$ 14,40"
+      },
+      {
+       "apu": "SEG",
+       "hit": "01",
+       "combinacion": "06",
+       "dividendo": "$ 6,45"
+      },
+      {
+       "apu": "",
+       "hit": "01",
+       "combinacion": "05",
+       "dividendo": "$ 8,35"
+      },
+      {
+       "apu": "EXA",
+       "hit": "02",
+       "combinacion": "06-05",
+       "dividendo": "$ 45.900,00"
+      },
+      {
+       "apu": "TRI",
+       "hit": "03",
+       "combinacion": "06-05-02",
+       "dividendo": "$ 251.200,00"
+      },
+      {
+       "apu": "DBL",
+       "hit": "02",
+       "combinacion": "06-06",
+       "dividendo": "$ 353.700,00"
+      },
+      {
+       "apu": "TPL",
+       "hit": "03",
+       "combinacion": "04-06-06",
+       "dividendo": "$ 2.839.000,00"
+      },
+      {
+       "apu": "QTP",
+       "hit": "05",
+       "combinacion": "05-03-04-06-06",
+       "dividendo": "$ 28.942.650,00"
+      }
+     ],
      "fuente": "turfpremium"
     },
     {
