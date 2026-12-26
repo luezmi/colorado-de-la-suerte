@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-26 14:20",
+ "actualizado": "2026-12-26 14:28",
  "hipodromos": {
   "San Isidro": {
    "hipodromo": "San Isidro",
@@ -36,10 +36,148 @@
        "mandil": "7",
        "caballo": "El Loco Wizard",
        "jockey": "Villagra Juan Cruz"
+      },
+      {
+       "puesto": 5,
+       "mandil": "1",
+       "caballo": "Sir Luigi",
+       "jockey": "Paoloni Juan Pablo"
+      },
+      {
+       "puesto": 6,
+       "mandil": "8",
+       "caballo": "Lizzard Van",
+       "jockey": "Machado Maximiliano Hernán"
+      },
+      {
+       "puesto": 7,
+       "mandil": "4",
+       "caballo": "Bristol Boy",
+       "jockey": "Ortíz Jorge Marcelino"
+      },
+      {
+       "puesto": 8,
+       "mandil": "2",
+       "caballo": "Amiguito Garufa",
+       "jockey": "Ortega Pavón Eduardo"
+      },
+      {
+       "puesto": 9,
+       "mandil": "10",
+       "caballo": "Nunca Taxi",
+       "jockey": "Montoya Martín"
+      },
+      {
+       "puesto": 10,
+       "mandil": "12",
+       "caballo": "Pionyang",
+       "jockey": "Vai Luis Fernando"
+      },
+      {
+       "puesto": 11,
+       "mandil": "6",
+       "caballo": "Pequeño Milagro",
+       "jockey": "Acuña Leo Nicolás"
+      },
+      {
+       "puesto": 12,
+       "mandil": "3",
+       "caballo": "Pneus Da Praia",
+       "jockey": "Gil Santino"
       }
      ],
-     "dividendos": [],
-     "extracto": [],
+     "dividendos": [
+      {
+       "apuesta": "Ganador",
+       "mandil": "5",
+       "dividendo": "5.70"
+      },
+      {
+       "apuesta": "Segundo",
+       "mandil": "5",
+       "dividendo": "1.60"
+      },
+      {
+       "apuesta": "Segundo",
+       "mandil": "9",
+       "dividendo": "1.40"
+      },
+      {
+       "apuesta": "Tercero",
+       "mandil": "5",
+       "dividendo": "1.55"
+      },
+      {
+       "apuesta": "Tercero",
+       "mandil": "9",
+       "dividendo": "1.65"
+      },
+      {
+       "apuesta": "Tercero",
+       "mandil": "11",
+       "dividendo": "2.05"
+      },
+      {
+       "apuesta": "Imperfecta",
+       "mandil": "5/9",
+       "dividendo": "9000.00"
+      },
+      {
+       "apuesta": "Cuatrifecta",
+       "mandil": "5/9/11/7",
+       "dividendo": "106200.00"
+      }
+     ],
+     "extracto": [
+      {
+       "apu": "GAN",
+       "hit": "01",
+       "combinacion": "05",
+       "dividendo": "$ 5,70"
+      },
+      {
+       "apu": "SEG",
+       "hit": "01",
+       "combinacion": "05",
+       "dividendo": "$ 1,60"
+      },
+      {
+       "apu": "",
+       "hit": "01",
+       "combinacion": "09",
+       "dividendo": "$ 1,40"
+      },
+      {
+       "apu": "TER",
+       "hit": "01",
+       "combinacion": "05",
+       "dividendo": "$ 1,55"
+      },
+      {
+       "apu": "",
+       "hit": "01",
+       "combinacion": "09",
+       "dividendo": "$ 1,65"
+      },
+      {
+       "apu": "",
+       "hit": "01",
+       "combinacion": "11",
+       "dividendo": "$ 2,05"
+      },
+      {
+       "apu": "IMP",
+       "hit": "02",
+       "combinacion": "05-09",
+       "dividendo": "$ 9.000,00"
+      },
+      {
+       "apu": "CUA",
+       "hit": "04",
+       "combinacion": "05-09-11-07",
+       "dividendo": "$ 106.200,00"
+      }
+     ],
      "fuente": "turfpremium"
     },
     {
