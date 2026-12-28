@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-28 18:04",
+ "actualizado": "2026-12-28 18:13",
  "hipodromos": {
   "San Isidro": null,
   "Palermo": {
@@ -1517,8 +1517,87 @@
        "jockey": "Cardozo Diego Nicolás"
       }
      ],
-     "dividendos": [],
-     "extracto": [],
+     "dividendos": [
+      {
+       "apuesta": "Ganador",
+       "mandil": "6",
+       "dividendo": "7.10"
+      },
+      {
+       "apuesta": "Segundo",
+       "mandil": "6",
+       "dividendo": "2.80"
+      },
+      {
+       "apuesta": "Segundo",
+       "mandil": "7",
+       "dividendo": "2.15"
+      },
+      {
+       "apuesta": "Exacta",
+       "mandil": "6/7",
+       "dividendo": "32550.00"
+      },
+      {
+       "apuesta": "Trifecta",
+       "mandil": "6/7/1",
+       "dividendo": "151450.00"
+      },
+      {
+       "apuesta": "Doble",
+       "mandil": "10/6",
+       "dividendo": "40750.00"
+      },
+      {
+       "apuesta": "Doble Place",
+       "mandil": "10/7",
+       "dividendo": "3600.00"
+      }
+     ],
+     "extracto": [
+      {
+       "apu": "GAN",
+       "hit": "01",
+       "combinacion": "06",
+       "dividendo": "$ 7,10"
+      },
+      {
+       "apu": "SEG",
+       "hit": "01",
+       "combinacion": "06",
+       "dividendo": "$ 2,80"
+      },
+      {
+       "apu": "",
+       "hit": "01",
+       "combinacion": "07",
+       "dividendo": "$ 2,15"
+      },
+      {
+       "apu": "EXA",
+       "hit": "02",
+       "combinacion": "06-07",
+       "dividendo": "$ 32.550,00"
+      },
+      {
+       "apu": "TRI",
+       "hit": "03",
+       "combinacion": "06-07-01",
+       "dividendo": "$ 151.450,00"
+      },
+      {
+       "apu": "DBL",
+       "hit": "02",
+       "combinacion": "10-07",
+       "dividendo": "$ 3.600,00"
+      },
+      {
+       "apu": "",
+       "hit": "02",
+       "combinacion": "10-06",
+       "dividendo": "$ 40.750,00"
+      }
+     ],
      "fuente": "turfpremium"
     },
     {
