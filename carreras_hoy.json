@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-28 20:46",
+ "actualizado": "2026-12-28 20:52",
  "hipodromos": {
   "San Isidro": null,
   "Palermo": {
@@ -2494,8 +2494,109 @@
        "jockey": "Calvente Gustavo Emiliano"
       }
      ],
-     "dividendos": [],
-     "extracto": [],
+     "dividendos": [
+      {
+       "apuesta": "Ganador",
+       "mandil": "8",
+       "dividendo": "1.80"
+      },
+      {
+       "apuesta": "Segundo",
+       "mandil": "8",
+       "dividendo": "1.30"
+      },
+      {
+       "apuesta": "Segundo",
+       "mandil": "2",
+       "dividendo": "2.05"
+      },
+      {
+       "apuesta": "Imperfecta",
+       "mandil": "2/8",
+       "dividendo": "7550.00"
+      },
+      {
+       "apuesta": "Cuatrifecta",
+       "mandil": "8/2/1/5",
+       "dividendo": "115075.00"
+      },
+      {
+       "apuesta": "Doble",
+       "mandil": "4/8",
+       "dividendo": "11950.00"
+      },
+      {
+       "apuesta": "Doble Place",
+       "mandil": "4/2",
+       "dividendo": "6350.00"
+      },
+      {
+       "apuesta": "Triplo",
+       "mandil": "9/4/8",
+       "dividendo": "26950.00"
+      },
+      {
+       "apuesta": "Cuaterna",
+       "mandil": "1/9/4/8",
+       "dividendo": "270400.00"
+      }
+     ],
+     "extracto": [
+      {
+       "apu": "GAN",
+       "hit": "01",
+       "combinacion": "08",
+       "dividendo": "$ 1,80"
+      },
+      {
+       "apu": "SEG",
+       "hit": "01",
+       "combinacion": "08",
+       "dividendo": "$ 1,30"
+      },
+      {
+       "apu": "",
+       "hit": "01",
+       "combinacion": "02",
+       "dividendo": "$ 2,05"
+      },
+      {
+       "apu": "IMP",
+       "hit": "02",
+       "combinacion": "02-08",
+       "dividendo": "$ 7.550,00"
+      },
+      {
+       "apu": "CUA",
+       "hit": "04",
+       "combinacion": "08-02-01-05",
+       "dividendo": "$ 115.075,00"
+      },
+      {
+       "apu": "DBL",
+       "hit": "02",
+       "combinacion": "04-02",
+       "dividendo": "$ 6.350,00"
+      },
+      {
+       "apu": "",
+       "hit": "02",
+       "combinacion": "04-08",
+       "dividendo": "$ 11.950,00"
+      },
+      {
+       "apu": "TPL",
+       "hit": "03",
+       "combinacion": "09-04-08",
+       "dividendo": "$ 26.950,00"
+      },
+      {
+       "apu": "CTA",
+       "hit": "04",
+       "combinacion": "01-09-04-08",
+       "dividendo": "$ 270.400,00"
+      }
+     ],
      "fuente": "turfpremium"
     },
     {
