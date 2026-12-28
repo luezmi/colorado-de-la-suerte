@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-28 14:31",
+ "actualizado": "2026-12-28 15:22",
  "hipodromos": {
   "San Isidro": null,
   "Palermo": {
@@ -306,11 +306,19 @@
      "nro": 3,
      "hora": "14:15",
      "premio": "DANDY VAN",
-     "estado": "PROGRAMADA",
+     "estado": "RESULTADO_OFICIAL",
      "distancia": 1400,
-     "llegada": [],
+     "llegada": [
+      {
+       "puesto": 1,
+       "mandil": "4",
+       "caballo": "Model Prize",
+       "jockey": "Torres Esteban Emanuel"
+      }
+     ],
      "dividendos": [],
-     "extracto": []
+     "extracto": [],
+     "fuente": "turfpremium"
     },
     {
      "nro": 4,
