@@ -1525,6 +1525,103 @@
  ],
  "Quini 6": [
   {
+   "sorteo": "3438",
+   "fecha": "2026-12-27",
+   "modalidades": {
+    "Tradicional": [
+     "02",
+     "20",
+     "24",
+     "28",
+     "32",
+     "39"
+    ],
+    "La Segunda": [
+     "01",
+     "09",
+     "17",
+     "31",
+     "32",
+     "37"
+    ],
+    "Revancha": [
+     "11",
+     "14",
+     "15",
+     "16",
+     "34",
+     "45"
+    ],
+    "Siempre Sale": [
+     "03",
+     "09",
+     "18",
+     "26",
+     "36",
+     "44"
+    ]
+   },
+   "resultado": "Tradicional: VACANTE; La Segunda: VACANTE; Revancha: VACANTE; Siempre Sale: 62 ganadores (5 aciertos)",
+   "fuente": "https://www.tujugada.com.ar/quini6.asp",
+   "premios": {
+    "Tradicional": [
+     [
+      "6 aciertos",
+      "VACANTE",
+      "$4.509.831.942"
+     ],
+     [
+      "5 aciertos",
+      "29 ganadores",
+      "$1.816.126 c/u"
+     ],
+     [
+      "4 aciertos",
+      "1.564 ganadores",
+      "$10.102 c/u"
+     ]
+    ],
+    "La Segunda": [
+     [
+      "6 aciertos",
+      "VACANTE",
+      "$3.078.649.098"
+     ],
+     [
+      "5 aciertos",
+      "14 ganadores",
+      "$3.761.976 c/u"
+     ],
+     [
+      "4 aciertos",
+      "1.681 ganadores",
+      "$9.399 c/u"
+     ]
+    ],
+    "Revancha": [
+     [
+      "6 aciertos",
+      "VACANTE",
+      "$800.000.000"
+     ]
+    ],
+    "Siempre Sale": [
+     [
+      "5 aciertos",
+      "62 ganadores",
+      "$7.610.723 c/u"
+     ]
+    ],
+    "Pozo Extra": [
+     [
+      "Ganadores",
+      "1.827",
+      "$109.469 c/u"
+     ]
+    ]
+   }
+  },
+  {
    "sorteo": "3437",
    "fecha": "2026-12-23",
    "modalidades": {
@@ -2396,106 +2493,56 @@
      ]
     ]
    }
-  },
+  }
+ ],
+ "Brinco": [
   {
-   "sorteo": "3428",
-   "fecha": "2026-11-22",
+   "sorteo": "1386",
+   "fecha": "2026-12-27",
    "modalidades": {
     "Tradicional": [
-     "03",
-     "04",
-     "10",
-     "18",
-     "20",
-     "36"
-    ],
-    "La Segunda": [
-     "03",
-     "16",
-     "17",
-     "19",
-     "26",
-     "37"
-    ],
-    "Revancha": [
+     "00",
      "05",
-     "15",
-     "18",
-     "25",
-     "41",
-     "42"
-    ],
-    "Siempre Sale": [
-     "07",
-     "17",
-     "22",
-     "28",
-     "31",
-     "34"
+     "10",
+     "11",
+     "12",
+     "33"
     ]
    },
-   "resultado": "Tradicional: VACANTE; Siempre Sale: 52 (5 aciertos) ganadores",
-   "fuente": "https://www.tujugada.com.ar/quini6.asp?sorteo=3428 + https://www.quini-6-resultados.com.ar/quini6/sorteo-3428-del-dia-22-11-2026.htm",
+   "resultado": "VACANTE",
+   "fuente": "https://www.tujugada.com.ar/brinco.asp",
    "premios": {
     "Tradicional": [
      [
       "6 aciertos",
       "VACANTE",
-      "$1.219.126.180"
+      "$988.106.206"
      ],
      [
       "5 aciertos",
-      "54 ganadores",
-      "$1.002.611 c/u"
+      "6 ganadores",
+      "$1.126.711 c/u"
      ],
      [
       "4 aciertos",
-      "2.084 ganadores",
-      "$7.793 c/u"
+      "295 ganadores",
+      "$7.562 c/u"
+     ],
+     [
+      "3 aciertos",
+      "4.953 ganadores",
+      "$1.500 c/u"
      ]
     ],
-    "La Segunda": [
-     [
-      "6 aciertos",
-      "VACANTE",
-      "$1.100.000.000"
-     ],
-     [
-      "5 aciertos",
-      "33 ganadores",
-      "$1.640.636 c/u"
-     ],
+    "Junior": [
      [
       "4 aciertos",
-      "1.727 ganadores",
-      "$9.404 c/u"
-     ]
-    ],
-    "Revancha": [
-     [
-      "6 aciertos",
-      "VACANTE",
-      "$3.712.789.051"
-     ]
-    ],
-    "Siempre Sale": [
-     [
-      "5 aciertos",
-      "52 ganadores",
-      "$9.341.050 c/u"
-     ]
-    ],
-    "Pozo Extra": [
-     [
-      "Ganadores",
-      "1.099",
-      "$181.983 c/u"
+      "216 ganadores",
+      "$156.438 c/u"
      ]
     ]
    }
-  }
- ],
- "Brinco": [
+  },
   {
    "sorteo": "1385",
    "fecha": "2026-12-20",
@@ -2918,56 +2965,65 @@
      ]
     ]
    }
-  },
-  {
-   "sorteo": "1376",
-   "fecha": "2026-10-18",
-   "modalidades": {
-    "Tradicional": [
-     "07",
-     "22",
-     "26",
-     "33",
-     "34",
-     "39"
-    ]
-   },
-   "resultado": "VACANTE",
-   "fuente": "https://www.tujugada.com.ar/brinco.asp?sorteo=1376 + https://www.lanacion.com.ar/loterias/brinco/resultados-del-brinco-de-hoy-18-de-octubre-nid18102026/",
-   "premios": {
-    "Tradicional": [
-     [
-      "6 aciertos",
-      "VACANTE",
-      "$531.408.765"
-     ],
-     [
-      "5 aciertos",
-      "5 ganadores",
-      "$1.313.150 c/u"
-     ],
-     [
-      "4 aciertos",
-      "347 ganadores",
-      "$6.244 c/u"
-     ],
-     [
-      "3 aciertos",
-      "5.556 ganadores",
-      "$1.500 c/u"
-     ]
-    ],
-    "Junior": [
-     [
-      "5 aciertos",
-      "13 ganadores",
-      "$2.524.497 c/u"
-     ]
-    ]
-   }
   }
  ],
  "Telekino": [
+  {
+   "sorteo": "2460",
+   "fecha": "2026-12-27",
+   "modalidades": {
+    "Números": [
+     "01",
+     "02",
+     "03",
+     "06",
+     "07",
+     "08",
+     "10",
+     "11",
+     "12",
+     "13",
+     "14",
+     "16",
+     "17",
+     "21",
+     "24"
+    ]
+   },
+   "resultado": "15 aciertos: VACANTE",
+   "fuente": "https://www.tujugada.com.ar/telekino.asp",
+   "premios": {
+    "Telekino": [
+     [
+      "15 aciertos",
+      "VACANTE",
+      "$1.300.660.624"
+     ],
+     [
+      "14 aciertos",
+      "14 ganadores",
+      "$1.256.123 c/u"
+     ],
+     [
+      "13 aciertos",
+      "604 ganadores",
+      "$87.885 c/u"
+     ],
+     [
+      "12 aciertos",
+      "7.258 ganadores",
+      "$25.081 c/u"
+     ]
+    ],
+    "Rekino": [
+     [
+      "14 aciertos",
+      "18 ganadores",
+      "$361.846 c/u"
+     ]
+    ]
+   }
+  },
   {
    "sorteo": "2459",
    "fecha": "2026-12-20",
@@ -3461,62 +3517,6 @@
       "12 aciertos",
       "7.154 ganadores",
       "$19.161 c/u"
-     ]
-    ],
-    "Rekino": [
-     [
-      "14 aciertos",
-      "28 ganadores",
-      "$194.115 c/u"
-     ]
-    ]
-   }
-  },
-  {
-   "sorteo": "2450",
-   "fecha": "2026-10-18",
-   "modalidades": {
-    "Números": [
-     "01",
-     "02",
-     "03",
-     "04",
-     "05",
-     "06",
-     "07",
-     "11",
-     "13",
-     "14",
-     "15",
-     "16",
-     "18",
-     "21",
-     "22"
-    ]
-   },
-   "resultado": "15 aciertos: VACANTE",
-   "fuente": "https://www.tujugada.com.ar/telekino.asp?sorteo=2450 + https://www.lanacion.com.ar/loterias/telekino/resultados-del-telekino-de-hoy-18-de-octubre-nid18102026/ (números; resultado 15 aciertos solo tujugada)",
-   "premios": {
-    "Telekino": [
-     [
-      "15 aciertos",
-      "VACANTE",
-      "$312.829.406"
-     ],
-     [
-      "14 aciertos",
-      "26 ganadores",
-      "$662.982 c/u"
-     ],
-     [
-      "13 aciertos",
-      "639 ganadores",
-      "$81.426 c/u"
-     ],
-     [
-      "12 aciertos",
-      "7.042 ganadores",
-      "$25.339 c/u"
      ]
     ],
     "Rekino": [
