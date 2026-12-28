@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-28 16:25",
+ "actualizado": "2026-12-28 16:40",
  "hipodromos": {
   "San Isidro": null,
   "Palermo": {
@@ -863,11 +863,49 @@
      "nro": 6,
      "hora": "15:45",
      "premio": "SETEADO JOY",
-     "estado": "PROGRAMADA",
+     "estado": "RESULTADO_OFICIAL",
      "distancia": 1200,
-     "llegada": [],
+     "llegada": [
+      {
+       "puesto": 1,
+       "mandil": "10",
+       "caballo": "Criminal",
+       "jockey": "Siniani Emiliano Fabrizio"
+      },
+      {
+       "puesto": 2,
+       "mandil": "9",
+       "caballo": "El Gran Augusto",
+       "jockey": "Weisheim Enrique Carlos Eduardo"
+      },
+      {
+       "puesto": 3,
+       "mandil": "6",
+       "caballo": "Marc Amazon",
+       "jockey": "Larrea Frutos Thiago Ever"
+      },
+      {
+       "puesto": 4,
+       "mandil": "7",
+       "caballo": "Tanguero",
+       "jockey": "Gil Santino"
+      },
+      {
+       "puesto": 5,
+       "mandil": "1",
+       "caballo": "Pra Kash",
+       "jockey": "Paoloni Juan Pablo"
+      },
+      {
+       "puesto": 6,
+       "mandil": "11",
+       "caballo": "Que Glorioso",
+       "jockey": "Acuña Leo Nicolás"
+      }
+     ],
      "dividendos": [],
-     "extracto": []
+     "extracto": [],
+     "fuente": "turfpremium"
     },
     {
      "nro": 7,
