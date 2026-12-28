@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-28 20:44",
+ "actualizado": "2026-12-28 20:45",
  "hipodromos": {
   "San Isidro": null,
   "Palermo": {
@@ -2468,6 +2468,18 @@
        "mandil": "5",
        "caballo": "Best Ash",
        "jockey": "Villagra Juan Cruz"
+      },
+      {
+       "puesto": 5,
+       "mandil": "7",
+       "caballo": "True For Sale",
+       "jockey": "Larrea Frutos Thiago Ever"
+      },
+      {
+       "puesto": 6,
+       "mandil": "4",
+       "caballo": "No Me Acuerdo",
+       "jockey": "Aguirre Ramón Ariel"
       }
      ],
      "dividendos": [],
