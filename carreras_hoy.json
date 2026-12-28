@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-28 15:44",
+ "actualizado": "2026-12-28 15:48",
  "hipodromos": {
   "San Isidro": null,
   "Palermo": {
@@ -485,11 +485,49 @@
      "nro": 4,
      "hora": "14:45",
      "premio": "ACTEON",
-     "estado": "PROGRAMADA",
+     "estado": "RESULTADO_OFICIAL",
      "distancia": 1600,
-     "llegada": [],
+     "llegada": [
+      {
+       "puesto": 1,
+       "mandil": "1",
+       "caballo": "Thunder Bomb",
+       "jockey": "Carrizo Pablo Damián"
+      },
+      {
+       "puesto": 2,
+       "mandil": "11",
+       "caballo": "Tu Mar",
+       "jockey": "Villagra Juan Cruz"
+      },
+      {
+       "puesto": 3,
+       "mandil": "6",
+       "caballo": "Sam Daddy",
+       "jockey": "Villaruel Mauricio Emanuel"
+      },
+      {
+       "puesto": 4,
+       "mandil": "2",
+       "caballo": "Robert Hit",
+       "jockey": "Larrea Frutos Thiago Ever"
+      },
+      {
+       "puesto": 5,
+       "mandil": "9",
+       "caballo": "Hola Teacher",
+       "jockey": "Torres Esteban Emanuel"
+      },
+      {
+       "puesto": 6,
+       "mandil": "5",
+       "caballo": "Don Chimi",
+       "jockey": "Cabrera Aníbal José"
+      }
+     ],
      "dividendos": [],
-     "extracto": []
+     "extracto": [],
+     "fuente": "turfpremium"
     },
     {
      "nro": 5,
