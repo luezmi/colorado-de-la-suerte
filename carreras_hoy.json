@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-28 16:17",
+ "actualizado": "2026-12-28 16:21",
  "hipodromos": {
   "San Isidro": null,
   "Palermo": {
@@ -754,8 +754,87 @@
        "jockey": "Sosa Miguel Ángel Omar"
       }
      ],
-     "dividendos": [],
-     "extracto": [],
+     "dividendos": [
+      {
+       "apuesta": "Ganador",
+       "mandil": "7",
+       "dividendo": "5.15"
+      },
+      {
+       "apuesta": "Segundo",
+       "mandil": "7",
+       "dividendo": "2.75"
+      },
+      {
+       "apuesta": "Segundo",
+       "mandil": "9",
+       "dividendo": "3.00"
+      },
+      {
+       "apuesta": "Exacta",
+       "mandil": "7/9",
+       "dividendo": "45300.00"
+      },
+      {
+       "apuesta": "Trifecta",
+       "mandil": "7/9/8",
+       "dividendo": "236200.00"
+      },
+      {
+       "apuesta": "Doble",
+       "mandil": "1/7",
+       "dividendo": "22900.00"
+      },
+      {
+       "apuesta": "Doble Place",
+       "mandil": "1/9",
+       "dividendo": "3050.00"
+      }
+     ],
+     "extracto": [
+      {
+       "apu": "GAN",
+       "hit": "01",
+       "combinacion": "07",
+       "dividendo": "$ 5,15"
+      },
+      {
+       "apu": "SEG",
+       "hit": "01",
+       "combinacion": "07",
+       "dividendo": "$ 2,75"
+      },
+      {
+       "apu": "",
+       "hit": "01",
+       "combinacion": "09",
+       "dividendo": "$ 3,00"
+      },
+      {
+       "apu": "EXA",
+       "hit": "02",
+       "combinacion": "07-09",
+       "dividendo": "$ 45.300,00"
+      },
+      {
+       "apu": "TRI",
+       "hit": "03",
+       "combinacion": "07-09-08",
+       "dividendo": "$ 236.200,00"
+      },
+      {
+       "apu": "DBL",
+       "hit": "02",
+       "combinacion": "01-09",
+       "dividendo": "$ 3.050,00"
+      },
+      {
+       "apu": "",
+       "hit": "02",
+       "combinacion": "01-07",
+       "dividendo": "$ 22.900,00"
+      }
+     ],
      "fuente": "turfpremium"
     },
     {
