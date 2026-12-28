@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-28 18:30",
+ "actualizado": "2026-12-28 18:39",
  "hipodromos": {
   "San Isidro": null,
   "Palermo": {
@@ -1636,6 +1636,48 @@
        "mandil": "5",
        "caballo": "Amiguita Botona",
        "jockey": "Rivarola Juan Cruz"
+      },
+      {
+       "puesto": 6,
+       "mandil": "10",
+       "caballo": "Copa De Tequila",
+       "jockey": "Larrea Frutos Thiago Ever"
+      },
+      {
+       "puesto": 7,
+       "mandil": "4",
+       "caballo": "The Great Clette",
+       "jockey": "Baez Tomas Daniel"
+      },
+      {
+       "puesto": 8,
+       "mandil": "9",
+       "caballo": "Gazul",
+       "jockey": "Delli Quadri Matías Humberto"
+      },
+      {
+       "puesto": 9,
+       "mandil": "6",
+       "caballo": "Tan Ingrata",
+       "jockey": "Chaves Urbano José"
+      },
+      {
+       "puesto": 10,
+       "mandil": "11",
+       "caballo": "Tontas Cartas",
+       "jockey": "Paoloni Juan Pablo"
+      },
+      {
+       "puesto": 11,
+       "mandil": "8",
+       "caballo": "Sinestesia",
+       "jockey": "Weisheim Enrique Carlos Eduardo"
+      },
+      {
+       "puesto": 12,
+       "mandil": "2",
+       "caballo": "Stracciatella",
+       "jockey": "Machado Maximiliano Hernán"
       }
      ],
      "dividendos": [],
