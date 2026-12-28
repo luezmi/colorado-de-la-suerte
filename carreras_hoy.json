@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-28 17:39",
+ "actualizado": "2026-12-28 17:42",
  "hipodromos": {
   "San Isidro": null,
   "Palermo": {
@@ -1270,21 +1270,21 @@
      "llegada": [
       {
        "puesto": 1,
-       "mandil": "6",
-       "caballo": "Relojeame",
-       "jockey": "Sosa Miguel Ángel Omar"
-      },
-      {
-       "puesto": 2,
        "mandil": "10",
        "caballo": "El Alebrije",
        "jockey": "Paoloni Juan Pablo"
       },
       {
-       "puesto": 3,
+       "puesto": 2,
        "mandil": "9",
        "caballo": "First Amigo",
        "jockey": "Borda Gonzalo Damián"
+      },
+      {
+       "puesto": 3,
+       "mandil": "6",
+       "caballo": "Relojeame",
+       "jockey": "Sosa Miguel Ángel Omar"
       },
       {
        "puesto": 4,
