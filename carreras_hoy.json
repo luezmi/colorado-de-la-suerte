@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-28 18:15",
+ "actualizado": "2026-12-28 18:30",
  "hipodromos": {
   "San Isidro": null,
   "Palermo": {
@@ -1604,11 +1604,43 @@
      "nro": 10,
      "hora": "17:45",
      "premio": "EL MEJOR RECUERDO",
-     "estado": "PROGRAMADA",
+     "estado": "RESULTADO_OFICIAL",
      "distancia": 900,
-     "llegada": [],
+     "llegada": [
+      {
+       "puesto": 1,
+       "mandil": "12",
+       "caballo": "Princesa De Gales",
+       "jockey": "Monasterolo Iván Eduardo"
+      },
+      {
+       "puesto": 2,
+       "mandil": "1",
+       "caballo": "The Great Cursi",
+       "jockey": "Arias Daniel Eduardo"
+      },
+      {
+       "puesto": 3,
+       "mandil": "7",
+       "caballo": "Yashka",
+       "jockey": "Pereyra William"
+      },
+      {
+       "puesto": 4,
+       "mandil": "3",
+       "caballo": "Full Marsellesa",
+       "jockey": "Borda Gonzalo Damián"
+      },
+      {
+       "puesto": 5,
+       "mandil": "5",
+       "caballo": "Amiguita Botona",
+       "jockey": "Rivarola Juan Cruz"
+      }
+     ],
      "dividendos": [],
-     "extracto": []
+     "extracto": [],
+     "fuente": "turfpremium"
     },
     {
      "nro": 11,
