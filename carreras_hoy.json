@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-28 16:40",
+ "actualizado": "2026-12-28 16:41",
  "hipodromos": {
   "San Isidro": null,
   "Palermo": {
@@ -901,6 +901,30 @@
        "mandil": "11",
        "caballo": "Que Glorioso",
        "jockey": "Acuña Leo Nicolás"
+      },
+      {
+       "puesto": 7,
+       "mandil": "8",
+       "caballo": "Hito Historico",
+       "jockey": "Lencinas Darío Ezequiel"
+      },
+      {
+       "puesto": 8,
+       "mandil": "3",
+       "caballo": "El Aguara Guazu",
+       "jockey": "Villagra Juan Cruz"
+      },
+      {
+       "puesto": 9,
+       "mandil": "5",
+       "caballo": "Amiguito Maipuense",
+       "jockey": "Carrizo Pablo Damián"
+      },
+      {
+       "puesto": 10,
+       "mandil": "4",
+       "caballo": "Negro Oscar",
+       "jockey": "Cardozo Diego Nicolás"
       }
      ],
      "dividendos": [],
