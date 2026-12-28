@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-28 17:17",
+ "actualizado": "2026-12-28 17:19",
  "hipodromos": {
   "San Isidro": null,
   "Palermo": {
@@ -1131,6 +1131,18 @@
        "mandil": "7",
        "caballo": "What A Warrior",
        "jockey": "Jeréz Raúl Alberto"
+      },
+      {
+       "puesto": 9,
+       "mandil": "11",
+       "caballo": "Tramontana Day",
+       "jockey": "Valle Martín Javier"
+      },
+      {
+       "puesto": 10,
+       "mandil": "4",
+       "caballo": "Miss Word",
+       "jockey": "Acuña Leo Nicolás"
       }
      ],
      "dividendos": [
