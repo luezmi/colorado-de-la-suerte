@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-28 13:56",
+ "actualizado": "2026-12-28 14:03",
  "hipodromos": {
   "San Isidro": null,
   "Palermo": {
@@ -157,19 +157,149 @@
       },
       {
        "puesto": 6,
+       "mandil": "4",
+       "caballo": "Pura Victoria",
+       "jockey": "Peralta Jorge Luis"
+      },
+      {
+       "puesto": 7,
        "mandil": "9",
        "caballo": "Hi Koll",
        "jockey": "Schneider María Eugenia"
       },
       {
-       "puesto": 7,
-       "mandil": "4",
-       "caballo": "Pura Victoria",
-       "jockey": "Peralta Jorge Luis"
+       "puesto": 8,
+       "mandil": "6",
+       "caballo": "Ladybug",
+       "jockey": "Cardozo Diego Nicolás"
+      },
+      {
+       "puesto": 9,
+       "mandil": "10",
+       "caballo": "Desde Viña",
+       "jockey": "Larrea Frutos Thiago Ever"
+      },
+      {
+       "puesto": 10,
+       "mandil": "5",
+       "caballo": "Cut Itza",
+       "jockey": "Weisheim Enrique Carlos Eduardo"
       }
      ],
-     "dividendos": [],
-     "extracto": [],
+     "dividendos": [
+      {
+       "apuesta": "Ganador",
+       "mandil": "2",
+       "dividendo": "15.45"
+      },
+      {
+       "apuesta": "Segundo",
+       "mandil": "2",
+       "dividendo": "5.40"
+      },
+      {
+       "apuesta": "Segundo",
+       "mandil": "3",
+       "dividendo": "2.25"
+      },
+      {
+       "apuesta": "Tercero",
+       "mandil": "2",
+       "dividendo": "3.10"
+      },
+      {
+       "apuesta": "Tercero",
+       "mandil": "3",
+       "dividendo": "2.05"
+      },
+      {
+       "apuesta": "Tercero",
+       "mandil": "1",
+       "dividendo": "2.05"
+      },
+      {
+       "apuesta": "Imperfecta",
+       "mandil": "2/3",
+       "dividendo": "15100.00"
+      },
+      {
+       "apuesta": "Cuatrifecta",
+       "mandil": "2/3/1/7",
+       "dividendo": "380650.00"
+      },
+      {
+       "apuesta": "Doble",
+       "mandil": "2/2",
+       "dividendo": "36850.00"
+      },
+      {
+       "apuesta": "Doble Place",
+       "mandil": "2/3",
+       "dividendo": "1550.00"
+      }
+     ],
+     "extracto": [
+      {
+       "apu": "GAN",
+       "hit": "01",
+       "combinacion": "02",
+       "dividendo": "$ 15,45"
+      },
+      {
+       "apu": "SEG",
+       "hit": "01",
+       "combinacion": "02",
+       "dividendo": "$ 5,40"
+      },
+      {
+       "apu": "",
+       "hit": "01",
+       "combinacion": "03",
+       "dividendo": "$ 2,25"
+      },
+      {
+       "apu": "TER",
+       "hit": "01",
+       "combinacion": "02",
+       "dividendo": "$ 3,10"
+      },
+      {
+       "apu": "",
+       "hit": "01",
+       "combinacion": "03",
+       "dividendo": "$ 2,05"
+      },
+      {
+       "apu": "",
+       "hit": "01",
+       "combinacion": "01",
+       "dividendo": "$ 2,05"
+      },
+      {
+       "apu": "IMP",
+       "hit": "02",
+       "combinacion": "02-03",
+       "dividendo": "$ 15.100,00"
+      },
+      {
+       "apu": "CUA",
+       "hit": "04",
+       "combinacion": "02-03-01-07",
+       "dividendo": "$ 380.650,00"
+      },
+      {
+       "apu": "DBL",
+       "hit": "02",
+       "combinacion": "02-03",
+       "dividendo": "$ 1.550,00"
+      },
+      {
+       "apu": "",
+       "hit": "02",
+       "combinacion": "02-02",
+       "dividendo": "$ 36.850,00"
+      }
+     ],
      "fuente": "turfpremium"
     },
     {
