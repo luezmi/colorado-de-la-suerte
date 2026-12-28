@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-28 17:59",
+ "actualizado": "2026-12-28 18:04",
  "hipodromos": {
   "San Isidro": null,
   "Palermo": {
@@ -1471,11 +1471,55 @@
      "nro": 9,
      "hora": "17:15",
      "premio": "FRAZIER (BRZ)",
-     "estado": "PROGRAMADA",
+     "estado": "RESULTADO_OFICIAL",
      "distancia": 1200,
-     "llegada": [],
+     "llegada": [
+      {
+       "puesto": 1,
+       "mandil": "6",
+       "caballo": "Froom",
+       "jockey": "Sosa Miguel Ángel Omar"
+      },
+      {
+       "puesto": 2,
+       "mandil": "7",
+       "caballo": "Nonno Blue",
+       "jockey": "Torres Esteban Emanuel"
+      },
+      {
+       "puesto": 3,
+       "mandil": "1",
+       "caballo": "Instituto",
+       "jockey": "Peralta Jorge Luis"
+      },
+      {
+       "puesto": 4,
+       "mandil": "5",
+       "caballo": "Amiguito Caminante",
+       "jockey": "Velázquez Cristian Ernesto"
+      },
+      {
+       "puesto": 5,
+       "mandil": "2",
+       "caballo": "Fantastic Island",
+       "jockey": "Sánchez Alejandro Exequiel"
+      },
+      {
+       "puesto": 6,
+       "mandil": "4",
+       "caballo": "Horse Real",
+       "jockey": "Cuellar César Leonor"
+      },
+      {
+       "puesto": 7,
+       "mandil": "3",
+       "caballo": "El Gran Pololo",
+       "jockey": "Cardozo Diego Nicolás"
+      }
+     ],
      "dividendos": [],
-     "extracto": []
+     "extracto": [],
+     "fuente": "turfpremium"
     },
     {
      "nro": 10,
