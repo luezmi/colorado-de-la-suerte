@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-28 20:45",
+ "actualizado": "2026-12-28 20:46",
  "hipodromos": {
   "San Isidro": null,
   "Palermo": {
@@ -2480,6 +2480,18 @@
        "mandil": "4",
        "caballo": "No Me Acuerdo",
        "jockey": "Aguirre Ramón Ariel"
+      },
+      {
+       "puesto": 7,
+       "mandil": "9",
+       "caballo": "Excellent Champ",
+       "jockey": "Guida Lucas"
+      },
+      {
+       "puesto": 8,
+       "mandil": "6",
+       "caballo": "Nikolai D",
+       "jockey": "Calvente Gustavo Emiliano"
       }
      ],
      "dividendos": [],
