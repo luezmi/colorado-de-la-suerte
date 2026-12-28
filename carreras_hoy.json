@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-28 15:48",
+ "actualizado": "2026-12-28 15:49",
  "hipodromos": {
   "San Isidro": null,
   "Palermo": {
@@ -523,6 +523,36 @@
        "mandil": "5",
        "caballo": "Don Chimi",
        "jockey": "Cabrera Aníbal José"
+      },
+      {
+       "puesto": 7,
+       "mandil": "4",
+       "caballo": "Sarkany",
+       "jockey": "Moreyra Wilson Rosario"
+      },
+      {
+       "puesto": 8,
+       "mandil": "7",
+       "caballo": "Uncle Cat",
+       "jockey": "Barrueco Ramiro Rodolfo"
+      },
+      {
+       "puesto": 9,
+       "mandil": "3",
+       "caballo": "Hermes Ride",
+       "jockey": "Paoloni Juan Pablo"
+      },
+      {
+       "puesto": 10,
+       "mandil": "10",
+       "caballo": "Glorioso Gem",
+       "jockey": "Acuña Leo Nicolás"
+      },
+      {
+       "puesto": 11,
+       "mandil": "8",
+       "caballo": "Rei De Copas (Brz)",
+       "jockey": "Pereyra William"
       }
      ],
      "dividendos": [],
