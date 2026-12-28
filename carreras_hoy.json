@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-28 16:48",
+ "actualizado": "2026-12-28 16:50",
  "hipodromos": {
   "San Isidro": null,
   "Palermo": {
@@ -978,12 +978,7 @@
       {
        "apuesta": "Cuatrifecta",
        "mandil": "10/9/6/7",
-       "dividendo": "946975.00"
-      },
-      {
-       "apuesta": "Doble",
-       "mandil": "7/10",
-       "dividendo": "40300.00"
+       "dividendo": "846975.00"
       },
       {
        "apuesta": "Doble Place",
@@ -991,13 +986,18 @@
        "dividendo": "3350.00"
       },
       {
+       "apuesta": "Doble",
+       "mandil": "7/10",
+       "dividendo": "40300.00"
+      },
+      {
        "apuesta": "Triplo",
-       "mandil": "1/7/10",
+       "mandil": "1,12,13/7/10",
        "dividendo": "666650.00"
       },
       {
        "apuesta": "Cuaterna",
-       "mandil": "4/1/7/10",
+       "mandil": "4/1,12,13/7/10",
        "dividendo": "2777550.00"
       }
      ],
@@ -1048,7 +1048,7 @@
        "apu": "CUA",
        "hit": "04",
        "combinacion": "10-09-06-07",
-       "dividendo": "$ 946.975,00"
+       "dividendo": "$ 846.975,00"
       },
       {
        "apu": "DBL",
@@ -1065,17 +1065,17 @@
       {
        "apu": "TPL",
        "hit": "03",
-       "combinacion": "01-07-10",
+       "combinacion": "01,12,13-07-10",
        "dividendo": "$ 666.650,00"
       },
       {
        "apu": "CTA",
        "hit": "04",
-       "combinacion": "04-01-07-10",
+       "combinacion": "04-01,12,13-07-10",
        "dividendo": "$ 2.777.550,00"
       }
      ],
-     "fuente": "turfpremium"
+     "fuente": "oficial"
     },
     {
      "nro": 7,
