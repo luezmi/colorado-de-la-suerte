@@ -1253,7 +1253,7 @@ else{window.open("https://www.mercadopago.com.ar/","_blank")}return false}
             <p class="x-past" id="q-past" hidden><span class="chip chip--solid" id="q-past-label"></span><button type="button" class="x-histback" id="q-today">Volver a hoy</button></p>
             <div class="x-signscroll">
               <div class="x-sign" id="q-sign">
-                <img src="cartel_cabezas_sitio.jpg?v=2812M" width="1376" height="849" alt="Cartel de la agencia con las cabezas del día del lunes 28/12/2026" data-fecha="" />
+                <img src="cartel_cabezas_sitio.jpg?v=1798491966" width="1376" height="849" alt="Cartel de la agencia con las cabezas del día del lunes 28/12/2026" data-fecha="" />
                 <img src="cartel_2026-12-26.jpg?v=20261228a1250" width="1376" height="849" alt="Cartel de la agencia con las cabezas del sábado 26/12/2026" data-fecha="2026-12-26" loading="lazy" hidden />
                 <img src="cartel_2026-12-24.jpg?v=20261228a1250" width="1376" height="849" alt="Cartel de la agencia con las cabezas del jueves 24/12/2026" data-fecha="2026-12-24" loading="lazy" hidden />
                 <img src="cartel_2026-12-23.jpg?v=20261228a1250" width="1376" height="849" alt="Cartel de la agencia con las cabezas del miércoles 23/12/2026" data-fecha="2026-12-23" loading="lazy" hidden />
@@ -1710,7 +1710,7 @@ else{window.open("https://www.mercadopago.com.ar/","_blank")}return false}
             "7642"
           ],
           "Vespertina": [
-            "",
+            "4238",
             "",
             "",
             "",
@@ -1800,7 +1800,7 @@ else{window.open("https://www.mercadopago.com.ar/","_blank")}return false}
             "2061"
           ],
           "Matutina": [
-            "",
+            "0093",
             "",
             "",
             "",
@@ -2136,7 +2136,7 @@ else{window.open("https://www.mercadopago.com.ar/","_blank")}return false}
             "0518"
           ],
           "Matutina": [
-            "",
+            "9730",
             "",
             "",
             "",
@@ -3489,7 +3489,7 @@ else{window.open("https://www.mercadopago.com.ar/","_blank")}return false}
       })();
     </script>
     <script type="application/json" id="x-carreras-data">{
- "actualizado": "2026-12-28 17:59",
+ "actualizado": "2026-12-28 18:04",
  "hipodromos": {
   "San Isidro": null,
   "Palermo": {
@@ -4961,11 +4961,55 @@ else{window.open("https://www.mercadopago.com.ar/","_blank")}return false}
      "nro": 9,
      "hora": "17:15",
      "premio": "FRAZIER (BRZ)",
-     "estado": "PROGRAMADA",
+     "estado": "RESULTADO_OFICIAL",
      "distancia": 1200,
-     "llegada": [],
+     "llegada": [
+      {
+       "puesto": 1,
+       "mandil": "6",
+       "caballo": "Froom",
+       "jockey": "Sosa Miguel Ángel Omar"
+      },
+      {
+       "puesto": 2,
+       "mandil": "7",
+       "caballo": "Nonno Blue",
+       "jockey": "Torres Esteban Emanuel"
+      },
+      {
+       "puesto": 3,
+       "mandil": "1",
+       "caballo": "Instituto",
+       "jockey": "Peralta Jorge Luis"
+      },
+      {
+       "puesto": 4,
+       "mandil": "5",
+       "caballo": "Amiguito Caminante",
+       "jockey": "Velázquez Cristian Ernesto"
+      },
+      {
+       "puesto": 5,
+       "mandil": "2",
+       "caballo": "Fantastic Island",
+       "jockey": "Sánchez Alejandro Exequiel"
+      },
+      {
+       "puesto": 6,
+       "mandil": "4",
+       "caballo": "Horse Real",
+       "jockey": "Cuellar César Leonor"
+      },
+      {
+       "puesto": 7,
+       "mandil": "3",
+       "caballo": "El Gran Pololo",
+       "jockey": "Cardozo Diego Nicolás"
+      }
+     ],
      "dividendos": [],
-     "extracto": []
+     "extracto": [],
+     "fuente": "turfpremium"
     },
     {
      "nro": 10,
