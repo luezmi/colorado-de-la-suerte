@@ -1246,14 +1246,14 @@ else{window.open("https://www.mercadopago.com.ar/","_blank")}return false}
           <div class="head">
             
             <h2>Las cabezas del día, en nuestro cartel.</h2>
-            <p class="head__sub x-updated">Actualizado: lunes 28/12/2026, 12:50</p>
+            <p class="head__sub x-updated">Actualizado: lunes 28/12/2026, 15:35</p>
           </div>
           <div>
             <p class="x-hint">Tocá un número para ver los 20 premios</p>
             <p class="x-past" id="q-past" hidden><span class="chip chip--solid" id="q-past-label"></span><button type="button" class="x-histback" id="q-today">Volver a hoy</button></p>
             <div class="x-signscroll">
               <div class="x-sign" id="q-sign">
-                <img src="cartel_cabezas_sitio.jpg?v=1798481378" width="1376" height="849" alt="Cartel de la agencia con las cabezas del día del lunes 28/12/2026" data-fecha="" />
+                <img src="cartel_cabezas_sitio.jpg?v=2812M" width="1376" height="849" alt="Cartel de la agencia con las cabezas del día del lunes 28/12/2026" data-fecha="" />
                 <img src="cartel_2026-12-26.jpg?v=20261228a1250" width="1376" height="849" alt="Cartel de la agencia con las cabezas del sábado 26/12/2026" data-fecha="2026-12-26" loading="lazy" hidden />
                 <img src="cartel_2026-12-24.jpg?v=20261228a1250" width="1376" height="849" alt="Cartel de la agencia con las cabezas del jueves 24/12/2026" data-fecha="2026-12-24" loading="lazy" hidden />
                 <img src="cartel_2026-12-23.jpg?v=20261228a1250" width="1376" height="849" alt="Cartel de la agencia con las cabezas del miércoles 23/12/2026" data-fecha="2026-12-23" loading="lazy" hidden />
@@ -1528,7 +1528,7 @@ else{window.open("https://www.mercadopago.com.ar/","_blank")}return false}
     <script>
       // Resultados de la quiniela: reemplazá estos números cada día (20 premios por sorteo, en orden).
       // Lunes 28/12/2026, 12:50: Previa completa; Primera completa salvo Santa Fe (1 premio) y Córdoba (sin datos). Arrays de 20 premios en orden; "" = premio sin dato (se muestra "—"); [] = sin datos.
-      var LETRAS_IMG = {"Previa": "CDHJ", "Primera": "QSTZ"};
+      var LETRAS_IMG = {"Previa": "CDHJ", "Primera": "QSTZ", "Matutina": "GLPY"};
     var RESULTADOS = {
         "Ciudad": {
           "Previa": [
@@ -1576,26 +1576,26 @@ else{window.open("https://www.mercadopago.com.ar/","_blank")}return false}
             "9435"
           ],
           "Matutina": [
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            ""
+            "4783",
+            "6610",
+            "8755",
+            "6462",
+            "9551",
+            "5245",
+            "7125",
+            "5335",
+            "4789",
+            "5245",
+            "5433",
+            "4947",
+            "7472",
+            "8286",
+            "6209",
+            "3651",
+            "7013",
+            "1360",
+            "6845",
+            "2865"
           ],
           "Vespertina": [
             "",
@@ -1689,25 +1689,25 @@ else{window.open("https://www.mercadopago.com.ar/","_blank")}return false}
           ],
           "Matutina": [
             "6104",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            ""
+            "4078",
+            "8448",
+            "0217",
+            "0614",
+            "5861",
+            "8206",
+            "0530",
+            "1691",
+            "3543",
+            "0352",
+            "1017",
+            "2108",
+            "5571",
+            "4446",
+            "6487",
+            "3404",
+            "2616",
+            "5268",
+            "7642"
           ],
           "Vespertina": [
             "",
@@ -1779,25 +1779,25 @@ else{window.open("https://www.mercadopago.com.ar/","_blank")}return false}
           ],
           "Primera": [
             "2234",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            ""
+            "5605",
+            "5092",
+            "9751",
+            "7728",
+            "3066",
+            "6462",
+            "8263",
+            "6671",
+            "9144",
+            "2380",
+            "2703",
+            "8160",
+            "9840",
+            "8237",
+            "7782",
+            "5061",
+            "5471",
+            "3609",
+            "2061"
           ],
           "Matutina": [
             "",
@@ -1878,6 +1878,7 @@ else{window.open("https://www.mercadopago.com.ar/","_blank")}return false}
             "5129",
             "6232",
             "8556",
+            "6812",
             "7617",
             "1806",
             "9682",
@@ -1885,53 +1886,52 @@ else{window.open("https://www.mercadopago.com.ar/","_blank")}return false}
             "5266",
             "4703",
             "1666",
-            "1666",
             "1448",
             "1374"
           ],
           "Primera": [
             "4794",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            ""
+            "5029",
+            "3068",
+            "5151",
+            "2868",
+            "2975",
+            "1669",
+            "5702",
+            "4956",
+            "6503",
+            "6048",
+            "8736",
+            "6326",
+            "1970",
+            "5527",
+            "0802",
+            "4491",
+            "6060",
+            "0777",
+            "3373"
           ],
           "Matutina": [
             "6987",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            ""
+            "3676",
+            "7037",
+            "5949",
+            "5363",
+            "0166",
+            "2186",
+            "4133",
+            "7888",
+            "3612",
+            "6826",
+            "8885",
+            "2284",
+            "9632",
+            "0282",
+            "1327",
+            "0273",
+            "5981",
+            "6325",
+            "2905"
           ],
           "Vespertina": [
             "",
@@ -2025,25 +2025,25 @@ else{window.open("https://www.mercadopago.com.ar/","_blank")}return false}
           ],
           "Matutina": [
             "8238",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            ""
+            "6083",
+            "3850",
+            "9764",
+            "1437",
+            "0335",
+            "2415",
+            "2141",
+            "2687",
+            "3859",
+            "3868",
+            "9677",
+            "2648",
+            "1283",
+            "0664",
+            "7758",
+            "5202",
+            "7869",
+            "4892",
+            "5269"
           ],
           "Vespertina": [
             "",
@@ -2248,26 +2248,26 @@ else{window.open("https://www.mercadopago.com.ar/","_blank")}return false}
             ""
           ],
           "Matutina": [
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            ""
+            "4475",
+            "4945",
+            "4956",
+            "4810",
+            "4311",
+            "4662",
+            "4301",
+            "4555",
+            "4010",
+            "4041",
+            "4746",
+            "4678",
+            "4390",
+            "4527",
+            "4035",
+            "4386",
+            "4099",
+            "4299",
+            "4133",
+            "4273"
           ],
           "Vespertina": [
             "",
@@ -3489,7 +3489,7 @@ else{window.open("https://www.mercadopago.com.ar/","_blank")}return false}
       })();
     </script>
     <script type="application/json" id="x-carreras-data">{
- "actualizado": "2026-12-28 14:31",
+ "actualizado": "2026-12-28 17:59",
  "hipodromos": {
   "San Isidro": null,
   "Palermo": {
@@ -3796,61 +3796,1166 @@ else{window.open("https://www.mercadopago.com.ar/","_blank")}return false}
      "nro": 3,
      "hora": "14:15",
      "premio": "DANDY VAN",
-     "estado": "PROGRAMADA",
+     "estado": "RESULTADO_OFICIAL",
      "distancia": 1400,
-     "llegada": [],
-     "dividendos": [],
-     "extracto": []
+     "llegada": [
+      {
+       "puesto": 1,
+       "mandil": "4",
+       "caballo": "Model Prize",
+       "jockey": "Torres Esteban Emanuel"
+      },
+      {
+       "puesto": 2,
+       "mandil": "3",
+       "caballo": "Braji",
+       "jockey": "Peralta Jorge Luis"
+      },
+      {
+       "puesto": 3,
+       "mandil": "5",
+       "caballo": "Ana De Armas",
+       "jockey": "Larrea Frutos Thiago Ever"
+      },
+      {
+       "puesto": 4,
+       "mandil": "6",
+       "caballo": "Manabita",
+       "jockey": "Siniani Emiliano Fabrizio"
+      },
+      {
+       "puesto": 5,
+       "mandil": "1",
+       "caballo": "Nakayama",
+       "jockey": "Veliz Jeremías Raúl"
+      },
+      {
+       "puesto": 6,
+       "mandil": "11",
+       "caballo": "Placida Campiona",
+       "jockey": "Valle Martín Javier"
+      },
+      {
+       "puesto": 7,
+       "mandil": "8",
+       "caballo": "Ilusora Boss",
+       "jockey": "Damelia Adan"
+      },
+      {
+       "puesto": 8,
+       "mandil": "9",
+       "caballo": "Gneisenau",
+       "jockey": "Borda Gonzalo Damián"
+      },
+      {
+       "puesto": 9,
+       "mandil": "10",
+       "caballo": "Biancu Beach",
+       "jockey": "Ortíz Jorge Marcelino"
+      },
+      {
+       "puesto": 10,
+       "mandil": "2",
+       "caballo": "Inside Deep",
+       "jockey": "Arce Darío"
+      },
+      {
+       "puesto": 11,
+       "mandil": "7",
+       "caballo": "Señora Maga",
+       "jockey": "Gil Santino"
+      }
+     ],
+     "dividendos": [
+      {
+       "apuesta": "Ganador",
+       "mandil": "4",
+       "dividendo": "15.55"
+      },
+      {
+       "apuesta": "Segundo",
+       "mandil": "4",
+       "dividendo": "7.55"
+      },
+      {
+       "apuesta": "Segundo",
+       "mandil": "3",
+       "dividendo": "3.25"
+      },
+      {
+       "apuesta": "Tercero",
+       "mandil": "4",
+       "dividendo": "3.05"
+      },
+      {
+       "apuesta": "Tercero",
+       "mandil": "3",
+       "dividendo": "1.95"
+      },
+      {
+       "apuesta": "Tercero",
+       "mandil": "5",
+       "dividendo": "1.80"
+      },
+      {
+       "apuesta": "Imperfecta",
+       "mandil": "3/4",
+       "dividendo": "56900.00"
+      },
+      {
+       "apuesta": "Doble Place",
+       "mandil": "2/3",
+       "dividendo": "24450.00"
+      },
+      {
+       "apuesta": "Doble",
+       "mandil": "2/4",
+       "dividendo": "76850.00"
+      }
+     ],
+     "extracto": [
+      {
+       "apu": "GAN",
+       "hit": "01",
+       "combinacion": "04",
+       "dividendo": "$ 15,55"
+      },
+      {
+       "apu": "SEG",
+       "hit": "01",
+       "combinacion": "04",
+       "dividendo": "$ 7,55"
+      },
+      {
+       "apu": "",
+       "hit": "01",
+       "combinacion": "03",
+       "dividendo": "$ 3,25"
+      },
+      {
+       "apu": "TER",
+       "hit": "01",
+       "combinacion": "04",
+       "dividendo": "$ 3,05"
+      },
+      {
+       "apu": "",
+       "hit": "01",
+       "combinacion": "03",
+       "dividendo": "$ 1,95"
+      },
+      {
+       "apu": "",
+       "hit": "01",
+       "combinacion": "05",
+       "dividendo": "$ 1,80"
+      },
+      {
+       "apu": "IMP",
+       "hit": "02",
+       "combinacion": "03-04",
+       "dividendo": "$ 56.900,00"
+      },
+      {
+       "apu": "DBL",
+       "hit": "02",
+       "combinacion": "02-03",
+       "dividendo": "$ 24.450,00"
+      },
+      {
+       "apu": "",
+       "hit": "02",
+       "combinacion": "02-04",
+       "dividendo": "$ 76.850,00"
+      }
+     ],
+     "fuente": "oficial"
     },
     {
      "nro": 4,
      "hora": "14:45",
      "premio": "ACTEON",
-     "estado": "PROGRAMADA",
+     "estado": "RESULTADO_OFICIAL",
      "distancia": 1600,
-     "llegada": [],
-     "dividendos": [],
-     "extracto": []
+     "llegada": [
+      {
+       "puesto": 1,
+       "mandil": "1",
+       "caballo": "Thunder Bomb",
+       "jockey": "Carrizo Pablo Damián"
+      },
+      {
+       "puesto": 2,
+       "mandil": "11",
+       "caballo": "Tu Mar",
+       "jockey": "Villagra Juan Cruz"
+      },
+      {
+       "puesto": 3,
+       "mandil": "6",
+       "caballo": "Sam Daddy",
+       "jockey": "Villaruel Mauricio Emanuel"
+      },
+      {
+       "puesto": 4,
+       "mandil": "2",
+       "caballo": "Robert Hit",
+       "jockey": "Larrea Frutos Thiago Ever"
+      },
+      {
+       "puesto": 5,
+       "mandil": "9",
+       "caballo": "Hola Teacher",
+       "jockey": "Torres Esteban Emanuel"
+      },
+      {
+       "puesto": 6,
+       "mandil": "5",
+       "caballo": "Don Chimi",
+       "jockey": "Cabrera Aníbal José"
+      },
+      {
+       "puesto": 7,
+       "mandil": "4",
+       "caballo": "Sarkany",
+       "jockey": "Moreyra Wilson Rosario"
+      },
+      {
+       "puesto": 8,
+       "mandil": "7",
+       "caballo": "Uncle Cat",
+       "jockey": "Barrueco Ramiro Rodolfo"
+      },
+      {
+       "puesto": 9,
+       "mandil": "3",
+       "caballo": "Hermes Ride",
+       "jockey": "Paoloni Juan Pablo"
+      },
+      {
+       "puesto": 10,
+       "mandil": "10",
+       "caballo": "Glorioso Gem",
+       "jockey": "Acuña Leo Nicolás"
+      },
+      {
+       "puesto": 11,
+       "mandil": "8",
+       "caballo": "Rei De Copas (Brz)",
+       "jockey": "Pereyra William"
+      }
+     ],
+     "dividendos": [
+      {
+       "apuesta": "Ganador",
+       "mandil": "1",
+       "dividendo": "1.85"
+      },
+      {
+       "apuesta": "Segundo",
+       "mandil": "1",
+       "dividendo": "1.30"
+      },
+      {
+       "apuesta": "Segundo",
+       "mandil": "11",
+       "dividendo": "1.35"
+      },
+      {
+       "apuesta": "Tercero",
+       "mandil": "1",
+       "dividendo": "1.20"
+      },
+      {
+       "apuesta": "Tercero",
+       "mandil": "11",
+       "dividendo": "1.25"
+      },
+      {
+       "apuesta": "Tercero",
+       "mandil": "6",
+       "dividendo": "2.70"
+      },
+      {
+       "apuesta": "Imperfecta",
+       "mandil": "1/11",
+       "dividendo": "4300.00"
+      },
+      {
+       "apuesta": "Cuatrifecta",
+       "mandil": "1/11/6/2",
+       "dividendo": "1140550.00"
+      },
+      {
+       "apuesta": "Doble Place",
+       "mandil": "4/11",
+       "dividendo": "7950.00"
+      },
+      {
+       "apuesta": "Doble",
+       "mandil": "4/1",
+       "dividendo": "19800.00"
+      },
+      {
+       "apuesta": "Doble",
+       "mandil": "4/12",
+       "dividendo": "19800.00"
+      },
+      {
+       "apuesta": "Doble",
+       "mandil": "4/13",
+       "dividendo": "19800.00"
+      },
+      {
+       "apuesta": "Cuaterna",
+       "mandil": "2/2/4/1,12,13",
+       "dividendo": "2740500.00"
+      }
+     ],
+     "extracto": [
+      {
+       "apu": "GAN",
+       "hit": "01",
+       "combinacion": "01",
+       "dividendo": "$ 1,85"
+      },
+      {
+       "apu": "SEG",
+       "hit": "01",
+       "combinacion": "01",
+       "dividendo": "$ 1,30"
+      },
+      {
+       "apu": "",
+       "hit": "01",
+       "combinacion": "11",
+       "dividendo": "$ 1,35"
+      },
+      {
+       "apu": "TER",
+       "hit": "01",
+       "combinacion": "01",
+       "dividendo": "$ 1,20"
+      },
+      {
+       "apu": "",
+       "hit": "01",
+       "combinacion": "11",
+       "dividendo": "$ 1,25"
+      },
+      {
+       "apu": "",
+       "hit": "01",
+       "combinacion": "06",
+       "dividendo": "$ 2,70"
+      },
+      {
+       "apu": "IMP",
+       "hit": "02",
+       "combinacion": "01-11",
+       "dividendo": "$ 4.300,00"
+      },
+      {
+       "apu": "CUA",
+       "hit": "04",
+       "combinacion": "01-11-06-02",
+       "dividendo": "$ 1.140.550,00"
+      },
+      {
+       "apu": "DBL",
+       "hit": "02",
+       "combinacion": "04-11",
+       "dividendo": "$ 7.950,00"
+      },
+      {
+       "apu": "",
+       "hit": "02",
+       "combinacion": "04-01",
+       "dividendo": "$ 19.800,00"
+      },
+      {
+       "apu": "",
+       "hit": "02",
+       "combinacion": "04-12",
+       "dividendo": "$ 19.800,00"
+      },
+      {
+       "apu": "",
+       "hit": "02",
+       "combinacion": "04-13",
+       "dividendo": "$ 19.800,00"
+      },
+      {
+       "apu": "CTA",
+       "hit": "04",
+       "combinacion": "02-02-04-01,12,13",
+       "dividendo": "$ 2.740.500,00"
+      }
+     ],
+     "fuente": "oficial"
     },
     {
      "nro": 5,
      "hora": "15:15",
      "premio": "SHAMPAIN",
-     "estado": "PROGRAMADA",
+     "estado": "RESULTADO_OFICIAL",
      "distancia": 1000,
-     "llegada": [],
-     "dividendos": [],
-     "extracto": []
+     "llegada": [
+      {
+       "puesto": 1,
+       "mandil": "7",
+       "caballo": "Windy Storm",
+       "jockey": "Larrea Frutos Thiago Ever"
+      },
+      {
+       "puesto": 2,
+       "mandil": "9",
+       "caballo": "El Abrojo",
+       "jockey": "Haller Exequiel Matías Alberto"
+      },
+      {
+       "puesto": 3,
+       "mandil": "8",
+       "caballo": "Klishco",
+       "jockey": "Mansilla Gonzalo Lautaro"
+      },
+      {
+       "puesto": 4,
+       "mandil": "6",
+       "caballo": "Mani Tuef",
+       "jockey": "Sediari Gabriel Alejandro"
+      },
+      {
+       "puesto": 5,
+       "mandil": "4",
+       "caballo": "Que Pretexto",
+       "jockey": "Schneider María Eugenia"
+      },
+      {
+       "puesto": 6,
+       "mandil": "1",
+       "caballo": "Ultra Fan",
+       "jockey": "Gil Santino"
+      },
+      {
+       "puesto": 7,
+       "mandil": "2",
+       "caballo": "Mambeando",
+       "jockey": "Sosa Miguel Ángel Omar"
+      }
+     ],
+     "dividendos": [
+      {
+       "apuesta": "Ganador",
+       "mandil": "7",
+       "dividendo": "5.15"
+      },
+      {
+       "apuesta": "Segundo",
+       "mandil": "7",
+       "dividendo": "2.75"
+      },
+      {
+       "apuesta": "Segundo",
+       "mandil": "9",
+       "dividendo": "3.00"
+      },
+      {
+       "apuesta": "Exacta",
+       "mandil": "7/9",
+       "dividendo": "45300.00"
+      },
+      {
+       "apuesta": "Trifecta",
+       "mandil": "7/9/8",
+       "dividendo": "236200.00"
+      },
+      {
+       "apuesta": "Doble Place",
+       "mandil": "1/9",
+       "dividendo": "3050.00"
+      },
+      {
+       "apuesta": "Doble Place",
+       "mandil": "13/9",
+       "dividendo": "3050.00"
+      },
+      {
+       "apuesta": "Doble",
+       "mandil": "1/7",
+       "dividendo": "22900.00"
+      },
+      {
+       "apuesta": "Doble",
+       "mandil": "13/7",
+       "dividendo": "22900.00"
+      }
+     ],
+     "extracto": [
+      {
+       "apu": "GAN",
+       "hit": "01",
+       "combinacion": "07",
+       "dividendo": "$ 5,15"
+      },
+      {
+       "apu": "SEG",
+       "hit": "01",
+       "combinacion": "07",
+       "dividendo": "$ 2,75"
+      },
+      {
+       "apu": "",
+       "hit": "01",
+       "combinacion": "09",
+       "dividendo": "$ 3,00"
+      },
+      {
+       "apu": "EXA",
+       "hit": "02",
+       "combinacion": "07-09",
+       "dividendo": "$ 45.300,00"
+      },
+      {
+       "apu": "TRI",
+       "hit": "03",
+       "combinacion": "07-09-08",
+       "dividendo": "$ 236.200,00"
+      },
+      {
+       "apu": "DBL",
+       "hit": "02",
+       "combinacion": "01-09",
+       "dividendo": "$ 3.050,00"
+      },
+      {
+       "apu": "",
+       "hit": "02",
+       "combinacion": "13-09",
+       "dividendo": "$ 3.050,00"
+      },
+      {
+       "apu": "",
+       "hit": "02",
+       "combinacion": "01-07",
+       "dividendo": "$ 22.900,00"
+      },
+      {
+       "apu": "",
+       "hit": "02",
+       "combinacion": "13-07",
+       "dividendo": "$ 22.900,00"
+      }
+     ],
+     "fuente": "oficial"
     },
     {
      "nro": 6,
      "hora": "15:45",
      "premio": "SETEADO JOY",
-     "estado": "PROGRAMADA",
+     "estado": "RESULTADO_OFICIAL",
      "distancia": 1200,
-     "llegada": [],
-     "dividendos": [],
-     "extracto": []
+     "llegada": [
+      {
+       "puesto": 1,
+       "mandil": "10",
+       "caballo": "Criminal",
+       "jockey": "Siniani Emiliano Fabrizio"
+      },
+      {
+       "puesto": 2,
+       "mandil": "9",
+       "caballo": "El Gran Augusto",
+       "jockey": "Weisheim Enrique Carlos Eduardo"
+      },
+      {
+       "puesto": 3,
+       "mandil": "6",
+       "caballo": "Marc Amazon",
+       "jockey": "Larrea Frutos Thiago Ever"
+      },
+      {
+       "puesto": 4,
+       "mandil": "7",
+       "caballo": "Tanguero",
+       "jockey": "Gil Santino"
+      },
+      {
+       "puesto": 5,
+       "mandil": "1",
+       "caballo": "Pra Kash",
+       "jockey": "Paoloni Juan Pablo"
+      },
+      {
+       "puesto": 6,
+       "mandil": "11",
+       "caballo": "Que Glorioso",
+       "jockey": "Acuña Leo Nicolás"
+      },
+      {
+       "puesto": 7,
+       "mandil": "8",
+       "caballo": "Hito Historico",
+       "jockey": "Lencinas Darío Ezequiel"
+      },
+      {
+       "puesto": 8,
+       "mandil": "3",
+       "caballo": "El Aguara Guazu",
+       "jockey": "Villagra Juan Cruz"
+      },
+      {
+       "puesto": 9,
+       "mandil": "5",
+       "caballo": "Amiguito Maipuense",
+       "jockey": "Carrizo Pablo Damián"
+      },
+      {
+       "puesto": 10,
+       "mandil": "4",
+       "caballo": "Negro Oscar",
+       "jockey": "Cardozo Diego Nicolás"
+      },
+      {
+       "puesto": 11,
+       "mandil": "2",
+       "caballo": "King Bondadoso",
+       "jockey": "Mendez Kevin Emmanuel"
+      },
+      {
+       "puesto": 12,
+       "mandil": "12",
+       "caballo": "Hachen",
+       "jockey": "Ortíz Jorge Marcelino"
+      }
+     ],
+     "dividendos": [
+      {
+       "apuesta": "Ganador",
+       "mandil": "10",
+       "dividendo": "11.95"
+      },
+      {
+       "apuesta": "Segundo",
+       "mandil": "10",
+       "dividendo": "3.65"
+      },
+      {
+       "apuesta": "Segundo",
+       "mandil": "9",
+       "dividendo": "2.40"
+      },
+      {
+       "apuesta": "Tercero",
+       "mandil": "10",
+       "dividendo": "1.70"
+      },
+      {
+       "apuesta": "Tercero",
+       "mandil": "9",
+       "dividendo": "1.75"
+      },
+      {
+       "apuesta": "Tercero",
+       "mandil": "6",
+       "dividendo": "1.45"
+      },
+      {
+       "apuesta": "Imperfecta",
+       "mandil": "9/10",
+       "dividendo": "18900.00"
+      },
+      {
+       "apuesta": "Cuatrifecta",
+       "mandil": "10/9/6/7",
+       "dividendo": "846975.00"
+      },
+      {
+       "apuesta": "Doble Place",
+       "mandil": "7/9",
+       "dividendo": "3350.00"
+      },
+      {
+       "apuesta": "Doble",
+       "mandil": "7/10",
+       "dividendo": "40300.00"
+      },
+      {
+       "apuesta": "Triplo",
+       "mandil": "1,12,13/7/10",
+       "dividendo": "666650.00"
+      },
+      {
+       "apuesta": "Cuaterna",
+       "mandil": "4/1,12,13/7/10",
+       "dividendo": "2777550.00"
+      }
+     ],
+     "extracto": [
+      {
+       "apu": "GAN",
+       "hit": "01",
+       "combinacion": "10",
+       "dividendo": "$ 11,95"
+      },
+      {
+       "apu": "SEG",
+       "hit": "01",
+       "combinacion": "10",
+       "dividendo": "$ 3,65"
+      },
+      {
+       "apu": "",
+       "hit": "01",
+       "combinacion": "09",
+       "dividendo": "$ 2,40"
+      },
+      {
+       "apu": "TER",
+       "hit": "01",
+       "combinacion": "10",
+       "dividendo": "$ 1,70"
+      },
+      {
+       "apu": "",
+       "hit": "01",
+       "combinacion": "09",
+       "dividendo": "$ 1,75"
+      },
+      {
+       "apu": "",
+       "hit": "01",
+       "combinacion": "06",
+       "dividendo": "$ 1,45"
+      },
+      {
+       "apu": "IMP",
+       "hit": "02",
+       "combinacion": "09-10",
+       "dividendo": "$ 18.900,00"
+      },
+      {
+       "apu": "CUA",
+       "hit": "04",
+       "combinacion": "10-09-06-07",
+       "dividendo": "$ 846.975,00"
+      },
+      {
+       "apu": "DBL",
+       "hit": "02",
+       "combinacion": "07-09",
+       "dividendo": "$ 3.350,00"
+      },
+      {
+       "apu": "",
+       "hit": "02",
+       "combinacion": "07-10",
+       "dividendo": "$ 40.300,00"
+      },
+      {
+       "apu": "TPL",
+       "hit": "03",
+       "combinacion": "01,12,13-07-10",
+       "dividendo": "$ 666.650,00"
+      },
+      {
+       "apu": "CTA",
+       "hit": "04",
+       "combinacion": "04-01,12,13-07-10",
+       "dividendo": "$ 2.777.550,00"
+      }
+     ],
+     "fuente": "oficial"
     },
     {
      "nro": 7,
      "hora": "16:15",
      "premio": "LAND LEE",
-     "estado": "PROGRAMADA",
+     "estado": "RESULTADO_OFICIAL",
      "distancia": 1600,
-     "llegada": [],
-     "dividendos": [],
-     "extracto": []
+     "llegada": [
+      {
+       "puesto": 1,
+       "mandil": "9",
+       "caballo": "Historietas",
+       "jockey": "Villagra Juan Cruz"
+      },
+      {
+       "puesto": 2,
+       "mandil": "10",
+       "caballo": "Celine Style",
+       "jockey": "Monasterolo Iván Eduardo"
+      },
+      {
+       "puesto": 3,
+       "mandil": "8",
+       "caballo": "Joya Porteña",
+       "jockey": "Villaruel Mauricio Emanuel"
+      },
+      {
+       "puesto": 4,
+       "mandil": "2",
+       "caballo": "La Resiliencia",
+       "jockey": "Peralta Jorge Luis"
+      },
+      {
+       "puesto": 5,
+       "mandil": "5",
+       "caballo": "Ama Gozua",
+       "jockey": "Machado Maximiliano Hernán"
+      },
+      {
+       "puesto": 6,
+       "mandil": "1",
+       "caballo": "Rosita La Pistolera",
+       "jockey": "Paoloni Juan Pablo"
+      },
+      {
+       "puesto": 7,
+       "mandil": "3",
+       "caballo": "Coni Amazona",
+       "jockey": "Siniani Emiliano Fabrizio"
+      },
+      {
+       "puesto": 8,
+       "mandil": "7",
+       "caballo": "What A Warrior",
+       "jockey": "Jeréz Raúl Alberto"
+      },
+      {
+       "puesto": 9,
+       "mandil": "11",
+       "caballo": "Tramontana Day",
+       "jockey": "Valle Martín Javier"
+      },
+      {
+       "puesto": 10,
+       "mandil": "4",
+       "caballo": "Miss Word",
+       "jockey": "Acuña Leo Nicolás"
+      }
+     ],
+     "dividendos": [
+      {
+       "apuesta": "Ganador",
+       "mandil": "9",
+       "dividendo": "7.00"
+      },
+      {
+       "apuesta": "Segundo",
+       "mandil": "9",
+       "dividendo": "4.65"
+      },
+      {
+       "apuesta": "Segundo",
+       "mandil": "10",
+       "dividendo": "1.95"
+      },
+      {
+       "apuesta": "Tercero",
+       "mandil": "9",
+       "dividendo": "3.55"
+      },
+      {
+       "apuesta": "Tercero",
+       "mandil": "10",
+       "dividendo": "1.60"
+      },
+      {
+       "apuesta": "Tercero",
+       "mandil": "8",
+       "dividendo": "1.95"
+      },
+      {
+       "apuesta": "Imperfecta",
+       "mandil": "9/10",
+       "dividendo": "22400.00"
+      },
+      {
+       "apuesta": "Cuatrifecta",
+       "mandil": "9/10/8/2",
+       "dividendo": "592950.00"
+      },
+      {
+       "apuesta": "Doble Place",
+       "mandil": "10/10",
+       "dividendo": "7350.00"
+      },
+      {
+       "apuesta": "Doble",
+       "mandil": "10/9",
+       "dividendo": "78200.00"
+      }
+     ],
+     "extracto": [
+      {
+       "apu": "GAN",
+       "hit": "01",
+       "combinacion": "09",
+       "dividendo": "$ 7,00"
+      },
+      {
+       "apu": "SEG",
+       "hit": "01",
+       "combinacion": "09",
+       "dividendo": "$ 4,65"
+      },
+      {
+       "apu": "",
+       "hit": "01",
+       "combinacion": "10",
+       "dividendo": "$ 1,95"
+      },
+      {
+       "apu": "TER",
+       "hit": "01",
+       "combinacion": "09",
+       "dividendo": "$ 3,55"
+      },
+      {
+       "apu": "",
+       "hit": "01",
+       "combinacion": "10",
+       "dividendo": "$ 1,60"
+      },
+      {
+       "apu": "",
+       "hit": "01",
+       "combinacion": "08",
+       "dividendo": "$ 1,95"
+      },
+      {
+       "apu": "IMP",
+       "hit": "02",
+       "combinacion": "09-10",
+       "dividendo": "$ 22.400,00"
+      },
+      {
+       "apu": "CUA",
+       "hit": "04",
+       "combinacion": "09-10-08-02",
+       "dividendo": "$ 592.950,00"
+      },
+      {
+       "apu": "DBL",
+       "hit": "02",
+       "combinacion": "10-10",
+       "dividendo": "$ 7.350,00"
+      },
+      {
+       "apu": "",
+       "hit": "02",
+       "combinacion": "10-09",
+       "dividendo": "$ 78.200,00"
+      }
+     ],
+     "fuente": "oficial"
     },
     {
      "nro": 8,
      "hora": "16:45",
      "premio": "RUGIENTE",
-     "estado": "PROGRAMADA",
+     "estado": "RESULTADO_OFICIAL",
      "distancia": 900,
-     "llegada": [],
-     "dividendos": [],
-     "extracto": []
+     "llegada": [
+      {
+       "puesto": 1,
+       "mandil": "10",
+       "caballo": "El Alebrije",
+       "jockey": "Paoloni Juan Pablo"
+      },
+      {
+       "puesto": 2,
+       "mandil": "9",
+       "caballo": "First Amigo",
+       "jockey": "Borda Gonzalo Damián"
+      },
+      {
+       "puesto": 3,
+       "mandil": "6",
+       "caballo": "Relojeame",
+       "jockey": "Sosa Miguel Ángel Omar"
+      },
+      {
+       "puesto": 4,
+       "mandil": "11",
+       "caballo": "The Thank Blue",
+       "jockey": "Peralta Jorge Luis"
+      },
+      {
+       "puesto": 5,
+       "mandil": "1",
+       "caballo": "Solapado",
+       "jockey": "Menendez Franco Daniel"
+      },
+      {
+       "puesto": 6,
+       "mandil": "2",
+       "caballo": "Quien Te Viera",
+       "jockey": "Valle Martín Javier"
+      },
+      {
+       "puesto": 7,
+       "mandil": "4",
+       "caballo": "Semiamargo",
+       "jockey": "Pereyra William"
+      },
+      {
+       "puesto": 8,
+       "mandil": "7",
+       "caballo": "Time Test",
+       "jockey": "Cabrera Aníbal José"
+      },
+      {
+       "puesto": 9,
+       "mandil": "5",
+       "caballo": "Cielo Triunfal",
+       "jockey": "Arias Daniel Eduardo"
+      },
+      {
+       "puesto": 10,
+       "mandil": "13",
+       "caballo": "Only Heaven",
+       "jockey": "Acuña Leo Nicolás"
+      }
+     ],
+     "dividendos": [
+      {
+       "apuesta": "Ganador",
+       "mandil": "10",
+       "dividendo": "5.25"
+      },
+      {
+       "apuesta": "Segundo",
+       "mandil": "10",
+       "dividendo": "2.90"
+      },
+      {
+       "apuesta": "Segundo",
+       "mandil": "9",
+       "dividendo": "2.25"
+      },
+      {
+       "apuesta": "Tercero",
+       "mandil": "10",
+       "dividendo": "1.10"
+      },
+      {
+       "apuesta": "Tercero",
+       "mandil": "9",
+       "dividendo": "1.10"
+      },
+      {
+       "apuesta": "Tercero",
+       "mandil": "6",
+       "dividendo": "1.10"
+      },
+      {
+       "apuesta": "Imperfecta",
+       "mandil": "9/10",
+       "dividendo": "13250.00"
+      },
+      {
+       "apuesta": "Cuatrifecta",
+       "mandil": "10/9/6/11",
+       "dividendo": "288625.00"
+      },
+      {
+       "apuesta": "Doble Place",
+       "mandil": "9/9",
+       "dividendo": "9250.00"
+      },
+      {
+       "apuesta": "Doble",
+       "mandil": "9/10",
+       "dividendo": "88600.00"
+      },
+      {
+       "apuesta": "Triplo",
+       "mandil": "10/9/10",
+       "dividendo": "1142850.00"
+      },
+      {
+       "apuesta": "Cuaterna",
+       "mandil": "7/10/9/10",
+       "dividendo": "6000000.00"
+      }
+     ],
+     "extracto": [
+      {
+       "apu": "GAN",
+       "hit": "01",
+       "combinacion": "10",
+       "dividendo": "$ 5,25"
+      },
+      {
+       "apu": "SEG",
+       "hit": "01",
+       "combinacion": "10",
+       "dividendo": "$ 2,90"
+      },
+      {
+       "apu": "",
+       "hit": "01",
+       "combinacion": "09",
+       "dividendo": "$ 2,25"
+      },
+      {
+       "apu": "TER",
+       "hit": "01",
+       "combinacion": "10",
+       "dividendo": "$ 1,10"
+      },
+      {
+       "apu": "",
+       "hit": "01",
+       "combinacion": "09",
+       "dividendo": "$ 1,10"
+      },
+      {
+       "apu": "",
+       "hit": "01",
+       "combinacion": "06",
+       "dividendo": "$ 1,10"
+      },
+      {
+       "apu": "IMP",
+       "hit": "02",
+       "combinacion": "09-10",
+       "dividendo": "$ 13.250,00"
+      },
+      {
+       "apu": "CUA",
+       "hit": "04",
+       "combinacion": "10-09-06-11",
+       "dividendo": "$ 288.625,00"
+      },
+      {
+       "apu": "DBL",
+       "hit": "02",
+       "combinacion": "09-09",
+       "dividendo": "$ 9.250,00"
+      },
+      {
+       "apu": "",
+       "hit": "02",
+       "combinacion": "09-10",
+       "dividendo": "$ 88.600,00"
+      },
+      {
+       "apu": "TPL",
+       "hit": "03",
+       "combinacion": "10-09-10",
+       "dividendo": "$ 1.142.850,00"
+      },
+      {
+       "apu": "CTA",
+       "hit": "04",
+       "combinacion": "07-10-09-10",
+       "dividendo": "$ 6.000.000,00"
+      }
+     ],
+     "fuente": "oficial"
     },
     {
      "nro": 9,
@@ -4122,6 +5227,9 @@ else{window.open("https://www.mercadopago.com.ar/","_blank")}return false}
           [].forEach.call(document.querySelectorAll("button.x-zc-open, button.x-zc-open span"), function (el) {
             el.style.setProperty("background", "#1d1d1f", "important");
             el.style.setProperty("color", "#fff", "important");
+          });
+          [].forEach.call(document.querySelectorAll(".x-qlive__n"), function (el) {
+            if (el.style.getPropertyValue("color") !== "rgb(255, 255, 255)") el.style.setProperty("color", "#fff", "important");
           });
         }
         fix();
