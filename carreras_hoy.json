@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-28 17:12",
+ "actualizado": "2026-12-28 17:17",
  "hipodromos": {
   "San Isidro": null,
   "Palermo": {
@@ -1133,8 +1133,120 @@
        "jockey": "Jeréz Raúl Alberto"
       }
      ],
-     "dividendos": [],
-     "extracto": [],
+     "dividendos": [
+      {
+       "apuesta": "Ganador",
+       "mandil": "9",
+       "dividendo": "7.00"
+      },
+      {
+       "apuesta": "Segundo",
+       "mandil": "9",
+       "dividendo": "4.65"
+      },
+      {
+       "apuesta": "Segundo",
+       "mandil": "10",
+       "dividendo": "1.95"
+      },
+      {
+       "apuesta": "Tercero",
+       "mandil": "9",
+       "dividendo": "3.55"
+      },
+      {
+       "apuesta": "Tercero",
+       "mandil": "10",
+       "dividendo": "1.60"
+      },
+      {
+       "apuesta": "Tercero",
+       "mandil": "8",
+       "dividendo": "1.95"
+      },
+      {
+       "apuesta": "Imperfecta",
+       "mandil": "9/10",
+       "dividendo": "22400.00"
+      },
+      {
+       "apuesta": "Cuatrifecta",
+       "mandil": "9/10/8/2",
+       "dividendo": "592950.00"
+      },
+      {
+       "apuesta": "Doble",
+       "mandil": "10/9",
+       "dividendo": "78200.00"
+      },
+      {
+       "apuesta": "Doble Place",
+       "mandil": "10/10",
+       "dividendo": "7350.00"
+      }
+     ],
+     "extracto": [
+      {
+       "apu": "GAN",
+       "hit": "01",
+       "combinacion": "09",
+       "dividendo": "$ 7,00"
+      },
+      {
+       "apu": "SEG",
+       "hit": "01",
+       "combinacion": "09",
+       "dividendo": "$ 4,65"
+      },
+      {
+       "apu": "",
+       "hit": "01",
+       "combinacion": "10",
+       "dividendo": "$ 1,95"
+      },
+      {
+       "apu": "TER",
+       "hit": "01",
+       "combinacion": "09",
+       "dividendo": "$ 3,55"
+      },
+      {
+       "apu": "",
+       "hit": "01",
+       "combinacion": "10",
+       "dividendo": "$ 1,60"
+      },
+      {
+       "apu": "",
+       "hit": "01",
+       "combinacion": "08",
+       "dividendo": "$ 1,95"
+      },
+      {
+       "apu": "IMP",
+       "hit": "02",
+       "combinacion": "09-10",
+       "dividendo": "$ 22.400,00"
+      },
+      {
+       "apu": "CUA",
+       "hit": "04",
+       "combinacion": "09-10-08-02",
+       "dividendo": "$ 592.950,00"
+      },
+      {
+       "apu": "DBL",
+       "hit": "02",
+       "combinacion": "10-10",
+       "dividendo": "$ 7.350,00"
+      },
+      {
+       "apu": "",
+       "hit": "02",
+       "combinacion": "10-09",
+       "dividendo": "$ 78.200,00"
+      }
+     ],
      "fuente": "turfpremium"
     },
     {
