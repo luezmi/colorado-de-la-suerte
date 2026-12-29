@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-28 20:55",
+ "actualizado": "2026-12-28 21:14",
  "hipodromos": {
   "San Isidro": null,
   "Palermo": {
@@ -2603,11 +2603,49 @@
      "nro": 16,
      "hora": "20:45",
      "premio": "KEEN",
-     "estado": "PROGRAMADA",
+     "estado": "RESULTADO_OFICIAL",
      "distancia": 1000,
-     "llegada": [],
+     "llegada": [
+      {
+       "puesto": 1,
+       "mandil": "10",
+       "caballo": "Brutal B",
+       "jockey": "Gil Santino"
+      },
+      {
+       "puesto": 2,
+       "mandil": "4",
+       "caballo": "Intress",
+       "jockey": "Ortíz Jorge Marcelino"
+      },
+      {
+       "puesto": 3,
+       "mandil": "2",
+       "caballo": "Elite Rimout",
+       "jockey": "Peralta Jorge Luis"
+      },
+      {
+       "puesto": 4,
+       "mandil": "11",
+       "caballo": "Texañoso",
+       "jockey": "Balmaceda Lautaro Emanuel"
+      },
+      {
+       "puesto": 5,
+       "mandil": "6",
+       "caballo": "Fuera Diablo",
+       "jockey": "La Palma Martín Antonio"
+      },
+      {
+       "puesto": 6,
+       "mandil": "9",
+       "caballo": "Crazy Ride",
+       "jockey": "Monasterolo Iván Eduardo"
+      }
+     ],
      "dividendos": [],
-     "extracto": []
+     "extracto": [],
+     "fuente": "turfpremium"
     },
     {
      "nro": 17,
