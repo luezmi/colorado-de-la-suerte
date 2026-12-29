@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-29 16:50",
+ "actualizado": "2026-12-29 17:03",
  "hipodromos": {
   "San Isidro": null,
   "Palermo": null,
@@ -858,10 +858,48 @@
      "hora": "17:00",
      "premio": "Sono Perfetto2025 Potrillos De 3 Años Ganadores De 1 Carrera",
      "distancia": 1300,
-     "estado": "PROGRAMADA",
-     "llegada": [],
+     "estado": "RESULTADO_OFICIAL",
+     "llegada": [
+      {
+       "puesto": 1,
+       "mandil": "10",
+       "caballo": "Black Boy",
+       "jockey": "Borda Gonzalo Damián"
+      },
+      {
+       "puesto": 2,
+       "mandil": "12",
+       "caballo": "Septimo Cielo",
+       "jockey": "Balmaceda Lautaro Emanuel"
+      },
+      {
+       "puesto": 3,
+       "mandil": "3",
+       "caballo": "Emotion Rim",
+       "jockey": "Valle Martín Javier"
+      },
+      {
+       "puesto": 4,
+       "mandil": "5",
+       "caballo": "Brigadista",
+       "jockey": "Menendez Franco Daniel"
+      },
+      {
+       "puesto": 5,
+       "mandil": "9",
+       "caballo": "Fogoso Moi",
+       "jockey": "Jeréz Raúl Alberto"
+      },
+      {
+       "puesto": 6,
+       "mandil": "6",
+       "caballo": "Full My",
+       "jockey": "Marinhas Andrea Soledad"
+      }
+     ],
      "dividendos": [],
-     "extracto": []
+     "extracto": [],
+     "fuente": "turfpremium"
     },
     {
      "nro": 7,
