@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-29 15:41",
+ "actualizado": "2026-12-29 16:09",
  "hipodromos": {
   "San Isidro": null,
   "Palermo": null,
@@ -506,10 +506,48 @@
      "hora": "16:00",
      "premio": "Goth Vision 2025 ( 1º Turno ) Potrancas De 3 Años Que No Hayan Ganado",
      "distancia": 1000,
-     "estado": "PROGRAMADA",
-     "llegada": [],
+     "estado": "RESULTADO_OFICIAL",
+     "llegada": [
+      {
+       "puesto": 1,
+       "mandil": "7",
+       "caballo": "Mora Blanca",
+       "jockey": "Weisheim Enrique Carlos Eduardo"
+      },
+      {
+       "puesto": 2,
+       "mandil": "14",
+       "caballo": "Soy Esencial",
+       "jockey": "Machado Maximiliano Hernán"
+      },
+      {
+       "puesto": 3,
+       "mandil": "9",
+       "caballo": "Uyuni",
+       "jockey": "Sosa Miguel Ángel Omar"
+      },
+      {
+       "puesto": 4,
+       "mandil": "4",
+       "caballo": "Lupe Vega",
+       "jockey": "Delli Quadri Ignacio Daniel"
+      },
+      {
+       "puesto": 5,
+       "mandil": "11",
+       "caballo": "Milonguera Nik",
+       "jockey": "Arias Santiago Nicolás"
+      },
+      {
+       "puesto": 6,
+       "mandil": "12",
+       "caballo": "Agradable Sorpresa",
+       "jockey": "Aguirre Walter Ariel"
+      }
+     ],
      "dividendos": [],
-     "extracto": []
+     "extracto": [],
+     "fuente": "turfpremium"
     },
     {
      "nro": 5,
