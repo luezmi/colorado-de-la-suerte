@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-29 20:13",
+ "actualizado": "2026-12-29 20:34",
  "hipodromos": {
   "San Isidro": null,
   "Palermo": null,
@@ -2248,10 +2248,48 @@
      "hora": "20:30",
      "premio": "Asiatic Till 2020 Yeguas De 4 Años Y Más Ganadoras De 1 Carrera",
      "distancia": 1400,
-     "estado": "PROGRAMADA",
-     "llegada": [],
+     "estado": "RESULTADO_OFICIAL",
+     "llegada": [
+      {
+       "puesto": 1,
+       "mandil": "19",
+       "caballo": "Tiffany Breakfast",
+       "jockey": "Jeréz Raúl Alberto"
+      },
+      {
+       "puesto": 2,
+       "mandil": "20",
+       "caballo": "Vasca Libre",
+       "jockey": "Rivarola Juan Cruz"
+      },
+      {
+       "puesto": 3,
+       "mandil": "9",
+       "caballo": "Lucia Angelical",
+       "jockey": "Gómez Dario Ramón"
+      },
+      {
+       "puesto": 4,
+       "mandil": "1",
+       "caballo": "Souvlakia",
+       "jockey": "Leyes Benjamín"
+      },
+      {
+       "puesto": 5,
+       "mandil": "17",
+       "caballo": "The Great Connie",
+       "jockey": "Arias Daniel Eduardo"
+      },
+      {
+       "puesto": 6,
+       "mandil": "3",
+       "caballo": "Sabes Amor",
+       "jockey": "Fernández Mario Enrique"
+      }
+     ],
      "dividendos": [],
-     "extracto": []
+     "extracto": [],
+     "fuente": "turfpremium"
     }
    ]
   }
