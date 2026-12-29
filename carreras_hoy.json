@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-29 16:09",
+ "actualizado": "2026-12-29 16:13",
  "hipodromos": {
   "San Isidro": null,
   "Palermo": null,
@@ -543,6 +543,48 @@
        "mandil": "12",
        "caballo": "Agradable Sorpresa",
        "jockey": "Aguirre Walter Ariel"
+      },
+      {
+       "puesto": 7,
+       "mandil": "10",
+       "caballo": "La Bordona Sam",
+       "jockey": "Salazar Ramiro Exequiel"
+      },
+      {
+       "puesto": 8,
+       "mandil": "5",
+       "caballo": "Conesera",
+       "jockey": "Arias Daniel Eduardo"
+      },
+      {
+       "puesto": 9,
+       "mandil": "2",
+       "caballo": "Te Veran Pasar",
+       "jockey": "Jeréz Raúl Alberto"
+      },
+      {
+       "puesto": 10,
+       "mandil": "13",
+       "caballo": "Queridamente",
+       "jockey": "Fernández Mario Enrique"
+      },
+      {
+       "puesto": 11,
+       "mandil": "3",
+       "caballo": "Pasada",
+       "jockey": "Gallego Ariel Arnaldo"
+      },
+      {
+       "puesto": 12,
+       "mandil": "1",
+       "caballo": "The Great Sunset",
+       "jockey": "Arreguy Francisco Agustín"
+      },
+      {
+       "puesto": 13,
+       "mandil": "6",
+       "caballo": "Agua Secreta",
+       "jockey": "Ortíz Jorge Marcelino"
       }
      ],
      "dividendos": [],
