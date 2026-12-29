@@ -1253,7 +1253,7 @@ else{window.open("https://www.mercadopago.com.ar/","_blank")}return false}
             <p class="x-past" id="q-past" hidden><span class="chip chip--solid" id="q-past-label"></span><button type="button" class="x-histback" id="q-today">Volver a hoy</button></p>
             <div class="x-signscroll">
               <div class="x-sign" id="q-sign">
-                <img src="cartel_cabezas_sitio.jpg?v=1798578497" width="1376" height="849" alt="Cartel de la agencia con las cabezas del día del martes 29/12/2026" data-fecha="" />
+                <img src="cartel_cabezas_sitio.jpg?v=1798578692" width="1376" height="849" alt="Cartel de la agencia con las cabezas del día del martes 29/12/2026" data-fecha="" />
                 <img src="cartel_2026-12-28.jpg?v=20261229-0640" width="1376" height="849" alt="Cartel de la agencia con las cabezas del lunes 28/12/2026" data-fecha="2026-12-28" loading="lazy" hidden />
                 <img src="cartel_2026-12-26.jpg?v=20261228-2135" width="1376" height="849" alt="Cartel de la agencia con las cabezas del sábado 26/12/2026" data-fecha="2026-12-26" loading="lazy" hidden />
                 <img src="cartel_2026-12-24.jpg?v=20261228-2135" width="1376" height="849" alt="Cartel de la agencia con las cabezas del jueves 24/12/2026" data-fecha="2026-12-24" loading="lazy" hidden />
@@ -1710,7 +1710,7 @@ else{window.open("https://www.mercadopago.com.ar/","_blank")}return false}
             "2072"
           ],
           "Vespertina": [
-            "",
+            "5791",
             "",
             "",
             "",
@@ -3489,7 +3489,7 @@ else{window.open("https://www.mercadopago.com.ar/","_blank")}return false}
       })();
     </script>
     <script type="application/json" id="x-carreras-data">{
- "actualizado": "2026-12-29 18:07",
+ "actualizado": "2026-12-29 18:13",
  "hipodromos": {
   "San Isidro": null,
   "Palermo": null,
@@ -4766,6 +4766,42 @@ else{window.open("https://www.mercadopago.com.ar/","_blank")}return false}
        "mandil": "13",
        "caballo": "Pretty Dark",
        "jockey": "Torres Maldonado Wilfrido Andrés"
+      },
+      {
+       "puesto": 7,
+       "mandil": "3",
+       "caballo": "Lay Joy",
+       "jockey": "Guida Lucas"
+      },
+      {
+       "puesto": 8,
+       "mandil": "12",
+       "caballo": "Anita For",
+       "jockey": "Balmaceda Lautaro Emanuel"
+      },
+      {
+       "puesto": 9,
+       "mandil": "14",
+       "caballo": "Puritana Storm",
+       "jockey": "Menendez Franco Daniel"
+      },
+      {
+       "puesto": 10,
+       "mandil": "2",
+       "caballo": "Sainte Scolastique",
+       "jockey": "Paoloni Juan Pablo"
+      },
+      {
+       "puesto": 11,
+       "mandil": "5",
+       "caballo": "Catedratica Van",
+       "jockey": "Arias Daniel Eduardo"
+      },
+      {
+       "puesto": 12,
+       "mandil": "10",
+       "caballo": "Emma Key",
+       "jockey": "Chaves Urbano José"
       }
      ],
      "dividendos": [],
