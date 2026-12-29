@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-28 21:40",
+ "actualizado": "2026-12-28 21:41",
  "hipodromos": {
   "San Isidro": null,
   "Palermo": {
@@ -2825,6 +2825,36 @@
        "mandil": "1",
        "caballo": "Laurelina",
        "jockey": "Valle Martín Javier"
+      },
+      {
+       "puesto": 7,
+       "mandil": "7",
+       "caballo": "My First Love",
+       "jockey": "Damelia Adan"
+      },
+      {
+       "puesto": 8,
+       "mandil": "5",
+       "caballo": "Ansias De Amor",
+       "jockey": "Pereyra William"
+      },
+      {
+       "puesto": 9,
+       "mandil": "11",
+       "caballo": "Lepra Bety",
+       "jockey": "Weisheim Enrique Carlos Eduardo"
+      },
+      {
+       "puesto": 10,
+       "mandil": "3",
+       "caballo": "Calma Otoñal",
+       "jockey": "Barrueco Ramiro Rodolfo"
+      },
+      {
+       "puesto": 11,
+       "mandil": "2",
+       "caballo": "Hi Party",
+       "jockey": "Calvente Gustavo Emiliano"
       }
      ],
      "dividendos": [],
