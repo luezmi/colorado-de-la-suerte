@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-29 19:46",
+ "actualizado": "2026-12-29 20:02",
  "hipodromos": {
   "San Isidro": null,
   "Palermo": null,
@@ -2045,10 +2045,36 @@
      "hora": "19:30",
      "premio": "Papa Inc 2014 ( 2º Turno ) Todo Caballo De 4 Años Que No Hayan Ganado",
      "distancia": 1200,
-     "estado": "PROGRAMADA",
-     "llegada": [],
+     "estado": "RESULTADO_OFICIAL",
+     "llegada": [
+      {
+       "puesto": 1,
+       "mandil": "12",
+       "caballo": "Setevezessete",
+       "jockey": "Villagra Juan Cruz"
+      },
+      {
+       "puesto": 2,
+       "mandil": "8",
+       "caballo": "Remoteco",
+       "jockey": "Balmaceda Lautaro Emanuel"
+      },
+      {
+       "puesto": 3,
+       "mandil": "13",
+       "caballo": "Sir Macho",
+       "jockey": "Menendez Franco Daniel"
+      },
+      {
+       "puesto": 4,
+       "mandil": "9",
+       "caballo": "El Divertido Chuck",
+       "jockey": "Delli Quadri Ignacio Daniel"
+      }
+     ],
      "dividendos": [],
-     "extracto": []
+     "extracto": [],
+     "fuente": "turfpremium"
     },
     {
      "nro": 13,
