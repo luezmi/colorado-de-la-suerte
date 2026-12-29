@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-29 20:11",
+ "actualizado": "2026-12-29 20:13",
  "hipodromos": {
   "San Isidro": null,
   "Palermo": null,
@@ -1883,6 +1883,12 @@
        "jockey": "Díaz Isaias Andrés"
       },
       {
+       "puesto": 8,
+       "mandil": "11",
+       "caballo": "Ernny",
+       "jockey": "Arias Daniel Eduardo"
+      },
+      {
        "puesto": 9,
        "mandil": "8",
        "caballo": "Hoy Opero",
@@ -1911,6 +1917,12 @@
        "mandil": "2",
        "caballo": "Marinello",
        "jockey": "Weisheim Enrique Carlos Eduardo"
+      },
+      {
+       "puesto": 14,
+       "mandil": "15",
+       "caballo": "Lolito",
+       "jockey": "Jeréz Raúl Alberto"
       }
      ],
      "dividendos": [
