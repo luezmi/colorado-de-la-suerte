@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-29 17:12",
+ "actualizado": "2026-12-29 17:33",
  "hipodromos": {
   "San Isidro": null,
   "Palermo": null,
@@ -1043,10 +1043,72 @@
      "hora": "17:30",
      "premio": "Areco For Sale 2017 Todo Caballo De 6 Años Y Más Edad Ganadores De 2/3 Carreras.",
      "distancia": 1200,
-     "estado": "PROGRAMADA",
-     "llegada": [],
+     "estado": "RESULTADO_OFICIAL",
+     "llegada": [
+      {
+       "puesto": 1,
+       "mandil": "5",
+       "caballo": "Full Marker",
+       "jockey": "Menendez Franco Daniel"
+      },
+      {
+       "puesto": 2,
+       "mandil": "7",
+       "caballo": "Mufasa Spring",
+       "jockey": "Chávez Lucas Ignacio De Jesús"
+      },
+      {
+       "puesto": 3,
+       "mandil": "8",
+       "caballo": "Preludio Lento",
+       "jockey": "Leguiza Sergio Alejandro"
+      },
+      {
+       "puesto": 4,
+       "mandil": "13",
+       "caballo": "Señor Vecino",
+       "jockey": "Borda Gonzalo Damián"
+      },
+      {
+       "puesto": 5,
+       "mandil": "9",
+       "caballo": "Golden Incurable",
+       "jockey": "Gallego Ariel Arnaldo"
+      },
+      {
+       "puesto": 7,
+       "mandil": "6",
+       "caballo": "Forever Wells",
+       "jockey": "Guida Lucas"
+      },
+      {
+       "puesto": 8,
+       "mandil": "10",
+       "caballo": "Lucero Hit",
+       "jockey": "Villegas Romina Del Valle"
+      },
+      {
+       "puesto": 9,
+       "mandil": "3",
+       "caballo": "Picante Sar",
+       "jockey": "Delli Quadri Matías Humberto"
+      },
+      {
+       "puesto": 10,
+       "mandil": "4",
+       "caballo": "Leon Gallardo",
+       "jockey": "Mendez Kevin Emmanuel"
+      },
+      {
+       "puesto": 11,
+       "mandil": "1",
+       "caballo": "Tantos Mates",
+       "jockey": "Guida Joaquín"
+      }
+     ],
      "dividendos": [],
-     "extracto": []
+     "extracto": [],
+     "fuente": "turfpremium"
     },
     {
      "nro": 8,
