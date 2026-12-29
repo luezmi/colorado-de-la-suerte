@@ -1,8 +1,144 @@
 {
- "actualizado": "2026-12-29 08:05",
+ "actualizado": "2026-12-29 13:30",
  "hipodromos": {
   "San Isidro": null,
   "Palermo": null,
-  "La Plata": null
+  "La Plata": {
+   "hipodromo": "La Plata",
+   "fecha": "2026-12-29",
+   "fuente": "https://turfpremium.com.ar/web/web/gral/progra/progranrocarr.php?idfec=2026/12/29&idi=es",
+   "carreras": [
+    {
+     "nro": 1,
+     "hora": "14:30",
+     "premio": "Lord Of Lords Todo Caballo De 4 Años Y Más Ganadores De 1 Carrera",
+     "distancia": 1400,
+     "estado": "PROGRAMADA",
+     "llegada": [],
+     "dividendos": [],
+     "extracto": []
+    },
+    {
+     "nro": 2,
+     "hora": "15:00",
+     "premio": "Papa Inc 2014 ( 1º Turno ) Todo Caballo De 4 Años Que No Hayan Ganado",
+     "distancia": 1200,
+     "estado": "PROGRAMADA",
+     "llegada": [],
+     "dividendos": [],
+     "extracto": []
+    },
+    {
+     "nro": 3,
+     "hora": "15:30",
+     "premio": "Malibu Spring 2022 Todo Caballo De 4 Años Ganadores De 2 carreras",
+     "distancia": 1200,
+     "estado": "PROGRAMADA",
+     "llegada": [],
+     "dividendos": [],
+     "extracto": []
+    },
+    {
+     "nro": 4,
+     "hora": "16:00",
+     "premio": "Goth Vision 2025 ( 1º Turno ) Potrancas De 3 Años Que No Hayan Ganado",
+     "distancia": 1000,
+     "estado": "PROGRAMADA",
+     "llegada": [],
+     "dividendos": [],
+     "extracto": []
+    },
+    {
+     "nro": 5,
+     "hora": "16:30",
+     "premio": "Premio Clásico Clausura (G2) Todo Caballo De 3 Años Y Más. Peso Por Edad",
+     "distancia": 2000,
+     "estado": "PROGRAMADA",
+     "llegada": [],
+     "dividendos": [],
+     "extracto": []
+    },
+    {
+     "nro": 6,
+     "hora": "17:00",
+     "premio": "Sono Perfetto2025 Potrillos De 3 Años Ganadores De 1 Carrera",
+     "distancia": 1300,
+     "estado": "PROGRAMADA",
+     "llegada": [],
+     "dividendos": [],
+     "extracto": []
+    },
+    {
+     "nro": 7,
+     "hora": "17:30",
+     "premio": "Areco For Sale 2017 Todo Caballo De 6 Años Y Más Edad Ganadores De 2/3 Carreras.",
+     "distancia": 1200,
+     "estado": "PROGRAMADA",
+     "llegada": [],
+     "dividendos": [],
+     "extracto": []
+    },
+    {
+     "nro": 8,
+     "hora": "18:00",
+     "premio": "Goth Vision 2025 ( 2º Turno ) Potrancas De 3 Años Que No Hayan Ganado",
+     "distancia": 1000,
+     "estado": "PROGRAMADA",
+     "llegada": [],
+     "dividendos": [],
+     "extracto": []
+    },
+    {
+     "nro": 9,
+     "hora": "18:30",
+     "premio": "Romaño 2016 Potrillos De 3 Años Que No Hayan Ganado",
+     "distancia": 1000,
+     "estado": "PROGRAMADA",
+     "llegada": [],
+     "dividendos": [],
+     "extracto": []
+    },
+    {
+     "nro": 10,
+     "hora": "19:00",
+     "premio": "Especial Paris Queen Yeguas De 4 Años Y Más Ganadoras De 3 O Más Carreras",
+     "distancia": 1400,
+     "estado": "PROGRAMADA",
+     "llegada": [],
+     "dividendos": [],
+     "extracto": []
+    },
+    {
+     "nro": 11,
+     "hora": "19:30",
+     "premio": "Emotion Orpen 2019 Todo Caballo De 5 Años Y Más Ganadores De 2/3 Carreras",
+     "distancia": 1100,
+     "estado": "PROGRAMADA",
+     "llegada": [],
+     "dividendos": [],
+     "extracto": []
+    },
+    {
+     "nro": 12,
+     "hora": "19:30",
+     "premio": "Papa Inc 2014 ( 2º Turno ) Todo Caballo De 4 Años Que No Hayan Ganado",
+     "distancia": 1200,
+     "estado": "PROGRAMADA",
+     "llegada": [],
+     "dividendos": [],
+     "extracto": []
+    },
+    {
+     "nro": 13,
+     "hora": "20:30",
+     "premio": "Asiatic Till 2020 Yeguas De 4 Años Y Más Ganadoras De 1 Carrera",
+     "distancia": 1400,
+     "estado": "PROGRAMADA",
+     "llegada": [],
+     "dividendos": [],
+     "extracto": []
+    }
+   ]
+  }
  }
 }
