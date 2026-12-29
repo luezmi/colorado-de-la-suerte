@@ -1,6 +1,65 @@
 {
  "Quiniela Poceada": [
   {
+   "sorteo": "9806",
+   "fecha": "2026-12-26",
+   "modalidades": {
+    "Números": [
+     "00",
+     "01",
+     "05",
+     "15",
+     "17",
+     "21",
+     "33",
+     "36",
+     "37",
+     "51",
+     "59",
+     "63",
+     "65",
+     "68",
+     "85",
+     "88",
+     "89",
+     "90",
+     "97",
+     "98"
+    ]
+   },
+   "resultado": "8 aciertos: VACANTE",
+   "fuente": "https://poceada.loteriadelaciudad.gob.ar/",
+   "premios": {
+    "Números": [
+     [
+      "8 aciertos",
+      "VACANTE",
+      "$276.654.840"
+     ],
+     [
+      "7 aciertos",
+      "VACANTE",
+      "$10.525.032"
+     ],
+     [
+      "6 aciertos",
+      "16 ganadores",
+      "$115.054 c/u"
+     ],
+     [
+      "5 aciertos",
+      "159 ganadores",
+      "$2.000 c/u"
+     ],
+     [
+      "Letras",
+      "ICDY",
+      ""
+     ]
+    ]
+   }
+  },
+  {
    "sorteo": "9805",
    "fecha": "2026-12-24",
    "modalidades": {
@@ -28,6 +87,7 @@
     ]
    },
    "resultado": "8 aciertos: VACANTE",
+   "fuente": "https://poceada.loteriadelaciudad.gob.ar/",
    "premios": {
     "Números": [
      [
@@ -86,6 +146,7 @@
     ]
    },
    "resultado": "Vacante: el premio mayor se acumula",
+   "fuente": "https://www.tujugada.com.ar/poceada.asp",
    "premios": {
     "Números": [
      [
@@ -144,6 +205,7 @@
     ]
    },
    "resultado": "Vacante: el premio mayor se acumula",
+   "fuente": "https://www.tujugada.com.ar/poceada.asp",
    "premios": {
     "Números": [
      [
@@ -202,6 +264,7 @@
     ]
    },
    "resultado": "Vacante: el premio mayor se acumula",
+   "fuente": "https://www.tujugada.com.ar/poceada.asp",
    "premios": {
     "Números": [
      [
@@ -260,6 +323,7 @@
     ]
    },
    "resultado": "Vacante: el premio mayor se acumula",
+   "fuente": "https://www.tujugada.com.ar/poceada.asp",
    "premios": {
     "Números": [
      [
@@ -318,6 +382,7 @@
     ]
    },
    "resultado": "Vacante: el premio mayor se acumula",
+   "fuente": "https://poceada.loteriadelaciudad.gob.ar/",
    "premios": {
     "Números": [
      [
@@ -376,6 +441,7 @@
     ]
    },
    "resultado": "Vacante: el premio mayor se acumula",
+   "fuente": "https://www.tujugada.com.ar/poceada.asp",
    "premios": {
     "Números": [
      [
@@ -434,6 +500,7 @@
     ]
    },
    "resultado": "8 aciertos: 1 ganador",
+   "fuente": "https://www.tujugada.com.ar/poceada.asp",
    "premios": {
     "Números": [
      [
@@ -492,6 +559,7 @@
     ]
    },
    "resultado": "8 aciertos: VACANTE",
+   "fuente": "ticket Lucas",
    "premios": {
     "Números": [
      [
@@ -521,67 +589,102 @@
      ]
     ]
    }
-  },
-  {
-   "sorteo": "9793",
-   "fecha": "2026-12-10",
-   "modalidades": {
-    "Números": [
-     "1",
-     "5",
-     "21",
-     "24",
-     "26",
-     "33",
-     "43",
-     "44",
-     "45",
-     "46",
-     "50",
-     "57",
-     "58",
-     "72",
-     "73",
-     "80",
-     "91",
-     "92",
-     "95",
-     "97"
-    ]
-   },
-   "resultado": "8 aciertos: VACANTE",
-   "premios": {
-    "Números": [
-     [
-      "8 aciertos",
-      "VACANTE",
-      "$1.141.827.315"
-     ],
-     [
-      "7 aciertos",
-      "VACANTE",
-      "$4.019.328"
-     ],
-     [
-      "6 aciertos",
-      "13 ganadores",
-      "$180.354 c/u"
-     ],
-     [
-      "5 aciertos",
-      "190 ganadores",
-      "$1.700 c/u"
-     ],
-     [
-      "Letras",
-      "BFLS",
-      ""
-     ]
-    ]
-   }
   }
  ],
  "Loto Plus": [
+  {
+   "sorteo": "3947",
+   "fecha": "2026-12-26",
+   "modalidades": {
+    "Tradicional": [
+     "14",
+     "19",
+     "25",
+     "33",
+     "37",
+     "40"
+    ],
+    "Match": [
+     "00",
+     "14",
+     "15",
+     "31",
+     "37",
+     "45"
+    ],
+    "Desquite": [
+     "00",
+     "20",
+     "22",
+     "33",
+     "42",
+     "44"
+    ],
+    "Sale o Sale": [
+     "03",
+     "07",
+     "14",
+     "16",
+     "18",
+     "23"
+    ],
+    "Número Plus": [
+     "04"
+    ]
+   },
+   "resultado": "Tradicional: VACANTE; Match: VACANTE; Desquite: 1 ganador (6 aciertos); Sale o Sale: 24 ganadores (5 aciertos)",
+   "fuente": "https://www.tujugada.com.ar/loto.asp",
+   "premios": {
+    "Tradicional": [
+     [
+      "6 aciertos",
+      "VACANTE",
+      "$5.227.338.830"
+     ],
+     [
+      "5 aciertos",
+      "1 ganador",
+      "$19.734.521 c/u"
+     ],
+     [
+      "4 aciertos",
+      "343 ganadores",
+      "$11.507 c/u"
+     ]
+    ],
+    "Match": [
+     [
+      "6 aciertos",
+      "VACANTE",
+      "$3.095.239.457"
+     ],
+     [
+      "5 aciertos",
+      "2 ganadores",
+      "$9.867.260 c/u"
+     ],
+     [
+      "4 aciertos",
+      "126 ganadores",
+      "$31.324 c/u"
+     ]
+    ],
+    "Desquite": [
+     [
+      "6 aciertos",
+      "1 ganador",
+      "$430.702.085"
+     ]
+    ],
+    "Sale o Sale": [
+     [
+      "5 aciertos",
+      "24 ganadores",
+      "$2.117.972 c/u"
+     ]
+    ]
+   }
+  },
   {
    "sorteo": "3946",
    "fecha": "2026-12-23",
@@ -623,6 +726,7 @@
     ]
    },
    "resultado": "Tradicional: VACANTE; Match: VACANTE; Desquite: VACANTE; Sale o Sale: 6 ganadores (5 aciertos)",
+   "fuente": "https://www.tujugada.com.ar/loto.asp",
    "premios": {
     "Tradicional": [
      [
@@ -715,6 +819,7 @@
     ]
    },
    "resultado": "Tradicional: VACANTE; Match: VACANTE; Desquite: VACANTE; Sale o Sale: 8 ganadores (5 aciertos)",
+   "fuente": "https://www.tujugada.com.ar/loto.asp",
    "premios": {
     "Tradicional": [
      [
@@ -807,6 +912,7 @@
     ]
    },
    "resultado": "Tradicional: VACANTE; Match: VACANTE; Desquite: VACANTE; Sale o Sale: 127 ganadores (4 aciertos)",
+   "fuente": "https://www.tujugada.com.ar/loto.asp",
    "premios": {
     "Tradicional": [
      [
@@ -899,6 +1005,7 @@
     ]
    },
    "resultado": "Tradicional: VACANTE; Match: VACANTE; Desquite: VACANTE; Sale o Sale: 7 ganadores (5 aciertos)",
+   "fuente": "https://www.tujugada.com.ar/loto.asp",
    "premios": {
     "Tradicional": [
      [
@@ -991,6 +1098,7 @@
     ]
    },
    "resultado": "Tradicional: VACANTE; Match: VACANTE; Desquite: VACANTE; Sale o Sale: 5 ganadores (5 aciertos)",
+   "fuente": "https://www.tujugada.com.ar/loto.asp",
    "premios": {
     "Tradicional": [
      [
@@ -1083,6 +1191,7 @@
     ]
    },
    "resultado": "Tradicional: VACANTE",
+   "fuente": "https://www.tujugada.com.ar/loto.asp?sorteo=3941 + https://soytimbero.com/lotoplus/sorteo-3941",
    "premios": {
     "Tradicional": [
      [
@@ -1175,6 +1284,7 @@
     ]
    },
    "resultado": "Tradicional: VACANTE",
+   "fuente": "https://www.tujugada.com.ar/loto.asp?sorteo=3940 + https://soytimbero.com/lotoplus/sorteo-3940",
    "premios": {
     "Tradicional": [
      [
@@ -1267,6 +1377,7 @@
     ]
    },
    "resultado": "Tradicional: VACANTE",
+   "fuente": "https://www.tujugada.com.ar/loto.asp?sorteo=3939 + https://soytimbero.com/lotoplus/sorteo-3939",
    "premios": {
     "Tradicional": [
      [
@@ -1359,6 +1470,7 @@
     ]
    },
    "resultado": "Tradicional: VACANTE",
+   "fuente": "https://www.tujugada.com.ar/loto.asp?sorteo=3938 + https://soytimbero.com/lotoplus/sorteo-3938",
    "premios": {
     "Tradicional": [
      [
@@ -1409,101 +1521,106 @@
      ]
     ]
    }
-  },
+  }
+ ],
+ "Quini 6": [
   {
-   "sorteo": "3937",
-   "fecha": "2026-11-21",
+   "sorteo": "3438",
+   "fecha": "2026-12-27",
    "modalidades": {
     "Tradicional": [
-     "09",
-     "10",
-     "14",
-     "17",
-     "30",
-     "34"
-    ],
-    "Match": [
-     "08",
-     "18",
+     "02",
      "20",
-     "21",
-     "26",
-     "29"
-    ],
-    "Desquite": [
-     "11",
-     "12",
-     "17",
-     "18",
-     "20",
-     "25"
-    ],
-    "Sale o Sale": [
-     "03",
-     "07",
-     "08",
-     "14",
+     "24",
+     "28",
      "32",
-     "44"
+     "39"
     ],
-    "Número Plus": [
-     "09"
+    "La Segunda": [
+     "01",
+     "09",
+     "17",
+     "31",
+     "32",
+     "37"
+    ],
+    "Revancha": [
+     "11",
+     "14",
+     "15",
+     "16",
+     "34",
+     "45"
+    ],
+    "Siempre Sale": [
+     "03",
+     "09",
+     "18",
+     "26",
+     "36",
+     "44"
     ]
    },
-   "resultado": "Tradicional: VACANTE",
+   "resultado": "Tradicional: VACANTE; La Segunda: VACANTE; Revancha: VACANTE; Siempre Sale: 62 ganadores (5 aciertos)",
+   "fuente": "https://www.tujugada.com.ar/quini6.asp",
    "premios": {
     "Tradicional": [
      [
       "6 aciertos",
       "VACANTE",
-      "$4.794.535.117"
+      "$4.509.831.942"
      ],
      [
       "5 aciertos",
-      "9 ganadores",
-      "$2.448.494 c/u"
+      "29 ganadores",
+      "$1.816.126 c/u"
      ],
      [
       "4 aciertos",
-      "469 ganadores",
-      "$9.397 c/u"
+      "1.564 ganadores",
+      "$10.102 c/u"
      ]
     ],
-    "Match": [
+    "La Segunda": [
      [
       "6 aciertos",
       "VACANTE",
-      "$2.662.435.743"
+      "$3.078.649.098"
      ],
      [
       "5 aciertos",
-      "12 ganadores",
-      "$1.836.371 c/u"
+      "14 ganadores",
+      "$3.761.976 c/u"
      ],
      [
       "4 aciertos",
-      "646 ganadores",
-      "$6.822 c/u"
+      "1.681 ganadores",
+      "$9.399 c/u"
      ]
     ],
-    "Desquite": [
+    "Revancha": [
      [
       "6 aciertos",
-      "1 ganador",
-      "$3.198.984.443 c/u"
+      "VACANTE",
+      "$800.000.000"
      ]
     ],
-    "Sale o Sale": [
+    "Siempre Sale": [
      [
       "5 aciertos",
-      "15 ganadores",
-      "$3.784.037 c/u"
+      "62 ganadores",
+      "$7.610.723 c/u"
+     ]
+    ],
+    "Pozo Extra": [
+     [
+      "Ganadores",
+      "1.827",
+      "$109.469 c/u"
      ]
     ]
    }
-  }
- ],
- "Quini 6": [
+  },
   {
    "sorteo": "3437",
    "fecha": "2026-12-23",
@@ -1542,6 +1659,7 @@
     ]
    },
    "resultado": "Tradicional: VACANTE; La Segunda: VACANTE; Revancha: 1 ganador (6 aciertos); Siempre Sale: 20 ganadores (5 aciertos)",
+   "fuente": "https://www.tujugada.com.ar/quini6.asp",
    "premios": {
     "Tradicional": [
      [
@@ -1638,6 +1756,7 @@
     ]
    },
    "resultado": "Tradicional: VACANTE; La Segunda: VACANTE; Revancha: VACANTE; Siempre Sale: 47 ganadores (5 aciertos)",
+   "fuente": "https://www.tujugada.com.ar/quini6.asp",
    "premios": {
     "Tradicional": [
      [
@@ -1734,6 +1853,7 @@
     ]
    },
    "resultado": "Tradicional: VACANTE; La Segunda: VACANTE; Revancha: VACANTE; Siempre Sale: 13 ganadores (5 aciertos)",
+   "fuente": "https://www.tujugada.com.ar/quini6.asp",
    "premios": {
     "Tradicional": [
      [
@@ -1830,6 +1950,7 @@
     ]
    },
    "resultado": "Tradicional: VACANTE; La Segunda: VACANTE; Revancha: VACANTE; Siempre Sale: 26 ganadores (5 aciertos)",
+   "fuente": "https://www.tujugada.com.ar/quini6.asp",
    "premios": {
     "Tradicional": [
      [
@@ -1926,6 +2047,7 @@
     ]
    },
    "resultado": "Tradicional: VACANTE; La Segunda: VACANTE; Revancha: VACANTE; Siempre Sale: 51 ganadores (5 aciertos)",
+   "fuente": "https://www.tujugada.com.ar/quini6.asp",
    "premios": {
     "Tradicional": [
      [
@@ -2022,6 +2144,7 @@
     ]
    },
    "resultado": "Tradicional: VACANTE; La Segunda: VACANTE; Revancha: 1 ganador ($ 5.791.808.923); Siempre Sale: 1 ganador (6 aciertos)",
+   "fuente": "https://www.tujugada.com.ar/quini6.asp",
    "premios": {
     "Tradicional": [
      [
@@ -2118,6 +2241,7 @@
     ]
    },
    "resultado": "Tradicional: VACANTE; Siempre Sale: 9 (5 aciertos) ganadores",
+   "fuente": "https://www.tujugada.com.ar/quini6.asp?sorteo=3431 + https://www.quini-6-resultados.com.ar/quini6/sorteo-3431-del-dia-02-12-2026.htm",
    "premios": {
     "Tradicional": [
      [
@@ -2214,6 +2338,7 @@
     ]
    },
    "resultado": "Tradicional: VACANTE; Siempre Sale: 8 (5 aciertos) ganadores",
+   "fuente": "https://www.tujugada.com.ar/quini6.asp?sorteo=3430 + https://www.quini-6-resultados.com.ar/quini6/sorteo-3430-del-dia-29-11-2026.htm",
    "premios": {
     "Tradicional": [
      [
@@ -2310,6 +2435,7 @@
     ]
    },
    "resultado": "Tradicional: VACANTE; Siempre Sale: 10 (5 aciertos) ganadores",
+   "fuente": "https://www.tujugada.com.ar/quini6.asp?sorteo=3429 + https://www.quini-6-resultados.com.ar/quini6/sorteo-3429-del-dia-25-11-2026.htm",
    "premios": {
     "Tradicional": [
      [
@@ -2367,105 +2493,56 @@
      ]
     ]
    }
-  },
+  }
+ ],
+ "Brinco": [
   {
-   "sorteo": "3428",
-   "fecha": "2026-11-22",
+   "sorteo": "1386",
+   "fecha": "2026-12-27",
    "modalidades": {
     "Tradicional": [
-     "03",
-     "04",
-     "10",
-     "18",
-     "20",
-     "36"
-    ],
-    "La Segunda": [
-     "03",
-     "16",
-     "17",
-     "19",
-     "26",
-     "37"
-    ],
-    "Revancha": [
+     "00",
      "05",
-     "15",
-     "18",
-     "25",
-     "41",
-     "42"
-    ],
-    "Siempre Sale": [
-     "07",
-     "17",
-     "22",
-     "28",
-     "31",
-     "34"
+     "10",
+     "11",
+     "12",
+     "33"
     ]
    },
-   "resultado": "Tradicional: VACANTE; Siempre Sale: 52 (5 aciertos) ganadores",
+   "resultado": "VACANTE",
+   "fuente": "https://www.tujugada.com.ar/brinco.asp",
    "premios": {
     "Tradicional": [
      [
       "6 aciertos",
       "VACANTE",
-      "$1.219.126.180"
+      "$988.106.206"
      ],
      [
       "5 aciertos",
-      "54 ganadores",
-      "$1.002.611 c/u"
+      "6 ganadores",
+      "$1.126.711 c/u"
      ],
      [
       "4 aciertos",
-      "2.084 ganadores",
-      "$7.793 c/u"
+      "295 ganadores",
+      "$7.562 c/u"
+     ],
+     [
+      "3 aciertos",
+      "4.953 ganadores",
+      "$1.500 c/u"
      ]
     ],
-    "La Segunda": [
-     [
-      "6 aciertos",
-      "VACANTE",
-      "$1.100.000.000"
-     ],
-     [
-      "5 aciertos",
-      "33 ganadores",
-      "$1.640.636 c/u"
-     ],
+    "Junior": [
      [
       "4 aciertos",
-      "1.727 ganadores",
-      "$9.404 c/u"
-     ]
-    ],
-    "Revancha": [
-     [
-      "6 aciertos",
-      "VACANTE",
-      "$3.712.789.051"
-     ]
-    ],
-    "Siempre Sale": [
-     [
-      "5 aciertos",
-      "52 ganadores",
-      "$9.341.050 c/u"
-     ]
-    ],
-    "Pozo Extra": [
-     [
-      "Ganadores",
-      "1.099",
-      "$181.983 c/u"
+      "216 ganadores",
+      "$156.438 c/u"
      ]
     ]
    }
-  }
- ],
- "Brinco": [
+  },
   {
    "sorteo": "1385",
    "fecha": "2026-12-20",
@@ -2480,6 +2557,7 @@
     ]
    },
    "resultado": "VACANTE",
+   "fuente": "https://www.tujugada.com.ar/brinco.asp",
    "premios": {
     "Tradicional": [
      [
@@ -2526,6 +2604,7 @@
     ]
    },
    "resultado": "VACANTE",
+   "fuente": "https://www.tujugada.com.ar/brinco.asp",
    "premios": {
     "Tradicional": [
      [
@@ -2572,6 +2651,7 @@
     ]
    },
    "resultado": "VACANTE",
+   "fuente": "https://www.tujugada.com.ar/brinco.asp",
    "premios": {
     "Tradicional": [
      [
@@ -2618,6 +2698,7 @@
     ]
    },
    "resultado": "VACANTE",
+   "fuente": "https://www.tujugada.com.ar/brinco.asp (única fuente leída; coincide con dato conocido)",
    "premios": {
     "Tradicional": [
      [
@@ -2664,6 +2745,7 @@
     ]
    },
    "resultado": "VACANTE",
+   "fuente": "https://www.tujugada.com.ar/brinco.asp?sorteo=1381 + https://www.lanacion.com.ar/loterias/brinco/resultados-del-brinco-de-hoy-22-de-noviembre-nid22112026/",
    "premios": {
     "Tradicional": [
      [
@@ -2710,6 +2792,7 @@
     ]
    },
    "resultado": "VACANTE",
+   "fuente": "https://www.tujugada.com.ar/brinco.asp?sorteo=1380 + https://www.lanacion.com.ar/loterias/brinco/resultados-del-brinco-de-hoy-15-de-noviembre-nid15112026/",
    "premios": {
     "Tradicional": [
      [
@@ -2756,6 +2839,7 @@
     ]
    },
    "resultado": "VACANTE",
+   "fuente": "https://www.tujugada.com.ar/brinco.asp?sorteo=1379 + https://www.lanacion.com.ar/loterias/brinco/resultados-del-brinco-de-hoy-8-de-noviembre-nid08112026/",
    "premios": {
     "Tradicional": [
      [
@@ -2802,6 +2886,7 @@
     ]
    },
    "resultado": "VACANTE",
+   "fuente": "https://www.tujugada.com.ar/brinco.asp?sorteo=1378 + https://www.lanacion.com.ar/loterias/brinco/resultados-del-brinco-de-hoy-1-de-noviembre-nid01112026/",
    "premios": {
     "Tradicional": [
      [
@@ -2848,6 +2933,7 @@
     ]
    },
    "resultado": "VACANTE",
+   "fuente": "https://www.tujugada.com.ar/brinco.asp?sorteo=1377 + https://www.lanacion.com.ar/loterias/brinco/resultados-del-brinco-de-hoy-25-de-octubre-nid25102026/",
    "premios": {
     "Tradicional": [
      [
@@ -2879,55 +2965,65 @@
      ]
     ]
    }
-  },
-  {
-   "sorteo": "1376",
-   "fecha": "2026-10-18",
-   "modalidades": {
-    "Tradicional": [
-     "07",
-     "22",
-     "26",
-     "33",
-     "34",
-     "39"
-    ]
-   },
-   "resultado": "VACANTE",
-   "premios": {
-    "Tradicional": [
-     [
-      "6 aciertos",
-      "VACANTE",
-      "$531.408.765"
-     ],
-     [
-      "5 aciertos",
-      "5 ganadores",
-      "$1.313.150 c/u"
-     ],
-     [
-      "4 aciertos",
-      "347 ganadores",
-      "$6.244 c/u"
-     ],
-     [
-      "3 aciertos",
-      "5.556 ganadores",
-      "$1.500 c/u"
-     ]
-    ],
-    "Junior": [
-     [
-      "5 aciertos",
-      "13 ganadores",
-      "$2.524.497 c/u"
-     ]
-    ]
-   }
   }
  ],
  "Telekino": [
+  {
+   "sorteo": "2460",
+   "fecha": "2026-12-27",
+   "modalidades": {
+    "Números": [
+     "01",
+     "02",
+     "03",
+     "06",
+     "07",
+     "08",
+     "10",
+     "11",
+     "12",
+     "13",
+     "14",
+     "16",
+     "17",
+     "21",
+     "24"
+    ]
+   },
+   "resultado": "15 aciertos: VACANTE",
+   "fuente": "https://www.tujugada.com.ar/telekino.asp",
+   "premios": {
+    "Telekino": [
+     [
+      "15 aciertos",
+      "VACANTE",
+      "$1.300.660.624"
+     ],
+     [
+      "14 aciertos",
+      "14 ganadores",
+      "$1.256.123 c/u"
+     ],
+     [
+      "13 aciertos",
+      "604 ganadores",
+      "$87.885 c/u"
+     ],
+     [
+      "12 aciertos",
+      "7.258 ganadores",
+      "$25.081 c/u"
+     ]
+    ],
+    "Rekino": [
+     [
+      "14 aciertos",
+      "18 ganadores",
+      "$361.846 c/u"
+     ]
+    ]
+   }
+  },
   {
    "sorteo": "2459",
    "fecha": "2026-12-20",
@@ -2951,6 +3047,7 @@
     ]
    },
    "resultado": "15 aciertos: VACANTE",
+   "fuente": "https://www.tujugada.com.ar/telekino.asp",
    "premios": {
     "Telekino": [
      [
@@ -3006,6 +3103,7 @@
     ]
    },
    "resultado": "15 aciertos: VACANTE",
+   "fuente": "https://www.tujugada.com.ar/telekino.asp",
    "premios": {
     "Telekino": [
      [
@@ -3061,6 +3159,7 @@
     ]
    },
    "resultado": "15 aciertos: VACANTE",
+   "fuente": "https://www.tujugada.com.ar/telekino.asp",
    "premios": {
     "Telekino": [
      [
@@ -3116,6 +3215,7 @@
     ]
    },
    "resultado": "15 aciertos: 1 ganador",
+   "fuente": "https://www.tujugada.com.ar/telekino.asp (única fuente)",
    "premios": {
     "Telekino": [
      [
@@ -3171,6 +3271,7 @@
     ]
    },
    "resultado": "15 aciertos: VACANTE",
+   "fuente": "https://www.tujugada.com.ar/telekino.asp?sorteo=2455 + https://www.lanacion.com.ar/loterias/telekino/resultados-del-telekino-de-hoy-22-de-noviembre-nid22112026/ (números; resultado 15 aciertos solo tujugada)",
    "premios": {
     "Telekino": [
      [
@@ -3226,6 +3327,7 @@
     ]
    },
    "resultado": "15 aciertos: VACANTE",
+   "fuente": "https://www.tujugada.com.ar/telekino.asp?sorteo=2454 + https://www.lanacion.com.ar/loterias/telekino/resultados-del-telekino-de-hoy-15-de-noviembre-nid15112026/ (números; resultado 15 aciertos solo tujugada)",
    "premios": {
     "Telekino": [
      [
@@ -3281,6 +3383,7 @@
     ]
    },
    "resultado": "15 aciertos: VACANTE",
+   "fuente": "https://www.tujugada.com.ar/telekino.asp?sorteo=2453 + https://www.lanacion.com.ar/loterias/telekino/resultados-del-telekino-de-hoy-8-de-noviembre-nid08112026/ (números; resultado 15 aciertos solo tujugada)",
    "premios": {
     "Telekino": [
      [
@@ -3336,6 +3439,7 @@
     ]
    },
    "resultado": "15 aciertos: VACANTE",
+   "fuente": "https://www.tujugada.com.ar/telekino.asp?sorteo=2452 + https://www.lanacion.com.ar/loterias/telekino/resultados-del-telekino-de-hoy-1-de-noviembre-nid01112026/ (números; resultado 15 aciertos solo tujugada)",
    "premios": {
     "Telekino": [
      [
@@ -3391,6 +3495,7 @@
     ]
    },
    "resultado": "15 aciertos: VACANTE",
+   "fuente": "https://www.tujugada.com.ar/telekino.asp?sorteo=2451 + https://www.lanacion.com.ar/loterias/telekino/resultados-del-telekino-de-hoy-25-de-octubre-nid25102026/ (números; resultado 15 aciertos solo tujugada)",
    "premios": {
     "Telekino": [
      [
@@ -3422,64 +3527,43 @@
      ]
     ]
    }
-  },
-  {
-   "sorteo": "2450",
-   "fecha": "2026-10-18",
-   "modalidades": {
-    "Números": [
-     "01",
-     "02",
-     "03",
-     "04",
-     "05",
-     "06",
-     "07",
-     "11",
-     "13",
-     "14",
-     "15",
-     "16",
-     "18",
-     "21",
-     "22"
-    ]
-   },
-   "resultado": "15 aciertos: VACANTE",
-   "premios": {
-    "Telekino": [
-     [
-      "15 aciertos",
-      "VACANTE",
-      "$312.829.406"
-     ],
-     [
-      "14 aciertos",
-      "26 ganadores",
-      "$662.982 c/u"
-     ],
-     [
-      "13 aciertos",
-      "639 ganadores",
-      "$81.426 c/u"
-     ],
-     [
-      "12 aciertos",
-      "7.042 ganadores",
-      "$25.339 c/u"
-     ]
-    ],
-    "Rekino": [
-     [
-      "14 aciertos",
-      "28 ganadores",
-      "$194.115 c/u"
-     ]
-    ]
-   }
   }
  ],
  "Loto 5 Plus": [
+  {
+   "sorteo": "1476",
+   "fecha": "2026-12-26",
+   "modalidades": {
+    "Números": [
+     "07",
+     "11",
+     "22",
+     "33",
+     "36"
+    ]
+   },
+   "resultado": "5 aciertos: VACANTE",
+   "fuente": "https://www.tujugada.com.ar/loto5.asp",
+   "premios": {
+    "Tradicional": [
+     [
+      "5 aciertos",
+      "VACANTE",
+      "$50.000.000"
+     ],
+     [
+      "4 aciertos",
+      "VACANTE",
+      ""
+     ],
+     [
+      "3 aciertos",
+      "VACANTE",
+      "$1.200"
+     ]
+    ]
+   }
+  },
   {
    "sorteo": "1475",
    "fecha": "2026-12-19",
@@ -3493,6 +3577,7 @@
     ]
    },
    "resultado": "5 aciertos: VACANTE",
+   "fuente": "https://www.tujugada.com.ar/loto5.asp",
    "premios": {
     "Tradicional": [
      [
@@ -3526,6 +3611,7 @@
     ]
    },
    "resultado": "5 aciertos: 1 ganador",
+   "fuente": "https://www.tujugada.com.ar/loto5.asp",
    "premios": {
     "Tradicional": [
      [
@@ -3559,6 +3645,7 @@
     ]
    },
    "resultado": "5 aciertos: VACANTE",
+   "fuente": "https://www.tujugada.com.ar/loto5.asp + https://www.lanacion.com.ar/loterias/loto-5/",
    "premios": {
     "Tradicional": [
      [
@@ -3592,6 +3679,7 @@
     ]
    },
    "resultado": "5 aciertos: VACANTE",
+   "fuente": "https://www.tujugada.com.ar/loto5.asp?sorteo=1472 + http://loto5.ruta1000.com.ar/",
    "premios": {
     "Tradicional": [
      [
@@ -3625,6 +3713,7 @@
     ]
    },
    "resultado": "5 aciertos: 1 ganador ($35.000.000)",
+   "fuente": "https://www.tujugada.com.ar/loto5.asp?sorteo=1471 + http://loto5.ruta1000.com.ar/",
    "premios": {
     "Tradicional": [
      [
@@ -3658,6 +3747,7 @@
     ]
    },
    "resultado": "5 aciertos: VACANTE",
+   "fuente": "https://www.tujugada.com.ar/loto5.asp?sorteo=1470 + http://loto5.ruta1000.com.ar/",
    "premios": {
     "Tradicional": [
      [
@@ -3691,6 +3781,7 @@
     ]
    },
    "resultado": "5 aciertos: 1 ganador ($227.149.380)",
+   "fuente": "https://www.tujugada.com.ar/loto5.asp?sorteo=1469 + http://loto5.ruta1000.com.ar/",
    "premios": {
     "Tradicional": [
      [
@@ -3724,6 +3815,7 @@
     ]
    },
    "resultado": "5 aciertos: VACANTE",
+   "fuente": "https://www.tujugada.com.ar/loto5.asp?sorteo=1468 + https://soytimbero.com/loto5plus/sorteo-1468",
    "premios": {
     "Tradicional": [
      [
@@ -3757,6 +3849,7 @@
     ]
    },
    "resultado": "5 aciertos: VACANTE",
+   "fuente": "https://www.tujugada.com.ar/loto5.asp?sorteo=1467 + https://soytimbero.com/loto5plus/sorteo-1467",
    "premios": {
     "Tradicional": [
      [
@@ -3772,39 +3865,6 @@
      [
       "3 aciertos",
       "907 ganadores",
-      "$1.000 c/u"
-     ]
-    ]
-   }
-  },
-  {
-   "sorteo": "1466",
-   "fecha": "2026-10-17",
-   "modalidades": {
-    "Números": [
-     "02",
-     "04",
-     "19",
-     "32",
-     "35"
-    ]
-   },
-   "resultado": "5 aciertos: VACANTE",
-   "premios": {
-    "Tradicional": [
-     [
-      "5 aciertos",
-      "VACANTE",
-      "$177.955.920"
-     ],
-     [
-      "4 aciertos",
-      "16 ganadores",
-      "$320.883 c/u"
-     ],
-     [
-      "3 aciertos",
-      "624 ganadores",
       "$1.000 c/u"
      ]
     ]
