@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-30 14:52",
+ "actualizado": "2026-12-30 14:57",
  "hipodromos": {
   "San Isidro": {
    "hipodromo": "San Isidro",
@@ -210,11 +210,118 @@
        "mandil": "1",
        "caballo": "Trigger Cute",
        "jockey": "Carabajal Lucrecia Mariana"
+      },
+      {
+       "puesto": 8,
+       "mandil": "3",
+       "caballo": "Napoleon Plus",
+       "jockey": "Siniani Emiliano Fabrizio"
       }
      ],
-     "dividendos": [],
-     "extracto": [],
-     "fuente": "turfpremium"
+     "dividendos": [
+      {
+       "apuesta": "Ganador",
+       "mandil": "5",
+       "dividendo": "1.75"
+      },
+      {
+       "apuesta": "Segundo",
+       "mandil": "5",
+       "dividendo": "1.55"
+      },
+      {
+       "apuesta": "Segundo",
+       "mandil": "8",
+       "dividendo": "2.20"
+      },
+      {
+       "apuesta": "Tercero",
+       "mandil": "5",
+       "dividendo": "1.10"
+      },
+      {
+       "apuesta": "Tercero",
+       "mandil": "8",
+       "dividendo": "1.10"
+      },
+      {
+       "apuesta": "Tercero",
+       "mandil": "7",
+       "dividendo": "1.10"
+      },
+      {
+       "apuesta": "Exacta",
+       "mandil": "5/8",
+       "dividendo": "11700.00"
+      },
+      {
+       "apuesta": "Trifecta",
+       "mandil": "5/8/7",
+       "dividendo": "31700.00"
+      },
+      {
+       "apuesta": "Doble",
+       "mandil": "8/5",
+       "dividendo": "13400.00"
+      }
+     ],
+     "extracto": [
+      {
+       "apu": "GAN",
+       "hit": "01",
+       "combinacion": "05",
+       "dividendo": "$ 1,75"
+      },
+      {
+       "apu": "SEG",
+       "hit": "01",
+       "combinacion": "05",
+       "dividendo": "$ 1,55"
+      },
+      {
+       "apu": "",
+       "hit": "01",
+       "combinacion": "08",
+       "dividendo": "$ 2,20"
+      },
+      {
+       "apu": "TER",
+       "hit": "01",
+       "combinacion": "05",
+       "dividendo": "$ 1,10"
+      },
+      {
+       "apu": "",
+       "hit": "01",
+       "combinacion": "08",
+       "dividendo": "$ 1,10"
+      },
+      {
+       "apu": "",
+       "hit": "01",
+       "combinacion": "07",
+       "dividendo": "$ 1,10"
+      },
+      {
+       "apu": "EXA",
+       "hit": "02",
+       "combinacion": "05-08",
+       "dividendo": "$ 11.700,00"
+      },
+      {
+       "apu": "TRI",
+       "hit": "03",
+       "combinacion": "05-08-07",
+       "dividendo": "$ 31.700,00"
+      },
+      {
+       "apu": "DBL",
+       "hit": "02",
+       "combinacion": "08-05",
+       "dividendo": "$ 13.400,00"
+      }
+     ],
+     "fuente": "oficial"
     },
     {
      "nro": 3,
