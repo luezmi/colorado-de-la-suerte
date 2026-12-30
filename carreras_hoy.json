@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-30 18:29",
+ "actualizado": "2026-12-30 18:51",
  "hipodromos": {
   "San Isidro": {
    "hipodromo": "San Isidro",
@@ -1437,11 +1437,43 @@
      "nro": 10,
      "hora": "18:45",
      "premio": "PREMIO TOP JULIETTE 2014",
-     "estado": "PROGRAMADA",
+     "estado": "RESULTADO_OFICIAL",
      "distancia": 1300,
-     "llegada": [],
+     "llegada": [
+      {
+       "puesto": 1,
+       "mandil": "12",
+       "caballo": "Riccione",
+       "jockey": "Armoha Leopoldo Mateo"
+      },
+      {
+       "puesto": 2,
+       "mandil": "11",
+       "caballo": "Engledive",
+       "jockey": "Coria Facundo Marcelo"
+      },
+      {
+       "puesto": 3,
+       "mandil": "9",
+       "caballo": "Inmaterial",
+       "jockey": "Weisheim Enrique Carlos Eduardo"
+      },
+      {
+       "puesto": 4,
+       "mandil": "4",
+       "caballo": "Don Tiberio",
+       "jockey": "Siniani Emiliano Fabrizio"
+      },
+      {
+       "puesto": 5,
+       "mandil": "6",
+       "caballo": "Pure Dabster",
+       "jockey": "Peralta Jorge Luis"
+      }
+     ],
      "dividendos": [],
-     "extracto": []
+     "extracto": [],
+     "fuente": "turfpremium"
     },
     {
      "nro": 11,
