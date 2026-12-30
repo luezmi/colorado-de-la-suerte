@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-30 18:20",
+ "actualizado": "2026-12-30 18:27",
  "hipodromos": {
   "San Isidro": {
    "hipodromo": "San Isidro",
@@ -1315,18 +1315,18 @@
      "llegada": [
       {
        "puesto": 1,
+       "mandil": "5",
+       "caballo": "Tottenham",
+       "jockey": "Coria Facundo Marcelo"
+      },
+      {
+       "puesto": 2,
        "mandil": "1",
        "caballo": "Tren Expreso",
        "jockey": "Torres Maldonado Wilfrido Andrés"
       },
       {
        "puesto": 2,
-       "mandil": "5",
-       "caballo": "Tottenham",
-       "jockey": "Coria Facundo Marcelo"
-      },
-      {
-       "puesto": 3,
        "mandil": "2",
        "caballo": "Big Spirit",
        "jockey": "Ortíz Jorge Marcelino"
@@ -1350,8 +1350,87 @@
        "jockey": "Aguirre Ramón Ariel"
       }
      ],
-     "dividendos": [],
-     "extracto": [],
+     "dividendos": [
+      {
+       "apuesta": "Ganador",
+       "mandil": "5",
+       "dividendo": "3.05"
+      },
+      {
+       "apuesta": "Segundo",
+       "mandil": "5",
+       "dividendo": "1.60"
+      },
+      {
+       "apuesta": "Segundo",
+       "mandil": "1",
+       "dividendo": "2.35"
+      },
+      {
+       "apuesta": "Exacta",
+       "mandil": "5/1",
+       "dividendo": "21200.00"
+      },
+      {
+       "apuesta": "Trifecta",
+       "mandil": "5/1/2",
+       "dividendo": "77900.00"
+      },
+      {
+       "apuesta": "Doble",
+       "mandil": "3/5",
+       "dividendo": "18600.00"
+      },
+      {
+       "apuesta": "Cuaterna",
+       "mandil": "2/11/3/5",
+       "dividendo": "666600.00"
+      }
+     ],
+     "extracto": [
+      {
+       "apu": "GAN",
+       "hit": "01",
+       "combinacion": "05",
+       "dividendo": "$ 3,05"
+      },
+      {
+       "apu": "SEG",
+       "hit": "01",
+       "combinacion": "05",
+       "dividendo": "$ 1,60"
+      },
+      {
+       "apu": "",
+       "hit": "01",
+       "combinacion": "01",
+       "dividendo": "$ 2,35"
+      },
+      {
+       "apu": "EXA",
+       "hit": "02",
+       "combinacion": "05-01",
+       "dividendo": "$ 21.200,00"
+      },
+      {
+       "apu": "TRI",
+       "hit": "03",
+       "combinacion": "05-01-02",
+       "dividendo": "$ 77.900,00"
+      },
+      {
+       "apu": "DBL",
+       "hit": "02",
+       "combinacion": "03-05",
+       "dividendo": "$ 18.600,00"
+      },
+      {
+       "apu": "CTA",
+       "hit": "04",
+       "combinacion": "02-11-03-05",
+       "dividendo": "$ 666.600,00"
+      }
+     ],
      "fuente": "turfpremium"
     },
     {
