@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-30 14:31",
+ "actualizado": "2026-12-30 14:52",
  "hipodromos": {
   "San Isidro": {
    "hipodromo": "San Isidro",
@@ -166,11 +166,55 @@
      "nro": 2,
      "hora": "14:45",
      "premio": "PREMIO PRIMAVERA MORA 2013",
-     "estado": "PROGRAMADA",
+     "estado": "RESULTADO_OFICIAL",
      "distancia": 1200,
-     "llegada": [],
+     "llegada": [
+      {
+       "puesto": 1,
+       "mandil": "5",
+       "caballo": "Oingo Boingo (Brz)",
+       "jockey": "La Palma Martín Antonio"
+      },
+      {
+       "puesto": 2,
+       "mandil": "8",
+       "caballo": "Jubileo",
+       "jockey": "Vai Luis Fernando"
+      },
+      {
+       "puesto": 3,
+       "mandil": "7",
+       "caballo": "Gato Alabado",
+       "jockey": "Barrueco Ramiro Rodolfo"
+      },
+      {
+       "puesto": 4,
+       "mandil": "2",
+       "caballo": "Batty Fantasy",
+       "jockey": "Gil Santino"
+      },
+      {
+       "puesto": 5,
+       "mandil": "4",
+       "caballo": "Che Salteño",
+       "jockey": "Torres Maldonado Wilfrido Andrés"
+      },
+      {
+       "puesto": 6,
+       "mandil": "6",
+       "caballo": "Limonero Joy",
+       "jockey": "Correa Franco Javier"
+      },
+      {
+       "puesto": 7,
+       "mandil": "1",
+       "caballo": "Trigger Cute",
+       "jockey": "Carabajal Lucrecia Mariana"
+      }
+     ],
      "dividendos": [],
-     "extracto": []
+     "extracto": [],
+     "fuente": "turfpremium"
     },
     {
      "nro": 3,
