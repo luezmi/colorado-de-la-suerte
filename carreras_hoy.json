@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-30 18:04",
+ "actualizado": "2026-12-30 18:20",
  "hipodromos": {
   "San Isidro": {
    "hipodromo": "San Isidro",
@@ -1310,11 +1310,49 @@
      "nro": 9,
      "hora": "18:15",
      "premio": "PREMIO MAXIMIANA 2025  (ALTERNATIVA)",
-     "estado": "PROGRAMADA",
+     "estado": "RESULTADO_OFICIAL",
      "distancia": 1600,
-     "llegada": [],
+     "llegada": [
+      {
+       "puesto": 1,
+       "mandil": "1",
+       "caballo": "Tren Expreso",
+       "jockey": "Torres Maldonado Wilfrido Andrés"
+      },
+      {
+       "puesto": 2,
+       "mandil": "5",
+       "caballo": "Tottenham",
+       "jockey": "Coria Facundo Marcelo"
+      },
+      {
+       "puesto": 3,
+       "mandil": "2",
+       "caballo": "Big Spirit",
+       "jockey": "Ortíz Jorge Marcelino"
+      },
+      {
+       "puesto": 4,
+       "mandil": "4",
+       "caballo": "Le Maverick",
+       "jockey": "Machado Maximiliano Hernán"
+      },
+      {
+       "puesto": 5,
+       "mandil": "3",
+       "caballo": "Sylbiano",
+       "jockey": "Ortega Pavón Eduardo"
+      },
+      {
+       "puesto": 6,
+       "mandil": "6",
+       "caballo": "Richarlison",
+       "jockey": "Aguirre Ramón Ariel"
+      }
+     ],
      "dividendos": [],
-     "extracto": []
+     "extracto": [],
+     "fuente": "turfpremium"
     },
     {
      "nro": 10,
