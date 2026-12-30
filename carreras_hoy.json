@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-30 19:30",
+ "actualizado": "2026-12-30 19:35",
  "hipodromos": {
   "San Isidro": {
    "hipodromo": "San Isidro",
@@ -1698,8 +1698,142 @@
        "jockey": "Weisheim Enrique Carlos Eduardo"
       }
      ],
-     "dividendos": [],
-     "extracto": [],
+     "dividendos": [
+      {
+       "apuesta": "Ganador",
+       "mandil": "6",
+       "dividendo": "3.95"
+      },
+      {
+       "apuesta": "Segundo",
+       "mandil": "6",
+       "dividendo": "1.40"
+      },
+      {
+       "apuesta": "Segundo",
+       "mandil": "5",
+       "dividendo": "1.20"
+      },
+      {
+       "apuesta": "Tercero",
+       "mandil": "6",
+       "dividendo": "1.20"
+      },
+      {
+       "apuesta": "Tercero",
+       "mandil": "5",
+       "dividendo": "1.10"
+      },
+      {
+       "apuesta": "Tercero",
+       "mandil": "1",
+       "dividendo": "1.35"
+      },
+      {
+       "apuesta": "Imperfecta",
+       "mandil": "5/6",
+       "dividendo": "21000.00"
+      },
+      {
+       "apuesta": "Cuatrifecta",
+       "mandil": "6/5/1/4",
+       "dividendo": "1706000.00"
+      },
+      {
+       "apuesta": "Doble",
+       "mandil": "12/6",
+       "dividendo": "168750.00"
+      },
+      {
+       "apuesta": "Triplo",
+       "mandil": "5/12/6",
+       "dividendo": "236000.00"
+      },
+      {
+       "apuesta": "Cuaterna",
+       "mandil": "3/5/12/6",
+       "dividendo": "424900.00"
+      },
+      {
+       "apuesta": "Quintuplo",
+       "mandil": "11/3/5/12/6",
+       "dividendo": "1107200.00"
+      }
+     ],
+     "extracto": [
+      {
+       "apu": "GAN",
+       "hit": "01",
+       "combinacion": "06",
+       "dividendo": "$ 3,95"
+      },
+      {
+       "apu": "SEG",
+       "hit": "01",
+       "combinacion": "06",
+       "dividendo": "$ 1,40"
+      },
+      {
+       "apu": "",
+       "hit": "01",
+       "combinacion": "05",
+       "dividendo": "$ 1,20"
+      },
+      {
+       "apu": "TER",
+       "hit": "01",
+       "combinacion": "06",
+       "dividendo": "$ 1,20"
+      },
+      {
+       "apu": "",
+       "hit": "01",
+       "combinacion": "05",
+       "dividendo": "$ 1,10"
+      },
+      {
+       "apu": "",
+       "hit": "01",
+       "combinacion": "01",
+       "dividendo": "$ 1,35"
+      },
+      {
+       "apu": "IMP",
+       "hit": "02",
+       "combinacion": "05-06",
+       "dividendo": "$ 21.000,00"
+      },
+      {
+       "apu": "CUA",
+       "hit": "04",
+       "combinacion": "06-05-01-04",
+       "dividendo": "$ 1.706.000,00"
+      },
+      {
+       "apu": "DBL",
+       "hit": "02",
+       "combinacion": "12-06",
+       "dividendo": "$ 168.750,00"
+      },
+      {
+       "apu": "TPL",
+       "hit": "03",
+       "combinacion": "05-12-06",
+       "dividendo": "$ 236.000,00"
+      },
+      {
+       "apu": "CTA",
+       "hit": "04",
+       "combinacion": "03-05-12-06",
+       "dividendo": "$ 424.900,00"
+      },
+      {
+       "apu": "QTP",
+       "hit": "05",
+       "combinacion": "11-03-05-12-06",
+       "dividendo": "$ 1.107.200,00"
+      }
+     ],
      "fuente": "turfpremium"
     }
    ]
