@@ -338,15 +338,15 @@
       },
       {
        "puesto": 2,
-       "mandil": "1",
-       "caballo": "Xangai (Brz)",
-       "jockey": "Tarragona Rubén Darío"
-      },
-      {
-       "puesto": 2,
        "mandil": "5",
        "caballo": "Sweet Very Sweet",
        "jockey": "Peralta Jorge Luis"
+      },
+      {
+       "puesto": 3,
+       "mandil": "1",
+       "caballo": "Xangai (Brz)",
+       "jockey": "Tarragona Rubén Darío"
       },
       {
        "puesto": 4,
@@ -371,7 +371,7 @@
       {
        "apuesta": "Ganador",
        "mandil": "6",
-       "dividendo": "10.20"
+       "dividendo": "15.70"
       },
       {
        "apuesta": "Segundo",
@@ -380,17 +380,17 @@
       },
       {
        "apuesta": "Segundo",
-       "mandil": "1",
+       "mandil": "5",
        "dividendo": "1.65"
       },
       {
        "apuesta": "Exacta",
-       "mandil": "6/1",
+       "mandil": "6/5",
        "dividendo": "64400.00"
       },
       {
        "apuesta": "Trifecta",
-       "mandil": "6/1/5",
+       "mandil": "6/5/1",
        "dividendo": "273300.00"
       },
       {
@@ -404,7 +404,7 @@
        "apu": "GAN",
        "hit": "01",
        "combinacion": "06",
-       "dividendo": "$ 10,20"
+       "dividendo": "$ 15,70"
       },
       {
        "apu": "SEG",
@@ -415,19 +415,19 @@
       {
        "apu": "",
        "hit": "01",
-       "combinacion": "01",
+       "combinacion": "05",
        "dividendo": "$ 1,65"
       },
       {
        "apu": "EXA",
        "hit": "02",
-       "combinacion": "06-01",
+       "combinacion": "06-05",
        "dividendo": "$ 64.400,00"
       },
       {
        "apu": "TRI",
        "hit": "03",
-       "combinacion": "06-01-05",
+       "combinacion": "06-05-01",
        "dividendo": "$ 273.300,00"
       },
       {
@@ -437,7 +437,7 @@
        "dividendo": "$ 34.000,00"
       }
      ],
-     "fuente": "turfpremium"
+     "fuente": "oficial"
     },
     {
      "nro": 4,
