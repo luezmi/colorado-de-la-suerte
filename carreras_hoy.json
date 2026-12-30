@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-30 14:57",
+ "actualizado": "2026-12-30 15:20",
  "hipodromos": {
   "San Isidro": {
    "hipodromo": "San Isidro",
@@ -327,11 +327,49 @@
      "nro": 3,
      "hora": "15:15",
      "premio": "PREMIO STAR OF THE CITY 2015  (ALTERNATIVA)",
-     "estado": "PROGRAMADA",
+     "estado": "RESULTADO_OFICIAL",
      "distancia": 1600,
-     "llegada": [],
+     "llegada": [
+      {
+       "puesto": 1,
+       "mandil": "6",
+       "caballo": "Express Beach",
+       "jockey": "Miranda Thomas Emanuel"
+      },
+      {
+       "puesto": 2,
+       "mandil": "5",
+       "caballo": "Sweet Very Sweet",
+       "jockey": "Peralta Jorge Luis"
+      },
+      {
+       "puesto": 3,
+       "mandil": "1",
+       "caballo": "Xangai (Brz)",
+       "jockey": "Tarragona Rubén Darío"
+      },
+      {
+       "puesto": 4,
+       "mandil": "2",
+       "caballo": "Counting Stars",
+       "jockey": "Aguirre Ramón Ariel"
+      },
+      {
+       "puesto": 5,
+       "mandil": "3",
+       "caballo": "Pura Strategia",
+       "jockey": "Moreyra Wilson Rosario"
+      },
+      {
+       "puesto": 6,
+       "mandil": "4",
+       "caballo": "Cut Itza",
+       "jockey": "Weisheim Enrique Carlos Eduardo"
+      }
+     ],
      "dividendos": [],
-     "extracto": []
+     "extracto": [],
+     "fuente": "turfpremium"
     },
     {
      "nro": 4,
