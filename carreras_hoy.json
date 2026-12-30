@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-30 19:05",
+ "actualizado": "2026-12-30 19:30",
  "hipodromos": {
   "San Isidro": {
    "hipodromo": "San Isidro",
@@ -1622,11 +1622,85 @@
      "nro": 11,
      "hora": "19:15",
      "premio": "PREMIO LA SURETÉ",
-     "estado": "PROGRAMADA",
+     "estado": "RESULTADO_OFICIAL",
      "distancia": 1200,
-     "llegada": [],
+     "llegada": [
+      {
+       "puesto": 1,
+       "mandil": "6",
+       "caballo": "Madame Clicquot",
+       "jockey": "Monasterolo Iván Eduardo"
+      },
+      {
+       "puesto": 2,
+       "mandil": "5",
+       "caballo": "Sin Miedo",
+       "jockey": "Coria Facundo Marcelo"
+      },
+      {
+       "puesto": 3,
+       "mandil": "1",
+       "caballo": "Snow",
+       "jockey": "Gil Santino"
+      },
+      {
+       "puesto": 4,
+       "mandil": "4",
+       "caballo": "Almofala",
+       "jockey": "Carabajal Lucrecia Mariana"
+      },
+      {
+       "puesto": 5,
+       "mandil": "14",
+       "caballo": "Laguna Prize",
+       "jockey": "Machado Maximiliano Hernán"
+      },
+      {
+       "puesto": 6,
+       "mandil": "3",
+       "caballo": "Queen Of Ireland",
+       "jockey": "Peralta Jorge Luis"
+      },
+      {
+       "puesto": 7,
+       "mandil": "13",
+       "caballo": "Re Severine",
+       "jockey": "Ortega Pavón Eduardo"
+      },
+      {
+       "puesto": 8,
+       "mandil": "11",
+       "caballo": "Beautiful Bar",
+       "jockey": "Cardozo Diego Nicolás"
+      },
+      {
+       "puesto": 9,
+       "mandil": "9",
+       "caballo": "Cruz Al Sur",
+       "jockey": "Villagra Juan Cruz"
+      },
+      {
+       "puesto": 10,
+       "mandil": "2",
+       "caballo": "Al Messila",
+       "jockey": "Paoloni Juan Pablo"
+      },
+      {
+       "puesto": 11,
+       "mandil": "8",
+       "caballo": "Bucanera E",
+       "jockey": "Vai Luis Fernando"
+      },
+      {
+       "puesto": 12,
+       "mandil": "7",
+       "caballo": "Anoche",
+       "jockey": "Weisheim Enrique Carlos Eduardo"
+      }
+     ],
      "dividendos": [],
-     "extracto": []
+     "extracto": [],
+     "fuente": "turfpremium"
     }
    ]
   },
