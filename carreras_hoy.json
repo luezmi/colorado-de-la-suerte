@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-30 15:20",
+ "actualizado": "2026-12-30 15:27",
  "hipodromos": {
   "San Isidro": {
    "hipodromo": "San Isidro",
@@ -338,15 +338,15 @@
       },
       {
        "puesto": 2,
-       "mandil": "5",
-       "caballo": "Sweet Very Sweet",
-       "jockey": "Peralta Jorge Luis"
-      },
-      {
-       "puesto": 3,
        "mandil": "1",
        "caballo": "Xangai (Brz)",
        "jockey": "Tarragona Rubén Darío"
+      },
+      {
+       "puesto": 2,
+       "mandil": "5",
+       "caballo": "Sweet Very Sweet",
+       "jockey": "Peralta Jorge Luis"
       },
       {
        "puesto": 4,
@@ -367,8 +367,76 @@
        "jockey": "Weisheim Enrique Carlos Eduardo"
       }
      ],
-     "dividendos": [],
-     "extracto": [],
+     "dividendos": [
+      {
+       "apuesta": "Ganador",
+       "mandil": "6",
+       "dividendo": "10.20"
+      },
+      {
+       "apuesta": "Segundo",
+       "mandil": "6",
+       "dividendo": "2.65"
+      },
+      {
+       "apuesta": "Segundo",
+       "mandil": "1",
+       "dividendo": "1.65"
+      },
+      {
+       "apuesta": "Exacta",
+       "mandil": "6/1",
+       "dividendo": "64400.00"
+      },
+      {
+       "apuesta": "Trifecta",
+       "mandil": "6/1/5",
+       "dividendo": "273300.00"
+      },
+      {
+       "apuesta": "Doble",
+       "mandil": "5/6",
+       "dividendo": "34000.00"
+      }
+     ],
+     "extracto": [
+      {
+       "apu": "GAN",
+       "hit": "01",
+       "combinacion": "06",
+       "dividendo": "$ 10,20"
+      },
+      {
+       "apu": "SEG",
+       "hit": "01",
+       "combinacion": "06",
+       "dividendo": "$ 2,65"
+      },
+      {
+       "apu": "",
+       "hit": "01",
+       "combinacion": "01",
+       "dividendo": "$ 1,65"
+      },
+      {
+       "apu": "EXA",
+       "hit": "02",
+       "combinacion": "06-01",
+       "dividendo": "$ 64.400,00"
+      },
+      {
+       "apu": "TRI",
+       "hit": "03",
+       "combinacion": "06-01-05",
+       "dividendo": "$ 273.300,00"
+      },
+      {
+       "apu": "DBL",
+       "hit": "02",
+       "combinacion": "05-06",
+       "dividendo": "$ 34.000,00"
+      }
+     ],
      "fuente": "turfpremium"
     },
     {
