@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-30 18:01",
+ "actualizado": "2026-12-30 18:04",
  "hipodromos": {
   "San Isidro": {
    "hipodromo": "San Isidro",
@@ -1144,15 +1144,15 @@
       },
       {
        "puesto": 3,
-       "mandil": "4",
-       "caballo": "Hubert",
-       "jockey": "Ortega Pavón Eduardo"
-      },
-      {
-       "puesto": 4,
        "mandil": "7",
        "caballo": "Intrepido",
        "jockey": "Monasterolo Iván Eduardo"
+      },
+      {
+       "puesto": 4,
+       "mandil": "4",
+       "caballo": "Hubert",
+       "jockey": "Ortega Pavón Eduardo"
       },
       {
        "puesto": 5,
@@ -1207,7 +1207,7 @@
       },
       {
        "apuesta": "Tercero",
-       "mandil": "4",
+       "mandil": "7",
        "dividendo": "1.40"
       },
       {
@@ -1217,8 +1217,13 @@
       },
       {
        "apuesta": "Trifecta",
-       "mandil": "3/8/4",
+       "mandil": "3/8/7",
        "dividendo": "90500.00"
+      },
+      {
+       "apuesta": "Doble",
+       "mandil": "11/5",
+       "dividendo": "6200.00"
       },
       {
        "apuesta": "Doble",
@@ -1265,7 +1270,7 @@
       {
        "apu": "",
        "hit": "01",
-       "combinacion": "04",
+       "combinacion": "07",
        "dividendo": "$ 1,40"
       },
       {
@@ -1277,7 +1282,7 @@
       {
        "apu": "TRI",
        "hit": "03",
-       "combinacion": "03-08-04",
+       "combinacion": "03-08-07",
        "dividendo": "$ 90.500,00"
       },
       {
@@ -1289,11 +1294,17 @@
       {
        "apu": "",
        "hit": "02",
+       "combinacion": "11-05",
+       "dividendo": "$ 6.200,00"
+      },
+      {
+       "apu": "",
+       "hit": "02",
        "combinacion": "11-03",
        "dividendo": "$ 21.600,00"
       }
      ],
-     "fuente": "turfpremium"
+     "fuente": "oficial"
     },
     {
      "nro": 9,
