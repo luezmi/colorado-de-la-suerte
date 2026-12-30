@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-30 16:29",
+ "actualizado": "2026-12-30 16:50",
  "hipodromos": {
   "San Isidro": {
    "hipodromo": "San Isidro",
@@ -788,11 +788,55 @@
      "nro": 6,
      "hora": "16:45",
      "premio": "HANDICAP CONTRAVENTORA",
-     "estado": "PROGRAMADA",
+     "estado": "RESULTADO_OFICIAL",
      "distancia": 1800,
-     "llegada": [],
+     "llegada": [
+      {
+       "puesto": 1,
+       "mandil": "2",
+       "caballo": "Camionette",
+       "jockey": "Ortega Pavón Eduardo"
+      },
+      {
+       "puesto": 2,
+       "mandil": "3",
+       "caballo": "Luminica Es",
+       "jockey": "Paoloni Juan Pablo"
+      },
+      {
+       "puesto": 3,
+       "mandil": "6",
+       "caballo": "Hidden Vision",
+       "jockey": "Acuña Leo Nicolás"
+      },
+      {
+       "puesto": 4,
+       "mandil": "4",
+       "caballo": "Doña Slusan (Usa)",
+       "jockey": "Valle Martín Javier"
+      },
+      {
+       "puesto": 5,
+       "mandil": "5",
+       "caballo": "Moto Ninja",
+       "jockey": "Bascuñan Rodrigo Daniel"
+      },
+      {
+       "puesto": 6,
+       "mandil": "7",
+       "caballo": "Doña Super",
+       "jockey": "Peralta Jorge Luis"
+      },
+      {
+       "puesto": 8,
+       "mandil": "1",
+       "caballo": "Slew Of Hope",
+       "jockey": "Mansilla Gonzalo Lautaro"
+      }
+     ],
      "dividendos": [],
-     "extracto": []
+     "extracto": [],
+     "fuente": "turfpremium"
     },
     {
      "nro": 7,
