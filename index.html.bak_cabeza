@@ -1253,7 +1253,7 @@ else{window.open("https://www.mercadopago.com.ar/","_blank")}return false}
             <p class="x-past" id="q-past" hidden><span class="chip chip--solid" id="q-past-label"></span><button type="button" class="x-histback" id="q-today">Volver a hoy</button></p>
             <div class="x-signscroll">
               <div class="x-sign" id="q-sign">
-                <img src="cartel_cabezas_sitio.jpg?v=1798740756" width="1376" height="849" alt="Cartel de la agencia con las cabezas del día del jueves 31/12/2026" data-fecha="" />
+                <img src="cartel_cabezas_sitio.jpg?v=1798741127" width="1376" height="849" alt="Cartel de la agencia con las cabezas del día del jueves 31/12/2026" data-fecha="" />
                 <img src="cartel_2026-12-30.jpg?v=20261231-0745" width="1376" height="849" alt="Cartel de la agencia con las cabezas del miércoles 30/12/2026" data-fecha="2026-12-30" loading="lazy" hidden />
                 <img src="cartel_2026-12-29.jpg?v=20261231-0745" width="1376" height="849" alt="Cartel de la agencia con las cabezas del martes 29/12/2026" data-fecha="2026-12-29" loading="lazy" hidden />
                 <img src="cartel_2026-12-28.jpg?v=20261229-0640" width="1376" height="849" alt="Cartel de la agencia con las cabezas del lunes 28/12/2026" data-fecha="2026-12-28" loading="lazy" hidden />
@@ -1337,13 +1337,13 @@ else{window.open("https://www.mercadopago.com.ar/","_blank")}return false}
             <div class="x-g x-g--poceada">
               <h3 class="x-g__logo"><img src="logo_poceada.png" alt="Quiniela Poceada (Ciudad)" /></h3>
               <p class="x-price">Valor de la jugada <b>$2.000</b></p>
-              <p class="x-meta">Sorteo 9809 · miércoles 30/12/2026</p>
-              <ul class="x-balls" aria-label="Números sorteados"><li>03</li><li>07</li><li>12</li><li>20</li><li>25</li><li>28</li><li>32</li><li>36</li><li>37</li><li>40</li><li>59</li><li>61</li><li>71</li><li>75</li><li>76</li><li>77</li><li>84</li><li>92</li><li>94</li><li>99</li></ul>
-              <ul><li>8 aciertos: <strong>VACANTE</strong> · $314.869.992</li><li>7 aciertos: <strong>1 ganador</strong> · $3.002.184 c/u</li><li>6 aciertos: <strong>17 ganadores</strong> · $103.016 c/u</li><li>5 aciertos: <strong>181 ganadores</strong> · $2.000 c/u</li><li>Letras: <strong>ELRT</strong></li></ul>
+              <p class="x-meta">Sorteo 9810 · jueves 31/12/2026</p>
+              <ul class="x-balls" aria-label="Números sorteados"><li>05</li><li>14</li><li>15</li><li>18</li><li>26</li><li>27</li><li>30</li><li>31</li><li>48</li><li>54</li><li>59</li><li>63</li><li>68</li><li>71</li><li>72</li><li>75</li><li>79</li><li>95</li><li>97</li><li>99</li></ul>
+              <ul><li>8 aciertos: <strong>VACANTE</strong> · $324.628.440</li><li>7 aciertos: <strong>1 ganador</strong> · $2.251.908 c/u</li><li>6 aciertos: <strong>22 ganadores</strong> · $59.710 c/u</li><li>5 aciertos: <strong>147 ganadores</strong> · recuperan la apuesta</li><li>Letras: <strong>AKLS</strong></li></ul>
               <div class="x-pot">
                 <p class="x-pozo__game">Próximo pozo</p>
-                <p class="x-pozo__fig">$334.600.000</p>
-                <p class="x-pozo__when">Jueves 31/12</p>
+                <p class="x-pozo__fig">$339.400.000</p>
+                <p class="x-pozo__when">Viernes 01/01</p>
               </div>
               <a class="x-wabtn" href="https://wa.me/5491163603490?text=Hola!%20Quiero%20jugar%20a%20la%20Quiniela%20Poceada" target="_blank" rel="noopener"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><use href="#x-wa-ico" /></svg>Jugá por WhatsApp</a>
             </div>
@@ -1528,7 +1528,7 @@ else{window.open("https://www.mercadopago.com.ar/","_blank")}return false}
     <script>
       // Resultados de la quiniela: reemplazá estos números cada día (20 premios por sorteo, en orden).
       // Jueves 31/12/2026, 13:25: Previa y Primera completas; datos del pedido tal cual; turnos/loterías sin datos quedan vacíos. Arrays de 20 premios en orden; "" = premio sin dato (se muestra "—"); [] = sin datos.
-      var LETRAS_IMG = {"Previa": "DMQW", "Primera": "ARTY"};
+      var LETRAS_IMG = {"Previa": "DMQW", "Primera": "ARTY", "Nocturna": "AKLS"};
     var RESULTADOS = {
         "Ciudad": {
           "Previa": [
@@ -1647,7 +1647,28 @@ else{window.open("https://www.mercadopago.com.ar/","_blank")}return false}
           ],
           "Matutina": [],
           "Vespertina": [],
-          "Nocturna": []
+          "Nocturna": [
+            "8118",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ]
         },
         "Córdoba": {
           "Previa": [
@@ -1836,7 +1857,28 @@ else{window.open("https://www.mercadopago.com.ar/","_blank")}return false}
           ],
           "Matutina": [],
           "Vespertina": [],
-          "Nocturna": []
+          "Nocturna": [
+            "7407",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ]
         },
         "Mendoza": {
           "Previa": [
