@@ -1,5 +1,5 @@
 {
- "actualizado": "2027-01-02 14:25",
+ "actualizado": "2027-01-02 14:45",
  "hipodromos": {
   "San Isidro": null,
   "Palermo": {
@@ -88,11 +88,43 @@
      "nro": 2,
      "hora": "14:40",
      "premio": "MONSIEUR DELON",
-     "estado": "PROGRAMADA",
+     "estado": "RESULTADO_OFICIAL",
      "distancia": 1400,
-     "llegada": [],
+     "llegada": [
+      {
+       "puesto": 1,
+       "mandil": "7",
+       "caballo": "Tierna Mirada",
+       "jockey": "Fernandes Goncalves Francisco Leandro"
+      },
+      {
+       "puesto": 2,
+       "mandil": "6",
+       "caballo": "La Champeta",
+       "jockey": "Pereyra William"
+      },
+      {
+       "puesto": 3,
+       "mandil": "3",
+       "caballo": "Tiene Magia",
+       "jockey": "Arias Daniel Eduardo"
+      },
+      {
+       "puesto": 4,
+       "mandil": "8",
+       "caballo": "Pop Queen",
+       "jockey": "Larrea Frutos Thiago Ever"
+      },
+      {
+       "puesto": 5,
+       "mandil": "5",
+       "caballo": "Mishima",
+       "jockey": "Paoloni Juan Pablo"
+      }
+     ],
      "dividendos": [],
-     "extracto": []
+     "extracto": [],
+     "fuente": "turfpremium"
     },
     {
      "nro": 3,
