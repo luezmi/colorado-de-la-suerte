@@ -1,5 +1,5 @@
 {
- "actualizado": "2027-01-02 14:45",
+ "actualizado": "2027-01-02 14:46",
  "hipodromos": {
   "San Isidro": null,
   "Palermo": {
@@ -120,6 +120,18 @@
        "mandil": "5",
        "caballo": "Mishima",
        "jockey": "Paoloni Juan Pablo"
+      },
+      {
+       "puesto": 6,
+       "mandil": "4",
+       "caballo": "Artista Pura",
+       "jockey": "Ortega Pavón Eduardo"
+      },
+      {
+       "puesto": 7,
+       "mandil": "2",
+       "caballo": "Candy Smile",
+       "jockey": "Barrueco Ramiro Rodolfo"
       }
      ],
      "dividendos": [],
