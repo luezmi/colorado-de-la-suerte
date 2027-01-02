@@ -1,5 +1,5 @@
 {
- "actualizado": "2027-01-02 14:14",
+ "actualizado": "2027-01-02 14:20",
  "hipodromos": {
   "San Isidro": null,
   "Palermo": {
@@ -31,6 +31,18 @@
        "mandil": "4",
        "caballo": "Bluesong",
        "jockey": "Larrea Frutos Thiago Ever"
+      },
+      {
+       "puesto": 4,
+       "mandil": "5",
+       "caballo": "Gharissa",
+       "jockey": "Arias Daniel Eduardo"
+      },
+      {
+       "puesto": 5,
+       "mandil": "3",
+       "caballo": "Polish Shooter",
+       "jockey": "Gil Santino"
       }
      ],
      "dividendos": [],
